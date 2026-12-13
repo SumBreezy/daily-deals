@@ -1,0 +1,575 @@
+[
+ {
+  "name": "The Flight Deal",
+  "url": "https://www.theflightdeal.com/feed/",
+  "kind": "rss",
+  "weight": 1.2,
+  "category": "flight",
+  "enabled": true,
+  "verified": true,
+  "note": "US-origin RT fares, title format 'Airline: Origin – Dest. $X'"
+ },
+ {
+  "name": "The Flight Deal – Chicago",
+  "url": "https://www.theflightdeal.com/category/flight-deals/chicago/feed/",
+  "kind": "rss",
+  "weight": 1.5,
+  "category": "flight",
+  "enabled": true,
+  "verified": true,
+  "note": "Chicago-only deals"
+ },
+ {
+  "name": "Fare Deal Alert",
+  "url": "https://faredealalert.com/feed/",
+  "kind": "rss",
+  "weight": 1.0,
+  "category": "flight",
+  "enabled": true,
+  "verified": true,
+  "note": "US-origin RT fares, TFD-style titles"
+ },
+ {
+  "name": "Travelzoo",
+  "url": "https://www.travelzoo.com/feed/",
+  "kind": "rss",
+  "weight": 1.1,
+  "category": "package",
+  "enabled": true,
+  "verified": true,
+  "note": "Atom; '$1419 & up -- ...' packages, hotels, local"
+ },
+ {
+  "name": "TravelPirates (US)",
+  "url": "https://www.travelpirates.com/feed",
+  "kind": "rss",
+  "weight": 1.1,
+  "category": "mixed",
+  "enabled": true,
+  "verified": true,
+  "note": "US flights/packages/hotels; price in description"
+ },
+ {
+  "name": "Thrifty Traveler",
+  "url": "https://thriftytraveler.com/feed/",
+  "kind": "rss",
+  "weight": 0.8,
+  "category": "mixed",
+  "enabled": true,
+  "verified": true,
+  "note": "mostly news/cards; filtered"
+ },
+ {
+  "name": "The Points Guy",
+  "url": "https://thepointsguy.com/feed/",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "news",
+  "enabled": true,
+  "verified": true
+ },
+ {
+  "name": "Travel Off Path",
+  "url": "https://www.traveloffpath.com/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "news",
+  "enabled": true,
+  "verified": true
+ },
+ {
+  "name": "View from the Wing",
+  "url": "https://viewfromthewing.com/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "news",
+  "enabled": true,
+  "verified": true
+ },
+ {
+  "name": "Doctor of Credit – Travel",
+  "url": "https://www.doctorofcredit.com/category/travel/feed/",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "points",
+  "enabled": true,
+  "verified": true
+ },
+ {
+  "name": "Frequent Miler",
+  "url": "https://frequentmiler.com/feed/",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "points",
+  "enabled": true,
+  "verified": true
+ },
+ {
+  "name": "Miles to Memories",
+  "url": "https://www.milestomemories.com/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "points",
+  "enabled": true,
+  "verified": true
+ },
+ {
+  "name": "10xTravel",
+  "url": "https://www.10xtravel.com/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "points",
+  "enabled": true,
+  "verified": true
+ },
+ {
+  "name": "AwardWallet Blog",
+  "url": "https://www.awardwallet.com/blog/feed/",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "points",
+  "enabled": true,
+  "verified": true
+ },
+ {
+  "name": "DansDeals – Points & Travel",
+  "url": "https://www.dansdeals.com/category/points-travel/feed/",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "points",
+  "enabled": true,
+  "verified": true
+ },
+ {
+  "name": "Travel Update – Deals",
+  "url": "https://travelupdate.com/category/deals/feed/",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "mixed",
+  "enabled": true,
+  "verified": true
+ },
+ {
+  "name": "Eye of the Flyer – Mileage Runs",
+  "url": "https://eyeoftheflyer.com/category/mileage-run-deals/feed/",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "flight",
+  "enabled": true,
+  "verified": true
+ },
+ {
+  "name": "Frugal Flyer",
+  "url": "https://www.frugalflyer.ca/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "mixed",
+  "enabled": true,
+  "verified": true,
+  "note": "Canadian; points/reviews"
+ },
+ {
+  "name": "Fly4free",
+  "url": "https://www.fly4free.com/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "mixed",
+  "enabled": true,
+  "verified": true,
+  "note": "global, mostly EUR/Europe origins"
+ },
+ {
+  "name": "Cruise Hive",
+  "url": "https://www.cruisehive.com/feed",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "cruise",
+  "enabled": true,
+  "verified": true
+ },
+ {
+  "name": "Cruise Fever",
+  "url": "https://www.cruisefever.net/feed/",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "cruise",
+  "enabled": true,
+  "verified": true
+ },
+ {
+  "name": "HolidayPirates (UK)",
+  "url": "https://www.holidaypirates.com/feed",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "package",
+  "enabled": false,
+  "verified": true,
+  "note": "UK origins, GBP"
+ },
+ {
+  "name": "Travel-Dealz",
+  "url": "https://travel-dealz.com/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "mixed",
+  "enabled": false,
+  "verified": true,
+  "note": "Europe origins, EUR"
+ },
+ {
+  "name": "TravelFree.info",
+  "url": "https://travelfree.info/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "mixed",
+  "enabled": false,
+  "verified": true,
+  "note": "Europe origins, EUR"
+ },
+ {
+  "name": "Fly4free – USA",
+  "url": "https://www.fly4free.com/flights/flight-deals/usa/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "mixed",
+  "enabled": false,
+  "verified": true,
+  "note": "valid but stale; EU origins"
+ },
+ {
+  "name": "Fly4free – North America",
+  "url": "https://www.fly4free.com/flights/flight-deals/north-america/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "flight",
+  "enabled": false,
+  "verified": true,
+  "note": "valid but 0 items"
+ },
+ {
+  "name": "The Flight Deal – Indianapolis",
+  "url": "https://www.theflightdeal.com/category/flight-deals/indianapolis/feed/",
+  "kind": "rss",
+  "weight": 1.5,
+  "category": "flight",
+  "enabled": false,
+  "verified": true,
+  "note": "valid but 0 items"
+ },
+ {
+  "name": "The Flight Deal – Milwaukee",
+  "url": "https://www.theflightdeal.com/category/flight-deals/milwaukee/feed/",
+  "kind": "rss",
+  "weight": 1.3,
+  "category": "flight",
+  "enabled": false,
+  "verified": true,
+  "note": "valid but 0 items"
+ },
+ {
+  "name": "The Flight Deal (feedburner)",
+  "url": "https://feeds.feedburner.com/TheFlightDeal",
+  "kind": "rss",
+  "weight": 1.0,
+  "category": "flight",
+  "enabled": false,
+  "verified": true,
+  "note": "stale mirror (Oct 2026); dup of main"
+ },
+ {
+  "name": "Rush Flights",
+  "url": "https://www.rushflights.com/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "flight",
+  "enabled": false,
+  "verified": true,
+  "note": "promo codes only"
+ },
+ {
+  "name": "BRG Deals",
+  "url": "https://brgdeals.blogspot.com/feeds/posts/default",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "hotel",
+  "enabled": false,
+  "verified": true,
+  "note": "stale since 2023"
+ },
+ {
+  "name": "God Save the Points",
+  "url": "https://www.godsavethepoints.com/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "points",
+  "enabled": false,
+  "verified": true,
+  "note": "stale since 2025"
+ },
+ {
+  "name": "Secret Flying",
+  "url": "https://www.secretflying.com/feed/",
+  "kind": "rss",
+  "weight": 1.3,
+  "category": "flight",
+  "enabled": true,
+  "verified": false,
+  "note": "bot-protected; may 403 from CI"
+ },
+ {
+  "name": "Secret Flying – USA",
+  "url": "https://www.secretflying.com/usa-deals/feed/",
+  "kind": "rss",
+  "weight": 1.4,
+  "category": "flight",
+  "enabled": true,
+  "verified": false,
+  "note": "bot-protected; may 403 from CI"
+ },
+ {
+  "name": "One Mile at a Time",
+  "url": "https://onemileatatime.com/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "news",
+  "enabled": true,
+  "verified": false
+ },
+ {
+  "name": "Loyalty Lobby",
+  "url": "https://loyaltylobby.com/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "points",
+  "enabled": true,
+  "verified": false
+ },
+ {
+  "name": "TravelPulse – Deals",
+  "url": "https://www.travelpulse.com/rss/deals.rss",
+  "kind": "rss",
+  "weight": 0.8,
+  "category": "package",
+  "enabled": true,
+  "verified": false
+ },
+ {
+  "name": "Smarter Travel",
+  "url": "https://www.smartertravel.com/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "news",
+  "enabled": true,
+  "verified": false
+ },
+ {
+  "name": "The Points Guy – Deals",
+  "url": "https://thepointsguy.com/category/deals/feed/",
+  "kind": "rss",
+  "weight": 0.7,
+  "category": "mixed",
+  "enabled": false,
+  "verified": false,
+  "note": "fetch error during verification"
+ },
+ {
+  "name": "Going",
+  "url": "https://www.going.com/blog/rss.xml",
+  "kind": "rss",
+  "weight": 0.8,
+  "category": "flight",
+  "enabled": false,
+  "verified": false,
+  "note": "URL unconfirmed"
+ },
+ {
+  "name": "Airfarewatchdog",
+  "url": "https://www.airfarewatchdog.com/blog/feed/",
+  "kind": "rss",
+  "weight": 0.8,
+  "category": "flight",
+  "enabled": false,
+  "verified": false,
+  "note": "redirects to homepage HTML"
+ },
+ {
+  "name": "Dollar Flight Club",
+  "url": "https://www.dollarflightclub.com/blog/feed/",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "flight",
+  "enabled": false,
+  "verified": false,
+  "note": "fetch error"
+ },
+ {
+  "name": "Cruise Radio",
+  "url": "https://www.cruiseradio.net/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "cruise",
+  "enabled": false,
+  "verified": false
+ },
+ {
+  "name": "Upgraded Points",
+  "url": "https://upgradedpoints.com/feed/",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "points",
+  "enabled": false,
+  "verified": false,
+  "note": "fetch error"
+ },
+ {
+  "name": "CruiseSheet",
+  "url": "https://www.cruisesheet.com/feed",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "cruise",
+  "enabled": false,
+  "verified": false,
+  "note": "fetch error"
+ },
+ {
+  "name": "ydeals",
+  "url": "https://www.ydeals.com/atom/1",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "flight",
+  "enabled": false,
+  "verified": false,
+  "note": "fetch error"
+ },
+ {
+  "name": "Reddit r/TravelHacks",
+  "url": "https://www.reddit.com/r/TravelHacks/.rss",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "mixed",
+  "enabled": true,
+  "verified": false,
+  "note": "Reddit RSS; may be rate-limited from CI"
+ },
+ {
+  "name": "Reddit r/Flights",
+  "url": "https://www.reddit.com/r/Flights/.rss",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "flight",
+  "enabled": true,
+  "verified": false,
+  "note": "Reddit RSS; may be rate-limited from CI"
+ },
+ {
+  "name": "Reddit r/awardtravel",
+  "url": "https://www.reddit.com/r/awardtravel/.rss",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "points",
+  "enabled": true,
+  "verified": false,
+  "note": "Reddit RSS; may be rate-limited from CI"
+ },
+ {
+  "name": "Reddit r/shoestring",
+  "url": "https://www.reddit.com/r/shoestring/.rss",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "mixed",
+  "enabled": true,
+  "verified": false,
+  "note": "Reddit RSS; may be rate-limited from CI"
+ },
+ {
+  "name": "Reddit r/Shoestring_Travel",
+  "url": "https://www.reddit.com/r/Shoestring_Travel/.rss",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "mixed",
+  "enabled": false,
+  "verified": false,
+  "note": "Reddit RSS; may be rate-limited from CI"
+ },
+ {
+  "name": "Google News: airfare deal Chicago",
+  "url": "https://news.google.com/rss/search?q=%22airfare+deal%22+Chicago&hl=en-US&gl=US&ceid=US:en",
+  "kind": "rss",
+  "weight": 0.7,
+  "category": "news",
+  "enabled": true,
+  "verified": false
+ },
+ {
+  "name": "Google News: cheap flights from Chicago",
+  "url": "https://news.google.com/rss/search?q=%22cheap+flights%22+from+Chicago+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "kind": "rss",
+  "weight": 0.8,
+  "category": "news",
+  "enabled": true,
+  "verified": false
+ },
+ {
+  "name": "Google News: error fare",
+  "url": "https://news.google.com/rss/search?q=%22error+fare%22+OR+%22mistake+fare%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "kind": "rss",
+  "weight": 0.8,
+  "category": "news",
+  "enabled": true,
+  "verified": false
+ },
+ {
+  "name": "Google News: Indianapolis flight deal",
+  "url": "https://news.google.com/rss/search?q=Indianapolis+flight+deal+OR+%22cheap+flights%22+Indianapolis+when%3A14d&hl=en-US&gl=US&ceid=US:en",
+  "kind": "rss",
+  "weight": 0.8,
+  "category": "news",
+  "enabled": true,
+  "verified": false
+ },
+ {
+  "name": "Google News: O'Hare new route",
+  "url": "https://news.google.com/rss/search?q=O%27Hare+OR+Midway+%22new+nonstop%22+when%3A14d&hl=en-US&gl=US&ceid=US:en",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "news",
+  "enabled": true,
+  "verified": false
+ },
+ {
+  "name": "Google News: all-inclusive deal",
+  "url": "https://news.google.com/rss/search?q=%22all-inclusive%22+deal+sale+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "package",
+  "enabled": true,
+  "verified": false
+ },
+ {
+  "name": "Google News: cruise deal",
+  "url": "https://news.google.com/rss/search?q=%22cruise+deal%22+OR+%22cruise+sale%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "kind": "rss",
+  "weight": 0.6,
+  "category": "cruise",
+  "enabled": true,
+  "verified": false
+ },
+ {
+  "name": "Google News: hotel sale",
+  "url": "https://news.google.com/rss/search?q=%22hotel+sale%22+OR+%22hotel+deal%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "kind": "rss",
+  "weight": 0.5,
+  "category": "hotel",
+  "enabled": true,
+  "verified": false
+ },
+ {
+  "name": "Google News: airline fare sale",
+  "url": "https://news.google.com/rss/search?q=airline+%22fare+sale%22+when%3A7d&hl=en-US&gl=US&ceid=US:en",
+  "kind": "rss",
+  "weight": 0.8,
+  "category": "flight",
+  "enabled": true,
+  "verified": false
+ }
+]

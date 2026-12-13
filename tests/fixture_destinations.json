@@ -1,0 +1,763 @@
+{
+ "lisbon-portugal": {
+  "city": "Lisbon",
+  "country": "Portugal",
+  "region": "Europe",
+  "iata": [
+   "LIS"
+  ],
+  "aliases": [
+   "lisbon",
+   "lisboa"
+  ],
+  "lat": 38.72,
+  "lon": -9.14,
+  "emoji": "🇵🇹",
+  "blurb": "Hilly, sun-washed and still cheaper than most Western European capitals. Pastéis, tiled facades, and Atlantic beaches a train ride away.",
+  "best_months": [
+   3,
+   4,
+   5,
+   9,
+   10
+  ],
+  "avoid_months": [
+   8
+  ],
+  "hotel_per_night_usd": {
+   "budget": 70,
+   "mid": 140,
+   "upscale": 300
+  },
+  "food_per_day_usd": {
+   "budget": 30,
+   "mid": 60,
+   "upscale": 120
+  },
+  "local_transport_per_day_usd": 10,
+  "activities_per_day_usd": 30,
+  "currency": "EUR",
+  "language": "Portuguese",
+  "us_entry": "No visa ≤90 days (ETIAS required from late 2026)",
+  "flight_hours_from_chicago": 9.5,
+  "typical_rt_from_chicago_usd": 850,
+  "top_things": [
+   "Ride Tram 28 through Alfama",
+   "Day trip to Sintra's palaces",
+   "Sunset at Miradouro da Senhora do Monte",
+   "Pastéis de Belém",
+   "Fado night in Mouraria"
+  ],
+  "where_to_stay": [
+   {
+    "area": "Alfama",
+    "why": "Old-town charm, walkable to the river"
+   },
+   {
+    "area": "Príncipe Real",
+    "why": "Quiet, leafy, great restaurants"
+   }
+  ],
+  "tips": [
+   "Wear grippy shoes; the cobblestones are slick",
+   "Buy a Viva Viagem card for transit"
+  ]
+ },
+ "paris-france": {
+  "city": "Paris",
+  "country": "France",
+  "region": "Europe",
+  "iata": [
+   "CDG",
+   "ORY"
+  ],
+  "aliases": [
+   "paris"
+  ],
+  "lat": 48.86,
+  "lon": 2.35,
+  "emoji": "🇫🇷",
+  "blurb": "The museums and cafés live up to the hype. Off-season fares make it a realistic long weekend.",
+  "best_months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "avoid_months": [
+   8
+  ],
+  "hotel_per_night_usd": {
+   "budget": 110,
+   "mid": 210,
+   "upscale": 450
+  },
+  "food_per_day_usd": {
+   "budget": 40,
+   "mid": 80,
+   "upscale": 160
+  },
+  "local_transport_per_day_usd": 12,
+  "activities_per_day_usd": 40,
+  "currency": "EUR",
+  "language": "French",
+  "us_entry": "No visa ≤90 days (ETIAS required from late 2026)",
+  "flight_hours_from_chicago": 8.5,
+  "typical_rt_from_chicago_usd": 900,
+  "top_things": [
+   "Musée d'Orsay",
+   "Walk the Canal Saint-Martin",
+   "Montmartre at dawn",
+   "Day trip to Versailles",
+   "Picnic on the Seine"
+  ],
+  "where_to_stay": [
+   {
+    "area": "Le Marais",
+    "why": "Central, lively, great food"
+   },
+   {
+    "area": "Saint-Germain",
+    "why": "Classic Paris, quieter nights"
+   }
+  ],
+  "tips": [
+   "Museum pass pays off after 3 visits",
+   "Most places close Sunday/Monday"
+  ]
+ },
+ "rome-italy": {
+  "city": "Rome",
+  "country": "Italy",
+  "region": "Europe",
+  "iata": [
+   "FCO"
+  ],
+  "aliases": [
+   "rome"
+  ],
+  "lat": 41.9,
+  "lon": 12.5,
+  "emoji": "🇮🇹",
+  "blurb": "Ancient ruins on every corner and the best pasta of your life. Shoulder season means fewer crowds at the Colosseum.",
+  "best_months": [
+   4,
+   5,
+   10,
+   11
+  ],
+  "avoid_months": [
+   7,
+   8
+  ],
+  "hotel_per_night_usd": {
+   "budget": 80,
+   "mid": 160,
+   "upscale": 380
+  },
+  "food_per_day_usd": {
+   "budget": 35,
+   "mid": 65,
+   "upscale": 130
+  },
+  "local_transport_per_day_usd": 8,
+  "activities_per_day_usd": 35,
+  "currency": "EUR",
+  "language": "Italian",
+  "us_entry": "No visa ≤90 days (ETIAS required from late 2026)",
+  "flight_hours_from_chicago": 10,
+  "typical_rt_from_chicago_usd": 950,
+  "top_things": [
+   "Colosseum & Forum",
+   "Vatican Museums early entry",
+   "Trastevere dinner",
+   "Borghese Gallery",
+   "Day trip to Orvieto"
+  ],
+  "where_to_stay": [
+   {
+    "area": "Monti",
+    "why": "Central and local-feeling"
+   },
+   {
+    "area": "Trastevere",
+    "why": "Charming, lively evenings"
+   }
+  ],
+  "tips": [
+   "Book Vatican and Borghese tickets ahead",
+   "Cover shoulders in churches"
+  ]
+ },
+ "reykjavik-iceland": {
+  "city": "Reykjavík",
+  "country": "Iceland",
+  "region": "Europe",
+  "iata": [
+   "KEF"
+  ],
+  "aliases": [
+   "reykjavik",
+   "iceland"
+  ],
+  "lat": 64.15,
+  "lon": -21.94,
+  "emoji": "🇮🇸",
+  "blurb": "Waterfalls, lava fields and northern lights within a day's drive. Expensive on the ground, so cheap flights matter.",
+  "best_months": [
+   2,
+   3,
+   6,
+   7,
+   9
+  ],
+  "avoid_months": [
+   12
+  ],
+  "hotel_per_night_usd": {
+   "budget": 120,
+   "mid": 220,
+   "upscale": 420
+  },
+  "food_per_day_usd": {
+   "budget": 45,
+   "mid": 85,
+   "upscale": 160
+  },
+  "local_transport_per_day_usd": 25,
+  "activities_per_day_usd": 60,
+  "currency": "ISK",
+  "language": "Icelandic",
+  "us_entry": "No visa ≤90 days (ETIAS required from late 2026)",
+  "flight_hours_from_chicago": 6,
+  "typical_rt_from_chicago_usd": 650,
+  "top_things": [
+   "Golden Circle drive",
+   "Northern lights tour",
+   "Sky Lagoon",
+   "South Coast to Vík",
+   "Whale watching"
+  ],
+  "where_to_stay": [
+   {
+    "area": "Downtown 101",
+    "why": "Walkable to everything"
+   },
+   {
+    "area": "Hlemmur",
+    "why": "Cheaper, near the bus hub"
+   }
+  ],
+  "tips": [
+   "Rent a car for the South Coast",
+   "Bring a refillable water bottle; tap water is excellent"
+  ]
+ },
+ "tokyo-japan": {
+  "city": "Tokyo",
+  "country": "Japan",
+  "region": "Asia",
+  "iata": [
+   "HND",
+   "NRT"
+  ],
+  "aliases": [
+   "tokyo"
+  ],
+  "lat": 35.68,
+  "lon": 139.69,
+  "emoji": "🇯🇵",
+  "blurb": "Endlessly interesting neighborhoods, spotless trains, and food at every price point. The weak yen makes it a bargain on the ground.",
+  "best_months": [
+   3,
+   4,
+   10,
+   11
+  ],
+  "avoid_months": [
+   7,
+   8
+  ],
+  "hotel_per_night_usd": {
+   "budget": 80,
+   "mid": 170,
+   "upscale": 400
+  },
+  "food_per_day_usd": {
+   "budget": 30,
+   "mid": 60,
+   "upscale": 140
+  },
+  "local_transport_per_day_usd": 10,
+  "activities_per_day_usd": 30,
+  "currency": "JPY",
+  "language": "Japanese",
+  "us_entry": "No visa ≤90 days",
+  "flight_hours_from_chicago": 13.5,
+  "typical_rt_from_chicago_usd": 1300,
+  "top_things": [
+   "Tsukiji outer market breakfast",
+   "Shibuya Sky at sunset",
+   "Day trip to Nikko or Kamakura",
+   "Golden Gai bars",
+   "teamLab Planets"
+  ],
+  "where_to_stay": [
+   {
+    "area": "Shinjuku",
+    "why": "Transit hub, endless food"
+   },
+   {
+    "area": "Asakusa",
+    "why": "Old Tokyo, cheaper hotels"
+   }
+  ],
+  "tips": [
+   "Get a Suica in your phone wallet",
+   "Carry cash for small restaurants"
+  ]
+ },
+ "cancun-mexico": {
+  "city": "Cancún",
+  "country": "Mexico",
+  "region": "Mexico & Central America",
+  "iata": [
+   "CUN"
+  ],
+  "aliases": [
+   "cancun",
+   "riviera maya"
+  ],
+  "lat": 21.16,
+  "lon": -86.85,
+  "emoji": "🇲🇽",
+  "blurb": "Turquoise water four hours from Chicago. Skip the hotel zone for Tulum or Isla Mujeres if you want calmer.",
+  "best_months": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "avoid_months": [
+   9,
+   10
+  ],
+  "hotel_per_night_usd": {
+   "budget": 70,
+   "mid": 170,
+   "upscale": 450
+  },
+  "food_per_day_usd": {
+   "budget": 25,
+   "mid": 55,
+   "upscale": 120
+  },
+  "local_transport_per_day_usd": 15,
+  "activities_per_day_usd": 50,
+  "currency": "MXN",
+  "language": "Spanish",
+  "us_entry": "Passport, no visa ≤180 days",
+  "flight_hours_from_chicago": 4,
+  "typical_rt_from_chicago_usd": 450,
+  "top_things": [
+   "Isla Mujeres by ferry",
+   "Swim a cenote",
+   "Chichén Itzá day trip",
+   "Snorkel MUSA underwater museum",
+   "Tulum ruins"
+  ],
+  "where_to_stay": [
+   {
+    "area": "Hotel Zone",
+    "why": "Beachfront resorts"
+   },
+   {
+    "area": "Playa del Carmen",
+    "why": "Walkable town, 45 min south"
+   }
+  ],
+  "tips": [
+   "Use pesos, not dollars, for better prices",
+   "Sargassum season is roughly May–Aug"
+  ]
+ },
+ "san-juan-puerto-rico": {
+  "city": "San Juan",
+  "country": "Puerto Rico",
+  "region": "Caribbean",
+  "iata": [
+   "SJU"
+  ],
+  "aliases": [
+   "san juan"
+  ],
+  "lat": 18.47,
+  "lon": -66.11,
+  "emoji": "🇵🇷",
+  "blurb": "Caribbean beaches with no passport needed. Old San Juan's colorful streets and El Yunque rainforest make it more than a beach trip.",
+  "best_months": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "avoid_months": [
+   9
+  ],
+  "hotel_per_night_usd": {
+   "budget": 90,
+   "mid": 180,
+   "upscale": 380
+  },
+  "food_per_day_usd": {
+   "budget": 30,
+   "mid": 60,
+   "upscale": 120
+  },
+  "local_transport_per_day_usd": 15,
+  "activities_per_day_usd": 40,
+  "currency": "USD",
+  "language": "Spanish, English",
+  "us_entry": "US territory, no passport needed",
+  "flight_hours_from_chicago": 4.5,
+  "typical_rt_from_chicago_usd": 420,
+  "top_things": [
+   "Old San Juan & El Morro",
+   "El Yunque rainforest",
+   "Bioluminescent bay kayak",
+   "Culebra's Flamenco Beach",
+   "Piña colada at its birthplace"
+  ],
+  "where_to_stay": [
+   {
+    "area": "Condado",
+    "why": "Beach + restaurants"
+   },
+   {
+    "area": "Old San Juan",
+    "why": "History at your door"
+   }
+  ],
+  "tips": [
+   "Rent a car for the east side",
+   "Hurricane season is Jun–Nov"
+  ]
+ },
+ "punta-cana-dominican-republic": {
+  "city": "Punta Cana",
+  "country": "Dominican Republic",
+  "region": "Caribbean",
+  "iata": [
+   "PUJ"
+  ],
+  "aliases": [
+   "punta cana"
+  ],
+  "lat": 18.58,
+  "lon": -68.4,
+  "emoji": "🇩🇴",
+  "blurb": "The all-inclusive capital of the Caribbean. Long white beaches and easy direct flights.",
+  "best_months": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "avoid_months": [
+   9,
+   10
+  ],
+  "hotel_per_night_usd": {
+   "budget": 80,
+   "mid": 190,
+   "upscale": 420
+  },
+  "food_per_day_usd": {
+   "budget": 25,
+   "mid": 50,
+   "upscale": 110
+  },
+  "local_transport_per_day_usd": 15,
+  "activities_per_day_usd": 45,
+  "currency": "DOP",
+  "language": "Spanish",
+  "us_entry": "Passport, $10 tourist card included in airfare",
+  "flight_hours_from_chicago": 4.5,
+  "typical_rt_from_chicago_usd": 520,
+  "top_things": [
+   "Saona Island catamaran",
+   "Hoyo Azul cenote",
+   "Macao Beach",
+   "Zip-lining",
+   "Altos de Chavón"
+  ],
+  "where_to_stay": [
+   {
+    "area": "Bávaro",
+    "why": "Most resorts and beaches"
+   },
+   {
+    "area": "Cap Cana",
+    "why": "Quieter and upscale"
+   }
+  ],
+  "tips": [
+   "All-inclusive often beats à la carte here",
+   "Tip in USD is fine"
+  ]
+ },
+ "mexico-city-mexico": {
+  "city": "Mexico City",
+  "country": "Mexico",
+  "region": "Mexico & Central America",
+  "iata": [
+   "MEX"
+  ],
+  "aliases": [
+   "cdmx",
+   "mexico city"
+  ],
+  "lat": 19.43,
+  "lon": -99.13,
+  "emoji": "🇲🇽",
+  "blurb": "One of the great food cities on earth, with world-class museums and leafy neighborhoods. Cheap to fly, cheap to stay.",
+  "best_months": [
+   3,
+   4,
+   10,
+   11
+  ],
+  "avoid_months": [
+   6,
+   7
+  ],
+  "hotel_per_night_usd": {
+   "budget": 50,
+   "mid": 110,
+   "upscale": 250
+  },
+  "food_per_day_usd": {
+   "budget": 20,
+   "mid": 45,
+   "upscale": 100
+  },
+  "local_transport_per_day_usd": 6,
+  "activities_per_day_usd": 25,
+  "currency": "MXN",
+  "language": "Spanish",
+  "us_entry": "Passport, no visa ≤180 days",
+  "flight_hours_from_chicago": 4.5,
+  "typical_rt_from_chicago_usd": 450,
+  "top_things": [
+   "Museo Nacional de Antropología",
+   "Teotihuacan at sunrise",
+   "Tacos al pastor crawl",
+   "Xochimilco boats",
+   "Frida Kahlo Museum"
+  ],
+  "where_to_stay": [
+   {
+    "area": "Roma Norte",
+    "why": "Cafés, food, walkable"
+   },
+   {
+    "area": "Condesa",
+    "why": "Parks and nightlife"
+   }
+  ],
+  "tips": [
+   "Use Uber, not street taxis",
+   "Altitude is real; go slow day one"
+  ]
+ },
+ "honolulu-hawaii": {
+  "city": "Honolulu",
+  "country": "USA",
+  "region": "Hawaii",
+  "iata": [
+   "HNL"
+  ],
+  "aliases": [
+   "honolulu"
+  ],
+  "lat": 21.31,
+  "lon": -157.86,
+  "emoji": "🌺",
+  "blurb": "Waikiki beaches, Diamond Head, and the North Shore an hour away. Pricey hotels but flights dip in fall.",
+  "best_months": [
+   4,
+   5,
+   9,
+   10
+  ],
+  "avoid_months": [],
+  "hotel_per_night_usd": {
+   "budget": 150,
+   "mid": 260,
+   "upscale": 500
+  },
+  "food_per_day_usd": {
+   "budget": 40,
+   "mid": 80,
+   "upscale": 150
+  },
+  "local_transport_per_day_usd": 15,
+  "activities_per_day_usd": 50,
+  "currency": "USD",
+  "language": "English",
+  "us_entry": "Domestic, no passport needed",
+  "flight_hours_from_chicago": 9,
+  "typical_rt_from_chicago_usd": 800,
+  "top_things": [
+   "Diamond Head hike",
+   "North Shore shrimp trucks",
+   "Hanauma Bay snorkeling",
+   "Pearl Harbor",
+   "Sunset at Ala Moana"
+  ],
+  "where_to_stay": [
+   {
+    "area": "Waikiki",
+    "why": "Beach and convenience"
+   },
+   {
+    "area": "Ko Olina",
+    "why": "Resort calm on the west side"
+   }
+  ],
+  "tips": [
+   "Reserve Hanauma Bay two days ahead",
+   "Rent a car for one day, not all trip"
+  ]
+ },
+ "vancouver-canada": {
+  "city": "Vancouver",
+  "country": "Canada",
+  "region": "Canada",
+  "iata": [
+   "YVR"
+  ],
+  "aliases": [
+   "vancouver"
+  ],
+  "lat": 49.28,
+  "lon": -123.12,
+  "emoji": "🇨🇦",
+  "blurb": "Mountains meet the ocean, with great Asian food and easy day trips to Whistler.",
+  "best_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "avoid_months": [
+   11
+  ],
+  "hotel_per_night_usd": {
+   "budget": 100,
+   "mid": 190,
+   "upscale": 380
+  },
+  "food_per_day_usd": {
+   "budget": 35,
+   "mid": 70,
+   "upscale": 130
+  },
+  "local_transport_per_day_usd": 10,
+  "activities_per_day_usd": 35,
+  "currency": "CAD",
+  "language": "English",
+  "us_entry": "Passport, no visa",
+  "flight_hours_from_chicago": 4.5,
+  "typical_rt_from_chicago_usd": 500,
+  "top_things": [
+   "Stanley Park seawall bike",
+   "Granville Island market",
+   "Capilano Suspension Bridge",
+   "Sea-to-Sky drive to Whistler",
+   "Richmond night market"
+  ],
+  "where_to_stay": [
+   {
+    "area": "Downtown",
+    "why": "Walkable base"
+   },
+   {
+    "area": "Kitsilano",
+    "why": "Beachy and relaxed"
+   }
+  ],
+  "tips": [
+   "Compass card works on SkyTrain and SeaBus",
+   "Bring a rain layer"
+  ]
+ },
+ "medellin-colombia": {
+  "city": "Medellín",
+  "country": "Colombia",
+  "region": "South America",
+  "iata": [
+   "MDE"
+  ],
+  "aliases": [
+   "medellin"
+  ],
+  "lat": 6.24,
+  "lon": -75.58,
+  "emoji": "🇨🇴",
+  "blurb": "Eternal spring weather, a reborn city, and coffee country nearby. Your dollar goes far.",
+  "best_months": [
+   12,
+   1,
+   2,
+   7,
+   8
+  ],
+  "avoid_months": [
+   4,
+   10
+  ],
+  "hotel_per_night_usd": {
+   "budget": 40,
+   "mid": 90,
+   "upscale": 200
+  },
+  "food_per_day_usd": {
+   "budget": 20,
+   "mid": 40,
+   "upscale": 80
+  },
+  "local_transport_per_day_usd": 6,
+  "activities_per_day_usd": 25,
+  "currency": "COP",
+  "language": "Spanish",
+  "us_entry": "Passport, no visa ≤90 days (Check-Mig form)",
+  "flight_hours_from_chicago": 7,
+  "typical_rt_from_chicago_usd": 600,
+  "top_things": [
+   "Comuna 13 graffiti tour",
+   "Guatapé & El Peñol rock",
+   "Metrocable to Parque Arví",
+   "Coffee farm visit",
+   "Botero Plaza"
+  ],
+  "where_to_stay": [
+   {
+    "area": "El Poblado",
+    "why": "Safe, lots of restaurants"
+   },
+   {
+    "area": "Laureles",
+    "why": "More local, flat and walkable"
+   }
+  ],
+  "tips": [
+   "Use the Metro, it's excellent",
+   "Don't flash phones on the street"
+  ]
+ }
+}

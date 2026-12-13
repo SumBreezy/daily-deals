@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f3f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1621" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Deals">
+<meta name="robots" content="noindex">
+<meta name="description" content="Today's best travel deals from Chicago and Indianapolis.">
+<title>Daily Deals</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500;1,6..96,600&family=Figtree:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to deals</a>
+
+<header class="masthead" id="top">
+  <div class="mast-row">
+    <div>
+      <p class="mast-date" id="mastDate">&nbsp;</p>
+      <h1 class="mast-title">Daily <em>Deals</em></h1>
+    </div>
+    <button class="icon-btn" id="openSettings" aria-label="Settings" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="10" cy="17" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+    </button>
+  </div>
+  <p class="mast-meta" id="mastMeta" aria-live="polite">Loading today's deals…</p>
+</header>
+
+<main id="main" tabindex="-1">
+  <!-- TODAY -->
+  <section class="view" id="view-today" aria-label="Today's deals">
+    <div id="hero"></div>
+    <div class="tools">
+      <label class="search">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span class="sr">Search city or country</span>
+        <input type="search" id="search" placeholder="Search places" autocomplete="off" enterkeyhint="search">
+      </label>
+      <label class="sort">
+        <span class="sr">Sort deals</span>
+        <select id="sort">
+          <option value="score">Best score</option>
+          <option value="price">Cheapest</option>
+          <option value="savings">Biggest savings</option>
+          <option value="newest">Newest</option>
+        </select>
+      </label>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filters"></div>
+    <p class="result-line" id="resultLine" aria-live="polite"></p>
+    <div class="deal-list" id="list"></div>
+    <div id="sentinel" aria-hidden="true"></div>
+  </section>
+
+  <!-- EXPLORE -->
+  <section class="view" id="view-explore" hidden aria-label="Explore by region">
+    <div class="view-head">
+      <h2>Explore</h2>
+      <p>The cheapest deal to each place, grouped by part of the world.</p>
+    </div>
+    <div id="explore"></div>
+  </section>
+
+  <!-- SAVED -->
+  <section class="view" id="view-saved" hidden aria-label="Saved deals">
+    <div class="view-head">
+      <h2>Saved</h2>
+      <p>Deals you've hearted. They stay here even after they drop off the daily list.</p>
+    </div>
+    <div class="deal-list" id="savedList"></div>
+  </section>
+
+  <!-- HISTORY -->
+  <section class="view" id="view-history" hidden aria-label="Past days">
+    <div class="view-head">
+      <h2>History</h2>
+      <p>Look back at what was on the board on an earlier morning.</p>
+    </div>
+    <label class="field">
+      <span>Day</span>
+      <select id="historyDate"></select>
+    </label>
+    <p class="result-line" id="historyLine"></p>
+    <div class="deal-list" id="historyList"></div>
+  </section>
+
+  <!-- SOURCES -->
+  <section class="view" id="view-sources" hidden aria-label="Sources">
+    <div class="view-head">
+      <h2>Sources</h2>
+      <p>Which deal feeds came through on this morning's run.</p>
+    </div>
+    <div id="sources"></div>
+  </section>
+</main>
+
+<nav class="tabbar" aria-label="Sections">
+  <button data-tab="today" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 13.5l17-7-5 14-3.2-5.6z M12.3 14.9L20.5 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Today</span></button>
+  <button data-tab="explore"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 12h17M12 3.5c3 3 3 14 0 17M12 3.5c-3 3-3 14 0 17" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Explore</span></button>
+  <button data-tab="saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0112 7.4 4.3 4.3 0 0119.5 10c0 5.4-7.5 10-7.5 10z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Saved</span><b class="badge" id="savedCount" hidden></b></button>
+  <button data-tab="history"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>History</span></button>
+  <button data-tab="sources"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18.5a1.5 1.5 0 100 .01M5 11a8 8 0 018 8M5 5a14 14 0 0114 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Sources</span></button>
+</nav>
+
+<!-- Deal detail -->
+<div class="sheet sheet-full" id="detail" role="dialog" aria-modal="true" aria-labelledby="detailTitle" hidden>
+  <div class="sheet-bar">
+    <button class="icon-btn" data-close aria-label="Close deal">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="sheet-bar-actions">
+      <button class="pill-btn" id="shareBtn">Share</button>
+      <button class="pill-btn save-btn" id="saveBtn" aria-pressed="false">Save ❤️</button>
+    </div>
+  </div>
+  <div class="sheet-body" id="detailBody"></div>
+</div>
+
+<!-- Settings -->
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet sheet-bottom" id="settings" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" hidden>
+  <div class="grabber" aria-hidden="true"></div>
+  <div class="settings-head">
+    <h2 id="settingsTitle">Your trip settings</h2>
+    <button class="pill-btn" data-close>Done</button>
+  </div>
+  <div class="setting">
+    <div class="setting-label"><span>Home airports</span><small>Deals leaving from these count as “from my airports”.</small></div>
+    <div class="airports" id="airportChips"></div>
+    <form class="airport-add" id="airportForm">
+      <label class="sr" for="airportInput">Add airport code</label>
+      <input id="airportInput" maxlength="3" placeholder="Add code, e.g. SBN" autocapitalize="characters" autocomplete="off">
+      <button class="pill-btn" type="submit">Add</button>
+    </form>
+  </div>
+  <div class="setting setting-row">
+    <div class="setting-label"><span>Travelers</span><small>Two people share one hotel room.</small></div>
+    <div class="stepper" data-key="travelers" data-min="1" data-max="6"></div>
+  </div>
+  <div class="setting setting-row">
+    <div class="setting-label"><span>Nights</span><small>Default trip length for estimates.</small></div>
+    <div class="stepper" data-key="nights" data-min="1" data-max="21"></div>
+  </div>
+  <div class="setting">
+    <div class="setting-label"><span>Hotel and spending</span></div>
+    <div class="seg" id="tierSeg" role="radiogroup" aria-label="Hotel tier"></div>
+  </div>
+  <div class="setting">
+    <div class="setting-label"><span>Appearance</span></div>
+    <div class="seg" id="themeSeg" role="radiogroup" aria-label="Appearance"></div>
+  </div>
+  <button class="link-btn" id="resetSettings">Reset to defaults</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>

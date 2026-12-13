@@ -1,0 +1,1751 @@
+[
+ {
+  "title": "American: Chicago – San Juan, Puerto Rico. $177 (Basic Economy) / $277 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "Nonstop American Airlines ORD–SJU roundtrip from $177 Basic Economy or $277 Regular Economy. Travel January to early March 2027 (sample Feb 20–25); buy at least 7 days ahead, book on aa.com. Limited availability; fares often vanish within ~2 days of posting.",
+  "url": "https://www.theflightdeal.com/2026/12/11/american-chicago-san-juan-puerto-rico-177-basic-economy-277-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-11",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 177,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "SJU",
+   "dest_city": "San Juan",
+   "dest_country": "Puerto Rico",
+   "type": "flight",
+   "travel_window": "Jan–early Mar 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Korean Air: Chicago – Chiang Mai, Thailand. $881. Roundtrip, including all taxes",
+  "summary": "Korean Air ORD–CNX roundtrip for $881 via Seoul (ICN). Travel late February to mid-March 2027 (sample Mar 3–10); buy at least 3 days before departure, no stopovers. US citizens need no visa.",
+  "url": "https://www.theflightdeal.com/2026/12/10/korean-air-chicago-chiang-mai-thailand-881-roundtrip-including-all-taxes/",
+  "published": "2026-12-10",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 881,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "CNX",
+   "dest_city": "Chiang Mai",
+   "dest_country": "Thailand",
+   "type": "flight",
+   "travel_window": "Late Feb–mid Mar 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Korean Air: Chicago – Ho Chi Minh City, Vietnam. $840. Roundtrip, including all taxes",
+  "summary": "Korean Air ORD–SGN roundtrip for $840 (via Expedia; Matrix shows $869) connecting in Seoul. Mon–Thu travel in early March 2027, mid-April 2027, or late August–October 2027 (sample Apr 19–26). Vietnam e-visa needed for US citizens.",
+  "url": "https://www.theflightdeal.com/2026/12/09/korean-air-chicago-ho-chi-minh-city-vietnam-840-roundtrip-including-all-taxes/",
+  "published": "2026-12-09",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 840,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "SGN",
+   "dest_city": "Ho Chi Minh City",
+   "dest_country": "Vietnam",
+   "type": "flight",
+   "travel_window": "Early Mar, mid Apr, late Aug–Oct 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "American: Chicago – Tokyo, Japan. $891 (Basic Economy) / $1,151 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "American Airlines ORD–Tokyo Haneda (HND) via Dallas from $891 Basic Economy or $1,151 Regular Economy (includes a checked bag). Travel mid-January to early February 2027, Sunday stay required; buy at least 3 days ahead on aa.com.",
+  "url": "https://www.theflightdeal.com/2026/12/08/american-chicago-tokyo-japan-891-basic-economy-1151-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-08",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 891,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "HND",
+   "dest_city": "Tokyo",
+   "dest_country": "Japan",
+   "type": "flight",
+   "travel_window": "Mid Jan–early Feb 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Delta: Chicago – New Delhi, India. $851 (Basic Economy) / $1,001 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "Delta (also Air France/KLM) ORD–DEL via Paris from $851 Basic Economy or $1,001 Regular Economy. Travel late March to early May 2027 or September 2027 (sample Apr 2–9); buy 7+ days ahead. US citizens need an Indian visa.",
+  "url": "https://www.theflightdeal.com/2026/12/07/delta-chicago-new-delhi-india-851-basic-economy-1001-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-07",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 851,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "DEL",
+   "dest_city": "New Delhi",
+   "dest_country": "India",
+   "type": "flight",
+   "travel_window": "Late Mar–early May or Sep 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Qatar Airways: Chicago – Tashkent, Uzbekistan. $810. Roundtrip, including all taxes",
+  "summary": "Qatar Airways ORD–TAS via Doha for $810 roundtrip; one stopover permitted. Travel late January to early May 2027 or late August–September 2027, Sun–Thu, 7-day minimum stay; buy 14+ days ahead. No visa for US citizens.",
+  "url": "https://www.theflightdeal.com/2026/12/06/qatar-airways-chicago-tashkent-uzbekistan-810-roundtrip-including-all-taxes/",
+  "published": "2026-12-06",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 810,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "TAS",
+   "dest_city": "Tashkent",
+   "dest_country": "Uzbekistan",
+   "type": "flight",
+   "travel_window": "Late Jan–early May, late Aug–Sep 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "United: Chicago – Aguadilla, Puerto Rico. $310 (Basic Economy) / $410 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "United ORD–BQN via Newark from $310 Basic Economy or $410 Regular Economy. Travel January–early March, April–early May, or August–early October 2027 (sample Jan 22–29); buy 7+ days ahead on united.com.",
+  "url": "https://www.theflightdeal.com/2026/12/05/united-chicago-aguadilla-puerto-rico-310-basic-economy-410-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-05",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 310,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "BQN",
+   "dest_city": "Aguadilla",
+   "dest_country": "Puerto Rico",
+   "type": "flight",
+   "travel_window": "Jan–early Mar, Apr–early May, Aug–early Oct 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "American: Chicago – Rio de Janeiro, Brazil. $501 (Basic Economy) / $661 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "American Airlines ORD–GIG (via DFW out, JFK back) from $501 Basic Economy or $661 Regular Economy. Travel late Feb–early Mar, late Apr–early May, early June, or late Aug–mid Oct 2027 (sample Feb 24–Mar 7). Brazil visa required for US citizens.",
+  "url": "https://www.theflightdeal.com/2026/12/04/american-chicago-rio-de-janeiro-brazil-501-basic-economy-661-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-04",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 501,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "GIG",
+   "dest_city": "Rio de Janeiro",
+   "dest_country": "Brazil",
+   "type": "flight",
+   "travel_window": "Late Feb–Oct 2027 (select windows)",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "American: Chicago – Barcelona, Spain. $561 (Basic Economy) / $801 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "Nonstop American ORD–BCN from $561 Basic Economy or $801 Regular Economy (also sold by BA, Finnair, Iberia). Travel mid-January to early March 2027, Sun–Wed out, Sunday stay required (sample Mar 3–10). Posted Dec 3; may be gone.",
+  "url": "https://www.theflightdeal.com/2026/12/03/american-chicago-barcelona-spain-561-basic-economy-801-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-03",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 561,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "BCN",
+   "dest_city": "Barcelona",
+   "dest_country": "Spain",
+   "type": "flight",
+   "travel_window": "Mid Jan–early Mar 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Iberia: Chicago – Madrid, Spain. $520 (Basic Economy) / $760 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "Nonstop Iberia ORD–MAD from $520 Basic Economy or $760 Regular Economy (similar fares on American, BA, Finnair). Travel mid-January to early March 2027, Sunday stay required (sample Mar 3–10); buy 3+ days ahead.",
+  "url": "https://www.theflightdeal.com/2026/12/02/iberia-chicago-madrid-spain-520-basic-economy-760-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-02",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 520,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "MAD",
+   "dest_city": "Madrid",
+   "dest_country": "Spain",
+   "type": "flight",
+   "travel_window": "Mid Jan–early Mar 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Frontier: Chicago (ORD) to Fort Lauderdale from $32 one-way",
+  "summary": "Frontier Discount Den/basic one-way fare ORD–FLL from $32 departing Feb 15, 2027, as seen on Frontier's Chicago fare page (fares found by shoppers in the last 48 hours; some need Discount Den membership). One-way, bags extra.",
+  "url": "https://flights.flyfrontier.com/en/flights-from-chicago",
+  "published": null,
+  "source": "Frontier Airlines",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 32,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "FLL",
+   "dest_city": "Fort Lauderdale",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": "Feb 15, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Frontier: Chicago (ORD) to San Juan from $90 one-way",
+  "summary": "Frontier Discount Den/basic one-way fare ORD–SJU from $90 departing Jan 17, 2027, as seen on Frontier's Chicago fare page (fares found by shoppers in the last 48 hours; some need Discount Den membership). One-way, bags extra.",
+  "url": "https://flights.flyfrontier.com/en/flights-from-chicago",
+  "published": null,
+  "source": "Frontier Airlines",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 90,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "SJU",
+   "dest_city": "San Juan",
+   "dest_country": "Puerto Rico",
+   "type": "flight",
+   "travel_window": "Jan 17, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Frontier: Chicago (ORD) to Las Vegas from $59 one-way",
+  "summary": "Frontier Discount Den/basic one-way fare ORD–LAS from $59 departing Jan 20, 2027, as seen on Frontier's Chicago fare page (fares found by shoppers in the last 48 hours; some need Discount Den membership). One-way, bags extra.",
+  "url": "https://flights.flyfrontier.com/en/flights-from-chicago",
+  "published": null,
+  "source": "Frontier Airlines",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 59,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "LAS",
+   "dest_city": "Las Vegas",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": "Jan 20, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Frontier: Chicago (ORD) to Cancun from $186 one-way",
+  "summary": "Frontier Discount Den/basic one-way fare ORD–CUN from $186 departing Mar 6, 2027, as seen on Frontier's Chicago fare page (fares found by shoppers in the last 48 hours; some need Discount Den membership). One-way, bags extra.",
+  "url": "https://flights.flyfrontier.com/en/flights-from-chicago",
+  "published": null,
+  "source": "Frontier Airlines",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 186,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "CUN",
+   "dest_city": "Cancun",
+   "dest_country": "Mexico",
+   "type": "flight",
+   "travel_window": "Mar 6, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Frontier: Chicago (MDW) to Orlando from $54 one-way",
+  "summary": "Frontier Discount Den/basic one-way fare MDW–MCO from $54 departing Jan 20, 2027, as seen on Frontier's Chicago fare page (fares found by shoppers in the last 48 hours; some need Discount Den membership). One-way, bags extra.",
+  "url": "https://flights.flyfrontier.com/en/flights-from-chicago",
+  "published": null,
+  "source": "Frontier Airlines",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 54,
+   "origin_iata": [
+    "MDW"
+   ],
+   "dest_iata": "MCO",
+   "dest_city": "Orlando",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": "Jan 20, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Frontier: Chicago (ORD) to Los Angeles from $78 one-way",
+  "summary": "Frontier Discount Den/basic one-way fare ORD–LAX from $78 departing Feb 23, 2027, as seen on Frontier's Chicago fare page (fares found by shoppers in the last 48 hours; some need Discount Den membership). One-way, bags extra.",
+  "url": "https://flights.flyfrontier.com/en/flights-from-chicago",
+  "published": null,
+  "source": "Frontier Airlines",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 78,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "LAX",
+   "dest_city": "Los Angeles",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": "Feb 23, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Frontier: Chicago (ORD) to Denver from $64 one-way",
+  "summary": "Frontier Discount Den/basic one-way fare ORD–DEN from $64 departing Feb 2, 2027, as seen on Frontier's Chicago fare page (fares found by shoppers in the last 48 hours; some need Discount Den membership). One-way, bags extra.",
+  "url": "https://flights.flyfrontier.com/en/flights-from-chicago",
+  "published": null,
+  "source": "Frontier Airlines",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 64,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "DEN",
+   "dest_city": "Denver",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": "Feb 2, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Frontier: Chicago (ORD) to New Orleans from $89 one-way",
+  "summary": "Frontier Discount Den/basic one-way fare ORD–MSY from $89 departing Jan 19, 2027, as seen on Frontier's Chicago fare page (fares found by shoppers in the last 48 hours; some need Discount Den membership). One-way, bags extra.",
+  "url": "https://flights.flyfrontier.com/en/flights-from-chicago",
+  "published": null,
+  "source": "Frontier Airlines",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 89,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "MSY",
+   "dest_city": "New Orleans",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": "Jan 19, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Southwest: Indianapolis to Fort Lauderdale from $59 one-way",
+  "summary": "Southwest Basic one-way fare IND–FLL from $59 departing Jan 11 or Feb 23, 2027, per Southwest's Indianapolis fare page (collected within the last 24 hours). One-way; Basic fare restrictions apply.",
+  "url": "https://www.southwest.com/en/flights/flights-from-indianapolis",
+  "published": null,
+  "source": "Southwest Airlines",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 59,
+   "origin_iata": [
+    "IND"
+   ],
+   "dest_iata": "FLL",
+   "dest_city": "Fort Lauderdale",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": "Jan 11 or Feb 23, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Southwest: Indianapolis to Miami from $79 one-way",
+  "summary": "Southwest Basic one-way fare IND–MIA from $79 departing Feb 22, 2027, per Southwest's Indianapolis fare page (collected within the last 24 hours). One-way; Basic fare restrictions apply.",
+  "url": "https://www.southwest.com/en/flights/flights-from-indianapolis",
+  "published": null,
+  "source": "Southwest Airlines",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 79,
+   "origin_iata": [
+    "IND"
+   ],
+   "dest_iata": "MIA",
+   "dest_city": "Miami",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": "Feb 22, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Southwest: Indianapolis to Nashville from $80 one-way",
+  "summary": "Southwest Basic one-way fare IND–BNA from $80 departing Feb 10, 2027, per Southwest's Indianapolis fare page (collected within the last 24 hours). One-way; Basic fare restrictions apply.",
+  "url": "https://www.southwest.com/en/flights/flights-from-indianapolis",
+  "published": null,
+  "source": "Southwest Airlines",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 80,
+   "origin_iata": [
+    "IND"
+   ],
+   "dest_iata": "BNA",
+   "dest_city": "Nashville",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": "Feb 10, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Southwest: Indianapolis to Austin from $119 one-way",
+  "summary": "Southwest Basic one-way fare IND–AUS from $119 departing Jan 10 or Feb 3, 2027, per Southwest's Indianapolis fare page (collected within the last 24 hours). One-way; Basic fare restrictions apply.",
+  "url": "https://www.southwest.com/en/flights/flights-from-indianapolis",
+  "published": null,
+  "source": "Southwest Airlines",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 119,
+   "origin_iata": [
+    "IND"
+   ],
+   "dest_iata": "AUS",
+   "dest_city": "Austin",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": "Jan 10 or Feb 3, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Southwest: Indianapolis to Denver from $129 one-way",
+  "summary": "Southwest Basic one-way fare IND–DEN from $129 departing Jan 27, 2027, per Southwest's Indianapolis fare page (collected within the last 24 hours). One-way; Basic fare restrictions apply.",
+  "url": "https://www.southwest.com/en/flights/flights-from-indianapolis",
+  "published": null,
+  "source": "Southwest Airlines",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 129,
+   "origin_iata": [
+    "IND"
+   ],
+   "dest_iata": "DEN",
+   "dest_city": "Denver",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": "Jan 27, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Southwest: Indianapolis to Seattle from $139 one-way",
+  "summary": "Southwest Basic one-way fare IND–SEA from $139 departing Feb 23, 2027, per Southwest's Indianapolis fare page (collected within the last 24 hours). One-way; Basic fare restrictions apply.",
+  "url": "https://www.southwest.com/en/flights/flights-from-indianapolis",
+  "published": null,
+  "source": "Southwest Airlines",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 139,
+   "origin_iata": [
+    "IND"
+   ],
+   "dest_iata": "SEA",
+   "dest_city": "Seattle",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": "Feb 23, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "SeaGarden Beach Resort Montego Bay – 3-night all-inclusive from Chicago $1029",
+  "summary": "Vacation Express 3-night all-inclusive package at SeaGarden Beach Resort Montego Bay (Montego Bay) with round-trip air from Chicago O'Hare from $1029 per person, double occupancy; save 25%; price based on Jan 30 departure. Travel Jan 4–Feb 28, 2027; book by Dec 18, 2026.",
+  "url": "https://www.vacationexpress.com/chicago-last-minute-deals/",
+  "published": null,
+  "source": "Vacation Express",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 1029,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "MBJ",
+   "dest_city": "Montego Bay",
+   "dest_country": "Jamaica",
+   "type": "package",
+   "travel_window": "Jan 4–Feb 28, 2027 (book by Dec 18, 2026)",
+   "hotel_name": "SeaGarden Beach Resort Montego Bay",
+   "hotel_price_per_night": null,
+   "nights": 3
+  }
+ },
+ {
+  "title": "Grand Decameron Los Cabos – 3-night all-inclusive from Chicago $1029",
+  "summary": "Vacation Express 3-night all-inclusive package at Grand Decameron Los Cabos (Los Cabos) with round-trip air from Chicago O'Hare from $1029 per person, double occupancy; save up to 70%. Travel Jan 4–Feb 28, 2027; book by Dec 18, 2026.",
+  "url": "https://www.vacationexpress.com/chicago-last-minute-deals/",
+  "published": null,
+  "source": "Vacation Express",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 1029,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "SJD",
+   "dest_city": "Los Cabos",
+   "dest_country": "Mexico",
+   "type": "package",
+   "travel_window": "Jan 4–Feb 28, 2027 (book by Dec 18, 2026)",
+   "hotel_name": "Grand Decameron Los Cabos",
+   "hotel_price_per_night": null,
+   "nights": 3
+  }
+ },
+ {
+  "title": "Riu Palace Bavaro – 3-night all-inclusive from Chicago $1049",
+  "summary": "Vacation Express 3-night all-inclusive package at Riu Palace Bavaro (Punta Cana) with round-trip air from Chicago O'Hare from $1049 per person, double occupancy; save up to 69%. Travel Jan 4–Feb 28, 2027; book by Dec 18, 2026.",
+  "url": "https://www.vacationexpress.com/chicago-last-minute-deals/",
+  "published": null,
+  "source": "Vacation Express",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 1049,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "PUJ",
+   "dest_city": "Punta Cana",
+   "dest_country": "Dominican Republic",
+   "type": "package",
+   "travel_window": "Jan 4–Feb 28, 2027 (book by Dec 18, 2026)",
+   "hotel_name": "Riu Palace Bavaro",
+   "hotel_price_per_night": null,
+   "nights": 3
+  }
+ },
+ {
+  "title": "Royalton Riviera Cancun, An Autograph Collection Resort – 3-night all-inclusive from Chicago $1059",
+  "summary": "Vacation Express 3-night all-inclusive package at Royalton Riviera Cancun, An Autograph Collection Resort (Riviera Maya) with round-trip air from Chicago O'Hare from $1059 per person, double occupancy; up to 28% off plus up to $600 resort credit. Travel Jan 4–Feb 28, 2027; book by Dec 18, 2026.",
+  "url": "https://www.vacationexpress.com/chicago-last-minute-deals/",
+  "published": null,
+  "source": "Vacation Express",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 1059,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "CUN",
+   "dest_city": "Riviera Maya",
+   "dest_country": "Mexico",
+   "type": "package",
+   "travel_window": "Jan 4–Feb 28, 2027 (book by Dec 18, 2026)",
+   "hotel_name": "Royalton Riviera Cancun, An Autograph Collection Resort",
+   "hotel_price_per_night": null,
+   "nights": 3
+  }
+ },
+ {
+  "title": "Iberostar Selection Playa Mita – 3-night all-inclusive from Chicago $1249",
+  "summary": "Vacation Express 3-night all-inclusive package at Iberostar Selection Playa Mita (Puerto Vallarta) with round-trip air from Chicago O'Hare from $1249 per person, double occupancy; up to $600 in resort coupons. Travel Jan 4–Feb 28, 2027; book by Dec 18, 2026.",
+  "url": "https://www.vacationexpress.com/chicago-last-minute-deals/",
+  "published": null,
+  "source": "Vacation Express",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 1249,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "PVR",
+   "dest_city": "Puerto Vallarta",
+   "dest_country": "Mexico",
+   "type": "package",
+   "travel_window": "Jan 4–Feb 28, 2027 (book by Dec 18, 2026)",
+   "hotel_name": "Iberostar Selection Playa Mita",
+   "hotel_price_per_night": null,
+   "nights": 3
+  }
+ },
+ {
+  "title": "Ocean Allure Costa Mujeres – 3-night all-inclusive from Chicago $1379",
+  "summary": "Vacation Express 3-night all-inclusive package at Ocean Allure Costa Mujeres (Cancun) with round-trip air from Chicago O'Hare from $1379 per person, double occupancy; adults-only. Travel Jan 4–Feb 28, 2027; book by Dec 18, 2026.",
+  "url": "https://www.vacationexpress.com/chicago-last-minute-deals/",
+  "published": null,
+  "source": "Vacation Express",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 1379,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "CUN",
+   "dest_city": "Cancun",
+   "dest_country": "Mexico",
+   "type": "package",
+   "travel_window": "Jan 4–Feb 28, 2027 (book by Dec 18, 2026)",
+   "hotel_name": "Ocean Allure Costa Mujeres",
+   "hotel_price_per_night": null,
+   "nights": 3
+  }
+ },
+ {
+  "title": "Royalton Antigua, An Autograph Collection Resort – 3-night all-inclusive from Chicago $2379",
+  "summary": "Vacation Express 3-night all-inclusive package at Royalton Antigua, An Autograph Collection Resort (Antigua) with round-trip air from Chicago O'Hare from $2379 per person, double occupancy; up to 30% off plus up to $600 resort credit. Travel Jan 4–Feb 28, 2027; book by Dec 18, 2026.",
+  "url": "https://www.vacationexpress.com/chicago-last-minute-deals/",
+  "published": null,
+  "source": "Vacation Express",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 2379,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "ANU",
+   "dest_city": "Antigua",
+   "dest_country": "Antigua and Barbuda",
+   "type": "package",
+   "travel_window": "Jan 4–Feb 28, 2027 (book by Dec 18, 2026)",
+   "hotel_name": "Royalton Antigua, An Autograph Collection Resort",
+   "hotel_price_per_night": null,
+   "nights": 3
+  }
+ },
+ {
+  "title": "Dreams Aventuras Riviera Maya – All Inclusive from $895 pp from Chicago",
+  "summary": "Apple Vacations 3-night all-inclusive package at Dreams Aventuras Riviera Maya with round-trip flights from Chicago, from $895 per person including taxes and fees, departing Feb 1, 2027.",
+  "url": "https://www.applevacations.com/deals/airports/from-chicago-deals/",
+  "published": null,
+  "source": "Apple Vacations",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 895,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "CUN",
+   "dest_city": "Riviera Maya",
+   "dest_country": "Mexico",
+   "type": "package",
+   "travel_window": "Feb 1, 2027",
+   "hotel_name": "Dreams Aventuras Riviera Maya",
+   "hotel_price_per_night": null,
+   "nights": 3
+  }
+ },
+ {
+  "title": "Sunscape Cancun – All Inclusive from $903 pp from Chicago",
+  "summary": "Apple Vacations 3-night all-inclusive package at Sunscape Cancun with round-trip flights from Chicago, from $903 per person including taxes and fees, departing Feb 1, 2027.",
+  "url": "https://www.applevacations.com/deals/airports/from-chicago-deals/",
+  "published": null,
+  "source": "Apple Vacations",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 903,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "CUN",
+   "dest_city": "Cancun",
+   "dest_country": "Mexico",
+   "type": "package",
+   "travel_window": "Feb 1, 2027",
+   "hotel_name": "Sunscape Cancun",
+   "hotel_price_per_night": null,
+   "nights": 3
+  }
+ },
+ {
+  "title": "Hyatt Vivid Cancun (adults only) – All Inclusive from $912 pp from Chicago",
+  "summary": "Apple Vacations 3-night all-inclusive package at Hyatt Vivid Cancun (adults only) with round-trip flights from Chicago, from $912 per person including taxes and fees, departing Apr 18/19/26, 2027.",
+  "url": "https://www.applevacations.com/deals/airports/from-chicago-deals/",
+  "published": null,
+  "source": "Apple Vacations",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 912,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "CUN",
+   "dest_city": "Cancun",
+   "dest_country": "Mexico",
+   "type": "package",
+   "travel_window": "Apr 18/19/26, 2027",
+   "hotel_name": "Hyatt Vivid Cancun (adults only)",
+   "hotel_price_per_night": null,
+   "nights": 3
+  }
+ },
+ {
+  "title": "Bahia Principe Escape Tequila – All Inclusive from $929 pp from Chicago",
+  "summary": "Apple Vacations 3-night all-inclusive package at Bahia Principe Escape Tequila with round-trip flights from Chicago, from $929 per person including taxes and fees, departing Feb 1, 2027.",
+  "url": "https://www.applevacations.com/deals/airports/from-chicago-deals/",
+  "published": null,
+  "source": "Apple Vacations",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 929,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "CUN",
+   "dest_city": "Riviera Maya",
+   "dest_country": "Mexico",
+   "type": "package",
+   "travel_window": "Feb 1, 2027",
+   "hotel_name": "Bahia Principe Escape Tequila",
+   "hotel_price_per_night": null,
+   "nights": 3
+  }
+ },
+ {
+  "title": "Secrets Tulum Resort & Beach Club (adults only) – All Inclusive from $1033 pp from Chicago",
+  "summary": "Apple Vacations 3-night all-inclusive package at Secrets Tulum Resort & Beach Club (adults only) with round-trip flights from Chicago, from $1033 per person including taxes and fees, departing Apr 19/26, 2027.",
+  "url": "https://www.applevacations.com/deals/airports/from-chicago-deals/",
+  "published": null,
+  "source": "Apple Vacations",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 1033,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "CUN",
+   "dest_city": "Tulum",
+   "dest_country": "Mexico",
+   "type": "package",
+   "travel_window": "Apr 19/26, 2027",
+   "hotel_name": "Secrets Tulum Resort & Beach Club (adults only)",
+   "hotel_price_per_night": null,
+   "nights": 3
+  }
+ },
+ {
+  "title": "Sunscape Coco Punta Cana – All Inclusive, 4 nights from $737 pp from Chicago",
+  "summary": "CheapCaribbean 4-night all-inclusive package at Sunscape Coco Punta Cana (Punta Cana) with round-trip flights from Chicago O'Hare, from $737 per person incl. taxes and fees, for May 2–6, 2027. Listing-page price snapshot; verify at booking.",
+  "url": "https://www.cheapcaribbean.com/deals/deals-from-chicago",
+  "published": null,
+  "source": "CheapCaribbean",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 737,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "PUJ",
+   "dest_city": "Punta Cana",
+   "dest_country": "Dominican Republic",
+   "type": "package",
+   "travel_window": "May 2–6, 2027",
+   "hotel_name": "Sunscape Coco Punta Cana",
+   "hotel_price_per_night": null,
+   "nights": 4
+  }
+ },
+ {
+  "title": "Riu Republica (adults only) – All Inclusive, 4 nights from $766 pp from Chicago",
+  "summary": "CheapCaribbean 4-night all-inclusive package at Riu Republica (adults only) (Punta Cana) with round-trip flights from Chicago O'Hare, from $766 per person incl. taxes and fees, for May 2–6, 2027. Listing-page price snapshot; verify at booking.",
+  "url": "https://www.cheapcaribbean.com/deals/deals-from-chicago",
+  "published": null,
+  "source": "CheapCaribbean",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 766,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "PUJ",
+   "dest_city": "Punta Cana",
+   "dest_country": "Dominican Republic",
+   "type": "package",
+   "travel_window": "May 2–6, 2027",
+   "hotel_name": "Riu Republica (adults only)",
+   "hotel_price_per_night": null,
+   "nights": 4
+  }
+ },
+ {
+  "title": "Barcelo Maya Colonial – All Inclusive, 4 nights from $795 pp from Chicago",
+  "summary": "CheapCaribbean 4-night all-inclusive package at Barcelo Maya Colonial (Riviera Maya) with round-trip flights from Chicago O'Hare, from $795 per person incl. taxes and fees, for May 17–21, 2027. Listing-page price snapshot; verify at booking.",
+  "url": "https://www.cheapcaribbean.com/deals/deals-from-chicago",
+  "published": null,
+  "source": "CheapCaribbean",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 795,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "CUN",
+   "dest_city": "Riviera Maya",
+   "dest_country": "Mexico",
+   "type": "package",
+   "travel_window": "May 17–21, 2027",
+   "hotel_name": "Barcelo Maya Colonial",
+   "hotel_price_per_night": null,
+   "nights": 4
+  }
+ },
+ {
+  "title": "The Grand Oasis Cancun – All Inclusive, 4 nights from $812 pp from Chicago",
+  "summary": "CheapCaribbean 4-night all-inclusive package at The Grand Oasis Cancun (Cancun) with round-trip flights from Chicago O'Hare, from $812 per person incl. taxes and fees, for Jan 21–25, 2027. Listing-page price snapshot; verify at booking.",
+  "url": "https://www.cheapcaribbean.com/deals/deals-from-chicago",
+  "published": null,
+  "source": "CheapCaribbean",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 812,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "CUN",
+   "dest_city": "Cancun",
+   "dest_country": "Mexico",
+   "type": "package",
+   "travel_window": "Jan 21–25, 2027",
+   "hotel_name": "The Grand Oasis Cancun",
+   "hotel_price_per_night": null,
+   "nights": 4
+  }
+ },
+ {
+  "title": "Riu Santa Fe – All Inclusive, 4 nights from $868 pp from Chicago",
+  "summary": "CheapCaribbean 4-night all-inclusive package at Riu Santa Fe (Los Cabos) with round-trip flights from Chicago O'Hare, from $868 per person incl. taxes and fees, for Jan 25–29, 2027. Listing-page price snapshot; verify at booking.",
+  "url": "https://www.cheapcaribbean.com/deals/deals-from-chicago",
+  "published": null,
+  "source": "CheapCaribbean",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 868,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "SJD",
+   "dest_city": "Los Cabos",
+   "dest_country": "Mexico",
+   "type": "package",
+   "travel_window": "Jan 25–29, 2027",
+   "hotel_name": "Riu Santa Fe",
+   "hotel_price_per_night": null,
+   "nights": 4
+  }
+ },
+ {
+  "title": "$799 -- Not a misprint: Greece for 7 nights w/flights",
+  "summary": "Travelzoo package: $799 per person for roundtrip US–Athens flights, 7 nights (3 Athens, 2 Mykonos, 2 Santorini), ferries and daily breakfast. Chicago is a listed gateway (other cities from +$100); select Oct–Nov and Mar–Apr dates. Book by Jan 6.",
+  "url": "https://www.travelzoo.com/vacations/europe/-799-Not-a-misprint-Greece-for-7-nights-w-flights-3301459/",
+  "published": "2026-12-09",
+  "source": "Travelzoo",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 799,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "ATH",
+   "dest_city": "Athens",
+   "dest_country": "Greece",
+   "type": "package",
+   "travel_window": "Select Oct–Nov and Mar–Apr dates; book by Jan 6",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": 7
+  }
+ },
+ {
+  "title": "$999 -- Hawaii island-hopping vacation w/flights",
+  "summary": "Great Value Vacations: 7 nights at Outrigger hotels (3 Kona, 2 Waikiki, 2 Kauai) with roundtrip and inter-island flights; from $999 pp from LA, $1,299 pp from Chicago. Select Jan–Mar dates (spring +$200). Book by Dec 25.",
+  "url": "https://www.travelzoo.com/vacations/hawaii/-999-Hawaii-island-hopping-vacation-w-flights-3301939/",
+  "published": "2026-12-09",
+  "source": "Travelzoo",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 1299,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "KOA",
+   "dest_city": "Kona",
+   "dest_country": "USA",
+   "type": "package",
+   "travel_window": "Jan–Mar 2027; book by Dec 25",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": 7
+  }
+ },
+ {
+  "title": "$849 -- Prague, Vienna & Budapest w/flights",
+  "summary": "8-night Prague–Vienna–Budapest package for $849 pp with flights from Chicago (ORD) and other gateways, hotels, train transfers and daily breakfast. Select Jan–Mar and Aug 2027 dates; nearby dates through Nov 2027 from +$100.",
+  "url": "https://www.travelzoo.com/vacations/europe/-849-Prague-Vienna-Budapest-w-flights-3301869/",
+  "published": "2026-12-09",
+  "source": "Travelzoo",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 849,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "PRG",
+   "dest_city": "Prague",
+   "dest_country": "Czech Republic",
+   "type": "package",
+   "travel_window": "Jan–Mar, Aug 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": 8
+  }
+ },
+ {
+  "title": "$549 -- Stockholm getaway w/flights",
+  "summary": "Yes Getaways: $549 pp for roundtrip flights to Stockholm from Chicago, Boston or New York plus 4 hotel nights with taxes. Lowest prices Jan–Mar 2027; dates through Nov 2027 from +$50. Book by Dec 23.",
+  "url": "https://www.travelzoo.com/vacations/europe/-549-Stockholm-getaway-w-flights-3301795/",
+  "published": "2026-12-09",
+  "source": "Travelzoo",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 549,
+   "origin_iata": [
+    "ORD"
+   ],
+   "dest_iata": "ARN",
+   "dest_city": "Stockholm",
+   "dest_country": "Sweden",
+   "type": "package",
+   "travel_window": "Jan–Mar 2027 lowest; book by Dec 23",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": 4
+  }
+ },
+ {
+  "title": "$1499 -- Morocco 6-city guided trip w/flights, save $1500",
+  "summary": "Exoticca 9-night guided Morocco tour (Casablanca, Fes, Marrakech, Chefchaouen, Sahara-edge gorges) with flights, breakfasts and 6 dinners: $1,499 pp from Boston/NYC; other US cities incl. Chicago from +$100. Select Jan and Oct–Dec 2027 dates; book by Dec 23.",
+  "url": "https://www.travelzoo.com/vacations/africa/-1499-Morocco-6-city-guided-trip-w-flights-save-1500-3301916/",
+  "published": "2026-12-09",
+  "source": "Travelzoo",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 1499,
+   "origin_iata": [
+    "JFK",
+    "BOS"
+   ],
+   "dest_iata": "CMN",
+   "dest_city": "Casablanca",
+   "dest_country": "Morocco",
+   "type": "package",
+   "travel_window": "Jan, Oct–Dec 2027; book by Dec 23",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": 9
+  }
+ },
+ {
+  "title": "$1399 -- Peru small-group adventure w/flights, save $1360",
+  "summary": "7-night small-group Peru trip (Lima, Cusco, Sacred Valley, Machu Picchu) for $1,399 pp including Miami–Lima flights, domestic flights, breakfasts and guides. Dates Feb 28, Mar 8, May 1, Jun 7, Sep 13; other cities from +$390. Book by Dec 31.",
+  "url": "https://www.travelzoo.com/vacations/south-america/-1399-Peru-small-group-adventure-w-flights-save-1360-3301535/",
+  "published": "2026-12-09",
+  "source": "Travelzoo",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 1399,
+   "origin_iata": [
+    "MIA"
+   ],
+   "dest_iata": "LIM",
+   "dest_city": "Lima",
+   "dest_country": "Peru",
+   "type": "package",
+   "travel_window": "Feb 28–Sep 13, 2027 select dates; book by Dec 31",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": 7
+  }
+ },
+ {
+  "title": "$999 -- Upgraded Cancun all-inclusive for 2, reg. $1957",
+  "summary": "Hilton Cancun Mar Caribe All-Inclusive: 3 nights in an Ocean View room for two for $999 (Apr–Sep 2027) or $1,249 (Jan 3–Mar 31, 2027), with all meals and drinks plus $100 resort credit. Flights not included.",
+  "url": "https://www.travelzoo.com/hotels/international/-999-Upgraded-Cancun-all-inclusive-for-2-reg-1957-3301675/",
+  "published": "2026-12-09",
+  "source": "Travelzoo",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 999,
+   "origin_iata": null,
+   "dest_iata": "CUN",
+   "dest_city": "Cancun",
+   "dest_country": "Mexico",
+   "type": "hotel",
+   "travel_window": "Jan–Sep 2027",
+   "hotel_name": "Hilton Cancun Mar Caribe All-Inclusive Resort",
+   "hotel_price_per_night": 333,
+   "nights": 3
+  }
+ },
+ {
+  "title": "$375 -- Upscale Costa Rica all-inclusive for 2, save $480",
+  "summary": "Azura Beach Resort, Sámara (adults-only all-inclusive): from $1,499 for 4 nights for two (~$375/night) through Dec 24, 2026 or May–July 2027; Jan 3–Apr 30, 2027 from $1,999. Includes junior suite, tour and spa credits, Liberia airport transfers; no flights.",
+  "url": "https://www.travelzoo.com/hotels/international/-375-Upscale-Costa-Rica-all-inclusive-for-2-save-480-3301404/",
+  "published": "2026-12-09",
+  "source": "Travelzoo",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 1499,
+   "origin_iata": null,
+   "dest_iata": "LIR",
+   "dest_city": "Samara",
+   "dest_country": "Costa Rica",
+   "type": "hotel",
+   "travel_window": "Through Dec 24, 2026; Jan–Jul 2027",
+   "hotel_name": "Azura Beach Resort",
+   "hotel_price_per_night": 375,
+   "nights": 4
+  }
+ },
+ {
+  "title": "$319 -- Aruba 2-bedroom suite for 4, reg. $650",
+  "summary": "Radisson Blu Aruba (Palm Beach) 2-bedroom Island View suite for up to 4 from $319/night (Feb 1–11 or Apr 1–Jun 30, 2027); 5-night stays include free airport transfers. Plus ~$50/night tax/levy; flights not included.",
+  "url": "https://www.travelzoo.com/hotels/caribbean-mexico/-319-Aruba-2-bedroom-suite-for-4-reg-650-3301952/",
+  "published": "2026-12-09",
+  "source": "Travelzoo",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 319,
+   "origin_iata": null,
+   "dest_iata": "AUA",
+   "dest_city": "Aruba",
+   "dest_country": "Aruba",
+   "type": "hotel",
+   "travel_window": "Feb 1–11, Apr 1–Jun 30, 2027",
+   "hotel_name": "Radisson Blu Aruba",
+   "hotel_price_per_night": 319,
+   "nights": 1
+  }
+ },
+ {
+  "title": "$81 & up -- Vegas 4-star hotel w/$45+ in extras",
+  "summary": "Palms Casino Resort Las Vegas from $81/night including mandatory fees (mostly Sun–Thu), with $25 resort credit and reduced $22 resort fee for Travelzoo members. Valid for stays through October.",
+  "url": "https://www.travelzoo.com/hotels/las-vegas/-81-up-Vegas-4-star-hotel-w-45-in-extras-3301933/",
+  "published": "2026-12-09",
+  "source": "Travelzoo",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 81,
+   "origin_iata": null,
+   "dest_iata": "LAS",
+   "dest_city": "Las Vegas",
+   "dest_country": "USA",
+   "type": "hotel",
+   "travel_window": "Through Oct 2027",
+   "hotel_name": "Palms Casino Resort",
+   "hotel_price_per_night": 81,
+   "nights": 1
+  }
+ },
+ {
+  "title": "$2299 -- British Isles 12-night cruises incl. flights",
+  "summary": "12–14 night British Isles cruises on Princess (Majestic/Caribbean Princess) or Holland America Nieuw Statendam from $2,299 pp inside cabin (Apr 7 & 19, 2027), including flights from NYC; other cities like Chicago get a $1,000 air credit. Call with code 11246.",
+  "url": "https://www.travelzoo.com/cruises/europe/-2299-British-Isles-12-night-cruises-incl-flights-3301679/",
+  "published": "2026-12-09",
+  "source": "Travelzoo",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 2299,
+   "origin_iata": null,
+   "dest_iata": "LHR",
+   "dest_city": "London",
+   "dest_country": "United Kingdom",
+   "type": "cruise",
+   "travel_window": "Apr–Sep 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": 12
+  }
+ },
+ {
+  "title": "$2999 -- Yacht-style Mediterranean cruises, save $2700",
+  "summary": "Atlas Ocean Voyages World Traveller (196 guests) 7–9 night Mediterranean sailings from $2,999 pp (May 1 & 16, 2027), with drinks, dining, gratuities included; longer sailings to $4,899. Book by Jan 4.",
+  "url": "https://www.travelzoo.com/cruises/europe/-2999-Yacht-style-Mediterranean-cruises-save-2700-3301616/",
+  "published": "2026-12-09",
+  "source": "Travelzoo",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 2999,
+   "origin_iata": null,
+   "dest_iata": null,
+   "dest_city": "Mediterranean",
+   "dest_country": "Italy",
+   "type": "cruise",
+   "travel_window": "May–Aug 2027; book by Jan 4",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": 7
+  }
+ },
+ {
+  "title": "Royal Caribbean Brilliance of the Seas: 4-night Bahamas from $209",
+  "summary": "Royal Caribbean Brilliance of the Seas 4-night Nassau & CocoCay from Port Everglades Jan 18, 2027, interior from $209 pp incl. taxes (balcony $308); gratuities extra. Prices may have changed since publication.",
+  "url": "https://www.cruzely.com/10-cruise-deals-you-need-to-buy-right-now-december-2026/",
+  "published": "2026-11-29",
+  "source": "Cruzely",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 209,
+   "origin_iata": [
+    "FLL"
+   ],
+   "dest_iata": null,
+   "dest_city": "Nassau",
+   "dest_country": "Bahamas",
+   "type": "cruise",
+   "travel_window": "Jan 18, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": 4
+  }
+ },
+ {
+  "title": "Carnival Panorama: 6-night Mexican Riviera from $260",
+  "summary": "Carnival Panorama 6 nights from Long Beach Jan 24, 2027 to Ensenada and two days in Cabo San Lucas, interior from $260 pp incl. taxes (balcony $475). Prices may have changed since publication.",
+  "url": "https://www.cruzely.com/10-cruise-deals-you-need-to-buy-right-now-december-2026/",
+  "published": "2026-11-29",
+  "source": "Cruzely",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 260,
+   "origin_iata": [
+    "LAX"
+   ],
+   "dest_iata": null,
+   "dest_city": "Cabo San Lucas",
+   "dest_country": "Mexico",
+   "type": "cruise",
+   "travel_window": "Jan 24, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": 6
+  }
+ },
+ {
+  "title": "MSC Meraviglia: 6-night Caribbean from $329",
+  "summary": "MSC Meraviglia 6 nights from Miami Jan 24, 2027 (Nassau, Ocean Cay, Puerto Plata), interior from $329 pp incl. taxes (balcony $659). Prices may have changed since publication.",
+  "url": "https://www.cruzely.com/10-cruise-deals-you-need-to-buy-right-now-december-2026/",
+  "published": "2026-11-29",
+  "source": "Cruzely",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 329,
+   "origin_iata": [
+    "MIA"
+   ],
+   "dest_iata": null,
+   "dest_city": "Nassau",
+   "dest_country": "Bahamas",
+   "type": "cruise",
+   "travel_window": "Jan 24, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": 6
+  }
+ },
+ {
+  "title": "MSC Grandiosa: 7-night Caribbean from $371",
+  "summary": "MSC Grandiosa 7 nights from Port Canaveral Jan 30, 2027 (Nassau, Ocean Cay, Puerto Plata), interior from $371 pp incl. taxes (balcony $561). Prices may have changed since publication.",
+  "url": "https://www.cruzely.com/10-cruise-deals-you-need-to-buy-right-now-december-2026/",
+  "published": "2026-11-29",
+  "source": "Cruzely",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 371,
+   "origin_iata": [
+    "MCO"
+   ],
+   "dest_iata": null,
+   "dest_city": "Nassau",
+   "dest_country": "Bahamas",
+   "type": "cruise",
+   "travel_window": "Jan 30, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": 7
+  }
+ },
+ {
+  "title": "Carnival Spirit: 7-day Alaska from $565",
+  "summary": "Carnival Spirit 7-night Alaska Inside Passage & glacier cruise from Seattle May 6, 2027, interior from $565 pp incl. taxes. Prices may have changed since publication.",
+  "url": "https://www.cruzely.com/10-cruise-deals-you-need-to-buy-right-now-december-2026/",
+  "published": "2026-11-29",
+  "source": "Cruzely",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 565,
+   "origin_iata": [
+    "SEA"
+   ],
+   "dest_iata": null,
+   "dest_city": "Juneau",
+   "dest_country": "USA",
+   "type": "cruise",
+   "travel_window": "May 6, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": 7
+  }
+ },
+ {
+  "title": "Royal Caribbean Quantum of the Seas: 7-night Alaska from $767",
+  "summary": "Quantum of the Seas 7 nights from Seattle May 10, 2027 (Juneau, Sitka, Skagway, Victoria), interior from $767 pp incl. taxes. Prices may have changed since publication.",
+  "url": "https://www.cruzely.com/10-cruise-deals-you-need-to-buy-right-now-december-2026/",
+  "published": "2026-11-29",
+  "source": "Cruzely",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 767,
+   "origin_iata": [
+    "SEA"
+   ],
+   "dest_iata": null,
+   "dest_city": "Juneau",
+   "dest_country": "USA",
+   "type": "cruise",
+   "travel_window": "May 10, 2027",
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": 7
+  }
+ },
+ {
+  "title": "Delta: Portland – Tampa, Florida (and vice versa). $196 (Basic Economy) / $326 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "Delta roundtrip PDX–TPA (Tampa, USA) from $196 roundtrip incl. taxes, posted 2026-12-11 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/11/delta-portland-tampa-florida-and-vice-versa-196-basic-economy-326-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-11",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 196,
+   "origin_iata": [
+    "PDX"
+   ],
+   "dest_iata": "TPA",
+   "dest_city": "Tampa",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Singapore Air: San Francisco – Bali, Indonesia. $837. Roundtrip, including all taxes",
+  "summary": "Singapore Air roundtrip SFO–DPS (Bali, Indonesia) from $837 roundtrip incl. taxes, posted 2026-12-11 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/11/singapore-air-san-francisco-bali-indonesia-837-roundtrip-including-all-taxes/",
+  "published": "2026-12-11",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 837,
+   "origin_iata": [
+    "SFO"
+   ],
+   "dest_iata": "DPS",
+   "dest_city": "Bali",
+   "dest_country": "Indonesia",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Singapore Air: Seattle – Phuket, Thailand. $636. Roundtrip, including all taxes",
+  "summary": "Singapore Air roundtrip SEA–HKT (Phuket, Thailand) from $636 roundtrip incl. taxes, posted 2026-12-11 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/11/singapore-air-seattle-phuket-thailand-636-roundtrip-including-all-taxes/",
+  "published": "2026-12-11",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 636,
+   "origin_iata": [
+    "SEA"
+   ],
+   "dest_iata": "HKT",
+   "dest_city": "Phuket",
+   "dest_country": "Thailand",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Alaska Air: New York – Maui, Hawaii (and vice versa). $573 (Basic Economy) / $713 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "Alaska Air roundtrip JFK–OGG (Maui, USA) from $573 roundtrip incl. taxes, posted 2026-12-11 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/11/alaska-air-new-york-maui-hawaii-and-vice-versa-573-basic-economy-713-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-11",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 573,
+   "origin_iata": [
+    "JFK"
+   ],
+   "dest_iata": "OGG",
+   "dest_city": "Maui",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Copa: Boston – Bogota, Colombia. $380 (Basic Economy) / $538 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "Copa roundtrip BOS–BOG (Bogota, Colombia) from $380 roundtrip incl. taxes, posted 2026-12-11 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/11/copa-boston-bogota-colombia-380-basic-economy-538-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-11",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 380,
+   "origin_iata": [
+    "BOS"
+   ],
+   "dest_iata": "BOG",
+   "dest_city": "Bogota",
+   "dest_country": "Colombia",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "American: Washington D.C. – St. Thomas, US Virgin Islands. $320 (Basic Economy) / $420 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "American roundtrip DCA–STT (St. Thomas, US Virgin Islands) from $320 roundtrip incl. taxes, posted 2026-12-11 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/11/american-washington-d-c-st-thomas-us-virgin-islands-320-basic-economy-420-regular-economy-roundtrip-including-all-taxes-2/",
+  "published": "2026-12-11",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 320,
+   "origin_iata": [
+    "DCA"
+   ],
+   "dest_iata": "STT",
+   "dest_city": "St. Thomas",
+   "dest_country": "US Virgin Islands",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "American: Phoenix – Sapporo, Japan. $904 (Basic Economy) / $1,204 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "American roundtrip PHX–CTS (Sapporo, Japan) from $904 roundtrip incl. taxes, posted 2026-12-11 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/11/american-phoenix-sapporo-japan-904-basic-economy-1204-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-11",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 904,
+   "origin_iata": [
+    "PHX"
+   ],
+   "dest_iata": "CTS",
+   "dest_city": "Sapporo",
+   "dest_country": "Japan",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "American: San Francisco – Punta Cana, Dominican Republic. $462 (Basic Economy) / $592 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "American roundtrip SFO–PUJ (Punta Cana, Dominican Republic) from $462 roundtrip incl. taxes, posted 2026-12-10 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/10/american-san-francisco-punta-cana-dominican-republic-462-basic-economy-592-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-10",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 462,
+   "origin_iata": [
+    "SFO"
+   ],
+   "dest_iata": "PUJ",
+   "dest_city": "Punta Cana",
+   "dest_country": "Dominican Republic",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "American: Portland – Orlando, Florida (and vice versa). $158 (Basic Economy) / $288 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "American roundtrip PDX–MCO (Orlando, USA) from $158 roundtrip incl. taxes, posted 2026-12-10 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/10/american-portland-orlando-florida-and-vice-versa-158-basic-economy-288-regular-economy-roundtrip-including-all-taxes-2/",
+  "published": "2026-12-10",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 158,
+   "origin_iata": [
+    "PDX"
+   ],
+   "dest_iata": "MCO",
+   "dest_city": "Orlando",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "All Nippon Airways: New York – Bangkok, Thailand. $734. Roundtrip, including all taxes",
+  "summary": "All Nippon Airways roundtrip JFK–BKK (Bangkok, Thailand) from $734 roundtrip incl. taxes, posted 2026-12-10 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/10/all-nippon-airways-new-york-bangkok-thailand-734-roundtrip-including-all-taxes/",
+  "published": "2026-12-10",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 734,
+   "origin_iata": [
+    "JFK"
+   ],
+   "dest_iata": "BKK",
+   "dest_city": "Bangkok",
+   "dest_country": "Thailand",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Icelandair: Miami – Stockholm, Sweden. $465 (Basic Economy) / $585 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "Icelandair roundtrip MIA–ARN (Stockholm, Sweden) from $465 roundtrip incl. taxes, posted 2026-12-10 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/10/icelandair-miami-stockholm-sweden-465-basic-economy-585-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-10",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 465,
+   "origin_iata": [
+    "MIA"
+   ],
+   "dest_iata": "ARN",
+   "dest_city": "Stockholm",
+   "dest_country": "Sweden",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Delta: Washington D.C. – New Delhi, India. $746 (Basic Economy) / $896 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "Delta roundtrip IAD–DEL (New Delhi, India) from $746 roundtrip incl. taxes, posted 2026-12-10 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/10/delta-washington-d-c-new-delhi-india-746-basic-economy-896-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-10",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 746,
+   "origin_iata": [
+    "IAD"
+   ],
+   "dest_iata": "DEL",
+   "dest_city": "New Delhi",
+   "dest_country": "India",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Delta / Air France: San Francisco – Papeete, Tahiti, French Polynesia. $611 (Basic Economy) / $821 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "Delta / Air France roundtrip SFO–PPT (Papeete, French Polynesia) from $611 roundtrip incl. taxes, posted 2026-12-09 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/09/delta-air-france-san-francisco-papeete-tahiti-french-polynesia-611-basic-economy-821-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-09",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 611,
+   "origin_iata": [
+    "SFO"
+   ],
+   "dest_iata": "PPT",
+   "dest_city": "Papeete",
+   "dest_country": "French Polynesia",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Alaska Air: Phoenix – Maui, Hawaii (and vice versa). $397 (Basic Economy) / $507 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "Alaska Air roundtrip PHX–OGG (Maui, USA) from $397 roundtrip incl. taxes, posted 2026-12-09 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/09/alaska-air-phoenix-maui-hawaii-and-vice-versa-397-basic-economy-507-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-09",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 397,
+   "origin_iata": [
+    "PHX"
+   ],
+   "dest_iata": "OGG",
+   "dest_city": "Maui",
+   "dest_country": "USA",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "American: New York – Saint Vincent and the Grenadines. $347 (Basic Economy) / $447 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "American roundtrip JFK–SVD (Kingstown, Saint Vincent and the Grenadines) from $347 roundtrip incl. taxes, posted 2026-12-09 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/09/american-new-york-saint-vincent-and-the-grenadines-347-basic-economy-447-regular-economy-roundtrip-including-all-taxes-2/",
+  "published": "2026-12-09",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 347,
+   "origin_iata": [
+    "JFK"
+   ],
+   "dest_iata": "SVD",
+   "dest_city": "Kingstown",
+   "dest_country": "Saint Vincent and the Grenadines",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Singapore Air: San Francisco – Kuala Lumpur, Malaysia. $697. Roundtrip, including all taxes",
+  "summary": "Singapore Air roundtrip SFO–KUL (Kuala Lumpur, Malaysia) from $697 roundtrip incl. taxes, posted 2026-12-09 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/09/singapore-air-san-francisco-kuala-lumpur-malaysia-697-roundtrip-including-all-taxes/",
+  "published": "2026-12-09",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 697,
+   "origin_iata": [
+    "SFO"
+   ],
+   "dest_iata": "KUL",
+   "dest_city": "Kuala Lumpur",
+   "dest_country": "Malaysia",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Copa Air: Washington D.C. – Cartagena, Colombia. $336 (Basic Economy) / $484 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "Copa Air roundtrip IAD–CTG (Cartagena, Colombia) from $336 roundtrip incl. taxes, posted 2026-12-09 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/09/copa-air-washington-d-c-cartagena-colombia-336-basic-economy-484-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-09",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 336,
+   "origin_iata": [
+    "IAD"
+   ],
+   "dest_iata": "CTG",
+   "dest_city": "Cartagena",
+   "dest_country": "Colombia",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Delta: Boston – Nairobi, Kenya. $957. Roundtrip, including all taxes",
+  "summary": "Delta roundtrip BOS–NBO (Nairobi, Kenya) from $957 roundtrip incl. taxes, posted 2026-12-09 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/09/delta-boston-nairobi-kenya-957-roundtrip-including-all-taxes/",
+  "published": "2026-12-09",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 957,
+   "origin_iata": [
+    "BOS"
+   ],
+   "dest_iata": "NBO",
+   "dest_city": "Nairobi",
+   "dest_country": "Kenya",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "American: New York – La Romana, Dominican Republic. $330 (Basic Economy) / $430 (Regular Economy). Roundtrip, including all taxes",
+  "summary": "American roundtrip JFK–LRM (La Romana, Dominican Republic) from $330 roundtrip incl. taxes, posted 2026-12-08 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/08/american-new-york-la-romana-dominican-republic-330-basic-economy-430-regular-economy-roundtrip-including-all-taxes/",
+  "published": "2026-12-08",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 330,
+   "origin_iata": [
+    "JFK"
+   ],
+   "dest_iata": "LRM",
+   "dest_city": "La Romana",
+   "dest_country": "Dominican Republic",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Delta / Air France / KLM Royal Dutch: San Francisco – Dubai, UAE. $810. Roundtrip, including all taxes",
+  "summary": "Delta / Air France / KLM Royal Dutch roundtrip SFO–DXB (Dubai, United Arab Emirates) from $810 roundtrip incl. taxes, posted 2026-12-08 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/08/delta-air-france-klm-royal-dutch-san-francisco-dubai-united-arab-emirates-810-roundtrip-including-all-taxes/",
+  "published": "2026-12-08",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 810,
+   "origin_iata": [
+    "SFO"
+   ],
+   "dest_iata": "DXB",
+   "dest_city": "Dubai",
+   "dest_country": "United Arab Emirates",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ },
+ {
+  "title": "Korean Air: Los Angeles – Taipei, Taiwan. $762. Roundtrip, including all taxes",
+  "summary": "Korean Air roundtrip LAX–TPE (Taipei, Taiwan) from $762 roundtrip incl. taxes, posted 2026-12-08 on The Flight Deal. Not from a Chicago-area airport; fares typically last ~2 days and availability is limited.",
+  "url": "https://www.theflightdeal.com/2026/12/08/korean-air-los-angeles-taipei-taiwan-762-roundtrip-including-all-taxes/",
+  "published": "2026-12-08",
+  "source": "The Flight Deal",
+  "source_type": "seed",
+  "hint": {
+   "price_usd": 762,
+   "origin_iata": [
+    "LAX"
+   ],
+   "dest_iata": "TPE",
+   "dest_city": "Taipei",
+   "dest_country": "Taiwan",
+   "type": "flight",
+   "travel_window": null,
+   "hotel_name": null,
+   "hotel_price_per_night": null,
+   "nights": null
+  }
+ }
+]
