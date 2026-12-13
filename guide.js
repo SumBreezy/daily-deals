@@ -38,6 +38,11 @@
   const lbtn = DD.linkBtn;
   const chipLink = (u, label) => { const s = safeUrl(u); return s ? `<a class="minibtn" href="${esc(s)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>` : ''; };
   DD.chipLink = chipLink;
+  // Primary "Book" button: opens the booking site with this option and the dates filled in.
+  const bookBtn = (u, label, sub) => { const s = safeUrl(u); return s ? `<a class="bookbtn" href="${esc(s)}" target="_blank" rel="noopener noreferrer"><span>${esc(label)}</span>${sub ? `<small>${esc(sub)}</small>` : ''}</a>` : ''; };
+  DD.bookBtn = bookBtn;
+  const bookSub = (site, ctx) => (ctx && ctx.dep && ctx.ret ? `${site}, ${DD.shortDate(ctx.dep)}–${DD.shortDate(ctx.ret)} filled in` : `Opens ${site}`);
+  DD.bookSub = bookSub;
 
   // ---------- Guide loading ----------
   const cache = new Map();
@@ -109,8 +114,8 @@
   function hotelLinks(name, ctx) {
     const q = `${name} ${ctx.city}`;
     return [
-      chipLink(L.booking(q, ctx.dep, ctx.ret, ctx.travelers, ctx.rooms), 'Booking'),
-      chipLink(L.ghotels(q, ctx.dep, ctx.ret), 'Google Hotels'),
+      bookBtn(L.booking(q, ctx.dep, ctx.ret, ctx.travelers, ctx.rooms), 'Book this hotel', bookSub('Booking.com', ctx)),
+      chipLink(L.ghotels(q, ctx.dep, ctx.ret), 'Compare on Google Hotels'),
       chipLink(L.tripadvisor(q), 'Tripadvisor reviews'),
       chipLink(L.maps(q), 'Map'),
     ].join('');
@@ -164,7 +169,7 @@
       html += `<article class="hcard hcard-deal"><div class="hc-top"><h4>${esc(deal.hotel_name)}</h4><span class="tier t-deal">This deal</span></div>
         <p class="hc-area">${esc(dest.city)}${deal.type === 'package' ? ', included in the package' : ''}</p>
         ${per != null && deal.type === 'hotel' ? `<div class="hc-price"><b>${esc(money(per))}</b><span>/night, deal price</span></div>` : ''}
-        <div class="minibtns">${safeUrl(deal.url) ? chipLink(deal.url, 'See the deal') : ''}${hotelLinks(deal.hotel_name, ctx)}</div></article>`;
+        <div class="minibtns">${safeUrl(deal.url) ? bookBtn(deal.url, 'Book this deal', `Opens ${deal.source || 'the deal page'}`) : ''}${hotelLinks(deal.hotel_name, ctx).replace('Book this hotel', 'Book the hotel on its own')}</div></article>`;
     }
     if (g && g.hotels.length) {
       const sorted = g.hotels.slice().sort((a, b) => TIERS.indexOf(a.tier) - TIERS.indexOf(b.tier) || a.lo - b.lo);
@@ -408,7 +413,7 @@
           <div class="todo-top"><h4>${esc(t.name)}</h4><span class="todo-meta">${t.cost === 0 ? 'Free' : t.cost != null ? esc(money(t.cost)) : ''}${t.time ? `${t.cost != null ? ', ' : ''}${esc(t.time)} h` : ''}</span></div>
           <p class="todo-type">${esc(TYPE_NAMES[t.type] || t.type)}</p>
           ${t.tip ? `<p class="todo-tip">${esc(t.tip)}</p>` : ''}
-          <div class="minibtns">${chipLink(L.tripadvisor(`${t.name} ${dest.city}`), 'Reviews')}${chipLink(L.maps(`${t.name} ${dest.city}`), 'Map')}${chipLink(L.gyg(`${t.name} ${dest.city}`), 'Tours')}</div>
+          <div class="minibtns">${chipLink(L.tripadvisor(`${t.name} ${dest.city}`), 'Reviews')}${chipLink(L.maps(`${t.name} ${dest.city}`), 'Map')}${chipLink(L.gyg(`${t.name} ${dest.city}`), 'Book tickets')}</div>
         </article>`).join('')}</div>
         <div class="lbtn-list lbtn-2" style="margin-top:12px">${lbtn(L.gyg(dest.city), 'GetYourGuide', 'All tours')}${lbtn(L.viator(dest.city), 'Viator', 'All tours')}</div>`);
     } else if (arr(dest.top_things).length) {
@@ -441,7 +446,7 @@
           ${Object.keys(c.per_day_usd).length ? `<p class="car-rates">${Object.entries(c.per_day_usd).map(([k, v]) => `<span>${esc(k)} <b>${esc(money(v))}</b>/day</span>`).join('')}</p>` : ''}
           ${c.notes ? `<p class="sec-note"><b>Driving:</b> ${esc(c.notes)}</p>` : ''}
           ${c.alternatives ? `<p class="sec-note"><b>Without a car:</b> ${esc(c.alternatives)}</p>` : ''}
-          <div class="minibtns">${iata ? chipLink(L.kayakCars(iata, ctx.dep, ctx.ret), 'Kayak cars') : ''}${chipLink(L.expediaCars(dest.city, ctx.dep, ctx.ret), 'Expedia cars')}${chipLink(L.turo(dest.city, ctx.dep, ctx.ret), 'Turo')}</div></div>` : ''}`);
+          <div class="minibtns">${iata ? bookBtn(L.kayakCars(iata, ctx.dep, ctx.ret), 'Book a car', bookSub('Kayak', ctx)) : ''}${chipLink(L.expediaCars(dest.city, ctx.dep, ctx.ret), 'Expedia cars')}${chipLink(L.turo(dest.city, ctx.dep, ctx.ret), 'Turo')}</div></div>` : ''}`);
     }
     if (g && g.safety) sec('safety', 'Safety', `<p>${esc(g.safety)}</p>`);
 

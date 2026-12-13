@@ -832,7 +832,7 @@
         </div>
       </section>
 
-      ${flightLinks.length ? `<section class="d-section" aria-labelledby="lnkH"><h3 id="lnkH">Check the fare</h3><div class="lbtn-list">${flightLinks.map(([u, l]) => linkBtn(u, l, 'Live prices for these dates')).join('')}</div></section>` : ''}
+      ${flightLinks.length ? `<section class="d-section" aria-labelledby="lnkH"><h3 id="lnkH">Book the flight</h3>${src ? `<a class="bookbtn" href="${esc(src)}" target="_blank" rel="noopener noreferrer"><span>${d.type === 'package' ? 'Book this package' : d.type === 'hotel' ? 'Book this hotel deal' : d.type === 'cruise' ? 'Book this cruise' : 'Book this deal'}</span><small>Opens ${esc(d.source || 'the deal page')}</small></a>` : ''}<a class="bookbtn bookbtn-alt" href="${esc(flightLinks[0][0])}" target="_blank" rel="noopener noreferrer"><span>Book on ${esc(flightLinks[0][1])}</span><small>Live prices for these dates</small></a>${flightLinks.length > 1 ? `<p class="mb-lbl" style="margin:12px 0 6px">Or compare</p><div class="lbtn-list lbtn-2">${flightLinks.slice(1).map(([u, l]) => linkBtn(u, l)).join('')}</div>` : ''}</section>` : ''}
 
       ${d.dest_slug && dest && d.type !== 'cruise' ? `<section class="d-section" aria-labelledby="stayH2"><h3 id="stayH2">Where to stay</h3><div id="dealStay"><div class="skeleton short"></div></div></section>`
         : stayLinks.length ? `<section class="d-section" aria-labelledby="stayH2"><h3 id="stayH2">Where to stay</h3><div class="lbtn-list">${stayLinks.map(([u, l]) => linkBtn(u, l)).join('')}</div></section>` : ''}

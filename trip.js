@@ -782,6 +782,22 @@
     </div>`;
     const sum = $('#tSummary');
     if (sum) sum.innerHTML = summaryHTML(c, b);
+    const bk = $('#tBook');
+    if (bk) bk.innerHTML = bookTripHTML();
+  }
+  // The picked flight, hotel and car, each with its Book button, in booking order.
+  function bookTripHTML() {
+    const o = T.opts;
+    const f = o.flights.find((x) => x.id === T.sel.flight);
+    const hx = o.hotels.find((x) => x.id === T.sel.hotel);
+    const c = o.cars.find((x) => x.id === T.sel.car);
+    const steps = [];
+    if (f) steps.push([f.pkg ? 'Flight + hotel' : 'Flight', f.title, `${money(f.pp)} per person`, flightBook(f)]);
+    if (hx && !(f && f.pkg)) steps.push(['Hotel', hx.h.name, `${money(hx.nightly)}/night, ${money(hx.total)} stay`, hotelBook(hx)]);
+    if (c && c.id !== 'none') steps.push(['Car', `${c.name} car`, `${money(c.total)} for ${T.s.nights} days`, carBook(c, 'Book this car')]);
+    steps.push(['Tours and tickets', `Things to do in ${T.dest.city}`, 'Optional', DD.bookBtn(L.gyg(T.dest.city), 'Book tours and tickets', 'Opens GetYourGuide')]);
+    return `<ol class="booksteps">${steps.map(([k, name, price, btn], i) => `<li><div class="bs-head"><span class="bs-n">${i + 1}</span><span class="bs-txt"><small>${esc(k)}</small><b>${esc(name)}</b><span>${esc(price)}</span></span></div>${btn}</li>`).join('')}</ol>
+      <p class="fine-note">Each button opens that site with your dates filled in. You check the live price and pay there; flights first, since fares move fastest.</p>`;
   }
   function summaryHTML(c, b) {
     const t = T.s.travelers;
@@ -818,6 +834,24 @@
   }
   const radio = '<span class="radio" aria-hidden="true"></span>';
   const kindTag = (k) => { const [c, l] = { deal: ['k-deal', 'Real deal'], fare: ['k-fare', 'Cached fare'], est: ['k-est', 'Typical estimate'] }[k]; return `<span class="kind ${c}">${l}</span>`; };
+  const dateCtx = () => ({ dep: T.s.depart, ret: T.s.ret });
+  // Real deals book at the deal's own page; estimates book through Google Flights, which hands off to the airline.
+  function flightBook(f) {
+    if (f.url) return DD.bookBtn(f.url, f.pkg ? 'Book this package' : 'Book this deal', 'Opens the deal page');
+    return DD.bookBtn(f.links.g, 'Book this flight', DD.bookSub('Google Flights', dateCtx()));
+  }
+  function hotelBook(x) {
+    const h = x.h, ctx = hotelCtx();
+    if (h.isDeal && x.deal && x.deal.url) return DD.bookBtn(x.deal.url, 'Book this deal', 'Opens the deal page');
+    const q = h.generic ? `${ctx.city}, ${ctx.country}` : `${h.name} ${ctx.city}`;
+    return DD.bookBtn(L.booking(q, ctx.dep, ctx.ret, ctx.travelers, ctx.rooms), h.generic ? 'Book a hotel' : 'Book this hotel', DD.bookSub('Booking.com', ctx));
+  }
+  function carBook(c, label) {
+    if (!c || c.id === 'none') return '';
+    const iata = arr(T.dest.iata)[0];
+    const u = iata ? L.kayakCars(iata, T.s.depart, T.s.ret) : L.expediaCars(T.dest.city, T.s.depart, T.s.ret);
+    return DD.bookBtn(u, label || `Book ${c.name.toLowerCase()} car`, DD.bookSub(iata ? 'Kayak' : 'Expedia', dateCtx()));
+  }
   function flightOptHTML(f) {
     const on = T.sel.flight === f.id;
     return `<div class="opt${on ? ' on' : ''}">
@@ -828,10 +862,11 @@
           ${f.warn ? `<span class="opt-warn">${esc(f.warn)}</span>` : ''}${f.note ? `<span class="opt-note">${esc(f.note)}</span>` : ''}</span>
         <span class="opt-price"><b>${esc(money(f.pp))}</b><small>per person</small></span>
       </button>
-      <div class="minibtns"><span class="mb-lbl">${f.kind === 'deal' ? 'Book or compare' : 'Check live price'}</span>
+      <div class="minibtns">
+        ${flightBook(f)}
+        <span class="mb-lbl">Or compare</span>
         ${f.dealId ? `<button type="button" class="minibtn mb-strong" data-open-deal="${esc(f.dealId)}">Deal details</button>` : ''}
-        ${f.url ? DD.chipLink(f.url, 'Go to deal') : ''}
-        ${DD.chipLink(f.links.g, 'Google Flights')}${f.links.k ? DD.chipLink(f.links.k, 'Kayak') : ''}${f.links.sk ? DD.chipLink(f.links.sk, 'Skyscanner') : ''}</div>
+        ${f.url ? DD.chipLink(f.links.g, 'Google Flights') : ''}${f.links.k ? DD.chipLink(f.links.k, 'Kayak') : ''}${f.links.sk ? DD.chipLink(f.links.sk, 'Skyscanner') : ''}</div>
     </div>`;
   }
   function hotelCtx() {
@@ -852,7 +887,7 @@
           ${h.known_for ? `<span class="opt-note">${esc(h.known_for)}</span>` : ''}</span>
         <span class="opt-price"><b>${esc(money(x.nightly))}</b><small>/night, ${h.isDeal ? 'deal price' : 'typical'}</small><small class="opt-tot">${esc(money(x.total))} stay</small></span>
       </button>
-      <div class="minibtns"><span class="mb-lbl">Check live price</span>${h.isDeal ? `<button type="button" class="minibtn mb-strong" data-open-deal="${esc(x.deal.id)}">Deal details</button>${DD.chipLink(x.deal.url, 'Go to deal')}` : ''}${h.isDeal && !x.deal.hotel_name ? '' : h.generic ? DD.chipLink(L.booking(`${ctx.city}, ${ctx.country}`, ctx.dep, ctx.ret, ctx.travelers, ctx.rooms), 'Booking') + DD.chipLink(L.ghotels(`${DD.TIER_LABEL[x.tier]} hotels in ${ctx.city}`, ctx.dep, ctx.ret), 'Google Hotels') : DD.hotelLinks(h.name, ctx)}</div>
+      <div class="minibtns">${h.isDeal ? `${hotelBook(x)}<button type="button" class="minibtn mb-strong" data-open-deal="${esc(x.deal.id)}">Deal details</button>` : ''}${h.isDeal && !x.deal.hotel_name ? '' : h.generic ? hotelBook(x) + DD.chipLink(L.ghotels(`${DD.TIER_LABEL[x.tier]} hotels in ${ctx.city}`, ctx.dep, ctx.ret), 'Compare on Google Hotels') : (h.isDeal ? DD.hotelLinks(h.name, ctx).replace('Book this hotel', 'Book the hotel on its own') : DD.hotelLinks(h.name, ctx))}</div>
     </div>`;
   }
   function carOptHTML(c) {
@@ -861,7 +896,7 @@
       <button class="opt-main" role="radio" aria-checked="${on}" data-pick="car" data-id="${esc(c.id)}">
         ${radio}<span class="opt-body"><span class="opt-title">${esc(c.name)}</span>${c.id !== 'none' ? `<span class="opt-sub">${esc(money(c.perDay))}/day, typical</span>` : `<span class="opt-sub">${T.opts.xfer != null ? `Transfers about ${esc(money(T.opts.xfer))} each way` : 'Taxis, transit, rideshare'}</span>`}</span>
         <span class="opt-price"><b>${c.id === 'none' ? '$0' : esc(money(c.total))}</b><small>${c.id === 'none' ? '' : `${T.s.nights} days`}</small></span>
-      </button></div>`;
+      </button>${c.id !== 'none' ? `<div class="minibtns">${carBook(c, 'Book')}</div>` : ''}</div>`;
   }
   const CAR_LABEL = { no: 'No car needed', optional: 'Car optional', recommended: 'Car recommended', essential: 'Car essential' };
   function renderTripBody() {
@@ -896,6 +931,7 @@
         <div class="opts opts-grid" role="radiogroup" aria-labelledby="tcH">${o.cars.map(carOptHTML).join('')}</div>
         ${g?.car.notes ? `<p class="sec-note"><b>Driving:</b> ${esc(g.car.notes)}</p>` : ''}
         ${g?.car.alternatives ? `<p class="sec-note"><b>Without a car:</b> ${esc(g.car.alternatives)}</p>` : ''}
+        <h4 class="mini-head">Compare car sites</h4>
         <div class="lbtn-list lbtn-3">${iata ? DD.linkBtn(L.kayakCars(iata, s.depart, s.ret), 'Kayak', 'Cars') : ''}${DD.linkBtn(L.expediaCars(dest.city, s.depart, s.ret), 'Expedia', 'Cars')}${DD.linkBtn(L.turo(dest.city, s.depart, s.ret), 'Turo', 'Car sharing')}</div>
       </section>
       <section class="d-section" aria-labelledby="tdH"><h3 id="tdH">Daily costs</h3>
@@ -916,6 +952,8 @@
       <section class="d-section" aria-labelledby="tsH" id="tSumSec"><h3 id="tsH">Summary</h3>
         <div class="planner" id="tSummary"></div>
         <div class="presets presets-sm" role="group" aria-label="Quick picks"><button class="preset" data-preset="cheapest"><b>Cheapest</b></button><button class="preset" data-preset="balanced"><b>Balanced</b></button><button class="preset" data-preset="splurge"><b>Splurge</b></button></div>
+        <h3 class="book-h" id="tbkH">Book this trip</h3>
+        <div id="tBook"></div>
         <div class="twin-cta">
           <button class="cta-2 cta-sun" data-trip-save>${T.savedId ? 'Update saved trip' : 'Save trip'}<small>Keeps every choice in Saved</small></button>
           <button class="cta-2" data-trip-share>Share<small>Send the summary</small></button>

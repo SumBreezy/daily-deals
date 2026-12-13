@@ -778,3 +778,28 @@ body:not([data-tab="deals"]) .mast-row { align-items: center; }
 body:not([data-tab="deals"]) .mast-title { font-size: 22px; }
 body:not([data-tab="deals"]) .mast-row .icon-btn { width: 44px; height: 44px; }
 body:not([data-tab="deals"]) .view-head h2 { font-size: 36px; margin-top: 10px; }
+
+/* ---------- Book buttons ---------- */
+.bookbtn {
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 1px; position: relative;
+  width: 100%; min-height: 52px; padding: 8px 40px 8px 16px; border-radius: 14px; text-decoration: none;
+  background: var(--sun); color: #10233a; font-weight: 800; font-size: 16px; line-height: 1.2;
+}
+.bookbtn small { font-weight: 600; font-size: 12px; color: #5c4300; }
+.bookbtn::after { content: "↗"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font-weight: 800; }
+.bookbtn:focus-visible { outline: 3px solid var(--sea); outline-offset: 2px; }
+.bookbtn-alt { background: var(--ink); color: var(--paper); margin-top: 8px; }
+.bookbtn-alt small { color: var(--paper); opacity: .75; }
+.opts-grid .bookbtn { min-height: 44px; padding: 6px 30px 6px 12px; font-size: 14.5px; border-radius: 12px; }
+.opts-grid .bookbtn small { display: none; }
+.opts-grid .bookbtn::after { right: 11px; }
+.opts-grid .minibtns { margin: 0 10px 10px; }
+.book-h { margin-top: 22px; }
+.booksteps { list-style: none; margin: 0 0 8px; padding: 0; display: grid; gap: 10px; }
+.booksteps li { border: 1px solid var(--line); border-radius: 16px; padding: 12px; background: var(--paper); display: grid; gap: 10px; }
+.bs-head { display: flex; gap: 10px; align-items: flex-start; }
+.bs-n { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: var(--paper); font-weight: 800; font-size: 13px; display: grid; place-items: center; }
+.bs-txt { display: grid; gap: 1px; min-width: 0; }
+.bs-txt small { font-size: 12px; font-weight: 700; color: var(--muted); }
+.bs-txt b { font-size: 16px; overflow-wrap: anywhere; }
+.bs-txt span { font-size: 13.5px; color: var(--muted); }
