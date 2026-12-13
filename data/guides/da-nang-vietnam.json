@@ -1,0 +1,434 @@
+{
+ "slug": "da-nang-vietnam",
+ "updated": "2026-12",
+ "wiki_title": "Da Nang",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 77,
+   "lo_f": 65,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 1,
+   "note": "Cool and drizzly"
+  },
+  {
+   "m": 2,
+   "hi_f": 79,
+   "lo_f": 67,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Tet, warming"
+  },
+  {
+   "m": 3,
+   "hi_f": 82,
+   "lo_f": 69,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and dry, great"
+  },
+  {
+   "m": 4,
+   "hi_f": 86,
+   "lo_f": 73,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm, dry, ideal"
+  },
+  {
+   "m": 5,
+   "hi_f": 91,
+   "lo_f": 76,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, beach season starts"
+  },
+  {
+   "m": 6,
+   "hi_f": 93,
+   "lo_f": 77,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, sunny, peak beach"
+  },
+  {
+   "m": 7,
+   "hi_f": 93,
+   "lo_f": 77,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, sunny, domestic crowds"
+  },
+  {
+   "m": 8,
+   "hi_f": 93,
+   "lo_f": 77,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, typhoon edge"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wetter, storms possible"
+  },
+  {
+   "m": 10,
+   "hi_f": 84,
+   "lo_f": 73,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Heavy rain, floods risk"
+  },
+  {
+   "m": 11,
+   "hi_f": 80,
+   "lo_f": 70,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Heavy rain, floods risk"
+  },
+  {
+   "m": 12,
+   "hi_f": 77,
+   "lo_f": 67,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, wet, quiet"
+  }
+ ],
+ "when_to_go": "February-May is best: warm, dry and sunny with good beach days. June-August is hot and busy with domestic holidays but still fine. October-November is flood and typhoon season, with Hoi An's old town sometimes flooded.",
+ "events": [
+  {
+   "name": "Tet (Lunar New Year)",
+   "month": 2,
+   "note": "Many shops close for days; Hoi An decorated"
+  },
+  {
+   "name": "Da Nang International Fireworks Festival",
+   "month": 6,
+   "note": "Spectacular shows over the Han River; book hotels ahead"
+  },
+  {
+   "name": "Hoi An Lantern Festival",
+   "month": 1,
+   "note": "Monthly full-moon nights; old town lights go off for lanterns"
+  },
+  {
+   "name": "Quang Nam Heritage Festival",
+   "month": 3,
+   "note": "Cultural events in Hoi An (varies by year)"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Memory Hostel",
+   "area": "Da Nang",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    8,
+    28
+   ],
+   "known_for": "Social hostel with private rooms and a rooftop bar, near My Khe Beach.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Little Hoi An Boutique Hotel & Spa",
+   "area": "Hoi An",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    40,
+    70
+   ],
+   "known_for": "Small boutique hotel with pool within walking distance of the old town.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hoi An Historic Hotel",
+   "area": "Hoi An",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    60,
+    100
+   ],
+   "known_for": "Reliable old-town hotel with garden pool and traditional decor.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hyatt Regency Danang Resort & Spa",
+   "area": "My Khe/Ngu Hanh Son",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Beachfront resort with big pools and a spa near Marble Mountains.",
+   "good_for": [
+    "beach",
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Anantara Hoi An Resort",
+   "area": "Hoi An",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Riverside resort in a French colonial building near the old town.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Royal Hoi An - MGallery",
+   "area": "Hoi An",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Elegant riverfront hotel steps from the old town.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "InterContinental Danang Sun Peninsula Resort",
+   "area": "Son Tra",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    400,
+    700
+   ],
+   "known_for": "Cliffside luxury resort on Son Tra peninsula with its own beach.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Sheraton Grand Danang Resort",
+   "area": "My Khe",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    240
+   ],
+   "known_for": "Large beachfront resort with sea-view rooms and pools.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Korean Air via Seoul then Da Nang",
+   "Vietnam Airlines via Hanoi or Saigon",
+   "EVA Air via Taipei",
+   "Japan Airlines or ANA via Tokyo"
+  ],
+  "typical_duration_h": 23,
+  "cheapest_months": [
+   1,
+   2,
+   5,
+   6,
+   9
+  ],
+  "priciest_months": [
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "No Chicago nonstops, and Da Nang rarely has US connections beyond Seoul/Tokyo/Taipei. Many people fly into Hanoi or Saigon and take a domestic flight ($40-80) to Da Nang."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Taxis and Grab cover the area; rent a car with driver for Hai Van Pass and Hue.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 75,
+   "minivan": 95
+  },
+  "notes": "Driving is on the right; scooters are plentiful and risky for beginners. Foreigners need a Vietnamese licence or an IDP-validated permit, so most use drivers ($50-90/day).",
+  "alternatives": "Grab, taxis, shuttles between Da Nang and Hoi An (30-45 min), trains to Hue."
+ },
+ "things_to_do": [
+  {
+   "name": "Hoi An Ancient Town at night",
+   "type": "sight",
+   "cost_usd": 6,
+   "time_h": 3,
+   "tip": "Buy the old-town ticket; evenings have lantern boats."
+  },
+  {
+   "name": "Ba Na Hills and Golden Bridge",
+   "type": "family",
+   "cost_usd": 45,
+   "time_h": 6,
+   "tip": "Go on opening to avoid crowds; weather can be foggy."
+  },
+  {
+   "name": "My Khe Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Calm and clean; swimming flags apply."
+  },
+  {
+   "name": "Marble Mountains",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 2,
+   "tip": "Cave pagodas; climb steps early."
+  },
+  {
+   "name": "Hai Van Pass to Hue",
+   "type": "daytrip",
+   "cost_usd": 80,
+   "time_h": 10,
+   "tip": "Hire a car and driver; stop at Lang Co and Lap An lagoon."
+  },
+  {
+   "name": "Hue Imperial City",
+   "type": "daytrip",
+   "cost_usd": 6,
+   "time_h": 4,
+   "tip": "Combine with Thien Mu Pagoda; plan 1-2 days."
+  },
+  {
+   "name": "My Son Sanctuary",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Hindu temple ruins; go early for fewer crowds."
+  },
+  {
+   "name": "Tailor-made clothes in Hoi An",
+   "type": "food",
+   "cost_usd": 60,
+   "time_h": 2,
+   "tip": "Allow 24-48 hours; compare shops."
+  },
+  {
+   "name": "Cooking class in Hoi An",
+   "type": "tour",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "Includes market visit; book ahead."
+  },
+  {
+   "name": "Son Tra Peninsula and Lady Buddha",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Scenic drive; watch for monkeys."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Cao lau",
+   "where": "Hoi An old town noodle shops",
+   "cost_usd": 3
+  },
+  {
+   "name": "Banh mi Phuong",
+   "where": "Banh Mi Phuong, Hoi An",
+   "cost_usd": 2
+  },
+  {
+   "name": "Mi Quang",
+   "where": "Local shops in Da Nang",
+   "cost_usd": 3
+  },
+  {
+   "name": "Banh xeo",
+   "where": "Ba Le Well",
+   "cost_usd": 6
+  },
+  {
+   "name": "Seafood by the beach",
+   "where": "My Khe seafood restaurants",
+   "cost_usd": 15
+  }
+ ],
+ "getting_around": "Grab and taxis are cheap; Da Nang to Hoi An is about 40 minutes by car. From DAD airport, a taxi to Da Nang beach is $5-8 and to Hoi An about $15-20. Rent a bike or walk in Hoi An, as the old town is pedestrian-heavy.",
+ "airport_transfer_usd": 15,
+ "safety": "Petty theft and motorbike snatchers happen in tourist areas; keep bags secure. Rip currents at My Khe can be strong in rougher weather, and tailor shops sometimes pressure sales.",
+ "traveler_digest": {
+  "loved": [
+   "Charming Hoi An lanterns and cafes",
+   "Beautiful beaches and affordable resorts",
+   "Easy day trips to Hue and Hai Van Pass",
+   "Cheap tailoring"
+  ],
+  "complaints": [
+   "Hoi An old town gets crowded",
+   "Heavy rain and floods in autumn",
+   "Ba Na Hills tourist crowds",
+   "Pushy tailor and tour touts"
+  ],
+  "tips": [
+   "Stay in Hoi An for atmosphere, Da Nang for beach",
+   "Visit Ba Na Hills early",
+   "Check flood conditions in October-November",
+   "Allow 2 nights for Hue"
+  ],
+  "skip": [
+   "Hoi An old town midday heat",
+   "Storm season October-November",
+   "Tourist-trap Ba Na Hills midday"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, My Khe Beach, seafood dinner",
+  "Day 2: Ba Na Hills Golden Bridge, Marble Mountains",
+  "Day 3: Transfer to Hoi An, old town evening",
+  "Day 4: Cooking class, tailor fitting, My Son sunrise"
+ ]
+}

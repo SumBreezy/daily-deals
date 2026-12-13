@@ -1,0 +1,432 @@
+{
+ "slug": "puerto-vallarta-mexico",
+ "updated": "2026-12",
+ "wiki_title": "Puerto Vallarta",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 82,
+   "lo_f": 62,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, whales, busy"
+  },
+  {
+   "m": 2,
+   "hi_f": 82,
+   "lo_f": 61,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, whales, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 83,
+   "lo_f": 62,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 85,
+   "lo_f": 64,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 69,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, shoulder season"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 73,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy season begins"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 74,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, humid"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 74,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 1,
+   "note": "Rainy, humid"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 74,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, hurricane risk"
+  },
+  {
+   "m": 10,
+   "hi_f": 89,
+   "lo_f": 72,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 2,
+   "note": "Rain easing, cheaper"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 67,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry again, great weather"
+  },
+  {
+   "m": 12,
+   "hi_f": 84,
+   "lo_f": 64,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, holiday peak"
+  }
+ ],
+ "when_to_go": "November to April is dry and comfortable; December to March adds humpback whale season. June to October is hot, humid and rainy but cheap. November and early December are a lovely sweet spot.",
+ "events": [
+  {
+   "name": "Whale watching season",
+   "month": 1,
+   "note": "Mid-Dec to March humpback whales"
+  },
+  {
+   "name": "Our Lady of Guadalupe Festival",
+   "month": 12,
+   "note": "Dec 1-12; pilgrimages and parades"
+  },
+  {
+   "name": "PV Pride",
+   "month": 5,
+   "note": "Large LGBTQ+ celebration, check date"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Posada de Roger",
+   "area": "Old Town",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Long-running small hotel near the Malecón with a pool.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Rosita",
+   "area": "Malecón",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Classic beachfront hotel on the Malecón.",
+   "good_for": [
+    "walkable",
+    "value",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Playa Los Arcos",
+   "area": "Zona Romántica",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    220
+   ],
+   "known_for": "Beachfront hotel by Los Muertos beach.",
+   "good_for": [
+    "beach",
+    "walkable",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Mercurio",
+   "area": "Zona Romántica",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    100,
+    200
+   ],
+   "known_for": "Boutique-style hotel in the heart of the Romantic Zone.",
+   "good_for": [
+    "nightlife",
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Sheraton Buganvilias Resort",
+   "area": "Hotel Zone",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Large resort near the marina and Malecón.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Marriott Puerto Vallarta Resort & Spa",
+   "area": "Hotel Zone",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    280,
+    520
+   ],
+   "known_for": "Beachfront resort in the northern hotel zone.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hyatt Ziva Puerto Vallarta",
+   "area": "Hotel Zone",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    400,
+    700
+   ],
+   "known_for": "Beachfront all-inclusive popular with families.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Casa Velas",
+   "area": "Marina Vallarta",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    400,
+    800
+   ],
+   "known_for": "Adults-only boutique luxury resort with spa.",
+   "good_for": [
+    "couples",
+    "luxury",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United (seasonal)",
+    "American (seasonal)"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Dallas",
+   "United via Houston"
+  ],
+  "typical_duration_h": 4.5,
+  "cheapest_months": [
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   3
+  ],
+  "booking_tip": "PVR has nonstops from Chicago (seasonal, mostly winter); check which airlines run in your dates. IND typically connects."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Old Town and Zona Romántica are walkable; taxis, Ubers and buses are cheap.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 65,
+   "minivan": 85
+  },
+  "notes": "Mandatory liability insurance applies. Mountain roads to Sayulita and beyond are winding. Parking in Old Town is hard.",
+  "alternatives": "Buses (about US$0.50), Uber, taxis, water taxis to Yelapa and Las Animas."
+ },
+ "things_to_do": [
+  {
+   "name": "Malecón and Old Town stroll",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Sculptures and sunset on the boardwalk."
+  },
+  {
+   "name": "Los Muertos Beach and Pier",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Lively beach in the Romantic Zone."
+  },
+  {
+   "name": "Marietas Islands",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 5,
+   "tip": "Permit-limited tour; check status."
+  },
+  {
+   "name": "Yelapa day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 6,
+   "tip": "Water taxi to a quiet village."
+  },
+  {
+   "name": "Sayulita and San Pancho",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 7,
+   "tip": "Surf town day trip by bus."
+  },
+  {
+   "name": "Vallarta Botanical Gardens",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Orchids, hummingbirds and river swim."
+  },
+  {
+   "name": "Humpback whale watching",
+   "type": "tour",
+   "cost_usd": 85,
+   "time_h": 3,
+   "tip": "Dec-March; choose a small boat."
+  },
+  {
+   "name": "Zip line and jungle tours",
+   "type": "outdoors",
+   "cost_usd": 80,
+   "time_h": 4,
+   "tip": "Sierra Madre canopy."
+  },
+  {
+   "name": "Cuale River and island market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Arts and local food."
+  },
+  {
+   "name": "Night out in Zona Romántica",
+   "type": "nightlife",
+   "cost_usd": 40,
+   "time_h": 4,
+   "tip": "Bars and clubs; LGBTQ+ friendly."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fish tacos",
+   "where": "Taco stands in Old Town",
+   "cost_usd": 5
+  },
+  {
+   "name": "Birria",
+   "where": "Birrieria stands",
+   "cost_usd": 8
+  },
+  {
+   "name": "Pozole",
+   "where": "Local fondas",
+   "cost_usd": 8
+  },
+  {
+   "name": "Fresh seafood and ceviche",
+   "where": "Beachfront palapa restaurants",
+   "cost_usd": 18
+  }
+ ],
+ "getting_around": "From PVR airport, taxis to the Hotel Zone cost around US$20-30 and to Old Town US$25-40. Buses and Uber are cheap, and walking works in Old Town.",
+ "airport_transfer_usd": 30,
+ "safety": "Puerto Vallarta's tourist areas are generally safe; take normal precautions at night and with taxis. Beware of timeshare sales tactics and aggressive street vendors.",
+ "traveler_digest": {
+  "loved": [
+   "Charming cobblestone Old Town",
+   "Great food and nightlife",
+   "Whale season",
+   "Easy flights from Chicago in winter"
+  ],
+  "complaints": [
+   "Rocky or rough beaches",
+   "Timeshare pitches",
+   "Summer humidity and rain",
+   "Crowded Malecón"
+  ],
+  "tips": [
+   "Stay in Zona Romántica",
+   "Take a boat to Yelapa",
+   "Use Uber or taxis in town",
+   "Come in winter for whales"
+  ],
+  "skip": [
+   "Summer if you hate humidity",
+   "Airport timeshare desks"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Malecón sunset.",
+  "Day 2: Old Town and Los Muertos.",
+  "Day 3: Boat to Yelapa.",
+  "Day 4: Sayulita day trip.",
+  "Day 5: Botanical gardens and farewell dinner."
+ ]
+}

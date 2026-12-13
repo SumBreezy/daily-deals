@@ -1,0 +1,401 @@
+{
+ "slug": "bergen-norway",
+ "updated": "2026-12",
+ "wiki_title": "Bergen",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 41,
+   "lo_f": 34,
+   "rain_days": 20,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark, mild and wet"
+  },
+  {
+   "m": 2,
+   "hi_f": 41,
+   "lo_f": 33,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Gray, wet, cheap"
+  },
+  {
+   "m": 3,
+   "hi_f": 45,
+   "lo_f": 35,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Early spring, damp"
+  },
+  {
+   "m": 4,
+   "hi_f": 51,
+   "lo_f": 39,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Brighter days, still wet"
+  },
+  {
+   "m": 5,
+   "hi_f": 58,
+   "lo_f": 45,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fresh and lighter, best value"
+  },
+  {
+   "m": 6,
+   "hi_f": 62,
+   "lo_f": 50,
+   "rain_days": 16,
+   "crowds": 3,
+   "price": 3,
+   "note": "Long light, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 65,
+   "lo_f": 53,
+   "rain_days": 17,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak season, most tours"
+  },
+  {
+   "m": 8,
+   "hi_f": 65,
+   "lo_f": 53,
+   "rain_days": 18,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm-ish, busy, cruise ships"
+  },
+  {
+   "m": 9,
+   "hi_f": 59,
+   "lo_f": 48,
+   "rain_days": 20,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy, quieter"
+  },
+  {
+   "m": 10,
+   "hi_f": 52,
+   "lo_f": 43,
+   "rain_days": 21,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet and dark"
+  },
+  {
+   "m": 11,
+   "hi_f": 45,
+   "lo_f": 38,
+   "rain_days": 20,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark, rain, quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 41,
+   "lo_f": 35,
+   "rain_days": 22,
+   "crowds": 2,
+   "price": 2,
+   "note": "Christmas lights, wet"
+  }
+ ],
+ "when_to_go": "May through August has long light and fjord cruise availability; the driest spells are late spring. Bergen is wet year-round, so pack rain gear whenever you go. September to October is quiet and cheaper, with moody light.",
+ "events": [
+  {
+   "name": "Bergen International Festival",
+   "month": 5,
+   "note": "Late May to early June, music and theater"
+  },
+  {
+   "name": "Bergenfest",
+   "month": 6,
+   "note": "Mid-June, outdoor concerts at Bergenhus"
+  },
+  {
+   "name": "Christmas Market",
+   "month": 12,
+   "note": "Torgallmenningen and Bryggen"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Citybox Bergen",
+   "area": "Sentrum",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    150
+   ],
+   "known_for": "No-frills rooms in the center near the Bryggen district.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Marken Gjestehus",
+   "area": "Sentrum",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    60,
+    120
+   ],
+   "known_for": "Family-run guesthouse near the train station.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Zander K Hotel",
+   "area": "Sentrum",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Boutique design hotel near the fish market.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Norge by Scandic",
+   "area": "Sentrum",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    280
+   ],
+   "known_for": "Large central hotel with a good breakfast and pool.",
+   "good_for": [
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Det Hanseatiske Hotel",
+   "area": "Bryggen",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Boutique hotel in a historic building on the Bryggen wharf.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Opus XVI",
+   "area": "Sentrum",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Small luxury hotel in a historic building near Bryggen.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "SAS via Oslo or Copenhagen",
+   "KLM via Amsterdam",
+   "Lufthansa via Frankfurt",
+   "Norwegian via Oslo"
+  ],
+  "typical_duration_h": 14,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstops from Chicago to Bergen. Fly into Oslo, Amsterdam or Copenhagen and connect (total about 13-15 hours)."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Bergen city is walkable and has a tram; a car helps for fjord roads but ferries and tolls add up.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 75,
+   "suv": 115,
+   "minivan": 150
+  },
+  "notes": "Right-hand traffic. Tolls (AutoPASS) and ferry fees are common; many roads close in winter. Parking in the center is expensive. Roads are narrow with tunnels.",
+  "alternatives": "Bybanen light rail, buses, ferries, Norway in a Nutshell trains and boat tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Bryggen Wharf",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "UNESCO-listed wooden buildings; visit the Hanseatic Museum."
+  },
+  {
+   "name": "Fløibanen funicular and Mount Fløyen",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Hike down for free; sunset views are best."
+  },
+  {
+   "name": "Fish Market (Fisketorget)",
+   "type": "food",
+   "cost_usd": 20,
+   "time_h": 1.5,
+   "tip": "Salmon and king crab; prices are high, go for lunch."
+  },
+  {
+   "name": "Fjord cruise on the Sognefjord (Norway in a Nutshell)",
+   "type": "tour",
+   "cost_usd": 230,
+   "time_h": 12,
+   "tip": "Book early in summer; long day."
+  },
+  {
+   "name": "Mount Ulriken cable car",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Higher than Fløyen; good hiking."
+  },
+  {
+   "name": "Bergenhus Fortress",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 1,
+   "tip": "Rosenkrantz Tower and Håkon's Hall; free grounds."
+  },
+  {
+   "name": "KODE art museums",
+   "type": "museum",
+   "cost_usd": 18,
+   "time_h": 2,
+   "tip": "Munch collection and modern art."
+  },
+  {
+   "name": "Fantoft Stave Church",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 1.5,
+   "tip": "Rebuilt after a fire; take the Bybanen."
+  },
+  {
+   "name": "Hardangerfjord day trip",
+   "type": "daytrip",
+   "cost_usd": 90,
+   "time_h": 8,
+   "tip": "Scenic bus and boat; see waterfalls."
+  },
+  {
+   "name": "Bergen Aquarium",
+   "type": "family",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Penguins and seals; good on rainy days."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fish soup",
+   "where": "Bryggen Tracteursted or Fish Market",
+   "cost_usd": 14
+  },
+  {
+   "name": "Salmon sandwich",
+   "where": "Fisketorget stalls",
+   "cost_usd": 15
+  },
+  {
+   "name": "Skillingsboller (Bergen cinnamon bun)",
+   "where": "Baker Brun",
+   "cost_usd": 5
+  },
+  {
+   "name": "Cured meats and cheese",
+   "where": "Bryggeloftet",
+   "cost_usd": 25
+  },
+  {
+   "name": "Seafood platter",
+   "where": "Colonialen or To Kokker",
+   "cost_usd": 50
+  },
+  {
+   "name": "Craft beer",
+   "where": "Pingvinen or Cornelius",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "Bergen's center is walkable; the Bybanen light rail runs from the center to the airport in 45 minutes (about 4 USD) and the Flybussen is about 11 USD. Day passes cost about 12 USD; check Skyss app for fares.",
+ "airport_transfer_usd": 12,
+ "safety": "Bergen is very safe; the main hazard is slippery steps and wet weather. Watch your belongings at the fish market and on crowded fjord boats.",
+ "traveler_digest": {
+  "loved": [
+   "Colorful harbor and charming old town",
+   "Easy hikes with city views",
+   "Gateway to the fjords",
+   "Cozy cafes and seafood"
+  ],
+  "complaints": [
+   "Constant rain",
+   "Expensive food and tours",
+   "Cruise ships crowd Bryggen",
+   "Fjord tours are long"
+  ],
+  "tips": [
+   "Pack waterproofs",
+   "Book fjord tours early",
+   "Use the Bergen Card for transit and museums",
+   "Eat cheap at supermarkets"
+  ],
+  "skip": [
+   "Nutshell tour if time is short",
+   "Fish market dinner (lunch is better)"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Bryggen, Hanseatic Museum, Fish Market, Fløibanen at sunset.",
+  "Day 2: Fjord cruise or Norway in a Nutshell.",
+  "Day 3: Mount Ulriken or Fløyen hike, KODE museums, cozy dinner.",
+  "Day 4: Hardangerfjord or Fantoft Stave Church."
+ ]
+}

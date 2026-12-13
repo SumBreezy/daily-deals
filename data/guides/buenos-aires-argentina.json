@@ -1,0 +1,430 @@
+{
+ "wiki_title": "Buenos Aires",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 87,
+   "lo_f": 69,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid, locals away"
+  },
+  {
+   "m": 2,
+   "hi_f": 84,
+   "lo_f": 67,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, humid"
+  },
+  {
+   "m": 3,
+   "hi_f": 81,
+   "lo_f": 65,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, good value"
+  },
+  {
+   "m": 4,
+   "hi_f": 75,
+   "lo_f": 58,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, autumn color"
+  },
+  {
+   "m": 5,
+   "hi_f": 68,
+   "lo_f": 52,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, comfortable"
+  },
+  {
+   "m": 6,
+   "hi_f": 62,
+   "lo_f": 46,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Chilly, cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 61,
+   "lo_f": 46,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cold, winter holidays"
+  },
+  {
+   "m": 8,
+   "hi_f": 65,
+   "lo_f": 47,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, fewer tourists"
+  },
+  {
+   "m": 9,
+   "hi_f": 68,
+   "lo_f": 50,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring begins"
+  },
+  {
+   "m": 10,
+   "hi_f": 74,
+   "lo_f": 56,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Lovely, jacaranda bloom"
+  },
+  {
+   "m": 11,
+   "hi_f": 80,
+   "lo_f": 61,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, ideal"
+  },
+  {
+   "m": 12,
+   "hi_f": 85,
+   "lo_f": 66,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, holiday prices"
+  }
+ ],
+ "when_to_go": "Spring (September to November) and autumn (March to May) are the best: mild temperatures, café terraces and the jacaranda bloom in late October/November. January and February are hot and sticky, and many locals leave town. June to August is cool but tango and theater are in full swing, and flights are cheaper outside the July holidays.",
+ "events": [
+  {
+   "name": "Tango BA Festival y Mundial",
+   "month": 8,
+   "note": "World tango championship, usually August"
+  },
+  {
+   "name": "Feria del Libro",
+   "month": 4,
+   "note": "Huge international book fair, usually late April-May"
+  },
+  {
+   "name": "Buenos Aires Fashion Week / Arte BA",
+   "month": 5,
+   "note": "Arts events; dates vary"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Milhouse Hostel Avenue",
+   "area": "Montserrat / Microcentro",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    70
+   ],
+   "known_for": "Social hostel in a grand old building on Avenida de Mayo with private rooms.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "ibis Buenos Aires Obelisco",
+   "area": "Microcentro",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    55,
+    90
+   ],
+   "known_for": "Basic chain hotel a short walk from the Obelisco and theaters.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Mine Hotel",
+   "area": "Palermo Soho",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Small boutique hotel with a garden terrace in Palermo's restaurant district.",
+   "good_for": [
+    "couples",
+    "walkable",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Casa Calma",
+   "area": "Recoleta",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Calm boutique hotel with a rooftop pool in Recoleta.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hotel Pulitzer",
+   "area": "Microcentro / Retiro",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Mid-range hotel with a rooftop bar and a central position.",
+   "good_for": [
+    "value",
+    "views",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Alvear Palace Hotel",
+   "area": "Recoleta",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    650
+   ],
+   "known_for": "Classic grand hotel and local institution with afternoon tea.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Four Seasons Hotel Buenos Aires",
+   "area": "Recoleta",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    400,
+    650
+   ],
+   "known_for": "Elegant hotel with a pool and a mansion wing in upscale Recoleta.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "couples"
+   ]
+  },
+  {
+   "name": "Faena Hotel Buenos Aires",
+   "area": "Puerto Madero",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Dramatic red-and-gold designer hotel with a cabaret.",
+   "good_for": [
+    "luxury",
+    "nightlife",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Dallas",
+   "United via Houston",
+   "Delta via Atlanta",
+   "LATAM via a US hub"
+  ],
+  "typical_duration_h": 13.5,
+  "cheapest_months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   7
+  ],
+  "booking_tip": "No nonstop I could confirm from Chicago or Indianapolis; connect in Miami, Dallas, Houston or Atlanta (all overnight). Ezeiza (EZE) is the international airport, and Aeroparque (AEP) handles domestic. Peak around Christmas and July."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Public transport and cheap taxis cover the city; parking and driving are chaotic.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. Heavy traffic, tolls and aggressive driving; insurance and fees vary widely. Better to rent only for a Pampas or Uruguay side trip.",
+  "alternatives": "Subte, buses with SUBE card, Uber/Cabify, taxis, and ferries to Colonia (Uruguay)."
+ },
+ "things_to_do": [
+  {
+   "name": "Recoleta Cemetery",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Ornate mausoleums including Evita's; free entry."
+  },
+  {
+   "name": "Plaza de Mayo and Casa Rosada",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Presidential palace tours on weekends; free but bring your passport."
+  },
+  {
+   "name": "San Telmo Sunday market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Antiques, street music and tango in Plaza Dorrego; watch pockets."
+  },
+  {
+   "name": "Tango show or milonga",
+   "type": "show",
+   "cost_usd": 70,
+   "time_h": 3,
+   "tip": "Piazzolla Tango or Rojo Tango; for a local feel try a milonga."
+  },
+  {
+   "name": "El Ateneo Grand Splendid",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Gorgeous theater converted into a bookstore."
+  },
+  {
+   "name": "La Boca and Caminito",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Colorful street, touristy; go in the daytime and do not wander beyond it."
+  },
+  {
+   "name": "Palermo parks and Bosques de Palermo",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Rent a bike and have an outdoor lunch."
+  },
+  {
+   "name": "Teatro Colón tour",
+   "type": "show",
+   "cost_usd": 25,
+   "time_h": 1,
+   "tip": "Guided visits of one of the world's great opera houses."
+  },
+  {
+   "name": "Day trip to Colonia del Sacramento, Uruguay",
+   "type": "daytrip",
+   "cost_usd": 90,
+   "time_h": 10,
+   "tip": "Ferry from Puerto Madero; bring a passport."
+  },
+  {
+   "name": "Parrilla steak dinner",
+   "type": "food",
+   "cost_usd": 35,
+   "time_h": 2,
+   "tip": "Reserve at Don Julio or La Cabrera ahead."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Bife de chorizo parrilla",
+   "where": "Don Julio, La Cabrera or El Pobre Luis",
+   "cost_usd": 30
+  },
+  {
+   "name": "Empanadas",
+   "where": "El Sanjuanino or 1810 Cocina Regional",
+   "cost_usd": 3
+  },
+  {
+   "name": "Medialunas and café",
+   "where": "Any bakery or La Biela",
+   "cost_usd": 4
+  },
+  {
+   "name": "Dulce de leche helados",
+   "where": "Freddo or Rapa Nui",
+   "cost_usd": 4
+  },
+  {
+   "name": "Malbec by the glass",
+   "where": "Bars in Palermo and San Telmo",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "The Subte is cheap and useful; get a SUBE card. Taxis and Uber are plentiful. From Ezeiza to the center takes 45-60 minutes: official taxi vouchers cost about $30-40, or the Manuel Tienda León shuttle is cheaper.",
+ "airport_transfer_usd": 35,
+ "safety": "Pickpocketing, phone snatching by moto thieves and counterfeit-bill scams are the main issues; hold your phone away from the curb and use cash carefully. Avoid La Boca beyond tourist streets and watch your belongings in crowded places like San Telmo and the Subte.",
+ "traveler_digest": {
+  "loved": [
+   "Beautiful architecture, cafes and a European feel",
+   "Great steak, wine and nightlife that starts late",
+   "Excellent value if you handle the exchange rate well"
+  ],
+  "complaints": [
+   "Inflation and exchange-rate confusion",
+   "Pickpocketing and moto thefts",
+   "Late dinner times",
+   "Some cash-only places"
+  ],
+  "tips": [
+   "Check current exchange options before you go; official and parallel rates have differed in past years, so read recent reports",
+   "Bring clean, crisp US bills if you plan to exchange cash",
+   "Make dinner reservations"
+  ],
+  "skip": [
+   "Overpriced tourist tango dinners",
+   "La Boca beyond Caminito"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive, walk Recoleta and a café break, parrilla dinner in Palermo.",
+  "Day 2: Plaza de Mayo, Teatro Colón, San Telmo and tango show.",
+  "Day 3: Recoleta Cemetery, El Ateneo, Palermo parks and wine bar.",
+  "Day 4: Day trip to Colonia or Tigre.",
+  "Day 5: Sunday San Telmo market, then depart."
+ ],
+ "slug": "buenos-aires-argentina",
+ "updated": "2026-12",
+ "threads": []
+}

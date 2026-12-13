@@ -1,0 +1,431 @@
+{
+ "slug": "brisbane-australia",
+ "updated": "2026-12",
+ "wiki_title": "Brisbane",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 85,
+   "lo_f": 70,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid, storms"
+  },
+  {
+   "m": 2,
+   "hi_f": 84,
+   "lo_f": 70,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, wet season"
+  },
+  {
+   "m": 3,
+   "hi_f": 82,
+   "lo_f": 68,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Humid, still showery"
+  },
+  {
+   "m": 4,
+   "hi_f": 79,
+   "lo_f": 64,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, easing"
+  },
+  {
+   "m": 5,
+   "hi_f": 74,
+   "lo_f": 59,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, comfortable"
+  },
+  {
+   "m": 6,
+   "hi_f": 70,
+   "lo_f": 55,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Sunny and mild"
+  },
+  {
+   "m": 7,
+   "hi_f": 69,
+   "lo_f": 52,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Sunny and mild, school holidays"
+  },
+  {
+   "m": 8,
+   "hi_f": 72,
+   "lo_f": 53,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Sunny, dry, Ekka expo"
+  },
+  {
+   "m": 9,
+   "hi_f": 76,
+   "lo_f": 58,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring warming, dry"
+  },
+  {
+   "m": 10,
+   "hi_f": 80,
+   "lo_f": 63,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, schoolies prep"
+  },
+  {
+   "m": 11,
+   "hi_f": 83,
+   "lo_f": 67,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, building humidity"
+  },
+  {
+   "m": 12,
+   "hi_f": 85,
+   "lo_f": 69,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, summer holidays, pricey"
+  }
+ ],
+ "when_to_go": "April-October is dry, sunny and comfortable, best for beaches and Byron Bay. December-March is hot, humid and stormy with the wet season and cyclone risk further north. Whale season (June-November) is a highlight.",
+ "events": [
+  {
+   "name": "Brisbane Festival",
+   "month": 9,
+   "note": "September festival with fireworks and outdoor events"
+  },
+  {
+   "name": "Gold Coast Marathon",
+   "month": 7,
+   "note": "Early July"
+  },
+  {
+   "name": "Ekka (Royal Queensland Show)",
+   "month": 8,
+   "note": "August; agricultural fair and fireworks"
+  },
+  {
+   "name": "Schoolies",
+   "month": 11,
+   "note": "Late November; Gold Coast gets very crowded with teens"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Brisbane City YHA",
+   "area": "Spring Hill",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    100
+   ],
+   "known_for": "Convenient hostel near Roma Street Station.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Base Backpackers Surfers Paradise",
+   "area": "Surfers Paradise",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    30,
+    90
+   ],
+   "known_for": "Social hostel with rooftop pool, steps from the beach.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Next Hotel Brisbane",
+   "area": "CBD",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Modern hotel in the Queen Street Mall area.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "Rydges South Bank",
+   "area": "South Bank",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    210
+   ],
+   "known_for": "Convenient location near Cultural Centre and Streets Beach.",
+   "good_for": [
+    "walkable",
+    "families"
+   ]
+  },
+  {
+   "name": "Emporium Hotel South Bank",
+   "area": "South Bank",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Stylish boutique hotel with a rooftop pool and cocktails.",
+   "good_for": [
+    "couples",
+    "pool"
+   ]
+  },
+  {
+   "name": "Sofitel Brisbane Central",
+   "area": "CBD",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Luxury hotel near Central Station with strong service.",
+   "good_for": [
+    "luxury",
+    "business"
+   ]
+  },
+  {
+   "name": "QT Gold Coast",
+   "area": "Surfers Paradise",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    200,
+    360
+   ],
+   "known_for": "Design hotel in Surfers with beach views.",
+   "good_for": [
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Hilton Surfers Paradise",
+   "area": "Surfers Paradise",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "High-rise hotel on the beachfront with pool and spa.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via San Francisco then to Brisbane",
+   "Delta via LAX",
+   "Qantas via Dallas or LAX",
+   "American via Dallas or LAX"
+  ],
+  "typical_duration_h": 20,
+  "cheapest_months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "priciest_months": [
+   12,
+   1,
+   4
+  ],
+  "booking_tip": "No Chicago nonstops; Delta and United fly BNE nonstop from US West Coast hubs, so connect via SFO or LAX. Midyear is cheapest."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Gold Coast and Byron Bay are easiest by car.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 120
+  },
+  "notes": "Drive on the left; tolls on Gateway Motorway; parking at the beach can be pricey.",
+  "alternatives": "Trains (Brisbane-Gold Coast), CityCats and ferries, Gold Coast light rail."
+ },
+ "things_to_do": [
+  {
+   "name": "South Bank and Streets Beach",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Free lagoon swim in the city."
+  },
+  {
+   "name": "Lone Pine Koala Sanctuary",
+   "type": "family",
+   "cost_usd": 50,
+   "time_h": 3,
+   "tip": "Hold a koala (where legal) and see kangaroos."
+  },
+  {
+   "name": "Gold Coast beaches",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Surfers Paradise and Burleigh Heads."
+  },
+  {
+   "name": "Currumbin Wildlife Sanctuary",
+   "type": "family",
+   "cost_usd": 50,
+   "time_h": 3,
+   "tip": "Feed lorikeets at dawn and dusk."
+  },
+  {
+   "name": "Byron Bay day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 10,
+   "tip": "2.5 hours from Brisbane; visit the lighthouse."
+  },
+  {
+   "name": "Moreton Island dolphin and Tangalooma",
+   "type": "tour",
+   "cost_usd": 120,
+   "time_h": 10,
+   "tip": "Day trip from Brisbane."
+  },
+  {
+   "name": "Story Bridge Adventure Climb",
+   "type": "tour",
+   "cost_usd": 130,
+   "time_h": 2.5,
+   "tip": "Night or sunrise slots are popular."
+  },
+  {
+   "name": "Queensland Museum and GOMA",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free general entry."
+  },
+  {
+   "name": "Springbrook National Park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Waterfalls and rainforest; take a car."
+  },
+  {
+   "name": "Surfers Paradise theme parks",
+   "type": "family",
+   "cost_usd": 90,
+   "time_h": 6,
+   "tip": "Movie World, Sea World, Dreamworld."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fish and chips",
+   "where": "Bribie Island or Burleigh Heads",
+   "cost_usd": 18
+  },
+  {
+   "name": "Mud crab",
+   "where": "Local seafood restaurants",
+   "cost_usd": 35
+  },
+  {
+   "name": "Barramundi",
+   "where": "Pubs on the river",
+   "cost_usd": 25
+  },
+  {
+   "name": "Flat white",
+   "where": "Any cafe",
+   "cost_usd": 4
+  },
+  {
+   "name": "Burgers",
+   "where": "Local pubs",
+   "cost_usd": 14
+  }
+ ],
+ "getting_around": "Brisbane has a good train, bus and CityCat network (go card or contactless). The Airtrain from BNE to the city costs about $12-15; Uber is $35-45. To the Gold Coast, take the train or rent a car.",
+ "airport_transfer_usd": 15,
+ "safety": "Beach safety matters: swim between the red and yellow flags. Beware of sun, jellyfish and rip currents, and avoid swimming in rivers or at dusk in the north.",
+ "traveler_digest": {
+  "loved": [
+   "Sunny climate and outdoor lifestyle",
+   "Beautiful beaches and national parks",
+   "Friendly locals",
+   "Wildlife like koalas"
+  ],
+  "complaints": [
+   "Theme-park tickets are pricey",
+   "Humidity in summer",
+   "Distances between sights",
+   "Surfers is touristy"
+  ],
+  "tips": [
+   "Rent a car for the Gold Coast hinterland",
+   "Swim between the flags",
+   "Visit April-October",
+   "Combine with Byron Bay"
+  ],
+  "skip": [
+   "Surfers Paradise for a quiet stay",
+   "Midsummer storms",
+   "Overpriced theme park bundles"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, South Bank and river walk",
+  "Day 2: Lone Pine Koala Sanctuary, CityCat",
+  "Day 3: Gold Coast beaches and Burleigh Heads",
+  "Day 4: Byron Bay day trip"
+ ]
+}

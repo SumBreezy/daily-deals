@@ -1,0 +1,464 @@
+{
+ "slug": "washington-dc-usa",
+ "updated": "2026-12",
+ "wiki_title": "Washington, D.C.",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 43,
+   "lo_f": 28,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 47,
+   "lo_f": 30,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 56,
+   "lo_f": 37,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cherry blossoms nearing"
+  },
+  {
+   "m": 4,
+   "hi_f": 67,
+   "lo_f": 46,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cherry blossoms peak"
+  },
+  {
+   "m": 5,
+   "hi_f": 76,
+   "lo_f": 56,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, school groups"
+  },
+  {
+   "m": 6,
+   "hi_f": 84,
+   "lo_f": 65,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 70,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 69,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, storms"
+  },
+  {
+   "m": 9,
+   "hi_f": 80,
+   "lo_f": 62,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant"
+  },
+  {
+   "m": 10,
+   "hi_f": 69,
+   "lo_f": 50,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Lovely, busy"
+  },
+  {
+   "m": 11,
+   "hi_f": 58,
+   "lo_f": 40,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, good value"
+  },
+  {
+   "m": 12,
+   "hi_f": 47,
+   "lo_f": 32,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, holiday lights"
+  }
+ ],
+ "when_to_go": "Late March through early April brings cherry blossoms; fall (September-October) is pleasant. July and August are hot and sticky; winter is cold but museums are free and uncrowded.",
+ "events": [
+  {
+   "name": "National Cherry Blossom Festival",
+   "month": 3,
+   "note": "Late March to April; busy"
+  },
+  {
+   "name": "Fourth of July on the Mall",
+   "month": 7,
+   "note": "Big fireworks and crowds"
+  },
+  {
+   "name": "Smithsonian Folklife Festival",
+   "month": 6,
+   "note": "Summer festival"
+  },
+  {
+   "name": "Christmas tree lighting and holiday lights",
+   "month": 12,
+   "note": "Seasonal events"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Hay-Adams",
+   "area": "Lafayette Square",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Historic hotel facing the White House.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "The Jefferson",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Elegant boutique hotel near Dupont.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Kimpton Hotel Monaco Washington DC",
+   "area": "Penn Quarter",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Boutique hotel near museums.",
+   "good_for": [
+    "walkable",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Hotel Zena",
+   "area": "Logan Circle",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Pop art hotel near Logan Circle.",
+   "good_for": [
+    "couples"
+   ]
+  },
+  {
+   "name": "Hilton Garden Inn Washington DC Downtown",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Reliable chain near the Mall.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Capitol Hill Hotel",
+   "area": "Capitol Hill",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Small hotel near the Capitol.",
+   "good_for": [
+    "quiet",
+    "walkable"
+   ]
+  },
+  {
+   "name": "HI Washington DC Hostel",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    130
+   ],
+   "known_for": "Hostel with private rooms.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Comfort Inn Downtown DC/Convention Center",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    220
+   ],
+   "known_for": "Basic rooms close to Metro.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Line DC",
+   "area": "Adams Morgan",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Hotel in a historic church with restaurants.",
+   "good_for": [
+    "foodies",
+    "nightlife"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American"
+   ],
+   "MDW": [
+    "Southwest",
+    "Spirit"
+   ],
+   "IND": [
+    "American",
+    "United",
+    "Southwest"
+   ]
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "United via Newark",
+   "American via Charlotte"
+  ],
+  "typical_duration_h": 2.5,
+  "cheapest_months": [
+   1,
+   2,
+   8,
+   11
+  ],
+  "priciest_months": [
+   3,
+   4,
+   6,
+   10
+  ],
+  "booking_tip": "DCA is closest to downtown; also check BWI for Southwest. IND nonstops may vary by airport."
+ },
+ "car": {
+  "needed": "no",
+  "why": "DC has Metro and walkable monuments; driving and parking are expensive and confusing.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 65,
+   "suv": 90,
+   "minivan": 120
+  },
+  "notes": "Parking is $30-50 a night; street parking rules are strict. Traffic circles confuse visitors.",
+  "alternatives": "Metrorail, buses, rideshare, Capital Bikeshare."
+ },
+ "things_to_do": [
+  {
+   "name": "National Mall monuments",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Lincoln, Washington, WWII; best at night."
+  },
+  {
+   "name": "Smithsonian museums",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Air and Space, American History, Natural History; free, some need timed passes."
+  },
+  {
+   "name": "US Capitol tour",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Book free tours online."
+  },
+  {
+   "name": "White House Visitor Center",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Tours require arranging through a member of Congress."
+  },
+  {
+   "name": "Georgetown",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Canal, shops and waterfront."
+  },
+  {
+   "name": "National Archives",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "See the Declaration of Independence; reserve."
+  },
+  {
+   "name": "Arlington National Cemetery",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Changing of the Guard; take Metro."
+  },
+  {
+   "name": "Library of Congress",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Beautiful reading room."
+  },
+  {
+   "name": "Kennedy Center show",
+   "type": "show",
+   "cost_usd": 40,
+   "time_h": 3,
+   "tip": "Free Millennium Stage events."
+  },
+  {
+   "name": "The Wharf",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Waterfront dining and music."
+  },
+  {
+   "name": "Mount Vernon",
+   "type": "daytrip",
+   "cost_usd": 28,
+   "time_h": 3,
+   "tip": "Washington's home; 30 minutes south."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Half-smoke",
+   "where": "Ben's Chili Bowl",
+   "cost_usd": 9
+  },
+  {
+   "name": "Jumbo lump crab cakes",
+   "where": "Old Ebbitt Grill or local spots",
+   "cost_usd": 30
+  },
+  {
+   "name": "Ethiopian",
+   "where": "Dukem or Zenebech",
+   "cost_usd": 18
+  },
+  {
+   "name": "Mumbo sauce wings",
+   "where": "Local carryouts",
+   "cost_usd": 12
+  },
+  {
+   "name": "Maryland blue crab",
+   "where": "The Wharf",
+   "cost_usd": 35
+  },
+  {
+   "name": "Bagel",
+   "where": "Bullfrog Bagels",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "From DCA, Metro to downtown costs about $2-3; from IAD, the Silver Line takes about 45 minutes; BWI uses MARC trains. Metro, buses and walking cover most sights.",
+ "airport_transfer_usd": 30,
+ "safety": "Pickpockets are a concern on Metro and in crowded tourist areas; be aware late at night in some neighborhoods. Check road closures during protests or events.",
+ "traveler_digest": {
+  "loved": [
+   "Free museums and monuments",
+   "Walkable core",
+   "Great food scene"
+  ],
+  "complaints": [
+   "Hot and humid summers",
+   "Security checks and crowds",
+   "Pricey hotels"
+  ],
+  "tips": [
+   "Stay near Metro",
+   "Book Capitol and White House tours early",
+   "Visit museums in the morning"
+  ],
+  "skip": [
+   "Driving in downtown",
+   "Peak spring break weekends",
+   "Crowded Mall in July"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Lincoln Memorial, Washington Monument, WWII Memorial, Mall at night",
+  "Day 2: Air and Space, Natural History, Capitol tour",
+  "Day 3: Arlington Cemetery, Georgetown",
+  "Day 4: Mount Vernon or The Wharf"
+ ]
+}

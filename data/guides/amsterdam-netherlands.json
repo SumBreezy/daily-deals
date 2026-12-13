@@ -1,0 +1,432 @@
+{
+ "wiki_title": "Amsterdam",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 44,
+   "lo_f": 36,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, gray, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 46,
+   "lo_f": 36,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 52,
+   "lo_f": 39,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, early blooms"
+  },
+  {
+   "m": 4,
+   "hi_f": 58,
+   "lo_f": 42,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Tulips, King's Day crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 65,
+   "lo_f": 48,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, bikes and terraces"
+  },
+  {
+   "m": 6,
+   "hi_f": 69,
+   "lo_f": 52,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Long days, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 72,
+   "lo_f": 56,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, peak crowds"
+  },
+  {
+   "m": 8,
+   "hi_f": 72,
+   "lo_f": 56,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Busy, school holidays"
+  },
+  {
+   "m": 9,
+   "hi_f": 67,
+   "lo_f": 52,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, back to normal"
+  },
+  {
+   "m": 10,
+   "hi_f": 59,
+   "lo_f": 47,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Autumn, moody"
+  },
+  {
+   "m": 11,
+   "hi_f": 50,
+   "lo_f": 41,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Gray, rainy, cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 45,
+   "lo_f": 38,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Festive lights, Christmas"
+  }
+ ],
+ "when_to_go": "April-May for tulips (Keukenhof opens late March to mid May) and mid-spring weather; June-August are warm but busy and pricey. Winter is cheap, gray and cozy with canal lights in December-January. King's Day (April 27) is a huge orange party with sky-high hotel prices.",
+ "events": [
+  {
+   "name": "King's Day",
+   "month": 4,
+   "note": "Citywide orange street party, Apr 27"
+  },
+  {
+   "name": "Keukenhof tulip season",
+   "month": 4,
+   "note": "Late March to mid May; day trip from the city"
+  },
+  {
+   "name": "Pride Amsterdam",
+   "month": 8,
+   "note": "Canal Parade, early August"
+  },
+  {
+   "name": "Amsterdam Light Festival",
+   "month": 12,
+   "note": "Light art along the canals, Dec-Jan"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Stayokay Amsterdam Vondelpark",
+   "area": "Museum Quarter",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    170
+   ],
+   "known_for": "Big, clean hostel with private rooms beside Vondelpark and the museums.",
+   "good_for": [
+    "value",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Generator Amsterdam",
+   "area": "Oost",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    170
+   ],
+   "known_for": "Design-led hostel with private rooms and a bar in a former zoo building near Artis.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "citizenM Amsterdam South",
+   "area": "Zuid",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    170,
+    310
+   ],
+   "known_for": "Compact, tech-forward rooms and a lively lobby, near the RAI and the metro.",
+   "good_for": [
+    "value",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Hoxton, Amsterdam",
+   "area": "Canal Belt",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    190,
+    340
+   ],
+   "known_for": "Canal-side design hotel in a row of 17th-century houses.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Pulitzer Amsterdam",
+   "area": "Jordaan",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    750
+   ],
+   "known_for": "Twenty-five canal houses combined into one elegant hotel with a garden.",
+   "good_for": [
+    "luxury",
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Conservatorium Hotel",
+   "area": "Museum Quarter",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    550,
+    1000
+   ],
+   "known_for": "Luxury hotel in a former bank-turned-conservatory beside the Rijksmuseum.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Waldorf Astoria Amsterdam",
+   "area": "Canal Belt",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    650,
+    1200
+   ],
+   "known_for": "Six canal houses with a Michelin-starred restaurant and a garden.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "KLM",
+    "Delta",
+    "United (seasonal)"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Detroit or Minneapolis",
+   "United via Newark or Frankfurt",
+   "Air France via Paris"
+  ],
+  "typical_duration_h": 8.5,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "KLM and Delta fly nonstop Chicago-Amsterdam daily; United adds some seasonal service. Competition keeps fares reasonable, with cheap off-season sales. Neither MDW nor IND has nonstops."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Amsterdam is bike-and-tram friendly and car-hostile; day trips are all by train.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 70,
+   "suv": 105,
+   "minivan": 140
+  },
+  "notes": "Netherlands drives on the right; parking in the center costs 5 to 8 euro an hour. Low-emission zones apply in some cities. Rent only for rural trips from the airport.",
+  "alternatives": "Trams, metro, ferries behind Centraal, NS trains to Haarlem, Leiden, Utrecht and Delft; rental bikes."
+ },
+ "things_to_do": [
+  {
+   "name": "Rijksmuseum",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Book timed tickets; Night Watch is the headliner."
+  },
+  {
+   "name": "Van Gogh Museum",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Sells out; book weeks ahead."
+  },
+  {
+   "name": "Anne Frank House",
+   "type": "museum",
+   "cost_usd": 18,
+   "time_h": 1.5,
+   "tip": "Tickets sell out and are released online on set days; plan ahead."
+  },
+  {
+   "name": "Canal cruise",
+   "type": "tour",
+   "cost_usd": 18,
+   "time_h": 1.25,
+   "tip": "Choose a smaller boat or evening cruise."
+  },
+  {
+   "name": "Rent a bike and ride Vondelpark and Jordaan",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Be wary of trams and fast bike lanes."
+  },
+  {
+   "name": "Keukenhof day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 5,
+   "tip": "Late March to mid May only; book tickets and transport."
+  },
+  {
+   "name": "Zaanse Schans windmills",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Short train and bus; touristy but easy."
+  },
+  {
+   "name": "Albert Cuyp Market",
+   "type": "food",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Stroopwafels and herring; closed Sundays."
+  },
+  {
+   "name": "Haarlem or Delft day trip",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 5,
+   "tip": "Quick trains; quieter canals and cafes."
+  },
+  {
+   "name": "Hortus Botanicus or Moco Museum",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Quieter alternatives to the major museums."
+  },
+  {
+   "name": "Red Light District wander (daytime)",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Photography is banned; avoid being pushed into tourist traps."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Stroopwafel",
+   "where": "Albert Cuyp Market stalls",
+   "cost_usd": 4
+  },
+  {
+   "name": "Herring sandwich",
+   "where": "Stubbe's Haring",
+   "cost_usd": 5
+  },
+  {
+   "name": "Dutch pancakes",
+   "where": "Pancakes Amsterdam or Pannenkoekenhuis Upstairs",
+   "cost_usd": 12
+  },
+  {
+   "name": "Bitterballen and a beer",
+   "where": "Cafe 't Smalle or De Reiger",
+   "cost_usd": 9
+  },
+  {
+   "name": "Indonesian rijsttafel",
+   "where": "Blauw or Sampurna",
+   "cost_usd": 35
+  },
+  {
+   "name": "Fries with mayonnaise",
+   "where": "Vleminckx",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "Central Amsterdam is compact, with trams, metro and plenty of bikes; the OV-chipkaart or contactless card works. Schiphol to Centraal by train takes about 15 minutes and costs about 6 euro; a taxi is about 50 euro. Use NS trains for day trips.",
+ "airport_transfer_usd": 7,
+ "safety": "Amsterdam is safe, but pickpockets work Centraal Station, trams and crowds, and bikes can be hazardous for tourists. Avoid buying drugs from street dealers and watch drinks in crowded bars.",
+ "traveler_digest": {
+  "loved": [
+   "Canals, bikes and walkability",
+   "World-class museums",
+   "Easy trains to Haarlem, Leiden and Delft",
+   "Relaxed cafe culture"
+  ],
+  "complaints": [
+   "High hotel prices and small rooms",
+   "Crowds near Centraal and Red Light District",
+   "Bike near-misses",
+   "Rainy, gray weather"
+  ],
+  "tips": [
+   "Book Anne Frank and Van Gogh far ahead",
+   "Stay near Jordaan or De Pijp",
+   "Use contactless on trams",
+   "Pay attention to bike lanes"
+  ],
+  "skip": [
+   "Tourist-trap restaurants near Dam Square",
+   "The Red Light District at night for families"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Canal Belt walk, Jordaan, Anne Frank House (timed), canal cruise at sunset.",
+  "Day 2: Rijksmuseum, Van Gogh Museum, Vondelpark and De Pijp dinner.",
+  "Day 3: Keukenhof (spring) or Zaanse Schans windmills.",
+  "Day 4: Haarlem or Delft by train, bitterballen farewell."
+ ],
+ "slug": "amsterdam-netherlands",
+ "updated": "2026-12",
+ "threads": []
+}

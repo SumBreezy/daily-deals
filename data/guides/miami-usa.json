@@ -1,0 +1,425 @@
+{
+ "wiki_title": "Miami",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 76,
+   "lo_f": 62,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, mild, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 78,
+   "lo_f": 64,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny, festival season"
+  },
+  {
+   "m": 3,
+   "hi_f": 80,
+   "lo_f": 66,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break, busy and pricey"
+  },
+  {
+   "m": 4,
+   "hi_f": 83,
+   "lo_f": 70,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, shoulder before rains"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid, rains start"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, rainy, hurricane watch begins"
+  },
+  {
+   "m": 7,
+   "hi_f": 91,
+   "lo_f": 78,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid, Fourth fireworks"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 78,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, humid, storm risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak hurricane season, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 86,
+   "lo_f": 74,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, humid, still stormy"
+  },
+  {
+   "m": 11,
+   "hi_f": 82,
+   "lo_f": 69,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Lower humidity, shoulder deals"
+  },
+  {
+   "m": 12,
+   "hi_f": 78,
+   "lo_f": 65,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, mild, holiday peak"
+  }
+ ],
+ "when_to_go": "December to April is the dry, mild season with the best beach weather and the highest prices. May to October is hot, humid and stormy, with peak hurricane risk in August to October; it is the cheapest time. Spring break in March is crowded and rowdy on South Beach.",
+ "events": [
+  {
+   "name": "Art Basel Miami Beach",
+   "month": 12,
+   "note": "Early December; hotels fill and prices soar"
+  },
+  {
+   "name": "Miami Open tennis",
+   "month": 3,
+   "note": "At Hard Rock Stadium; book early"
+  },
+  {
+   "name": "Calle Ocho Festival",
+   "month": 3,
+   "note": "Large street festival in Little Havana; dates vary"
+  },
+  {
+   "name": "Ultra Music Festival",
+   "month": 3,
+   "note": "Downtown Miami; nightlife heavy"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Freehand Miami",
+   "area": "Mid-Beach",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    90,
+    200
+   ],
+   "known_for": "Hostel-hotel hybrid with a pool and bar, a budget-friendly choice for Miami Beach.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Catalina Hotel & Beach Club",
+   "area": "South Beach",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    130,
+    250
+   ],
+   "known_for": "Art deco hotel near Lincoln Road with a pool and beach-club access.",
+   "good_for": [
+    "value",
+    "walkable",
+    "beach"
+   ]
+  },
+  {
+   "name": "Kimpton Surfcomber Hotel",
+   "area": "South Beach",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    430
+   ],
+   "known_for": "Retro-chic beachfront hotel with a pool and a prime South Beach address.",
+   "good_for": [
+    "beach",
+    "walkable",
+    "pool"
+   ]
+  },
+  {
+   "name": "Nautilus South Beach",
+   "area": "South Beach",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Mid-century building with a lagoon-style pool and bay views.",
+   "good_for": [
+    "couples",
+    "pool"
+   ]
+  },
+  {
+   "name": "The Setai, Miami Beach",
+   "area": "South of Fifth",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    800,
+    1400
+   ],
+   "known_for": "Luxury resort with three pools and a restaurant.",
+   "good_for": [
+    "luxury",
+    "beach"
+   ]
+  },
+  {
+   "name": "1 Hotel South Beach",
+   "area": "South Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    600,
+    1100
+   ],
+   "known_for": "Eco-luxury beachfront resort with a rooftop pool and spa.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Faena Hotel Miami Beach",
+   "area": "Mid-Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    800,
+    1400
+   ],
+   "known_for": "Opulent, art-driven hotel with a beach and a theatrical interior.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American",
+    "United",
+    "Spirit",
+    "Frontier"
+   ],
+   "MDW": [],
+   "IND": [
+    "American"
+   ]
+  },
+  "common_connections": [
+   "American via Dallas or Charlotte",
+   "Delta via Atlanta"
+  ],
+  "typical_duration_h": 3.25,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   1
+  ],
+  "booking_tip": "Check FLL as well, since fares and parking are often cheaper and it is 45 minutes north of South Beach. American is dominant at MIA. Avoid spring break and Art Basel weeks."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "South Beach is walkable and rideshare is cheap, but day trips to the Everglades or Keys need a car.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 58,
+   "suv": 85,
+   "minivan": 115
+  },
+  "notes": "Hotels charge $35 to $60 per night for parking, and tolls are common (SunPass). Traffic is heavy; watch for cashless toll roads.",
+  "alternatives": "Rideshare, Metrobus and Metrorail, Brightline to Fort Lauderdale and Orlando."
+ },
+ "things_to_do": [
+  {
+   "name": "South Beach Art Deco walk",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Ocean Drive at night, or a guided tour in the morning."
+  },
+  {
+   "name": "Wynwood Walls",
+   "type": "museum",
+   "cost_usd": 12,
+   "time_h": 1.5,
+   "tip": "Street art outdoor museum; surrounding murals are free."
+  },
+  {
+   "name": "Little Havana and Calle Ocho",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Try Cuban coffee and domino players at Máximo Gómez Park."
+  },
+  {
+   "name": "Everglades airboat tour",
+   "type": "outdoors",
+   "cost_usd": 35,
+   "time_h": 2,
+   "tip": "Short ride near the park entrance; Shark Valley tram is a calmer option."
+  },
+  {
+   "name": "Key Biscayne and Bill Baggs State Park",
+   "type": "outdoors",
+   "cost_usd": 10,
+   "time_h": 3,
+   "tip": "Lighthouse and beaches."
+  },
+  {
+   "name": "Vizcaya Museum and Gardens",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 2.5,
+   "tip": "Italianate villa on Biscayne Bay."
+  },
+  {
+   "name": "Miami Design District",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Luxury shops and public art."
+  },
+  {
+   "name": "Boat tour of Biscayne Bay",
+   "type": "tour",
+   "cost_usd": 40,
+   "time_h": 2,
+   "tip": "See Star Island and celebrity homes."
+  },
+  {
+   "name": "Coral Gables Venetian Pool",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Historic spring-fed pool."
+  },
+  {
+   "name": "Day trip to the Keys",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 10,
+   "tip": "Long drive; Key Largo's John Pennekamp State Park for snorkeling."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Cuban sandwich",
+   "where": "Versailles or La Carreta",
+   "cost_usd": 12
+  },
+  {
+   "name": "Cafecito and pastelito",
+   "where": "Walk-up windows in Little Havana",
+   "cost_usd": 3
+  },
+  {
+   "name": "Stone crab (in season)",
+   "where": "Joe's Stone Crab (Oct to May)",
+   "cost_usd": 70
+  },
+  {
+   "name": "Ceviche",
+   "where": "Peruvian restaurants",
+   "cost_usd": 20
+  },
+  {
+   "name": "Croquetas",
+   "where": "Cuban bakeries",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "From MIA, rideshare to South Beach is about $30 to $45 and takes 25 to 40 minutes. Metrorail connects the airport to downtown; the Brightline links to Fort Lauderdale. In South Beach you can walk or use electric scooters.",
+ "airport_transfer_usd": 38,
+ "safety": "Tourist areas are fairly safe but South Beach at night can be rowdy; watch for overcharging at clubs and keep an eye on valuables. Car break-ins are common, and there are rip currents at the beach.",
+ "traveler_digest": {
+  "loved": [
+   "Beaches and warm winter weather",
+   "Latin food",
+   "Art and nightlife",
+   "Easy to reach from Chicago"
+  ],
+  "complaints": [
+   "High hotel and parking costs",
+   "South Beach can be loud and touristy",
+   "Traffic",
+   "Summer heat and humidity"
+  ],
+  "tips": [
+   "Stay mid-beach if you want quiet",
+   "Use rideshare rather than driving",
+   "Book restaurants ahead in season",
+   "Check the beach flag colors"
+  ],
+  "skip": [
+   "Driving on South Beach",
+   "Visiting in August if you dislike heat and storms"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Ocean Drive and sunset beach walk.",
+  "Day 2: Wynwood Walls and the Design District.",
+  "Day 3: Little Havana and Vizcaya.",
+  "Day 4: Everglades airboat or Key Biscayne.",
+  "Day 5: Beach morning, depart."
+ ],
+ "slug": "miami-usa",
+ "updated": "2026-12"
+}

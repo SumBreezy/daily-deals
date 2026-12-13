@@ -1,0 +1,423 @@
+{
+ "slug": "bozeman-usa",
+ "updated": "2026-12",
+ "wiki_title": "Bozeman, Montana",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 33,
+   "lo_f": 12,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold and snowy, ski season"
+  },
+  {
+   "m": 2,
+   "hi_f": 37,
+   "lo_f": 15,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Deep winter, good skiing"
+  },
+  {
+   "m": 3,
+   "hi_f": 46,
+   "lo_f": 23,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring skiing, melting"
+  },
+  {
+   "m": 4,
+   "hi_f": 55,
+   "lo_f": 31,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mud season, quiet"
+  },
+  {
+   "m": 5,
+   "hi_f": 65,
+   "lo_f": 39,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainiest, greening, cheap"
+  },
+  {
+   "m": 6,
+   "hi_f": 73,
+   "lo_f": 46,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and green, rates rising"
+  },
+  {
+   "m": 7,
+   "hi_f": 83,
+   "lo_f": 51,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 82,
+   "lo_f": 49,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, wildfire smoke possible"
+  },
+  {
+   "m": 9,
+   "hi_f": 71,
+   "lo_f": 41,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 3,
+   "note": "Fall colors, comfortable"
+  },
+  {
+   "m": 10,
+   "hi_f": 56,
+   "lo_f": 31,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet, snow arrives"
+  },
+  {
+   "m": 11,
+   "hi_f": 41,
+   "lo_f": 21,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Between seasons, cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 31,
+   "lo_f": 11,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Ski season, holidays"
+  }
+ ],
+ "when_to_go": "July and August bring Yellowstone access and hiking, but also crowds and wildfire smoke. September is lovely and less busy. Winter is for Big Sky skiing; April, May and November are mud and closures.",
+ "events": [
+  {
+   "name": "Sweet Pea Festival",
+   "month": 8,
+   "note": "Arts, music and parade in downtown Bozeman"
+  },
+  {
+   "name": "Big Sky Resort opening day",
+   "month": 11,
+   "note": "Ski season usually opens around Thanksgiving"
+  },
+  {
+   "name": "Bozeman Ice Festival",
+   "month": 12,
+   "note": "Ice climbing clinics and films around Hyalite Canyon, early December"
+  },
+  {
+   "name": "Gallatin County Fair",
+   "month": 7,
+   "note": "County fair in Bozeman"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hampton Inn Bozeman",
+   "area": "North Bozeman",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    250
+   ],
+   "known_for": "Reliable chain with free breakfast near the airport and highway.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Best Western GranTree Inn",
+   "area": "Bozeman",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Budget standby with pool near downtown.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "SpringHill Suites by Marriott Bozeman",
+   "area": "Bozeman",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    330
+   ],
+   "known_for": "Modern suites near downtown with kitchenettes.",
+   "good_for": [
+    "families",
+    "value"
+   ]
+  },
+  {
+   "name": "Residence Inn by Marriott Bozeman",
+   "area": "Bozeman",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    190,
+    340
+   ],
+   "known_for": "Extended-stay suites with kitchens, good for groups.",
+   "good_for": [
+    "families",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Gallatin River Lodge",
+   "area": "Gallatin Gateway",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    500
+   ],
+   "known_for": "Boutique lodge near the Gallatin River with fishing guides.",
+   "good_for": [
+    "couples",
+    "quiet",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Huntley Lodge at Big Sky Resort",
+   "area": "Big Sky",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    600
+   ],
+   "known_for": "Ski-in/out lodge at Big Sky with pool and dining.",
+   "good_for": [
+    "families",
+    "views",
+    "pool"
+   ]
+  },
+  {
+   "name": "Lone Mountain Ranch",
+   "area": "Big Sky",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    900
+   ],
+   "known_for": "Historic dude ranch with cabins, trail rides and Nordic skiing.",
+   "good_for": [
+    "couples",
+    "quiet",
+    "luxury"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via Denver",
+   "Delta via Minneapolis or Salt Lake City",
+   "Alaska via Seattle"
+  ],
+  "typical_duration_h": 5.0,
+  "cheapest_months": [
+   4,
+   5,
+   10,
+   11
+  ],
+  "priciest_months": [
+   1,
+   2,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "BZN has seasonal nonstops from Chicago, with higher fares in summer and ski season. Book early for peak summer; consider Billings as a backup but it is a 2-hour drive."
+ },
+ "car": {
+  "needed": "essential",
+  "why": "Yellowstone and Big Sky are far apart, with no public transit.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 75,
+   "suv": 105,
+   "minivan": 160
+  },
+  "notes": "Drive on the right; winter roads need AWD and sometimes chains. Yellowstone's park entry is $35. Wildlife on roads at dusk is a hazard. Rentals sell out in summer.",
+  "alternatives": "Streamline bus connects Bozeman and Big Sky; tours into Yellowstone."
+ },
+ "things_to_do": [
+  {
+   "name": "Yellowstone North Entrance via Gardiner",
+   "type": "outdoors",
+   "cost_usd": 35,
+   "time_h": 10,
+   "tip": "About 1.5 hours; Mammoth Hot Springs is close, Old Faithful further."
+  },
+  {
+   "name": "Museum of the Rockies",
+   "type": "museum",
+   "cost_usd": 18,
+   "time_h": 2,
+   "tip": "Dinosaurs and Montana history, with a planetarium."
+  },
+  {
+   "name": "Main Street Bozeman",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Walkable shops and restaurants, with a lively summer scene."
+  },
+  {
+   "name": "Hyalite Canyon hikes",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Waterfalls and reservoir 30 minutes south; popular in all seasons."
+  },
+  {
+   "name": "Big Sky Resort",
+   "type": "outdoors",
+   "cost_usd": 200,
+   "time_h": 6,
+   "tip": "Large ski mountain; summer has zipline and gondola."
+  },
+  {
+   "name": "Gallatin River float or fly-fishing",
+   "type": "tour",
+   "cost_usd": 150,
+   "time_h": 4,
+   "tip": "Guided trips with local outfitters; book ahead in summer."
+  },
+  {
+   "name": "Bridger Bowl ski area",
+   "type": "outdoors",
+   "cost_usd": 90,
+   "time_h": 6,
+   "tip": "Local favorite with cheaper tickets and powder."
+  },
+  {
+   "name": "Lamar Valley wildlife tour",
+   "type": "tour",
+   "cost_usd": 0,
+   "time_h": 8,
+   "tip": "Bison and wolves; day trip into Yellowstone."
+  },
+  {
+   "name": "Bozeman Hot Springs",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Soak outdoors with mountain views; evenings are great."
+  },
+  {
+   "name": "Lone Mountain Ranch sleigh ride",
+   "type": "tour",
+   "cost_usd": 75,
+   "time_h": 2,
+   "tip": "Winter sleigh ride dinner at the ranch."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Bison burger",
+   "where": "Bozeman Taproom or Montana Ale Works",
+   "cost_usd": 18
+  },
+  {
+   "name": "Local beer",
+   "where": "Bridger Brewing or Bozeman Brewing",
+   "cost_usd": 8
+  },
+  {
+   "name": "Breakfast",
+   "where": "Nova Cafe or Wild Joe's",
+   "cost_usd": 14
+  },
+  {
+   "name": "Coffee and pastries",
+   "where": "Wild Joe's or Treeline Coffee",
+   "cost_usd": 6
+  },
+  {
+   "name": "Steak dinner",
+   "where": "Montana Ale Works or The Naturalist",
+   "cost_usd": 40
+  }
+ ],
+ "getting_around": "From BZN, a taxi or rideshare to downtown costs $25-35 and takes 15 minutes. Downtown is walkable, but nearly everything else requires a car or tour.",
+ "airport_transfer_usd": 30,
+ "safety": "Wildlife and weather are the main hazards: carry bear spray, never approach bison, and expect fast storm changes. Wildfire smoke in August can affect air quality.",
+ "traveler_digest": {
+  "loved": [
+   "Mountain town energy and outdoor access",
+   "Gateway to Yellowstone",
+   "Walkable Main Street",
+   "Great skiing nearby"
+  ],
+  "complaints": [
+   "Rising prices",
+   "Limited nonstops",
+   "Summer crowds",
+   "Wildfire smoke"
+  ],
+  "tips": [
+   "Book rentals early",
+   "Start Yellowstone days before dawn",
+   "Stay overnight in Gardiner for Yellowstone",
+   "Check snow conditions in winter"
+  ],
+  "skip": [
+   "Skip April and May",
+   "Do not underestimate Yellowstone distances"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Main Street, Museum of the Rockies, Bozeman Hot Springs",
+  "Day 2: Hyalite Canyon hike, craft beer",
+  "Day 3: Yellowstone North Entrance and Mammoth",
+  "Day 4: Big Sky or Gallatin River float"
+ ]
+}

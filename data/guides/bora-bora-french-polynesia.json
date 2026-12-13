@@ -1,0 +1,418 @@
+{
+ "slug": "bora-bora-french-polynesia",
+ "updated": "2026-12",
+ "wiki_title": "Bora Bora",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, wet; occasional storms"
+  },
+  {
+   "m": 2,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 1,
+   "note": "Wettest; lower rates"
+  },
+  {
+   "m": 3,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Humid but easing"
+  },
+  {
+   "m": 4,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Drier, good shoulder time"
+  },
+  {
+   "m": 5,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, mild, honeymoon favorite"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 86,
+   "lo_f": 73,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak dry season"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 73,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and very busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Sunny, fewer crowds, lovely"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 75,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and clear"
+  },
+  {
+   "m": 11,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rains return, value"
+  },
+  {
+   "m": 12,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 16,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak; showers possible"
+  }
+ ],
+ "when_to_go": "May to October is the drier, cooler season with the best light and calmest lagoon, and Jul to Aug is the most expensive. Nov to Apr is warmer and wetter with lower rates. Bora Bora is a splurge in any month, so go in shoulder months for best value.",
+ "events": [
+  {
+   "name": "Heiva i Bora Bora",
+   "month": 7,
+   "note": "Dance, canoe races and traditional sports"
+  },
+  {
+   "name": "Tahiti Pearl Regatta",
+   "month": 5,
+   "note": "Sailing around the Leeward Islands"
+  },
+  {
+   "name": "Hawaiki Nui Va'a",
+   "month": 11,
+   "note": "Outrigger canoe race through the Leeward Islands"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Pension Robert et Tina",
+   "area": "Matira",
+   "tier": "budget",
+   "style": "apartment",
+   "typical_usd": [
+    170,
+    260
+   ],
+   "known_for": "Family-run pension near Matira Beach with simple rooms.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Hotel Matira",
+   "area": "Matira",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    230,
+    350
+   ],
+   "known_for": "Small beachside hotel near the public beach with bungalows.",
+   "good_for": [
+    "value",
+    "beach",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Maitai Polynesia Bora Bora",
+   "area": "Matira",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Mid-range resort on the main island with garden and overwater rooms.",
+   "good_for": [
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Bora Bora Pearl Beach Resort & Spa",
+   "area": "Motu Tevairoa",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    600,
+    1000
+   ],
+   "known_for": "Resort on the lagoon with overwater bungalows and boat shuttle.",
+   "good_for": [
+    "couples",
+    "beach",
+    "views"
+   ]
+  },
+  {
+   "name": "Four Seasons Resort Bora Bora",
+   "area": "Motu Tehotu",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    1500,
+    3000
+   ],
+   "known_for": "Iconic overwater bungalows on a private motu with Mt. Otemanu views.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "St. Regis Bora Bora Resort",
+   "area": "Motu Ome'e",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    1400,
+    2800
+   ],
+   "known_for": "Luxury overwater villas with a big lagoon and spa.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Conrad Bora Bora Nui",
+   "area": "Motu Toopua",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    900,
+    2000
+   ],
+   "known_for": "Hillside and overwater villas on a private island with lagoon views.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air Tahiti Nui via Los Angeles then Papeete then Air Tahiti to Bora Bora",
+   "United via San Francisco then Papeete",
+   "French Bee via San Francisco then Papeete"
+  ],
+  "typical_duration_h": 21,
+  "cheapest_months": [
+   2,
+   3,
+   4,
+   5,
+   10
+  ],
+  "priciest_months": [
+   7,
+   8,
+   12,
+   1
+  ],
+  "booking_tip": "Bora Bora needs a short Air Tahiti flight from Papeete, so book the long-haul and inter-island legs on one itinerary when possible to protect connections. Resort packages sometimes include transfers."
+ },
+ "car": {
+  "needed": "no",
+  "why": "The island is small and resorts arrange boat transfers; you can rent bikes or scooters for the island road.",
+  "per_day_usd": {
+   "economy": 80,
+   "midsize": 95,
+   "suv": 130,
+   "minivan": 170
+  },
+  "notes": "Drive on the right. The main island road is a single ring road about 20 miles. Rentals are limited and pricey.",
+  "alternatives": "Resort boat shuttles, bikes, scooters, taxis, island tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Overwater bungalow stay",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "The signature experience; book early and pick a resort with views of Mt. Otemanu."
+  },
+  {
+   "name": "Lagoon snorkel with rays and sharks",
+   "type": "tour",
+   "cost_usd": 120,
+   "time_h": 4,
+   "tip": "Boat tour with reef stops; many hotels include it."
+  },
+  {
+   "name": "Matira Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Public beach and sunsets near Matira Point."
+  },
+  {
+   "name": "4x4 island tour",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 3,
+   "tip": "Visit WWII guns, viewpoints and lookout points."
+  },
+  {
+   "name": "Sunset cruise",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 2,
+   "tip": "Catamaran cruise with drinks."
+  },
+  {
+   "name": "Mount Otemanu viewpoint",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Photograph the mountain from the lagoon or a viewpoint."
+  },
+  {
+   "name": "Swim with turtles at Bora Bora Turtle Center",
+   "type": "family",
+   "cost_usd": 40,
+   "time_h": 2,
+   "tip": "Rehab center with sea turtles."
+  },
+  {
+   "name": "Paddleboard or kayak the lagoon",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Calm water in the morning."
+  },
+  {
+   "name": "Black pearl shopping",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Visit pearl shops in Vaitape."
+  },
+  {
+   "name": "Helicopter or private motu picnic",
+   "type": "tour",
+   "cost_usd": 300,
+   "time_h": 3,
+   "tip": "Splurge option for a motu picnic."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Poisson cru",
+   "where": "Local snack bars",
+   "cost_usd": 18
+  },
+  {
+   "name": "Bloody Mary's",
+   "where": "Povai Bay",
+   "cost_usd": 60
+  },
+  {
+   "name": "Roulotte meals",
+   "where": "Vaitape snack",
+   "cost_usd": 20
+  },
+  {
+   "name": "Bora Bora Yacht Club",
+   "where": "Vaitape",
+   "cost_usd": 50
+  },
+  {
+   "name": "Resort dinner",
+   "where": "Overwater resorts",
+   "cost_usd": 120
+  }
+ ],
+ "getting_around": "Flights from Papeete land on Motu Mute, then a boat takes you to Vaitape or your resort. Many resorts send their own boats, and transfers can cost $50 to $200 round trip if not included. On the main island, taxis and rentals are expensive.",
+ "airport_transfer_usd": 100,
+ "safety": "Very safe; the main risks are sun and swimming strong currents. Keep an eye on boat schedules and book transfers in advance.",
+ "traveler_digest": {
+  "loved": [
+   "The lagoon colors are unreal",
+   "Overwater bungalow is a bucket-list stay",
+   "Great snorkeling and wildlife",
+   "Romantic and peaceful"
+  ],
+  "complaints": [
+   "Very expensive",
+   "Food and drinks cost a lot",
+   "Long journey and transfers",
+   "Weather can be mixed in wet season"
+  ],
+  "tips": [
+   "Pick a resort with included meals if budget is a concern",
+   "Use pensions and day trips to save",
+   "Book overwater villa early",
+   "Pair with Tahiti and Moorea"
+  ],
+  "skip": [
+   "Overpaying for add-on excursions",
+   "Staying more than a week unless you love resort life"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Fly Papeete to Bora Bora, boat transfer, settle into your bungalow.",
+  "Day 2: Lagoon snorkel with rays and sharks.",
+  "Day 3: 4x4 island tour, Matira Beach sunset.",
+  "Day 4: Relax, paddleboard and resort time.",
+  "Day 5: Pearl shop visit, Vaitape lunch, depart."
+ ]
+}

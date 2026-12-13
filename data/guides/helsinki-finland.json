@@ -1,0 +1,403 @@
+{
+ "slug": "helsinki-finland",
+ "updated": "2026-12",
+ "wiki_title": "Helsinki",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 27,
+   "lo_f": 19,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark, snowy, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 27,
+   "lo_f": 18,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, ski/sauna season"
+  },
+  {
+   "m": 3,
+   "hi_f": 34,
+   "lo_f": 23,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Brighter, still wintry"
+  },
+  {
+   "m": 4,
+   "hi_f": 44,
+   "lo_f": 32,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Thaw, Easter, slush"
+  },
+  {
+   "m": 5,
+   "hi_f": 57,
+   "lo_f": 42,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fresh, long days"
+  },
+  {
+   "m": 6,
+   "hi_f": 65,
+   "lo_f": 50,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "White nights, Midsummer"
+  },
+  {
+   "m": 7,
+   "hi_f": 70,
+   "lo_f": 56,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, busiest"
+  },
+  {
+   "m": 8,
+   "hi_f": 67,
+   "lo_f": 54,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, ferries busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 57,
+   "lo_f": 46,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Crisp, golden, quieter"
+  },
+  {
+   "m": 10,
+   "hi_f": 46,
+   "lo_f": 38,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark and wet"
+  },
+  {
+   "m": 11,
+   "hi_f": 37,
+   "lo_f": 31,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark, cold"
+  },
+  {
+   "m": 12,
+   "hi_f": 31,
+   "lo_f": 25,
+   "rain_days": 15,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas markets, pricey"
+  }
+ ],
+ "when_to_go": "June through August has long days, festivals and island ferries, but peak prices. May and September give the best combination of light and lower prices. December is cozy with Christmas markets and saunas; Lapland trips by flight add northern lights.",
+ "events": [
+  {
+   "name": "Vappu (May Day)",
+   "month": 5,
+   "note": "Student party in Kaivopuisto; picnics and champagne"
+  },
+  {
+   "name": "Helsinki Festival",
+   "month": 8,
+   "note": "Arts festival in late August"
+  },
+  {
+   "name": "Tuomaan Markkinat (Christmas Market)",
+   "month": 12,
+   "note": "Senate Square, early Dec"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Omena Hotel Helsinki Lönnrotinkatu",
+   "area": "Kamppi",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Self-check-in apartment-style rooms near Kamppi at a bargain price.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hostel Diana Park",
+   "area": "Punavuori",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    40,
+    100
+   ],
+   "known_for": "Bright hostel with private rooms in the design district.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Fabian",
+   "area": "Kaartinkaupunki",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    170,
+    280
+   ],
+   "known_for": "Small boutique hotel in the Design District near the Esplanadi.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel F6",
+   "area": "Kamppi",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Sleek design hotel with sauna near the main railway station.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Kämp",
+   "area": "Esplanadi",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    280,
+    450
+   ],
+   "known_for": "Helsinki's grand hotel on the Esplanadi with a famous bar.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel St. George",
+   "area": "Design District",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Stylish boutique with a rooftop sauna and bar in the Design District.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Finnair"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Finnair via New York (JFK)",
+   "Lufthansa via Frankfurt",
+   "KLM via Amsterdam",
+   "SAS via Copenhagen"
+  ],
+  "typical_duration_h": 11,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "Finnair has flown seasonal Chicago-Helsinki nonstops in some summers; check schedules. Connections via Frankfurt, Amsterdam or Copenhagen are common."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Helsinki has efficient trams, metro and ferries; parking is expensive.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 70,
+   "suv": 105,
+   "minivan": 140
+  },
+  "notes": "Right-hand traffic. Headlights on at all times. Winter tires required Nov-Mar. Roads are well-kept, but moose crossing is possible outside the city.",
+  "alternatives": "HSL day tickets cover trams, buses, metro and the Suomenlinna ferry; trains to Turku and Tampere; ferries to Tallinn (2-3 hours)."
+ },
+ "things_to_do": [
+  {
+   "name": "Suomenlinna Sea Fortress",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Take the HSL ferry; entry to the island is free, museums extra."
+  },
+  {
+   "name": "Löyly public sauna",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 2.5,
+   "tip": "Waterfront sauna with a sea plunge; book ahead."
+  },
+  {
+   "name": "Helsinki Cathedral and Senate Square",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Climb the steps for city views."
+  },
+  {
+   "name": "Temppeliaukio (Rock) Church",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 0.5,
+   "tip": "Built into granite; check opening hours."
+  },
+  {
+   "name": "Market Square and Old Market Hall",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Try salmon soup and reindeer."
+  },
+  {
+   "name": "Design District walk",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Browse Finnish design at Artek and Marimekko."
+  },
+  {
+   "name": "Ferry day trip to Tallinn",
+   "type": "daytrip",
+   "cost_usd": 70,
+   "time_h": 10,
+   "tip": "Tallink or Viking Line; passport required."
+  },
+  {
+   "name": "Ateneum Art Museum",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Finnish classics; free first-Friday hours vary."
+  },
+  {
+   "name": "Seurasaari Open-Air Museum",
+   "type": "family",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Historic Finnish buildings on a wooded island, open summer."
+  },
+  {
+   "name": "Allas Sea Pool",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Floating pools and a sauna near Market Square."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Karelian pie",
+   "where": "Old Market Hall stalls",
+   "cost_usd": 5
+  },
+  {
+   "name": "Salmon soup (lohikeitto)",
+   "where": "Soppakeittiö or Old Market Hall",
+   "cost_usd": 12
+  },
+  {
+   "name": "Reindeer",
+   "where": "Restaurant Kappeli or Savotta",
+   "cost_usd": 30
+  },
+  {
+   "name": "Cinnamon bun (korvapuusti)",
+   "where": "Regina or Cafe Ekberg",
+   "cost_usd": 5
+  },
+  {
+   "name": "Finnish craft beer",
+   "where": "Stadin Panimo or Bryggeri",
+   "cost_usd": 8
+  },
+  {
+   "name": "Salmiakki licorice",
+   "where": "Fazer Cafe or Stockmann",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "Helsinki is compact; use trams (1, 2, 3) and the metro. A day ticket costs about 10 USD. From HEL, take the train (about 30 minutes, 5 USD) or taxi (about 40 USD). Download the HSL app for tickets.",
+ "airport_transfer_usd": 6,
+ "safety": "Helsinki is very safe; keep an eye on belongings at the station and in crowded trams. Winter ice can be slippery.",
+ "traveler_digest": {
+  "loved": [
+   "Safe, clean and walkable",
+   "Sauna culture",
+   "Quick ferry trips to Tallinn",
+   "Design and architecture"
+  ],
+  "complaints": [
+   "Expensive food",
+   "Dark winters",
+   "Less nightlife outside summer",
+   "Some museums closed Mondays"
+  ],
+  "tips": [
+   "Visit a public sauna",
+   "Buy a Helsinki Card if you do many sights",
+   "Take the Tallinn ferry as a day trip",
+   "Bring layers"
+  ],
+  "skip": [
+   "Overpriced Esplanadi restaurants",
+   "Skipping the sea fortress"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Senate Square, Cathedral, Market Square, Esplanadi, evening sauna at Löyly.",
+  "Day 2: Suomenlinna with picnic, Design District, Ateneum.",
+  "Day 3: Ferry to Tallinn for the day.",
+  "Day 4: Seurasaari, Rock Church, cafe-hopping in Kallio."
+ ]
+}

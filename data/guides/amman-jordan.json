@@ -1,0 +1,410 @@
+{
+ "slug": "amman-jordan",
+ "updated": "2026-12",
+ "wiki_title": "Amman",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 54,
+   "lo_f": 38,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold and rainy; Petra quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 57,
+   "lo_f": 39,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, some rain"
+  },
+  {
+   "m": 3,
+   "hi_f": 63,
+   "lo_f": 43,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring flowers, pleasant"
+  },
+  {
+   "m": 4,
+   "hi_f": 73,
+   "lo_f": 50,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Perfect weather, busy"
+  },
+  {
+   "m": 5,
+   "hi_f": 81,
+   "lo_f": 57,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm, starting to heat"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 62,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, quiet"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 66,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and dry, low demand"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 66,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, Dead Sea popular"
+  },
+  {
+   "m": 9,
+   "hi_f": 87,
+   "lo_f": 62,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, crowds return"
+  },
+  {
+   "m": 10,
+   "hi_f": 80,
+   "lo_f": 56,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Best months, busy"
+  },
+  {
+   "m": 11,
+   "hi_f": 68,
+   "lo_f": 47,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool, great hiking"
+  },
+  {
+   "m": 12,
+   "hi_f": 57,
+   "lo_f": 40,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, wet, festive"
+  }
+ ],
+ "when_to_go": "Mar to May and Sep to Nov are the best months, with comfortable temperatures for Petra and Wadi Rum. Jun to Aug is hot, and Dec to Feb can be cold and rainy, with snow at Petra occasionally. The Jordan Pass (visa plus Petra) is worth buying before you arrive.",
+ "events": [
+  {
+   "name": "Jerash Festival of Culture and Arts",
+   "month": 7,
+   "note": "Concerts and performances at the Roman ruins"
+  },
+  {
+   "name": "Ramadan",
+   "month": 3,
+   "note": "Dates shift each year; daytime dining closed"
+  },
+  {
+   "name": "Petra by Night",
+   "month": 4,
+   "note": "Candlelit evenings Mon, Wed and Thu"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Cliff Hotel Amman",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    35,
+    70
+   ],
+   "known_for": "Simple, budget-friendly hotel near the souq.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Valentine Inn Petra",
+   "area": "Wadi Musa",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    35,
+    70
+   ],
+   "known_for": "Budget hotel and hostel-style rooms with a rooftop view.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Jabal Amman Hotel",
+   "area": "Jabal Amman",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    90,
+    160
+   ],
+   "known_for": "Historic house turned boutique hotel near Rainbow Street.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Petra Guest House Hotel",
+   "area": "Wadi Musa",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Hotel next to the Petra entrance with a cave bar.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Mövenpick Resort Petra",
+   "area": "Wadi Musa",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    150,
+    300
+   ],
+   "known_for": "Resort next to the Petra gate with a pool and big breakfast buffet.",
+   "good_for": [
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Fairmont Amman",
+   "area": "Abdali",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    380
+   ],
+   "known_for": "Tall hotel with a rooftop pool and city views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Four Seasons Hotel Amman",
+   "area": "Shmeisani",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    500
+   ],
+   "known_for": "Elegant hotel with a spa and fine dining.",
+   "good_for": [
+    "luxury"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Royal Jordanian via New York or Europe",
+   "Turkish Airlines via Istanbul",
+   "Lufthansa via Frankfurt"
+  ],
+  "typical_duration_h": 15,
+  "cheapest_months": [
+   1,
+   2,
+   6,
+   7,
+   8
+  ],
+  "priciest_months": [
+   3,
+   4,
+   5,
+   10
+  ],
+  "booking_tip": "There is no regular nonstop from Chicago. Connect through Istanbul, Doha, a European hub, or Royal Jordanian via a US gateway. Check Royal Jordanian's current routes."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Amman and Petra can be done with tours and taxis; a car helps for Dead Sea, Jerash and Wadi Rum.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 70,
+   "minivan": 100
+  },
+  "notes": "Drive on the right. A US license is accepted with an IDP recommended. Roads can be rough and signage is limited. Police checkpoints are common.",
+  "alternatives": "Private drivers, JETT buses, taxis, Uber and Careem."
+ },
+ "things_to_do": [
+  {
+   "name": "Petra and the Monastery",
+   "type": "sight",
+   "cost_usd": 70,
+   "time_h": 8,
+   "tip": "Jordan Pass includes entry; start at sunrise."
+  },
+  {
+   "name": "Overnight Wadi Rum camp",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 16,
+   "tip": "Jeep tour, sunset and camp dinner."
+  },
+  {
+   "name": "Float in the Dead Sea",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "Use a resort day pass for showers and beaches."
+  },
+  {
+   "name": "Amman Citadel",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Roman temple of Hercules and views."
+  },
+  {
+   "name": "Jerash Roman ruins",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Well preserved city, great for photography."
+  },
+  {
+   "name": "Roman Theatre Amman",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1,
+   "tip": "Short stop downtown."
+  },
+  {
+   "name": "Rainbow Street cafes",
+   "type": "food",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Cafes and shops around Jabal Amman."
+  },
+  {
+   "name": "Mount Nebo and Madaba mosaics",
+   "type": "daytrip",
+   "cost_usd": 10,
+   "time_h": 4,
+   "tip": "Biblical sights and mosaic map."
+  },
+  {
+   "name": "Little Petra",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Quieter alternative or add-on."
+  },
+  {
+   "name": "Petra by Night",
+   "type": "show",
+   "cost_usd": 17,
+   "time_h": 2,
+   "tip": "Candlelit walk to the Treasury; check schedule."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Mansaf",
+   "where": "Local restaurants",
+   "cost_usd": 12
+  },
+  {
+   "name": "Falafel and hummus",
+   "where": "Hashem in Amman",
+   "cost_usd": 3
+  },
+  {
+   "name": "Knafeh",
+   "where": "Habibah Sweets",
+   "cost_usd": 3
+  },
+  {
+   "name": "Zarb (Bedouin barbecue)",
+   "where": "Wadi Rum camps",
+   "cost_usd": 20
+  },
+  {
+   "name": "Fresh juice",
+   "where": "Street stands",
+   "cost_usd": 2
+  }
+ ],
+ "getting_around": "From AMM, taxis to the centre cost about $25 to $30 and buses are cheaper. Use Uber and Careem in Amman, and hire a driver or take the JETT bus to Petra. Wadi Rum requires a jeep tour.",
+ "airport_transfer_usd": 30,
+ "safety": "Jordan is generally safe for visitors, but check current advisories because regional tension can change. Watch for tourist pricing, pushy touts at Petra, and insist on metered taxis.",
+ "traveler_digest": {
+  "loved": [
+   "Petra is breathtaking",
+   "Warm hospitality",
+   "Wadi Rum is magical",
+   "Good food at low prices"
+  ],
+  "complaints": [
+   "Petra is exhausting in heat",
+   "Touts and hard sells",
+   "Distances between sights",
+   "Amman traffic"
+  ],
+  "tips": [
+   "Buy Jordan Pass",
+   "Go early to Petra",
+   "Wear sturdy shoes",
+   "Book Wadi Rum camps in advance"
+  ],
+  "skip": [
+   "Rushing Petra in half a day",
+   "Overpaying for camel rides"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive Amman, Citadel and Rainbow Street.",
+  "Day 2: Jerash day trip.",
+  "Day 3: Drive to Petra via the King's Highway, sunset.",
+  "Day 4: Petra full day with the Monastery.",
+  "Day 5: Wadi Rum jeep tour and camp, then Dead Sea float, return to Amman."
+ ]
+}

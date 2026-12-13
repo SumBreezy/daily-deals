@@ -1,0 +1,436 @@
+{
+ "wiki_title": "Nashville, Tennessee",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 48,
+   "lo_f": 29,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, cheapest rooms"
+  },
+  {
+   "m": 2,
+   "hi_f": 53,
+   "lo_f": 32,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, short days"
+  },
+  {
+   "m": 3,
+   "hi_f": 62,
+   "lo_f": 40,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, spring comes"
+  },
+  {
+   "m": 4,
+   "hi_f": 72,
+   "lo_f": 48,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, spring crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 80,
+   "lo_f": 58,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, bachelorette season"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 66,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, packed weekends"
+  },
+  {
+   "m": 7,
+   "hi_f": 91,
+   "lo_f": 70,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid, July 4"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 69,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and humid"
+  },
+  {
+   "m": 9,
+   "hi_f": 84,
+   "lo_f": 62,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, CMA/festivals"
+  },
+  {
+   "m": 10,
+   "hi_f": 73,
+   "lo_f": 50,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, fall color"
+  },
+  {
+   "m": 11,
+   "hi_f": 61,
+   "lo_f": 40,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, Thanksgiving"
+  },
+  {
+   "m": 12,
+   "hi_f": 51,
+   "lo_f": 32,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, holiday lights, NYE crowds"
+  }
+ ],
+ "when_to_go": "April-June and September-October bring mild weather and the best festivals, but weekends are busy and pricey. July and August are hot and humid. Winter is cold but cheap, and live music keeps going indoors.",
+ "events": [
+  {
+   "name": "CMA Fest",
+   "month": 6,
+   "note": "Early June; hotels fill and prices spike"
+  },
+  {
+   "name": "Country Music Marathon / Rock 'n' Roll",
+   "month": 4,
+   "note": "Late April; dates vary"
+  },
+  {
+   "name": "Nashville Fall events / Americana Fest",
+   "month": 9,
+   "note": "AmericanaFest and other music conferences"
+  },
+  {
+   "name": "NYE Music City Bash",
+   "month": 12,
+   "note": "Big free downtown party"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Preston",
+   "area": "Briley Parkway area",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Hotel with a pool and a retro vibe near the airport, shuttle to downtown.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hampton Inn & Suites Nashville-Downtown",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    190,
+    320
+   ],
+   "known_for": "Reliable chain hotel steps from Broadway with an included breakfast.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Moxy Nashville Downtown",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Youthful downtown hotel with a rooftop bar near honky-tonks.",
+   "good_for": [
+    "nightlife",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Bobby Hotel",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    240,
+    400
+   ],
+   "known_for": "Boutique downtown hotel with a rooftop bar and views.",
+   "good_for": [
+    "nightlife",
+    "views"
+   ]
+  },
+  {
+   "name": "Hutton Hotel",
+   "area": "West End",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    330,
+    550
+   ],
+   "known_for": "Stylish boutique hotel near Vanderbilt with a restaurant and bar.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Thompson Nashville",
+   "area": "The Gulch",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    340,
+    560
+   ],
+   "known_for": "Design hotel with a rooftop bar in the Gulch.",
+   "good_for": [
+    "nightlife",
+    "views"
+   ]
+  },
+  {
+   "name": "Omni Nashville Hotel",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Large hotel connected to the Country Music Hall of Fame with a pool.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Gaylord Opryland Resort & Convention Center",
+   "area": "Opryland",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    280,
+    450
+   ],
+   "known_for": "Giant resort with indoor gardens, restaurants and a river, near the Opry.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Southwest"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta (from IND)",
+   "American via Charlotte (from IND)"
+  ],
+  "typical_duration_h": 1.75,
+  "cheapest_months": [
+   1,
+   2,
+   8
+  ],
+  "priciest_months": [
+   5,
+   6,
+   10
+  ],
+  "booking_tip": "Nonstops are short and frequent from Chicago, so book flexible dates. IND to BNA does not have regular nonstops, and driving is an option (about 4.5 hours). Weekday fares are typically cheaper."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Downtown and the Gulch are walkable; a car helps for Franklin, Opryland and East Nashville.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 58,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Downtown parking runs $20 to $40 per day and hotel valet fees add up. Traffic can be heavy at rush hour.",
+  "alternatives": "Rideshare, scooters, walking and the WeGo bus."
+ },
+ "things_to_do": [
+  {
+   "name": "Broadway honky-tonks",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Live music from morning to late; tip the bands."
+  },
+  {
+   "name": "Grand Ole Opry",
+   "type": "show",
+   "cost_usd": 70,
+   "time_h": 2.5,
+   "tip": "Check the schedule; Opry shows run at the Opry House."
+  },
+  {
+   "name": "Country Music Hall of Fame",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Book online for timed entry."
+  },
+  {
+   "name": "Ryman Auditorium",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 1.5,
+   "tip": "Daytime tours or evening shows."
+  },
+  {
+   "name": "Hot chicken at Hattie B's or Prince's",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 1,
+   "tip": "Expect lines; order milder if unsure."
+  },
+  {
+   "name": "The Parthenon in Centennial Park",
+   "type": "museum",
+   "cost_usd": 8,
+   "time_h": 1,
+   "tip": "Full-scale replica with a museum."
+  },
+  {
+   "name": "The Gulch and 12 South",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Murals, boutiques and cafes."
+  },
+  {
+   "name": "Bluebird Cafe",
+   "type": "show",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Reservations needed; small songwriter venue."
+  },
+  {
+   "name": "Frist Art Museum",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Rotating exhibits in an art deco building."
+  },
+  {
+   "name": "Day trip to Franklin",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Historic downtown 30 minutes south."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Nashville hot chicken",
+   "where": "Hattie B's or Prince's Hot Chicken Shack",
+   "cost_usd": 15
+  },
+  {
+   "name": "Meat-and-three plate",
+   "where": "Arnold's Country Kitchen",
+   "cost_usd": 14
+  },
+  {
+   "name": "Barbecue",
+   "where": "Peg Leg Porker",
+   "cost_usd": 18
+  },
+  {
+   "name": "Biscuits and breakfast",
+   "where": "Biscuit Love",
+   "cost_usd": 14
+  },
+  {
+   "name": "Honky-tonk beer and pretzel",
+   "where": "Broadway bars",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "From BNA, rideshare to downtown costs about $20 to $30 and takes 15 to 25 minutes. Downtown and the Gulch are walkable; rideshare covers the rest. WeGo buses are cheap but limited.",
+ "airport_transfer_usd": 25,
+ "safety": "Downtown is generally safe but crowded; watch for pickpockets on Broadway late at night. Avoid unlit parking lots and be aware of rideshare surges after closing time.",
+ "traveler_digest": {
+  "loved": [
+   "Live music everywhere",
+   "Great food, especially hot chicken",
+   "Easy short flight from Chicago",
+   "Walkable downtown"
+  ],
+  "complaints": [
+   "Broadway is loud and touristy",
+   "Hotel prices spike on weekends",
+   "Bachelorette crowds",
+   "Traffic and parking"
+  ],
+  "tips": [
+   "Go midweek",
+   "Visit East Nashville and 12 South for local flavor",
+   "Book Opry and Bluebird ahead",
+   "Use rideshare after dark"
+  ],
+  "skip": [
+   "Eating only on Broadway",
+   "Booking hotels on major event weekends"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Broadway honky-tonks at night.",
+  "Day 2: Country Music Hall of Fame, Ryman and hot chicken.",
+  "Day 3: The Parthenon, Gulch and 12 South.",
+  "Day 4: Grand Ole Opry show.",
+  "Day 5: Brunch and depart or drive home."
+ ],
+ "slug": "nashville-usa",
+ "updated": "2026-12"
+}

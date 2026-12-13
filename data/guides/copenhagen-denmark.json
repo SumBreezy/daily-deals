@@ -1,0 +1,411 @@
+{
+ "slug": "copenhagen-denmark",
+ "updated": "2026-12",
+ "wiki_title": "Copenhagen",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 38,
+   "lo_f": 31,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark, cold, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 38,
+   "lo_f": 31,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold and gray, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 43,
+   "lo_f": 34,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Chilly, lengthening days"
+  },
+  {
+   "m": 4,
+   "hi_f": 52,
+   "lo_f": 39,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, tulips, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 61,
+   "lo_f": 46,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fresh and long evenings"
+  },
+  {
+   "m": 6,
+   "hi_f": 67,
+   "lo_f": 52,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Light until 10pm, festivals"
+  },
+  {
+   "m": 7,
+   "hi_f": 71,
+   "lo_f": 56,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warmest, busiest, pricey"
+  },
+  {
+   "m": 8,
+   "hi_f": 70,
+   "lo_f": 56,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy, harbor swims"
+  },
+  {
+   "m": 9,
+   "hi_f": 63,
+   "lo_f": 51,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Crisp, golden, good value"
+  },
+  {
+   "m": 10,
+   "hi_f": 54,
+   "lo_f": 45,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy, cozy hygge"
+  },
+  {
+   "m": 11,
+   "hi_f": 45,
+   "lo_f": 38,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark and damp"
+  },
+  {
+   "m": 12,
+   "hi_f": 40,
+   "lo_f": 34,
+   "rain_days": 16,
+   "crowds": 3,
+   "price": 3,
+   "note": "Tivoli Christmas, pricey"
+  }
+ ],
+ "when_to_go": "Late May through August brings long daylight, outdoor harbor life and festivals, but the highest prices. June and September are the best balance of weather and value. Winter is dark and damp, though December has Tivoli's Christmas market and cozy hygge.",
+ "events": [
+  {
+   "name": "Copenhagen Jazz Festival",
+   "month": 7,
+   "note": "Early July, concerts across the city, many free"
+  },
+  {
+   "name": "Copenhagen Pride",
+   "month": 8,
+   "note": "Mid-August parade and parties"
+  },
+  {
+   "name": "Tivoli Christmas",
+   "month": 12,
+   "note": "Mid-Nov to early Jan, lights and markets"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Steel House Copenhagen",
+   "area": "Indre By",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    130
+   ],
+   "known_for": "Design hostel with private rooms in the center, near Tivoli.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Wakeup Copenhagen Borgergade",
+   "area": "Indre By",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Compact modern rooms at a budget price in a central location.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Alexandra",
+   "area": "Vesterbro edge",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    190,
+    300
+   ],
+   "known_for": "Danish mid-century design hotel with vintage furniture near Tivoli.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "71 Nyhavn Hotel",
+   "area": "Nyhavn",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    230,
+    360
+   ],
+   "known_for": "Converted warehouse on Nyhavn with harbor views and beamed rooms.",
+   "good_for": [
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Sanders",
+   "area": "Indre By",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    380,
+    650
+   ],
+   "known_for": "Cozy luxury boutique near Kongens Have with a lovely courtyard and bar.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel d'Angleterre",
+   "area": "Kongens Nytorv",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    480,
+    800
+   ],
+   "known_for": "The grand dame of Copenhagen hotels, on Kongens Nytorv.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "SAS"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via Newark or Frankfurt",
+   "Lufthansa via Frankfurt or Munich",
+   "KLM via Amsterdam",
+   "Delta via Amsterdam or Paris"
+  ],
+  "typical_duration_h": 9.5,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "SAS has flown ORD-CPH nonstop (check season); United and Delta also route via hubs. Fares are lowest in Jan-March and November, but airport taxes and baggage rules vary."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Copenhagen is bike-first with excellent metro, S-trains and buses; parking is expensive.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 65,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Right-hand traffic. Headlights on at all times. Congestion zones and very high parking costs; Oresund Bridge toll to Sweden is about 60 USD each way. US license is valid; IDP is not required.",
+  "alternatives": "Metro (24/7), S-train, rental bikes, and the Copenhagen Card; trains to Malmo take about 35 minutes."
+ },
+ "things_to_do": [
+  {
+   "name": "Nyhavn harbour stroll",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Photogenic but pricey cafes; walk and then eat elsewhere."
+  },
+  {
+   "name": "Tivoli Gardens",
+   "type": "family",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "Entry fee plus ride tickets; evening lights and fireworks on summer weekends."
+  },
+  {
+   "name": "Christiania Freetown",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "No photos on Pusher Street; respect local rules."
+  },
+  {
+   "name": "Rosenborg Castle and Crown Jewels",
+   "type": "museum",
+   "cost_usd": 18,
+   "time_h": 1.5,
+   "tip": "Compact and royal; King's Garden next door is nice."
+  },
+  {
+   "name": "Canal boat tour",
+   "type": "tour",
+   "cost_usd": 15,
+   "time_h": 1,
+   "tip": "Relaxed intro to the city; leaves from Nyhavn or Gammel Strand."
+  },
+  {
+   "name": "Rent a bike for the day",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 4,
+   "tip": "Bike lanes everywhere; signal turns with your hand."
+  },
+  {
+   "name": "National Museum of Denmark",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 2.5,
+   "tip": "Viking exhibits; free for children."
+  },
+  {
+   "name": "Torvehallerne market",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Gourmet stalls near Nørreport."
+  },
+  {
+   "name": "Louisiana Museum of Modern Art (day trip)",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 5,
+   "tip": "Train to Humlebaek; amazing sculpture park by the sea."
+  },
+  {
+   "name": "Kronborg Castle (Hamlet's Elsinore)",
+   "type": "daytrip",
+   "cost_usd": 16,
+   "time_h": 4,
+   "tip": "Train from Copenhagen to Helsingor; combine with Louisiana."
+  },
+  {
+   "name": "Strøget and the Latin Quarter",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Walk the pedestrian street, then slip into side lanes for cafes."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Smørrebrød",
+   "where": "Aamanns or Schonnemann",
+   "cost_usd": 20
+  },
+  {
+   "name": "Danish pastry",
+   "where": "Sankt Peders Bageri or Hart Bageri",
+   "cost_usd": 5
+  },
+  {
+   "name": "Street food hot dog (pølse)",
+   "where": "Pølsevogn stalls",
+   "cost_usd": 5
+  },
+  {
+   "name": "Coffee and cinnamon bun",
+   "where": "The Coffee Collective",
+   "cost_usd": 8
+  },
+  {
+   "name": "New Nordic tasting menu",
+   "where": "Geranium (splurge)",
+   "cost_usd": 250
+  },
+  {
+   "name": "Craft beer",
+   "where": "Mikkeller Bar",
+   "cost_usd": 9
+  }
+ ],
+ "getting_around": "The Copenhagen Metro runs 24/7 and connects CPH airport to the center in 15 minutes (about 5 USD); a 24-hour city pass is about 12 USD. Biking is the local way, with rentals from Donkey Republic or city bikes. Taxis are expensive; Uber exists.",
+ "airport_transfer_usd": 5,
+ "safety": "Copenhagen is very safe; watch for bike-lane etiquette and pickpockets around Central Station, Nyhavn and Tivoli. Bike theft is common, so lock yours.",
+ "traveler_digest": {
+  "loved": [
+   "Bikeable, clean and design-forward",
+   "Excellent coffee and pastry",
+   "Friendly, English-speaking",
+   "Easy day trips by train"
+  ],
+  "complaints": [
+   "Expensive restaurants and alcohol",
+   "Weather can be gray and rainy",
+   "Nyhavn is crowded and pricey",
+   "Closing times for shops are early"
+  ],
+  "tips": [
+   "Buy a Copenhagen Card only for 3+ paid sights",
+   "Eat lunch at markets and cafes",
+   "Bring a rain jacket",
+   "Use a metro city pass from the airport"
+  ],
+  "skip": [
+   "Nyhavn dinner",
+   "Christiania Pusher Street photography"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Nyhavn, Amalienborg, Rosenborg Castle, Torvehallerne lunch, Tivoli at night.",
+  "Day 2: Bike the city: Superkilen, Nørrebro, Assistens Cemetery, Vesterbro dinner.",
+  "Day 3: Day trip to Louisiana and Kronborg by train.",
+  "Day 4: Christiania, canal boat tour, smørrebrød lunch, farewell at a harbor bath."
+ ]
+}

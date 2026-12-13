@@ -1,0 +1,438 @@
+{
+ "slug": "mexico-city-mexico",
+ "updated": "2026-12",
+ "wiki_title": "Mexico City",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 70,
+   "lo_f": 43,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, cool nights"
+  },
+  {
+   "m": 2,
+   "hi_f": 73,
+   "lo_f": 45,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, sunny, pleasant"
+  },
+  {
+   "m": 3,
+   "hi_f": 77,
+   "lo_f": 48,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm, spring crowds"
+  },
+  {
+   "m": 4,
+   "hi_f": 79,
+   "lo_f": 51,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, Semana Santa"
+  },
+  {
+   "m": 5,
+   "hi_f": 79,
+   "lo_f": 53,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, rains start"
+  },
+  {
+   "m": 6,
+   "hi_f": 77,
+   "lo_f": 54,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 1,
+   "note": "Rainy afternoons"
+  },
+  {
+   "m": 7,
+   "hi_f": 75,
+   "lo_f": 53,
+   "rain_days": 19,
+   "crowds": 2,
+   "price": 1,
+   "note": "Rainy afternoons"
+  },
+  {
+   "m": 8,
+   "hi_f": 75,
+   "lo_f": 53,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 1,
+   "note": "Rainy afternoons"
+  },
+  {
+   "m": 9,
+   "hi_f": 74,
+   "lo_f": 53,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 1,
+   "note": "Rainy, Independence Day"
+  },
+  {
+   "m": 10,
+   "hi_f": 73,
+   "lo_f": 50,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 2,
+   "note": "Drier, Day of the Dead build-up"
+  },
+  {
+   "m": 11,
+   "hi_f": 72,
+   "lo_f": 46,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Day of the Dead crowds, mild"
+  },
+  {
+   "m": 12,
+   "hi_f": 70,
+   "lo_f": 44,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday rates, dry, chilly nights"
+  }
+ ],
+ "when_to_go": "October to April is dry and comfortable; late October to early November adds Day of the Dead and higher prices. June to September brings afternoon rain, though mornings are often fine and hotels are cheaper. The city sits at 7,350 feet so nights are cool year-round.",
+ "events": [
+  {
+   "name": "Day of the Dead",
+   "month": 11,
+   "note": "Oct 31-Nov 2; altars, parade, book very early"
+  },
+  {
+   "name": "Mexico Grand Prix",
+   "month": 10,
+   "note": "Late October; hotel rates spike"
+  },
+  {
+   "name": "Independence Day (Grito)",
+   "month": 9,
+   "note": "Sept 15-16 celebration in the Zócalo"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Isabel",
+   "area": "Centro Histórico",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    50,
+    90
+   ],
+   "known_for": "Colonial-style budget hotel near the Zócalo.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Gillow",
+   "area": "Centro Histórico",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    60,
+    100
+   ],
+   "known_for": "Old-school hotel close to Alameda and Zócalo.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "NH Collection Mexico City Reforma",
+   "area": "Zona Rosa / Reforma",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    200
+   ],
+   "known_for": "Reliable chain hotel near the Ángel and Reforma.",
+   "good_for": [
+    "business",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Casa Gonzalez",
+   "area": "Colonia Juárez",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Intimate hotel in a historic mansion.",
+   "good_for": [
+    "quiet",
+    "couples",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Condesa DF",
+   "area": "Condesa",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Design hotel in a leafy neighborhood with rooftop bar.",
+   "good_for": [
+    "foodies",
+    "nightlife",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Gran Hotel Ciudad de México",
+   "area": "Centro Histórico",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    130,
+    260
+   ],
+   "known_for": "Stunning Tiffany stained-glass lobby on the Zócalo.",
+   "good_for": [
+    "views",
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "St. Regis Mexico City",
+   "area": "Reforma",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    380,
+    700
+   ],
+   "known_for": "Luxury high-rise with spa.",
+   "good_for": [
+    "luxury",
+    "business",
+    "views"
+   ]
+  },
+  {
+   "name": "Four Seasons Hotel Mexico City",
+   "area": "Reforma",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    380,
+    700
+   ],
+   "known_for": "Courtyard hotel with a lively bar and garden.",
+   "good_for": [
+    "luxury",
+    "quiet",
+    "foodies"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Aeroméxico",
+    "Volaris"
+   ],
+   "MDW": [
+    "Volaris"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Dallas",
+   "United via Houston"
+  ],
+  "typical_duration_h": 4.5,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "Several nonstops from ORD and some from MDW; fares are competitive. IND is usually one-stop. Check Volaris and Aeroméxico for sales."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Traffic and parking are bad; Metro, Uber and taxis cover the city.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 65,
+   "minivan": 85
+  },
+  "notes": "Rental car only for day trips. Hoy No Circula restrictions apply to some vehicles. Insurance extra.",
+  "alternatives": "Metro (about 25 cents), Metrobús, Uber and Didi, taxis from sitios."
+ },
+ "things_to_do": [
+  {
+   "name": "Zócalo and Templo Mayor",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 3,
+   "tip": "Aztec temple ruins by the cathedral."
+  },
+  {
+   "name": "Museo Nacional de Antropología",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 4,
+   "tip": "Best museum in Mexico; go early."
+  },
+  {
+   "name": "Frida Kahlo Museum (Casa Azul)",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Book tickets online in advance."
+  },
+  {
+   "name": "Teotihuacán pyramids",
+   "type": "daytrip",
+   "cost_usd": 8,
+   "time_h": 6,
+   "tip": "Go early to beat the heat and crowds."
+  },
+  {
+   "name": "Xochimilco boats",
+   "type": "tour",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Trajinera ride; book a fair price."
+  },
+  {
+   "name": "Chapultepec Castle",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Hilltop castle in the big park."
+  },
+  {
+   "name": "Coyoacán",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Plaza, market and cafes."
+  },
+  {
+   "name": "Roma and Condesa food crawl",
+   "type": "food",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Cafes, tacos and mezcal."
+  },
+  {
+   "name": "Lucha libre at Arena México",
+   "type": "show",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Fun night of masked wrestling."
+  },
+  {
+   "name": "Palacio de Bellas Artes",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Art Nouveau palace with Rivera murals."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Tacos al pastor",
+   "where": "El Huequito, Taquería Orinoco",
+   "cost_usd": 4
+  },
+  {
+   "name": "Tlayudas and quesadillas",
+   "where": "Mercado stalls",
+   "cost_usd": 5
+  },
+  {
+   "name": "Mole and pozole",
+   "where": "Local fondas",
+   "cost_usd": 8
+  },
+  {
+   "name": "Churros",
+   "where": "El Moro",
+   "cost_usd": 5
+  },
+  {
+   "name": "Tasting menu",
+   "where": "Pujol or Quintonil (reserve ahead)",
+   "cost_usd": 150
+  }
+ ],
+ "getting_around": "From Benito Juárez International (MEX), use Uber or an airport taxi for about US$10-20 to Roma/Condesa; the Metro Line 5 is cheaper but awkward with bags. In the city, Metro, Metrobús and Uber are cheap and efficient.",
+ "airport_transfer_usd": 15,
+ "safety": "Petty theft and phone snatching are common in crowds and on the Metro; use Uber at night and avoid some peripheral neighborhoods. Beware of express kidnapping risks with street taxis: use apps.",
+ "traveler_digest": {
+  "loved": [
+   "World-class food at every price",
+   "Museums and history",
+   "Walkable leafy neighborhoods",
+   "Great value"
+  ],
+  "complaints": [
+   "Altitude and pollution",
+   "Traffic",
+   "Some pickpockets",
+   "Language barrier"
+  ],
+  "tips": [
+   "Take it easy first day for altitude",
+   "Use Uber/Didi",
+   "Book big restaurants and Casa Azul ahead",
+   "Carry some cash"
+  ],
+  "skip": [
+   "Eating only at tourist places",
+   "Tight schedules"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Roma and Condesa food walk.",
+  "Day 2: Zócalo, Templo Mayor, Bellas Artes.",
+  "Day 3: Teotihuacán and lucha libre.",
+  "Day 4: Coyoacán and Casa Azul.",
+  "Day 5: Anthropology museum and Chapultepec."
+ ]
+}

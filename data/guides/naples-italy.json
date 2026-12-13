@@ -1,0 +1,445 @@
+{
+ "wiki_title": "Naples",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 54,
+   "lo_f": 43,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, coast mostly shut"
+  },
+  {
+   "m": 2,
+   "hi_f": 55,
+   "lo_f": 43,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet, some rain"
+  },
+  {
+   "m": 3,
+   "hi_f": 59,
+   "lo_f": 46,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring starting, Capri opens"
+  },
+  {
+   "m": 4,
+   "hi_f": 65,
+   "lo_f": 51,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Easter rush, green"
+  },
+  {
+   "m": 5,
+   "hi_f": 73,
+   "lo_f": 58,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, great hiking"
+  },
+  {
+   "m": 6,
+   "hi_f": 80,
+   "lo_f": 65,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, beaches open"
+  },
+  {
+   "m": 7,
+   "hi_f": 86,
+   "lo_f": 69,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, packed coast"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 69,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak crowds, ferries full"
+  },
+  {
+   "m": 9,
+   "hi_f": 79,
+   "lo_f": 63,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, still busy"
+  },
+  {
+   "m": 10,
+   "hi_f": 71,
+   "lo_f": 57,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 2,
+   "note": "Mild, coast winds down"
+  },
+  {
+   "m": 11,
+   "hi_f": 62,
+   "lo_f": 50,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, many closures"
+  },
+  {
+   "m": 12,
+   "hi_f": 56,
+   "lo_f": 45,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Christmas in Naples"
+  }
+ ],
+ "when_to_go": "May-June and September-early October are the sweet spot: warm, ferries running and the Amalfi Coast open without August's gridlock. Between November and March many coastal hotels and the Capri ferries wind down, though Naples and Pompeii stay open and cheap. Avoid August on the coast for heat, traffic and prices.",
+ "events": [
+  {
+   "name": "Easter in Naples and Procida",
+   "month": 4,
+   "note": "Processions and Holy Week events; book ahead"
+  },
+  {
+   "name": "Ravello Festival",
+   "month": 7,
+   "note": "Concerts in the villa gardens, runs summer"
+  },
+  {
+   "name": "Festa di San Gennaro",
+   "month": 9,
+   "note": "Blood-miracle ceremony, Sep 19, in the Duomo"
+  },
+  {
+   "name": "Christmas nativity street",
+   "month": 12,
+   "note": "San Gregorio Armeno workshops in the old town"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hostel of the Sun",
+   "area": "Centro Storico",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    110
+   ],
+   "known_for": "Friendly, clean hostel with private rooms near the old town and port.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hotel Piazza Bellini",
+   "area": "Centro Storico",
+   "tier": "budget",
+   "style": "design",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Design hotel in a palazzo on Piazza Bellini, with a bar and restaurant in the heart of the old town.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Decumani Hotel de Charme",
+   "area": "Centro Storico",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Boutique hotel in a baroque palace on the historic Decumani, with a quiet courtyard.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Ambasciatori",
+   "area": "Sorrento",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    170,
+    300
+   ],
+   "known_for": "Cliff-top hotel with big sea views and a pool, a short walk from Sorrento's center.",
+   "good_for": [
+    "views",
+    "pool",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Savoia Positano",
+   "area": "Positano",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Smaller hotel in the center of Positano, near the beach and steps.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Grand Hotel Vesuvio",
+   "area": "Santa Lucia, Naples",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Famous waterfront hotel with views of Vesuvius and Castel dell'Ovo.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Bellevue Syrene",
+   "area": "Sorrento",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Historic villa hotel above the water with a famous terrace and private lift to the sea.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Poseidon",
+   "area": "Positano",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    900
+   ],
+   "known_for": "Terraced hotel with pool and sea views on the hillside above the main beach.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "Delta via Amsterdam or Paris",
+   "Fly nonstop to Rome (ITA/United/American) then a high-speed train (about 1h10) to Naples"
+  ],
+  "typical_duration_h": 14.5,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "There is no nonstop from Chicago to Naples. A common trick is flying into Rome (FCO), which often has more nonstops and lower fares, then taking Frecciarossa or Italo to Naples in about 70 minutes."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Skip it in Naples and Amalfi towns; helpful only for a rural stretch, otherwise use trains, ferries and buses.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 70,
+   "suv": 100,
+   "minivan": 140
+  },
+  "notes": "Naples traffic is chaotic and ZTL fines are common. The Amalfi Coast road (SS163) is narrow, shared with tour buses, and parking is 5 to 8 euro an hour in Positano. Italy needs an International Driving Permit alongside your US license. Manual cars cost less than automatics.",
+  "alternatives": "Circumvesuviana train to Pompeii and Sorrento, SITA/Sorrento buses, seasonal ferries along the coast, drivers or taxis for coast day trips."
+ },
+ "things_to_do": [
+  {
+   "name": "Pompeii",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 4,
+   "tip": "Go at opening or late afternoon; bring water and a hat, very little shade."
+  },
+  {
+   "name": "Herculaneum",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 2.5,
+   "tip": "Smaller and better preserved than Pompeii; the Circumvesuviana stop is nearby."
+  },
+  {
+   "name": "Naples National Archaeological Museum",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2.5,
+   "tip": "Home of many Pompeii mosaics and the Farnese collection; go before Pompeii."
+  },
+  {
+   "name": "Naples Underground (Napoli Sotterranea)",
+   "type": "tour",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Guided tour of tunnels and cisterns below the old town; tight spaces."
+  },
+  {
+   "name": "Capri day trip",
+   "type": "daytrip",
+   "cost_usd": 90,
+   "time_h": 9,
+   "tip": "Ferry from Naples or Sorrento; take the chairlift up Monte Solaro and do the Blue Grotto only if the sea is calm."
+  },
+  {
+   "name": "Amalfi Coast boat tour",
+   "type": "tour",
+   "cost_usd": 110,
+   "time_h": 6,
+   "tip": "Small-group boat from Positano or Amalfi beats the road for views."
+  },
+  {
+   "name": "Path of the Gods hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Bomerano to Nocelle; start early, the finish is hundreds of steps down."
+  },
+  {
+   "name": "Ravello gardens (Villa Rufolo and Villa Cimbrone)",
+   "type": "sight",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Bus up from Amalfi; best view on the Amalfi Coast, fewer crowds."
+  },
+  {
+   "name": "Spaccanapoli walk and San Gregorio Armeno",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "Stroll the old town street; the nativity workshop street is the highlight."
+  },
+  {
+   "name": "Mount Vesuvius crater hike",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Shuttle plus a short climb; clear mornings give the best views."
+  },
+  {
+   "name": "Castel Sant'Elmo and Vomero viewpoint",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 2,
+   "tip": "Funicular up for panoramic views of the bay."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Neapolitan pizza",
+   "where": "L'Antica Pizzeria da Michele, Sorbillo or Starita",
+   "cost_usd": 8
+  },
+  {
+   "name": "Fried pizza and street snacks",
+   "where": "Fried pizza at Antonio e Antonio; street 'cuoppo' near the port",
+   "cost_usd": 5
+  },
+  {
+   "name": "Sfogliatella",
+   "where": "Attanasio or Pasticceria Scaturchio",
+   "cost_usd": 3
+  },
+  {
+   "name": "Spaghetti alle vongole",
+   "where": "Trattoria da Nennella or restaurants in Santa Lucia",
+   "cost_usd": 18
+  },
+  {
+   "name": "Lemon granita and delizia",
+   "where": "Sorrento and Amalfi pastry bars",
+   "cost_usd": 5
+  },
+  {
+   "name": "Gelato",
+   "where": "Gelateria della Scimmia or in Sorrento",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "In Naples use the metro, funiculars and walking; the Circumvesuviana runs to Pompeii, Herculaneum and Sorrento for about 3.50 euro. The airport has the Alibus to Piazza Garibaldi and the port for about 5 euro, and taxis have fixed fares (about 25 to 30 euro to the center). Along the Amalfi Coast, summer ferries from Sorrento or Naples avoid road traffic.",
+ "airport_transfer_usd": 30,
+ "safety": "Naples is safe for visitors who use normal city sense, but pickpockets and scooter bag-snatchers are real around Napoli Centrale and crowded Spaccanapoli, so keep bags on your front. Agree taxi fares first or insist on the meter, and beware unofficial 'guides' at Pompeii.",
+ "traveler_digest": {
+  "loved": [
+   "The pizza and cheap food in Naples",
+   "Pompeii and Herculaneum being easy day trips",
+   "Amalfi Coast boat days and Capri views",
+   "Raw, lively street life in the old town"
+  ],
+  "complaints": [
+   "Gritty, graffiti-covered streets and litter",
+   "Coast roads and ferries packed in summer",
+   "High prices and steep stairs in Positano and Capri",
+   "Heat at Pompeii"
+  ],
+  "tips": [
+   "Base in Sorrento or Naples and use ferries and trains to hop",
+   "Go to Pompeii at opening or after 3pm",
+   "Pre-book Capri and Amalfi ferries in July-August",
+   "Pack light, the stairs are endless"
+  ],
+  "skip": [
+   "Renting a car for the Amalfi Coast in high season",
+   "Tourist restaurants right on Positano's beach"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Naples old town on foot, pizza lunch, archaeological museum, Spaccanapoli evening.",
+  "Day 2: Pompeii in the morning, then train to Sorrento for sunset.",
+  "Day 3: Capri by ferry, chairlift, wander Anacapri.",
+  "Day 4: Amalfi Coast by boat or SITA bus: Positano, Amalfi and Ravello.",
+  "Day 5: Path of the Gods hike, return to Naples and last pizza."
+ ],
+ "slug": "naples-italy",
+ "updated": "2026-12",
+ "threads": []
+}

@@ -1,0 +1,401 @@
+{
+ "slug": "ponta-delgada-azores",
+ "updated": "2026-12",
+ "wiki_title": "Azores",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 62,
+   "lo_f": 53,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, wet, windy"
+  },
+  {
+   "m": 2,
+   "hi_f": 61,
+   "lo_f": 52,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, wet, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 62,
+   "lo_f": 53,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool and rainy"
+  },
+  {
+   "m": 4,
+   "hi_f": 64,
+   "lo_f": 54,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, Easter, variable"
+  },
+  {
+   "m": 5,
+   "hi_f": 68,
+   "lo_f": 58,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Green and pleasant"
+  },
+  {
+   "m": 6,
+   "hi_f": 72,
+   "lo_f": 62,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, whales begin"
+  },
+  {
+   "m": 7,
+   "hi_f": 77,
+   "lo_f": 65,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, peak season"
+  },
+  {
+   "m": 8,
+   "hi_f": 78,
+   "lo_f": 67,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warmest, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 76,
+   "lo_f": 65,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, sea warm, good"
+  },
+  {
+   "m": 10,
+   "hi_f": 71,
+   "lo_f": 61,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, quieter"
+  },
+  {
+   "m": 11,
+   "hi_f": 66,
+   "lo_f": 57,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet and windy"
+  },
+  {
+   "m": 12,
+   "hi_f": 63,
+   "lo_f": 54,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, quiet, festive"
+  }
+ ],
+ "when_to_go": "June to September is best for hiking, whale watching and swimming, but rain can arrive any day. May and October are quieter and cheaper with mixed weather. Winter is mild but wet, and many tours pause.",
+ "events": [
+  {
+   "name": "Festa do Senhor Santo Cristo dos Milagres",
+   "month": 5,
+   "note": "Ponta Delgada's biggest religious festival, usually May"
+  },
+  {
+   "name": "Walk & Talk Azores",
+   "month": 7,
+   "note": "Public art festival in Ponta Delgada, usually summer"
+  },
+  {
+   "name": "Whale watching season",
+   "month": 4,
+   "note": "April-October; best May-Sept"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Talisman",
+   "area": "Ponta Delgada",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    140
+   ],
+   "known_for": "Central hotel near the marina with a restaurant.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "São Miguel Park Hotel",
+   "area": "Ponta Delgada",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    160
+   ],
+   "known_for": "Large hotel with pool on the waterfront.",
+   "good_for": [
+    "pool",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Gaivota Azores",
+   "area": "Ponta Delgada",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    180
+   ],
+   "known_for": "Comfortable four-star near the marina.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Octant Furnas",
+   "area": "Furnas",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Modern design hotel with a thermal pool in Furnas.",
+   "good_for": [
+    "pool",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Azor Hotel",
+   "area": "Ponta Delgada",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    160,
+    300
+   ],
+   "known_for": "Waterfront hotel with a rooftop pool and sea views.",
+   "good_for": [
+    "views",
+    "pool"
+   ]
+  },
+  {
+   "name": "Terra Nostra Garden Hotel",
+   "area": "Furnas",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    170,
+    320
+   ],
+   "known_for": "Art Deco hotel in Furnas with a famed thermal pool and gardens.",
+   "good_for": [
+    "luxury",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Azores Airlines via Boston",
+   "United via Newark (seasonal)",
+   "Delta via New York or Boston (check availability)",
+   "TAP via Lisbon"
+  ],
+  "typical_duration_h": 11,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstop from Chicago to the Azores. Fly to Boston (BOS) or Newark and connect on Azores Airlines or United; or connect via Lisbon on TAP."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "São Miguel is spread out and attractions are far apart; public transport is limited.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Right-hand traffic. Roads are narrow, winding and often foggy. Book early in summer. Many rental cars are manual. Mountain roads can be slippery.",
+  "alternatives": "Taxis and tours exist, but they are expensive; buses are infrequent."
+ },
+ "things_to_do": [
+  {
+   "name": "Sete Cidades twin crater lakes",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Check webcams; views are often cloudy."
+  },
+  {
+   "name": "Furnas hot springs and Terra Nostra Park",
+   "type": "outdoors",
+   "cost_usd": 10,
+   "time_h": 3,
+   "tip": "Soak in the iron-rich pool."
+  },
+  {
+   "name": "Whale and dolphin watching",
+   "type": "tour",
+   "cost_usd": 65,
+   "time_h": 3,
+   "tip": "Seasonal; choose operators that follow responsible guidelines."
+  },
+  {
+   "name": "Cozido das Furnas",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Stew cooked underground by volcanic steam."
+  },
+  {
+   "name": "Gorreana Tea Plantation",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Europe's oldest tea plantation; free entry."
+  },
+  {
+   "name": "Lagoa do Fogo",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Crater lake; hike down to the beach."
+  },
+  {
+   "name": "Caldeira Velha hot springs",
+   "type": "outdoors",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Natural pools in a forest."
+  },
+  {
+   "name": "Ponta Delgada old town",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Portas da Cidade and Gothic churches."
+  },
+  {
+   "name": "Canyoning or hiking with a guide",
+   "type": "tour",
+   "cost_usd": 80,
+   "time_h": 4,
+   "tip": "Rugged landscapes; follow guide advice."
+  },
+  {
+   "name": "Mosteiros and Ferraria hot springs",
+   "type": "beach",
+   "cost_usd": 8,
+   "time_h": 2,
+   "tip": "Natural ocean-heated pool; check the tide."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Cozido das Furnas",
+   "where": "Tony's or Lago das Furnas",
+   "cost_usd": 25
+  },
+  {
+   "name": "Bife à regional (Azorean steak)",
+   "where": "A Tasca or Cais 20",
+   "cost_usd": 18
+  },
+  {
+   "name": "Limpets (lapas)",
+   "where": "seafood restaurants near the Ponta Delgada marina",
+   "cost_usd": 12
+  },
+  {
+   "name": "Queijo de São Jorge",
+   "where": "Local markets",
+   "cost_usd": 8
+  },
+  {
+   "name": "Azorean tea",
+   "where": "Gorreana",
+   "cost_usd": 3
+  },
+  {
+   "name": "Pineapple liqueur",
+   "where": "Arruda Pineapple Plantation",
+   "cost_usd": 10
+  }
+ ],
+ "getting_around": "Renting a car is the easiest way to see the island. From PDL airport to Ponta Delgada's center is about 10 minutes (taxi 10-15 EUR). Local buses are infrequent; use Bolt/Uber if available (limited).",
+ "airport_transfer_usd": 12,
+ "safety": "The Azores are very safe; the main risks are weather, steep roads, and strong currents at some swimming spots. Check conditions before hiking.",
+ "traveler_digest": {
+  "loved": [
+   "Dramatic scenery and volcanic landscapes",
+   "Hot springs and whale watching",
+   "Uncrowded and relaxed",
+   "Affordable compared to mainland Europe"
+  ],
+  "complaints": [
+   "Unpredictable weather",
+   "Limited public transport",
+   "Some roads are narrow and foggy",
+   "Few direct flights from the Midwest"
+  ],
+  "tips": [
+   "Check webcams before driving to viewpoints",
+   "Rent a car early",
+   "Book whale watching in advance",
+   "Pack waterproofs"
+  ],
+  "skip": [
+   "Trying to see the island in 1 day",
+   "Peak-time viewpoint traffic"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Ponta Delgada old town, Mosteiros, Sete Cidades lakes.",
+  "Day 2: Whale watching in the morning, Lagoa do Fogo hike.",
+  "Day 3: Furnas: Terra Nostra, Caldeira Velha, cozido dinner.",
+  "Day 4: Gorreana tea, Nordeste viewpoints, drive back."
+ ]
+}

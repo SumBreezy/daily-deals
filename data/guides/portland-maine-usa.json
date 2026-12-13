@@ -1,0 +1,420 @@
+{
+ "slug": "portland-maine-usa",
+ "updated": "2026-12",
+ "wiki_title": "Portland, Maine",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 31,
+   "lo_f": 16,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold and snowy, cheapest"
+  },
+  {
+   "m": 2,
+   "hi_f": 34,
+   "lo_f": 18,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet, cheap"
+  },
+  {
+   "m": 3,
+   "hi_f": 42,
+   "lo_f": 27,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Raw, muddy, many closures"
+  },
+  {
+   "m": 4,
+   "hi_f": 53,
+   "lo_f": 36,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 2,
+   "note": "Cool, quiet shoulder season"
+  },
+  {
+   "m": 5,
+   "hi_f": 64,
+   "lo_f": 46,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring greens, comfortable"
+  },
+  {
+   "m": 6,
+   "hi_f": 73,
+   "lo_f": 55,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 3,
+   "note": "Warm, rates rising"
+  },
+  {
+   "m": 7,
+   "hi_f": 79,
+   "lo_f": 61,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, crowded"
+  },
+  {
+   "m": 8,
+   "hi_f": 78,
+   "lo_f": 60,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Busiest, highest prices"
+  },
+  {
+   "m": 9,
+   "hi_f": 70,
+   "lo_f": 52,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Great weather, crowds ease"
+  },
+  {
+   "m": 10,
+   "hi_f": 58,
+   "lo_f": 41,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 3,
+   "note": "Fall color and festivals"
+  },
+  {
+   "m": 11,
+   "hi_f": 47,
+   "lo_f": 32,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, gray, deals"
+  },
+  {
+   "m": 12,
+   "hi_f": 36,
+   "lo_f": 22,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Holiday lights, snow possible"
+  }
+ ],
+ "when_to_go": "Mid-June to mid-October is the sweet spot: warm days, ferries running, lobster shacks open. September and early October are best for fewer crowds and fall color. January to March is cold and snowy, but hotels are cheap and restaurants are cozy, though some seasonal spots close.",
+ "events": [
+  {
+   "name": "Old Port Festival",
+   "month": 6,
+   "note": "Street party in early June"
+  },
+  {
+   "name": "Fourth of July fireworks",
+   "month": 7,
+   "note": "Big Eastern Prom and harbor show"
+  },
+  {
+   "name": "Maine Craft Weekend",
+   "month": 9,
+   "note": "Open studios and makers across the state"
+  },
+  {
+   "name": "Portland Christmas Prelude",
+   "month": 12,
+   "note": "Holiday market and tree lighting in early December"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Holiday Inn by the Bay",
+   "area": "Old Port edge",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    260
+   ],
+   "known_for": "Value hotel with bay views at the edge of the waterfront; walkable to the Old Port.",
+   "good_for": [
+    "value",
+    "views"
+   ]
+  },
+  {
+   "name": "Inn at St. John",
+   "area": "Bayside",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    120,
+    220
+   ],
+   "known_for": "Century-old inn with simple rooms near the train station; some shared baths.",
+   "good_for": [
+    "value",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hilton Garden Inn Portland Downtown Waterfront",
+   "area": "Old Port",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Reliable chain right on the working waterfront with harbor views.",
+   "good_for": [
+    "families",
+    "views",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Portland Harbor Hotel",
+   "area": "Old Port",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    230,
+    400
+   ],
+   "known_for": "Courtyard hotel a block from Commercial Street with a good bar.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Press Hotel",
+   "area": "Arts District",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    260,
+    450
+   ],
+   "known_for": "Former newspaper building turned boutique hotel with a lively lobby and dining.",
+   "good_for": [
+    "couples",
+    "foodies",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Westin Portland Harborview",
+   "area": "West End",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Historic Eastland Park building with rooftop bar and harbor views.",
+   "good_for": [
+    "views",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Residence Inn Portland Downtown/Waterfront",
+   "area": "Old Port",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    230,
+    370
+   ],
+   "known_for": "Suites with kitchens and free breakfast; good for families.",
+   "good_for": [
+    "families",
+    "value"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via Newark or Washington",
+   "Delta via Boston or JFK",
+   "American via Philadelphia"
+  ],
+  "typical_duration_h": 5.0,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "booking_tip": "PWM has only limited nonstops from Chicago (American, and possibly seasonal others); fares can be high. Compare flying into Boston (BOS) and driving about 2 hours. Verify nonstop availability."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Portland itself is walkable, but the coast, Acadia and lighthouses are a drive.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 65,
+   "suv": 85,
+   "minivan": 120
+  },
+  "notes": "Drive on the right; parking in the Old Port is $20-30 or paid garages; street spaces are limited in summer. Parking meters take cards. Roads are two lanes with traffic on summer weekends; US-1 can be slow.",
+  "alternatives": "Rideshare in town; Casco Bay ferries for the islands; day tours to Acadia are long."
+ },
+ "things_to_do": [
+  {
+   "name": "Portland Head Light",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Photogenic lighthouse in Fort Williams Park, free, with a paid museum. Sunrise is the quietest."
+  },
+  {
+   "name": "Old Port stroll and Commercial Street",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Cobblestones, shops and working docks; visit early or evening."
+  },
+  {
+   "name": "Casco Bay Lines ferry to Peaks Island",
+   "type": "tour",
+   "cost_usd": 10,
+   "time_h": 3,
+   "tip": "Short ferry, rent a bike and loop the island; the mailboat cruise is a longer option."
+  },
+  {
+   "name": "Eastern Promenade and Fort Allen Park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Walk the Prom for harbor views and the Eastern Cemetery."
+  },
+  {
+   "name": "Portland Museum of Art",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Winslow Homer collection and good changing exhibits."
+  },
+  {
+   "name": "Cape Elizabeth lighthouses and Two Lights",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Pair Portland Head Light with Two Lights State Park and a lobster roll."
+  },
+  {
+   "name": "Kennebunkport day trip",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "About 45 minutes south for beaches and boutiques; crowded in summer."
+  },
+  {
+   "name": "Acadia National Park day trip",
+   "type": "daytrip",
+   "cost_usd": 35,
+   "time_h": 10,
+   "tip": "About 3 hours each way; better as an overnight. Vehicle pass $35."
+  },
+  {
+   "name": "Brewery and distillery tour",
+   "type": "nightlife",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Allagash, Bissell Brothers and others; the Maine Beer Trail map helps."
+  },
+  {
+   "name": "Whale watching from Portland or Bar Harbor",
+   "type": "tour",
+   "cost_usd": 60,
+   "time_h": 3,
+   "tip": "Summer boat tours; check the season and weather."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Lobster roll",
+   "where": "Eventide Oyster Co. or Highroller Lobster Co.",
+   "cost_usd": 25
+  },
+  {
+   "name": "Oysters and cocktails",
+   "where": "Eventide Oyster Co.",
+   "cost_usd": 30
+  },
+  {
+   "name": "Fried clams",
+   "where": "Bite into Maine in Cape Elizabeth",
+   "cost_usd": 20
+  },
+  {
+   "name": "Pastries and coffee",
+   "where": "Standard Baking Co. or Tandem Coffee",
+   "cost_usd": 6
+  },
+  {
+   "name": "Dinner splurge",
+   "where": "Fore Street or Duckfat for fries",
+   "cost_usd": 45
+  }
+ ],
+ "getting_around": "From PWM, a rideshare to downtown is about $20-25 and 10-15 minutes. Downtown Portland and the Old Port are walkable; the Greater Portland Metro bus and ferries cover the rest, but a car helps for coastal drives.",
+ "airport_transfer_usd": 22,
+ "safety": "Portland is very safe for visitors; typical risks are cobblestone ankle-twists, sudden fog, and opportunistic car break-ins. Summer ocean water is cold and has rip currents, so check conditions.",
+ "traveler_digest": {
+  "loved": [
+   "Walkable, foodie waterfront city",
+   "Lighthouses and lobster rolls",
+   "Beautiful fall colors",
+   "Easy day trips along the coast"
+  ],
+  "complaints": [
+   "Summer lodging is expensive",
+   "Weekend crowds in July and August",
+   "Limited nonstops from Chicago",
+   "Some restaurants close in winter"
+  ],
+  "tips": [
+   "Book summer lodging months ahead",
+   "Eat the lobster roll at Eventide or a shack",
+   "Visit in September for the best weather and fewer crowds",
+   "Take the ferry to an island"
+  ],
+  "skip": [
+   "Skip Acadia as a day trip; stay overnight instead",
+   "Avoid peak July and August weekends if you hate crowds"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Old Port, lobster roll lunch, Eastern Promenade",
+  "Day 2: Portland Head Light, Cape Elizabeth and Two Lights",
+  "Day 3: Casco Bay ferry to Peaks Island, craft beer tour",
+  "Day 4: Day trip to Kennebunkport or an overnight to Acadia"
+ ]
+}

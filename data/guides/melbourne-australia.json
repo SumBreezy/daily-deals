@@ -1,0 +1,431 @@
+{
+ "slug": "melbourne-australia",
+ "updated": "2026-12",
+ "wiki_title": "Melbourne",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 79,
+   "lo_f": 57,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, Australian Open"
+  },
+  {
+   "m": 2,
+   "hi_f": 79,
+   "lo_f": 58,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy, festivals"
+  },
+  {
+   "m": 3,
+   "hi_f": 75,
+   "lo_f": 55,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, Grand Prix crowds"
+  },
+  {
+   "m": 4,
+   "hi_f": 69,
+   "lo_f": 51,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool, Easter busy"
+  },
+  {
+   "m": 5,
+   "hi_f": 63,
+   "lo_f": 47,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, quieter"
+  },
+  {
+   "m": 6,
+   "hi_f": 58,
+   "lo_f": 43,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, cheap, cosy"
+  },
+  {
+   "m": 7,
+   "hi_f": 57,
+   "lo_f": 41,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Coldest, cheapest"
+  },
+  {
+   "m": 8,
+   "hi_f": 60,
+   "lo_f": 42,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, windy"
+  },
+  {
+   "m": 9,
+   "hi_f": 64,
+   "lo_f": 45,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, AFL finals"
+  },
+  {
+   "m": 10,
+   "hi_f": 68,
+   "lo_f": 48,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, Melbourne Cup near"
+  },
+  {
+   "m": 11,
+   "hi_f": 72,
+   "lo_f": 51,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, spring races"
+  },
+  {
+   "m": 12,
+   "hi_f": 76,
+   "lo_f": 54,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Summer, Christmas pricey"
+  }
+ ],
+ "when_to_go": "November-April has the nicest weather and the most events (Australian Open, Grand Prix, Melbourne Cup). Winter (June-August) is cold, wet and cheap, great for cafes and galleries. Weather swings quickly, so layer.",
+ "events": [
+  {
+   "name": "Australian Open",
+   "month": 1,
+   "note": "Tennis in January; hotels and trams very busy"
+  },
+  {
+   "name": "Melbourne International Comedy Festival",
+   "month": 4,
+   "note": "Late March-April"
+  },
+  {
+   "name": "Melbourne Cup",
+   "month": 11,
+   "note": "First Tuesday of November, public holiday in Victoria"
+  },
+  {
+   "name": "AFL Grand Final",
+   "month": 9,
+   "note": "Last Saturday of September"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Melbourne Central YHA",
+   "area": "CBD",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    100
+   ],
+   "known_for": "Hostel with private rooms and good location near Flinders Street.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Space Hotel Melbourne",
+   "area": "CBD",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    130
+   ],
+   "known_for": "Budget hotel near Flagstaff and tram lines.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Ovolo Laneways",
+   "area": "CBD",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    140,
+    240
+   ],
+   "known_for": "Design hotel in the CBD laneways with breakfast and happy hour.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Adina Apartment Hotel Melbourne Southbank",
+   "area": "Southbank",
+   "tier": "mid",
+   "style": "apartment",
+   "typical_usd": [
+    140,
+    230
+   ],
+   "known_for": "Apartment-style rooms with kitchens near Crown and the Yarra.",
+   "good_for": [
+    "families",
+    "value"
+   ]
+  },
+  {
+   "name": "The Westin Melbourne",
+   "area": "CBD",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Elegant hotel opposite Federation Square with a swimming pool.",
+   "good_for": [
+    "luxury",
+    "business"
+   ]
+  },
+  {
+   "name": "Park Hyatt Melbourne",
+   "area": "East Melbourne",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Quiet luxury near Fitzroy Gardens and the MCG.",
+   "good_for": [
+    "luxury",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hotel Windsor",
+   "area": "East Melbourne",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Historic Victorian hotel on Spring Street, famous for afternoon tea.",
+   "good_for": [
+    "couples",
+    "luxury"
+   ]
+  },
+  {
+   "name": "QT Melbourne",
+   "area": "CBD",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Flamboyant design hotel in the Hardware Lane area.",
+   "good_for": [
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Qantas via Dallas or Los Angeles",
+   "United via San Francisco or LAX",
+   "American via Dallas",
+   "Delta via LAX"
+  ],
+  "typical_duration_h": 22,
+  "cheapest_months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "priciest_months": [
+   12,
+   1,
+   4
+  ],
+  "booking_tip": "No Chicago nonstops; connect via LAX, SFO or DFW (often 1 stop). Airlines like Qantas or Delta/Virgin Australia connect easily to MEL. Midyear is cheapest; Christmas and the Australian Open spike prices."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "CBD is tram-friendly; rent for the Great Ocean Road.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 120
+  },
+  "notes": "Drive on the left; hook turns in the CBD can be confusing. Tolls are electronic; ask for an e-tag.",
+  "alternatives": "Trams (free in CBD), trains, ride share, V/Line to regional towns."
+ },
+ "things_to_do": [
+  {
+   "name": "Laneways and street art",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Hosier Lane and Degraves Street."
+  },
+  {
+   "name": "Great Ocean Road and Twelve Apostles",
+   "type": "daytrip",
+   "cost_usd": 90,
+   "time_h": 12,
+   "tip": "Best with a driver or tour; long day."
+  },
+  {
+   "name": "Queen Victoria Market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Closed Mondays/Wednesdays; try the doughnuts."
+  },
+  {
+   "name": "Phillip Island penguin parade",
+   "type": "daytrip",
+   "cost_usd": 35,
+   "time_h": 9,
+   "tip": "Tickets sell out in summer; dress warmly."
+  },
+  {
+   "name": "Royal Botanic Gardens",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Great for picnics."
+  },
+  {
+   "name": "National Gallery of Victoria",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free permanent collection."
+  },
+  {
+   "name": "MCG tour or AFL game",
+   "type": "sight",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "AFL season runs March-September."
+  },
+  {
+   "name": "St Kilda Beach and Luna Park",
+   "type": "family",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Evenings and penguins at the pier."
+  },
+  {
+   "name": "Yarra Valley wine day",
+   "type": "daytrip",
+   "cost_usd": 100,
+   "time_h": 9,
+   "tip": "Book a tour or drive with a designated driver."
+  },
+  {
+   "name": "Coffee crawl in Fitzroy",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Try Hardware Societe and Seven Seeds."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Flat white",
+   "where": "Seven Seeds or Market Lane",
+   "cost_usd": 4
+  },
+  {
+   "name": "Dumplings",
+   "where": "Hu Tong or Shanghai Street",
+   "cost_usd": 12
+  },
+  {
+   "name": "Brunch",
+   "where": "Hardware Societe",
+   "cost_usd": 18
+  },
+  {
+   "name": "Vietnamese food",
+   "where": "Victoria Street, Richmond",
+   "cost_usd": 10
+  },
+  {
+   "name": "Pie and chips",
+   "where": "Local bakeries",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "Trams are the heart of Melbourne; the CBD is a free tram zone. Myki cards or contactless payments work on trams and trains. SkyBus from Tullamarine to Southern Cross costs about $14-18; taxis cost $50-70.",
+ "airport_transfer_usd": 15,
+ "safety": "Melbourne is safe; watch for pickpockets at Flinders Street and Southern Cross at night. Weather changes quickly, so carry layers and a rain jacket.",
+ "traveler_digest": {
+  "loved": [
+   "Coffee and laneway culture",
+   "Great food and arts",
+   "Easy trams",
+   "Great Ocean Road"
+  ],
+  "complaints": [
+   "Unpredictable weather",
+   "Pricey",
+   "Great Ocean Road is a long day",
+   "Ticket costs for events"
+  ],
+  "tips": [
+   "Stay in the CBD or Fitzroy",
+   "Layer for four seasons in a day",
+   "Overnight on the Great Ocean Road if possible",
+   "Book penguin tickets early"
+  ],
+  "skip": [
+   "Great Ocean Road as a rushed single-day trip",
+   "Peak summer events if on a budget",
+   "Tourist-trap Southbank restaurants"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, Federation Square, laneways",
+  "Day 2: Queen Vic Market, NGV, Fitzroy cafes",
+  "Day 3: Great Ocean Road (tour or overnight)",
+  "Day 4: St Kilda, Phillip Island penguins"
+ ]
+}

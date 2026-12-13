@@ -1,0 +1,406 @@
+{
+ "slug": "faro-portugal",
+ "wiki_title": "Faro, Portugal",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 62,
+   "lo_f": 47,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, quiet, many places closed"
+  },
+  {
+   "m": 2,
+   "hi_f": 64,
+   "lo_f": 48,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Almond blossom, cheap"
+  },
+  {
+   "m": 3,
+   "hi_f": 67,
+   "lo_f": 51,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Warm days, spring green"
+  },
+  {
+   "m": 4,
+   "hi_f": 70,
+   "lo_f": 54,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easter and walking season"
+  },
+  {
+   "m": 5,
+   "hi_f": 75,
+   "lo_f": 57,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, great beach weather"
+  },
+  {
+   "m": 6,
+   "hi_f": 80,
+   "lo_f": 62,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, busy, books up"
+  },
+  {
+   "m": 7,
+   "hi_f": 85,
+   "lo_f": 65,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, expensive"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 66,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hottest and most crowded"
+  },
+  {
+   "m": 9,
+   "hi_f": 81,
+   "lo_f": 63,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, fewer people"
+  },
+  {
+   "m": 10,
+   "hi_f": 74,
+   "lo_f": 59,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mellow and good value"
+  },
+  {
+   "m": 11,
+   "hi_f": 67,
+   "lo_f": 52,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, quiet, some closures"
+  },
+  {
+   "m": 12,
+   "hi_f": 63,
+   "lo_f": 48,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, festive, low crowds"
+  }
+ ],
+ "when_to_go": "May-June and September-October are the sweet spot: warm, sunny, and beaches uncrowded. July-August is hot, packed and priciest. Winter is mild but many beachfront businesses close.",
+ "events": [
+  {
+   "name": "Festival F in Faro",
+   "month": 9,
+   "note": "Music festival; check dates"
+  },
+  {
+   "name": "Almond blossom season",
+   "month": 2,
+   "note": "Pink-white orchards inland"
+  },
+  {
+   "name": "Sardine Festival, Portimao",
+   "month": 8,
+   "note": "Grilled sardines and music"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Faro",
+   "area": "Faro center",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    65,
+    120
+   ],
+   "known_for": "Modern, simple hotel on Faro's marina with a rooftop bar.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "ibis Faro Algarve",
+   "area": "Faro airport area",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    100
+   ],
+   "known_for": "Practical airport-side option for early flights.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Eva",
+   "area": "Faro marina",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Faro waterfront hotel with a rooftop pool; easy base for the old town.",
+   "good_for": [
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Pousada Convento de Tavira",
+   "area": "Tavira",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Converted convent in Tavira's old town with a pool and courtyard.",
+   "good_for": [
+    "couples",
+    "quiet",
+    "pool"
+   ]
+  },
+  {
+   "name": "Vila Vita Parc Resort and Spa",
+   "area": "Porches (near Carvoeiro)",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    600
+   ],
+   "known_for": "Clifftop resort with private beach access, spas and multiple restaurants.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "families"
+   ]
+  },
+  {
+   "name": "Conrad Algarve",
+   "area": "Quinta do Lago",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Golf and beach resort in a lagoon setting near Faro airport.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Pine Cliffs Resort",
+   "area": "Albufeira",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    600
+   ],
+   "known_for": "Large clifftop resort with kids' club and golf, popular with families.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "TAP via Lisbon",
+   "United via Newark then Lisbon or Europe",
+   "Delta via JFK/Amsterdam",
+   "Iberia via Madrid"
+  ],
+  "typical_duration_h": 13,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstop from Chicago that I can confirm; it is often cheaper and faster to fly into Lisbon and take a cheap domestic flight or the train."
+ },
+ "car": {
+  "needed": "essential",
+  "why": "Beaches, cliffs and villages are spread out and buses are slow.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 65,
+   "minivan": 90
+  },
+  "notes": "Drive on the right. The A22 is electronic-toll only; rent a Via Verde transponder with the car. Book small cars; parking in resort towns is tight in summer. Check insurance excess and whether the transponder is included.",
+  "alternatives": "Trains along the coast (Faro-Lagos-Tavira), buses (Rede Expressos), and taxis/boat tours for single sights."
+ },
+ "things_to_do": [
+  {
+   "name": "Benagil sea cave by kayak or boat",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 2.5,
+   "tip": "Go early; the cave swim access is regulated and boat tours are popular."
+  },
+  {
+   "name": "Seven Hanging Valleys trail",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3.5,
+   "tip": "Clifftop walk from Marinha to Carvoeiro; start before 10am."
+  },
+  {
+   "name": "Ponta da Piedade cliffs in Lagos",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 1.5,
+   "tip": "Boat or kayak into the grottoes; calm mornings are best."
+  },
+  {
+   "name": "Tavira old town and island beach",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 5,
+   "tip": "Ferry to Ilha de Tavira; bring water and shade."
+  },
+  {
+   "name": "Ria Formosa boat trip",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Tours leave from Faro or Olhao; good for birds and islands."
+  },
+  {
+   "name": "Faro old town and Capela dos Ossos",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Compact; pair with the marina walk."
+  },
+  {
+   "name": "Sagres and Cabo de Sao Vicente",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 4,
+   "tip": "Dramatic cliffs; sunset is popular."
+  },
+  {
+   "name": "Silves castle",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1.5,
+   "tip": "Red sandstone castle inland; easy stop."
+  },
+  {
+   "name": "Algarve coastal beach hop",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Praia da Marinha, Praia do Camilo, Dona Ana."
+  },
+  {
+   "name": "Cataplana seafood dinner",
+   "type": "food",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Order the seafood stew for two in Olhao or Tavira."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Cataplana de marisco",
+   "where": "Seafood restaurants in Olhao or Tavira",
+   "cost_usd": 35
+  },
+  {
+   "name": "Grilled sardines or dourada",
+   "where": "Beach-side restaurantes",
+   "cost_usd": 16
+  },
+  {
+   "name": "Cheese and pastry (pastel de nata)",
+   "where": "Local pastelarias",
+   "cost_usd": 2
+  },
+  {
+   "name": "Medronho and fig/almond sweets",
+   "where": "Markets and cafes",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "A rental car is the practical choice for beaches and villages. From Faro airport a taxi to Faro center costs about 12-15 EUR and takes 10 minutes; buses 16 and 14 run to town cheaply. Trains run along the coast between Lagos, Faro and Tavira.",
+ "airport_transfer_usd": 15,
+ "safety": "The Algarve is safe, with petty theft from parked rental cars at beaches and viewpoints. Cliff edges are unfenced; stay back, and mind rip currents on Atlantic beaches.",
+ "traveler_digest": {
+  "loved": [
+   "Golden cliffs, sea caves and a long beach season",
+   "Good value outside summer",
+   "Easy day trips from a single base"
+  ],
+  "complaints": [
+   "August is crowded and pricey",
+   "Some resort towns feel touristy",
+   "Hard to get around without a car"
+  ],
+  "tips": [
+   "Base in Lagos, Tavira or Carvoeiro",
+   "Book Benagil tours early",
+   "Rent a transponder for the A22"
+  ],
+  "skip": [
+   "Skip peak-season Albufeira strip if you want quiet",
+   "Do not overpack stops in one day"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Faro old town, marina and Ria Formosa boat",
+  "Day 2: Drive west to Benagil, Seven Hanging Valleys walk",
+  "Day 3: Lagos and Ponta da Piedade, beach time",
+  "Day 4: Tavira and Ilha de Tavira",
+  "Day 5: Sagres and Cabo de Sao Vicente sunset"
+ ],
+ "updated": "2026-12"
+}

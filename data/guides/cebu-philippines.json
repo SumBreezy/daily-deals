@@ -1,0 +1,435 @@
+{
+ "slug": "cebu-philippines",
+ "updated": "2026-12",
+ "wiki_title": "Cebu",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 86,
+   "lo_f": 76,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak season, Sinulog crowds"
+  },
+  {
+   "m": 2,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and sunny, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and dry, great diving"
+  },
+  {
+   "m": 4,
+   "hi_f": 90,
+   "lo_f": 78,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, Holy Week crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Start of wetter season"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Humid, showers, fewer tourists"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Showers, lower prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Typhoon edge risk, cheap"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, shoulder season"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rains easing"
+  },
+  {
+   "m": 12,
+   "hi_f": 86,
+   "lo_f": 77,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Festive Christmas, pricey"
+  }
+ ],
+ "when_to_go": "December to May is the best window for island hopping, Moalboal sardines and Bohol. The sardine run is year-round, and June-October is rainier with typhoon risk (central Visayas is less exposed than Luzon). Avoid Sinulog week (January) unless you want the party.",
+ "events": [
+  {
+   "name": "Sinulog Festival",
+   "month": 1,
+   "note": "Third Sunday of January, huge street dancing; book early"
+  },
+  {
+   "name": "Holy Week",
+   "month": 4,
+   "note": "Beaches very busy; some services close"
+  },
+  {
+   "name": "Pasko (Christmas) season",
+   "month": 12,
+   "note": "Festive lights, pricier flights"
+  },
+  {
+   "name": "Bohol Sandugo Festival",
+   "month": 7,
+   "note": "Cultural events in Tagbilaran"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Mad Monkey Hostel Cebu",
+   "area": "Cebu City",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    18,
+    50
+   ],
+   "known_for": "Social hostel with private rooms and tour desk.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Red Planet Cebu",
+   "area": "Cebu City",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    40,
+    70
+   ],
+   "known_for": "Simple clean rooms in the city; good for a night pre-flight.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Quest Hotel & Conference Center Cebu",
+   "area": "Cebu City",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Large city hotel close to Ayala Center with pool.",
+   "good_for": [
+    "business",
+    "pool"
+   ]
+  },
+  {
+   "name": "Radisson Blu Cebu",
+   "area": "Cebu City",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    160
+   ],
+   "known_for": "Modern waterfront hotel near the port with good breakfast.",
+   "good_for": [
+    "business",
+    "views"
+   ]
+  },
+  {
+   "name": "Crimson Resort and Spa Mactan",
+   "area": "Mactan Island",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Beach resort with pools and watersports near the airport.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Shangri-La Mactan Cebu",
+   "area": "Mactan Island",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Large luxury resort with private beach and a swim-up pool.",
+   "good_for": [
+    "luxury",
+    "families",
+    "beach"
+   ]
+  },
+  {
+   "name": "Plantation Bay Resort and Spa",
+   "area": "Mactan Island",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Lagoon-style resort with multiple pools; great for families.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Club Serena Resort Moalboal",
+   "area": "Moalboal",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Beachfront resort near Panagsama for diving and snorkelling.",
+   "good_for": [
+    "beach",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Philippine Airlines via Manila or LAX/SFO",
+   "Korean Air via Seoul then to Cebu",
+   "Cathay or Japan Airlines via Asia hub",
+   "United via Tokyo then Manila"
+  ],
+  "typical_duration_h": 21,
+  "cheapest_months": [
+   2,
+   3,
+   5,
+   6,
+   9
+  ],
+  "priciest_months": [
+   11,
+   12,
+   1,
+   4
+  ],
+  "booking_tip": "No Chicago nonstops. Cheapest approach is usually a cheap fare to Manila and a short domestic flight on Cebu Pacific or PAL (about $50-100). Book domestic legs separately only with a long layover buffer."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Hire cars with drivers for day trips; self-driving is rough outside the city.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 75,
+   "minivan": 95
+  },
+  "notes": "Driving is on the right, but traffic and road conditions are chaotic; many tourists rent car and driver for $60-90 a day. Grab works in the city and Mactan.",
+  "alternatives": "Grab, taxis, ferries, buses to Moalboal (3 hours), van tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Moalboal sardine run snorkel",
+   "type": "outdoors",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Swim just offshore at Panagsama Beach; early morning is best, avoid touching sardines."
+  },
+  {
+   "name": "Kawasan Falls canyoneering",
+   "type": "tour",
+   "cost_usd": 30,
+   "time_h": 6,
+   "tip": "Book a licensed outfitter; wear secure water shoes."
+  },
+  {
+   "name": "Bohol Chocolate Hills and tarsier",
+   "type": "daytrip",
+   "cost_usd": 75,
+   "time_h": 10,
+   "tip": "Ferry from Cebu to Tagbilaran takes about 2 hours; hire a driver on arrival."
+  },
+  {
+   "name": "Sirao Peak and Temple of Leah",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Great city views but crowded at sunset."
+  },
+  {
+   "name": "Magellan's Cross and Basilica del Santo Nino",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Dress modestly; combine with Fort San Pedro."
+  },
+  {
+   "name": "Mactan beach hopping",
+   "type": "beach",
+   "cost_usd": 20,
+   "time_h": 4,
+   "tip": "Use a hotel or tour boat; note some islands are crowded."
+  },
+  {
+   "name": "Oslob whale sharks",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Feeding-based tours are controversial; consider alternatives."
+  },
+  {
+   "name": "Lechon Cebu feast",
+   "type": "food",
+   "cost_usd": 12,
+   "time_h": 1.5,
+   "tip": "Try Zubuchon or CNT Lechon for crisp skin."
+  },
+  {
+   "name": "Siquijor day trip",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 10,
+   "tip": "Needs overnight ideally; quiet and scenic."
+  },
+  {
+   "name": "Siargao surf trip",
+   "type": "tour",
+   "cost_usd": 120,
+   "time_h": 24,
+   "tip": "Flies from Cebu; plan 3+ nights."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Lechon Cebu",
+   "where": "Zubuchon or CNT Lechon",
+   "cost_usd": 12
+  },
+  {
+   "name": "Chicken inasal",
+   "where": "Local grill houses",
+   "cost_usd": 6
+  },
+  {
+   "name": "Puso (hanging rice) with grilled pork",
+   "where": "Larsian BBQ",
+   "cost_usd": 6
+  },
+  {
+   "name": "Fresh mangoes",
+   "where": "Mactan or Cebu markets",
+   "cost_usd": 3
+  },
+  {
+   "name": "Seafood grill",
+   "where": "Seaside restaurants in Moalboal",
+   "cost_usd": 15
+  }
+ ],
+ "getting_around": "Within Cebu City use Grab or taxis; for Moalboal take a bus from the South Bus Terminal (about 3 hours, $3-5) or hire a driver. Ferries to Bohol run from Pier 1 and take about 2 hours. From Mactan-Cebu airport, taxis or Grab to the city cost $8-15.",
+ "airport_transfer_usd": 12,
+ "safety": "Petty theft, motorbike traffic and rough roads are the main risks; use Grab and avoid isolated roads at night. Boat operators sometimes cut corners on safety: check life jackets, weather and avoid typhoon-season sea crossings.",
+ "traveler_digest": {
+  "loved": [
+   "Easy hub for sardine runs, waterfalls and Bohol",
+   "Friendly, English-speaking locals",
+   "Cheap domestic flights and ferries",
+   "Relaxed diving at Moalboal"
+  ],
+  "complaints": [
+   "Traffic and rough roads",
+   "Heat and humidity",
+   "Crowded tourist spots",
+   "Some touristy animal experiences"
+  ],
+  "tips": [
+   "Base in Moalboal for 2-3 nights, not just a day trip",
+   "Skip feeding-based whale shark tours",
+   "Book ferries to Bohol online in peak season",
+   "Carry cash for rural areas"
+  ],
+  "skip": [
+   "Cebu City as a long stay",
+   "August-October rainy season for beaches",
+   "Oslob feeding tours"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Cebu City sights and lechon dinner",
+  "Day 2: Transfer to Moalboal, sardine snorkel at sunset",
+  "Day 3: Kawasan Falls canyoneering",
+  "Day 4: Ferry to Bohol, Chocolate Hills and tarsier"
+ ]
+}

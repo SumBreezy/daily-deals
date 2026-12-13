@@ -1,0 +1,414 @@
+{
+ "slug": "johannesburg-south-africa",
+ "updated": "2026-12",
+ "wiki_title": "Johannesburg",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 79,
+   "lo_f": 62,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, thunderstorms, wet"
+  },
+  {
+   "m": 2,
+   "hi_f": 78,
+   "lo_f": 61,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy afternoons"
+  },
+  {
+   "m": 3,
+   "hi_f": 76,
+   "lo_f": 59,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, easing rain"
+  },
+  {
+   "m": 4,
+   "hi_f": 72,
+   "lo_f": 54,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, mild, good value"
+  },
+  {
+   "m": 5,
+   "hi_f": 67,
+   "lo_f": 48,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, cool, game viewing starts"
+  },
+  {
+   "m": 6,
+   "hi_f": 63,
+   "lo_f": 43,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and cold nights"
+  },
+  {
+   "m": 7,
+   "hi_f": 64,
+   "lo_f": 43,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak safari season"
+  },
+  {
+   "m": 8,
+   "hi_f": 68,
+   "lo_f": 47,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak safari, dry"
+  },
+  {
+   "m": 9,
+   "hi_f": 73,
+   "lo_f": 52,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, still dry"
+  },
+  {
+   "m": 10,
+   "hi_f": 76,
+   "lo_f": 56,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warming, rains begin"
+  },
+  {
+   "m": 11,
+   "hi_f": 76,
+   "lo_f": 59,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Humid with storms"
+  },
+  {
+   "m": 12,
+   "hi_f": 78,
+   "lo_f": 61,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Summer storms, holiday busy"
+  }
+ ],
+ "when_to_go": "May to Sep is dry and cool, with the best game viewing in Kruger. Johannesburg itself is pleasant most of the year, with summer thunderstorms in the afternoon. Christmas and Easter are busy.",
+ "events": [
+  {
+   "name": "Joburg Day",
+   "month": 9,
+   "note": "Free city events and tours"
+  },
+  {
+   "name": "Africa Day",
+   "month": 5,
+   "note": "Pan-African culture events"
+  },
+  {
+   "name": "Johannesburg Arts Alive",
+   "month": 9,
+   "note": "Month-long arts festival"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Curiocity Backpackers",
+   "area": "Maboneng",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    80
+   ],
+   "known_for": "Social hostel with private rooms in Maboneng.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "City Lodge Hotel Sandton Morningside",
+   "area": "Sandton",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Reliable chain hotel near Gautrain and malls.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Protea Hotel Fire & Ice Melrose Arch",
+   "area": "Melrose Arch",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Design hotel in walkable Melrose Arch.",
+   "good_for": [
+    "walkable",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Radisson Blu Gautrain Sandton",
+   "area": "Sandton",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    210
+   ],
+   "known_for": "Modern hotel above the Gautrain station.",
+   "good_for": [
+    "business",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hyatt Regency Johannesburg Rosebank",
+   "area": "Rosebank",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    300
+   ],
+   "known_for": "Hotel near Rosebank malls and Gautrain.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Saxon Hotel, Villas & Spa",
+   "area": "Sandhurst",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    400,
+    800
+   ],
+   "known_for": "Luxurious hotel where Mandela finished his memoir.",
+   "good_for": [
+    "luxury",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Four Seasons Hotel The Westcliff",
+   "area": "Westcliff",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Hillside hotel with views and a pool.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta (nonstop to JNB)",
+   "United via Newark or Washington",
+   "Qatar Airways via Doha",
+   "Emirates via Dubai"
+  ],
+  "typical_duration_h": 18,
+  "cheapest_months": [
+   3,
+   4,
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstops from Chicago. Most routes connect via Atlanta (Delta nonstop to JNB), Washington, or Gulf hubs. Check the airport code: OR Tambo is JNB."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Johannesburg is very spread out and public transit is limited; rideshare covers Sandton and Rosebank.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 65,
+   "minivan": 95
+  },
+  "notes": "Drive on the left. Keep doors locked, windows up and valuables out of sight; use secure parking. Avoid driving at night in unfamiliar areas.",
+  "alternatives": "Uber, Gautrain, organised tours, safaris booked as packages."
+ },
+ "things_to_do": [
+  {
+   "name": "Kruger National Park safari",
+   "type": "tour",
+   "cost_usd": 250,
+   "time_h": 24,
+   "tip": "Book lodges or a guided safari; self-drive is possible."
+  },
+  {
+   "name": "Apartheid Museum",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 3,
+   "tip": "One of the best museums in Africa."
+  },
+  {
+   "name": "Soweto and Mandela House",
+   "type": "tour",
+   "cost_usd": 50,
+   "time_h": 4,
+   "tip": "Guided tours with a local guide."
+  },
+  {
+   "name": "Maboneng district",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Art galleries, cafes and Sunday market."
+  },
+  {
+   "name": "Cradle of Humankind",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Maropeng museum and caves."
+  },
+  {
+   "name": "Constitution Hill",
+   "type": "museum",
+   "cost_usd": 8,
+   "time_h": 2,
+   "tip": "Former prison complex and court."
+  },
+  {
+   "name": "Lion and Safari Park",
+   "type": "family",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Close encounters; check ethics."
+  },
+  {
+   "name": "Gold Reef City",
+   "type": "family",
+   "cost_usd": 25,
+   "time_h": 4,
+   "tip": "Theme park and gold mine tour."
+  },
+  {
+   "name": "Neighbourgoods Market",
+   "type": "food",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Saturday market in Braamfontein."
+  },
+  {
+   "name": "Rosebank Sunday Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Crafts and street food."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Braai (barbecue)",
+   "where": "Local restaurants",
+   "cost_usd": 20
+  },
+  {
+   "name": "Bunny chow",
+   "where": "Local spots",
+   "cost_usd": 5
+  },
+  {
+   "name": "Biltong",
+   "where": "Shops",
+   "cost_usd": 5
+  },
+  {
+   "name": "Kota (spaza sandwich)",
+   "where": "Soweto",
+   "cost_usd": 3
+  },
+  {
+   "name": "Pap and boerewors",
+   "where": "Local restaurants",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "From JNB, the Gautrain to Sandton takes about 15 minutes and costs about $15, while Uber is about $20 to $30. Use Uber for all trips, as public buses are unreliable and walking is limited. Kruger usually needs a flight or long drive.",
+ "airport_transfer_usd": 25,
+ "safety": "Johannesburg has high crime rates; stick to tourist areas, use Uber, and avoid walking at night. Do not display phones or jewelry, and lock car doors when driving.",
+ "traveler_digest": {
+  "loved": [
+   "Great safari access",
+   "Powerful history",
+   "Friendly people",
+   "Good value dining"
+  ],
+  "complaints": [
+   "Safety concerns",
+   "Spread out and car-dependent",
+   "Not a typical beach destination",
+   "Load-shedding"
+  ],
+  "tips": [
+   "Use Uber",
+   "Stay in Sandton or Rosebank",
+   "Book tours with reputable operators",
+   "Combine with Kruger and Cape Town"
+  ],
+  "skip": [
+   "Walking around downtown at night",
+   "Cheap safari deals"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Sandton or Rosebank rest.",
+  "Day 2: Apartheid Museum, Constitution Hill.",
+  "Day 3: Soweto tour.",
+  "Day 4: Cradle of Humankind or Maboneng.",
+  "Day 5: Fly to Kruger for safari."
+ ]
+}

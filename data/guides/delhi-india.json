@@ -1,0 +1,436 @@
+{
+ "slug": "delhi-india",
+ "updated": "2026-12",
+ "wiki_title": "Delhi",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 68,
+   "lo_f": 46,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cold mornings, fog, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 73,
+   "lo_f": 51,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, Holi near end"
+  },
+  {
+   "m": 3,
+   "hi_f": 84,
+   "lo_f": 60,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, good for sights"
+  },
+  {
+   "m": 4,
+   "hi_f": 95,
+   "lo_f": 70,
+   "rain_days": 2,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, tourist numbers drop"
+  },
+  {
+   "m": 5,
+   "hi_f": 102,
+   "lo_f": 78,
+   "rain_days": 3,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, 100F+"
+  },
+  {
+   "m": 6,
+   "hi_f": 102,
+   "lo_f": 82,
+   "rain_days": 4,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, pre-monsoon humid"
+  },
+  {
+   "m": 7,
+   "hi_f": 95,
+   "lo_f": 80,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Monsoon starts, humid"
+  },
+  {
+   "m": 8,
+   "hi_f": 93,
+   "lo_f": 79,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Monsoon, humid, cheap"
+  },
+  {
+   "m": 9,
+   "hi_f": 92,
+   "lo_f": 75,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Humid, monsoon ending"
+  },
+  {
+   "m": 10,
+   "hi_f": 91,
+   "lo_f": 66,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, Diwali, smog starts"
+  },
+  {
+   "m": 11,
+   "hi_f": 82,
+   "lo_f": 55,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cooler, heavy smog risk"
+  },
+  {
+   "m": 12,
+   "hi_f": 72,
+   "lo_f": 47,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cold, fog, smog, busy"
+  }
+ ],
+ "when_to_go": "October-March is the main season: sunny and mild for Delhi, Agra and Jaipur. November-January can bring heavy smog, so check air quality, and it is cold in the mornings. April-June is blazing hot, and July-September is humid monsoon.",
+ "events": [
+  {
+   "name": "Republic Day",
+   "month": 1,
+   "note": "Jan 26 parade on Rajpath/Kartavya Path; tight security"
+  },
+  {
+   "name": "Holi",
+   "month": 3,
+   "note": "Colour festival; dress for stains and avoid roadside crowds"
+  },
+  {
+   "name": "Diwali",
+   "month": 11,
+   "note": "Lights and fireworks, pricey and busy; smog worse after"
+  },
+  {
+   "name": "Delhi Book Fair / Surajkund Mela",
+   "month": 2,
+   "note": "Regional crafts fair just outside Delhi"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Zostel Delhi",
+   "area": "Paharganj",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    10,
+    35
+   ],
+   "known_for": "Social hostel with dorms and private rooms, easy metro access.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Bloomrooms @ Janpath",
+   "area": "Connaught Place",
+   "tier": "budget",
+   "style": "design",
+   "typical_usd": [
+    40,
+    80
+   ],
+   "known_for": "Bright, tidy rooms steps from Connaught Place and the metro.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Maidens Hotel",
+   "area": "Civil Lines",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "1900s heritage hotel with a pool and garden, close to Old Delhi.",
+   "good_for": [
+    "quiet",
+    "couples"
+   ]
+  },
+  {
+   "name": "Haveli Hauz Khas",
+   "area": "Hauz Khas",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Guesthouse-style boutique in the lively Hauz Khas village.",
+   "good_for": [
+    "walkable",
+    "foodies"
+   ]
+  },
+  {
+   "name": "The Imperial New Delhi",
+   "area": "Janpath",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Art Deco 1936 grand hotel with garden and afternoon tea.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Oberoi, New Delhi",
+   "area": "Lodhi Road",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Polished luxury hotel near Lodhi Garden with fine dining.",
+   "good_for": [
+    "luxury"
+   ]
+  },
+  {
+   "name": "Taj Mahal Hotel New Delhi",
+   "area": "Mansingh Road",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Established luxury hotel with excellent restaurants near India Gate.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Roseate House New Delhi",
+   "area": "Aerocity",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    140,
+    240
+   ],
+   "known_for": "Modern design hotel convenient to the airport.",
+   "good_for": [
+    "business",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Air India"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air India via Newark or JFK",
+   "United via Newark",
+   "Lufthansa via Frankfurt",
+   "Emirates via Dubai"
+  ],
+  "typical_duration_h": 17,
+  "cheapest_months": [
+   2,
+   3,
+   4,
+   9,
+   10,
+   11
+  ],
+  "priciest_months": [
+   12,
+   1,
+   6,
+   7
+  ],
+  "booking_tip": "Air India flies nonstop from ORD (check current schedule and frequency). Otherwise connect in Europe or the Gulf. E-visa must be applied online at indianvisaonline.gov.in at least 4 days before travel."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Traffic is chaotic and driving is stressful; use drivers and apps.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 75,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Driving on the left; hiring a car with driver for day trips costs $50-100. Delhi to Agra on the Yamuna Expressway is about 3 hours with tolls. Rates shown are for a car with driver (chauffeur), the practical option.",
+  "alternatives": "Delhi Metro, Uber/Ola, auto-rickshaws, trains to Agra and Jaipur."
+ },
+ "things_to_do": [
+  {
+   "name": "Humayun's Tomb",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 2,
+   "tip": "Peaceful Mughal tomb complex; go in the morning."
+  },
+  {
+   "name": "Red Fort",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 2,
+   "tip": "Tickets by QR; bring passport; closed Mondays."
+  },
+  {
+   "name": "Old Delhi food walk",
+   "type": "food",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Chandni Chowk with a guide; try parathas and chaat."
+  },
+  {
+   "name": "Jama Masjid",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1,
+   "tip": "Modest dress and cover shoulders."
+  },
+  {
+   "name": "Qutub Minar",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 1.5,
+   "tip": "Go early to avoid heat and crowds."
+  },
+  {
+   "name": "Taj Mahal sunrise day trip from Delhi",
+   "type": "daytrip",
+   "cost_usd": 90,
+   "time_h": 12,
+   "tip": "Gatimaan Express train leaves 8am; or hire a driver."
+  },
+  {
+   "name": "Jaipur day trip or overnight",
+   "type": "daytrip",
+   "cost_usd": 100,
+   "time_h": 12,
+   "tip": "Amber Fort, City Palace, Hawa Mahal."
+  },
+  {
+   "name": "India Gate and Rashtrapati Bhavan",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Evening is best; security checks."
+  },
+  {
+   "name": "Lodhi Garden",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Locals jog and relax here."
+  },
+  {
+   "name": "Akshardham Temple",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "No phones or cameras allowed; check dress rules."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Butter chicken",
+   "where": "Moti Mahal or Gulati",
+   "cost_usd": 10
+  },
+  {
+   "name": "Chole bhature",
+   "where": "Sitaram Diwan Chand",
+   "cost_usd": 3
+  },
+  {
+   "name": "Parathas",
+   "where": "Paranthe Wali Gali",
+   "cost_usd": 4
+  },
+  {
+   "name": "Kebabs",
+   "where": "Karim's near Jama Masjid",
+   "cost_usd": 10
+  },
+  {
+   "name": "Chaat",
+   "where": "Natraj Dahi Bhalla",
+   "cost_usd": 2
+  }
+ ],
+ "getting_around": "Delhi Metro is excellent: clean, cheap and air-conditioned, with an airport line to New Delhi station. Uber/Ola and auto-rickshaws are everywhere; agree on meters. An official taxi from the airport to central Delhi costs $7-12.",
+ "airport_transfer_usd": 12,
+ "safety": "Common issues are tourist scams (touts who say attractions are closed, gem shops, overcharging rickshaws), pickpockets and air pollution in winter. Drink only bottled water, eat hot cooked food and use a reliable pharmacy for stomach issues.",
+ "traveler_digest": {
+  "loved": [
+   "Incredible history and food",
+   "Cheap, great Metro",
+   "Gateway to Taj Mahal and Jaipur",
+   "Warm hospitality"
+  ],
+  "complaints": [
+   "Smog in winter",
+   "Touts and scams",
+   "Crowds and noise",
+   "Heat in summer"
+  ],
+  "tips": [
+   "Travel October-March",
+   "Book Taj Mahal train ahead",
+   "Use Uber/Ola, not unmarked taxis",
+   "Check AQI and carry an N95"
+  ],
+  "skip": [
+   "May-June heat",
+   "Unofficial airport taxis",
+   "Gem shop 'tours'"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, Connaught Place stroll and dinner",
+  "Day 2: Humayun's Tomb, Qutub Minar, India Gate",
+  "Day 3: Old Delhi food walk, Red Fort, Jama Masjid",
+  "Day 4: Agra day trip for Taj Mahal sunrise"
+ ]
+}

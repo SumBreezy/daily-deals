@@ -1,0 +1,461 @@
+{
+ "slug": "dallas-usa",
+ "updated": "2026-12",
+ "wiki_title": "Dallas",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 57,
+   "lo_f": 37,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 61,
+   "lo_f": 40,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, cheap"
+  },
+  {
+   "m": 3,
+   "hi_f": 69,
+   "lo_f": 48,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, spring"
+  },
+  {
+   "m": 4,
+   "hi_f": 77,
+   "lo_f": 56,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, storms possible"
+  },
+  {
+   "m": 5,
+   "hi_f": 84,
+   "lo_f": 65,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, wet"
+  },
+  {
+   "m": 6,
+   "hi_f": 92,
+   "lo_f": 73,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot"
+  },
+  {
+   "m": 7,
+   "hi_f": 96,
+   "lo_f": 77,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, dry"
+  },
+  {
+   "m": 8,
+   "hi_f": 97,
+   "lo_f": 77,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, dry"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 69,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm"
+  },
+  {
+   "m": 10,
+   "hi_f": 79,
+   "lo_f": 58,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, State Fair"
+  },
+  {
+   "m": 11,
+   "hi_f": 67,
+   "lo_f": 47,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool"
+  },
+  {
+   "m": 12,
+   "hi_f": 58,
+   "lo_f": 39,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, holiday lights"
+  }
+ ],
+ "when_to_go": "Spring and fall are best: March-May and October-November are comfortable and full of events. July and August are very hot; winter is mild but occasional cold snaps.",
+ "events": [
+  {
+   "name": "State Fair of Texas",
+   "month": 10,
+   "note": "Late September to October; big fair"
+  },
+  {
+   "name": "Dallas Cowboys games",
+   "month": 9,
+   "note": "Fall football; hotels spike"
+  },
+  {
+   "name": "Fort Worth Stock Show & Rodeo",
+   "month": 1,
+   "note": "January-February rodeo"
+  },
+  {
+   "name": "Deep Ellum Arts Festival",
+   "month": 4,
+   "note": "Music and art"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Adolphus",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Historic 1912 hotel.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Crescent Court",
+   "area": "Uptown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Luxury hotel with spa.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  },
+  {
+   "name": "The Statler Dallas",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Restored mid-century hotel.",
+   "good_for": [
+    "luxury"
+   ]
+  },
+  {
+   "name": "Kimpton Pittman Hotel",
+   "area": "Deep Ellum",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Boutique hotel in Deep Ellum.",
+   "good_for": [
+    "nightlife",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Lumen",
+   "area": "Park Cities",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Design hotel near SMU.",
+   "good_for": [
+    "value",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hilton Dallas Lincoln Centre",
+   "area": "North Dallas",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Reliable chain with pool.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Stockyards Hotel",
+   "area": "Fort Worth",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Western-themed historic hotel.",
+   "good_for": [
+    "couples"
+   ]
+  },
+  {
+   "name": "La Quinta Inn & Suites Dallas Downtown",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    150
+   ],
+   "known_for": "Basic rooms near the core.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hampton Inn & Suites Dallas-Downtown",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    180
+   ],
+   "known_for": "Free breakfast and a central location.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American",
+    "United"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "American"
+   ]
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "Southwest via Houston",
+   "Spirit via Houston"
+  ],
+  "typical_duration_h": 2.5,
+  "cheapest_months": [
+   1,
+   2,
+   8,
+   9,
+   11
+  ],
+  "priciest_months": [
+   3,
+   4,
+   6,
+   12
+  ],
+  "booking_tip": "American hubs at DFW; Southwest flies MDW-DAL (Love Field), closer to downtown. IND nonstops vary."
+ },
+ "car": {
+  "needed": "essential",
+  "why": "Dallas and Fort Worth sprawl across 100+ miles and transit is limited.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Parking is cheap but toll roads need TollTag or pay-by-mail. Traffic is heavy at rush hours.",
+  "alternatives": "DART light rail, TRE train to Fort Worth, rideshare."
+ },
+ "things_to_do": [
+  {
+   "name": "Sixth Floor Museum at Dealey Plaza",
+   "type": "museum",
+   "cost_usd": 24,
+   "time_h": 2,
+   "tip": "JFK assassination history; book tickets."
+  },
+  {
+   "name": "Fort Worth Stockyards",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Cattle drive twice daily."
+  },
+  {
+   "name": "Klyde Warren Park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Park above freeway with food trucks."
+  },
+  {
+   "name": "Deep Ellum",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Live music and murals."
+  },
+  {
+   "name": "Dallas Arts District",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Nasher Sculpture Center and Dallas Museum of Art (free general admission)."
+  },
+  {
+   "name": "Perot Museum of Nature and Science",
+   "type": "family",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Great for kids."
+  },
+  {
+   "name": "Dallas Farmers Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Food hall and produce."
+  },
+  {
+   "name": "Kimbell Art Museum",
+   "type": "museum",
+   "cost_usd": 18,
+   "time_h": 2,
+   "tip": "Louis Kahn building in Fort Worth."
+  },
+  {
+   "name": "AT&T Stadium tour",
+   "type": "show",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Cowboys stadium in Arlington."
+  },
+  {
+   "name": "Bishop Arts District",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Shops and restaurants."
+  },
+  {
+   "name": "Texas Rangers or Mavericks game",
+   "type": "show",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Pro sports options."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Texas BBQ",
+   "where": "Pecan Lodge or Terry Black's",
+   "cost_usd": 25
+  },
+  {
+   "name": "Tex-Mex",
+   "where": "Meso Maya or Uncle Julio's",
+   "cost_usd": 18
+  },
+  {
+   "name": "Chicken-fried steak",
+   "where": "Babe's Chicken Dinner House",
+   "cost_usd": 16
+  },
+  {
+   "name": "Frozen margarita",
+   "where": "Matt's Rancho Martinez",
+   "cost_usd": 9
+  },
+  {
+   "name": "Steak",
+   "where": "Bob's Steak & Chop House",
+   "cost_usd": 60
+  },
+  {
+   "name": "Tacos",
+   "where": "Tacos Mariachi",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "From DFW, DART's Orange Line reaches downtown for about $2.50 and takes 50 minutes; rideshare is $35-55. Love Field is closer and has a DART bus connection. A car is the most practical way to see the area.",
+ "airport_transfer_usd": 40,
+ "safety": "Dallas is generally safe in tourist areas; car break-ins are a common problem. Severe thunderstorms and hail can occur in spring.",
+ "traveler_digest": {
+  "loved": [
+   "BBQ and Tex-Mex",
+   "Fort Worth Western vibe",
+   "Easy flights"
+  ],
+  "complaints": [
+   "Sprawl",
+   "Summer heat",
+   "Traffic"
+  ],
+  "tips": [
+   "Rent a car",
+   "Use DART for downtown",
+   "Plan Fort Worth day"
+  ],
+  "skip": [
+   "Peak summer visits",
+   "Driving downtown at rush hour",
+   "Overpriced stadium areas"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Sixth Floor Museum, Dealey Plaza, Arts District",
+  "Day 2: Klyde Warren Park, Deep Ellum, BBQ dinner",
+  "Day 3: Fort Worth Stockyards and Kimbell Art Museum",
+  "Day 4: Bishop Arts, Perot Museum or AT&T Stadium"
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "slug": "cairns-australia",
+ "updated": "2026-12",
+ "wiki_title": "Cairns",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 90,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, wet season, stingers"
+  },
+  {
+   "m": 2,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wettest, cyclone risk"
+  },
+  {
+   "m": 3,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, humid, stingers"
+  },
+  {
+   "m": 4,
+   "hi_f": 86,
+   "lo_f": 73,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Drying out"
+  },
+  {
+   "m": 5,
+   "hi_f": 83,
+   "lo_f": 70,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, pleasant"
+  },
+  {
+   "m": 6,
+   "hi_f": 80,
+   "lo_f": 66,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry season, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 79,
+   "lo_f": 64,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak season, school holidays"
+  },
+  {
+   "m": 8,
+   "hi_f": 81,
+   "lo_f": 65,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, windy"
+  },
+  {
+   "m": 9,
+   "hi_f": 84,
+   "lo_f": 68,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, great visibility"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 71,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, warming"
+  },
+  {
+   "m": 11,
+   "hi_f": 89,
+   "lo_f": 74,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, stinger season starts"
+  },
+  {
+   "m": 12,
+   "hi_f": 90,
+   "lo_f": 76,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 3,
+   "note": "Hot, wet, Christmas holidays"
+  }
+ ],
+ "when_to_go": "June-October is the best: dry, sunny and calm for the reef and Daintree. November-May is hot, humid and wet with stingers and cyclone risk, though prices are lower and the rainforest is lush. Reef visibility is generally good year-round.",
+ "events": [
+  {
+   "name": "Cairns Festival",
+   "month": 8,
+   "note": "Late August street parades and events"
+  },
+  {
+   "name": "Port Douglas Carnivale",
+   "month": 5,
+   "note": "Mid-May festival"
+  },
+  {
+   "name": "Cairns Marathon",
+   "month": 6,
+   "note": "June; hot but dry"
+  },
+  {
+   "name": "Coral spawning",
+   "month": 11,
+   "note": "Mid to late November; night dives"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Gilligan's Backpackers Hotel & Resort",
+   "area": "City centre",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    90
+   ],
+   "known_for": "Large social hostel with pool and nightclub on the Esplanade side.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Calypso Inn Backpackers",
+   "area": "City centre",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    80
+   ],
+   "known_for": "Quiet-ish hostel with pool, close to the Esplanade.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hilton Cairns",
+   "area": "City centre",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Waterfront Hilton close to the Esplanade lagoon.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Crystalbrook Flynn",
+   "area": "Esplanade",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Cool hotel near the lagoon with a rooftop pool.",
+   "good_for": [
+    "couples",
+    "value"
+   ]
+  },
+  {
+   "name": "Pullman Reef Hotel Casino",
+   "area": "City centre",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Large resort-style hotel with casino and pool.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Shangri-La The Marina Cairns",
+   "area": "Marina",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    200,
+    380
+   ],
+   "known_for": "Upscale hotel with marina views, the departure point for reef boats.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Riley, Crystalbrook Collection",
+   "area": "Esplanade",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Lagoon-view resort with big pool and rooftop bar.",
+   "good_for": [
+    "pool",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Sheraton Grand Mirage Resort Port Douglas",
+   "area": "Port Douglas",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Large resort with lagoon pool and gardens, 1 hour north.",
+   "good_for": [
+    "pool",
+    "families",
+    "luxury"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Qantas via Sydney or Brisbane",
+   "Virgin Australia via Sydney",
+   "Delta via LAX then Sydney",
+   "United via SFO then Brisbane"
+  ],
+  "typical_duration_h": 24,
+  "cheapest_months": [
+   5,
+   6,
+   10,
+   11
+  ],
+  "priciest_months": [
+   12,
+   1,
+   7,
+   8
+  ],
+  "booking_tip": "No Chicago nonstops; connect to Sydney or Brisbane then fly 2-3 hours to Cairns. Book domestic legs on the same ticket if possible. July is peak; Jan-Mar is cheapest but wet and stinger season."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Daintree and Port Douglas are easiest by car.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 120
+  },
+  "notes": "Drive on the left; watch for cassowaries and wildlife on roads in the Daintree. Fuel up before heading north.",
+  "alternatives": "Shuttles to Port Douglas, tours, buses in Cairns, Kuranda Scenic Railway."
+ },
+ "things_to_do": [
+  {
+   "name": "Great Barrier Reef day trip",
+   "type": "tour",
+   "cost_usd": 180,
+   "time_h": 8,
+   "tip": "Choose a reputable operator; go to the outer reef if possible."
+  },
+  {
+   "name": "Daintree Rainforest tour",
+   "type": "tour",
+   "cost_usd": 150,
+   "time_h": 9,
+   "tip": "Look for guides with cassowary experience."
+  },
+  {
+   "name": "Kuranda Scenic Railway and Skyrail",
+   "type": "tour",
+   "cost_usd": 110,
+   "time_h": 7,
+   "tip": "Take the train up and skyrail down."
+  },
+  {
+   "name": "Fitzroy Island",
+   "type": "outdoors",
+   "cost_usd": 70,
+   "time_h": 6,
+   "tip": "Ferry from Cairns; snorkel at Nudey Beach."
+  },
+  {
+   "name": "Port Douglas",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 8,
+   "tip": "Four Mile Beach and Salt House dinner."
+  },
+  {
+   "name": "Cairns Esplanade Lagoon",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free saltwater lagoon swim."
+  },
+  {
+   "name": "Mossman Gorge",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Cultural walk with Indigenous guides."
+  },
+  {
+   "name": "Cape Tribulation",
+   "type": "daytrip",
+   "cost_usd": 40,
+   "time_h": 9,
+   "tip": "Rainforest meets reef; long driving day."
+  },
+  {
+   "name": "Atherton Tablelands waterfalls",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 9,
+   "tip": "Millaa Millaa Falls; drive circuit."
+  },
+  {
+   "name": "Night market and Cairns Aquarium",
+   "type": "family",
+   "cost_usd": 40,
+   "time_h": 3,
+   "tip": "Rainy-day alternative."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Barramundi",
+   "where": "Rusty's Markets or local pubs",
+   "cost_usd": 24
+  },
+  {
+   "name": "Tropical fruit",
+   "where": "Rusty's Markets (Fri-Sun)",
+   "cost_usd": 5
+  },
+  {
+   "name": "Fish and chips",
+   "where": "Esplanade Seafood Market",
+   "cost_usd": 15
+  },
+  {
+   "name": "Kangaroo/crocodile steak",
+   "where": "Salt House or local pubs",
+   "cost_usd": 30
+  },
+  {
+   "name": "Flat white",
+   "where": "Tableland Coffee",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "Cairns city is walkable; use buses or taxis for the beaches. Airport shuttles or taxis to the city cost about $10-20. Reef boats leave from the Marlin Marina and Reef Fleet Terminal.",
+ "airport_transfer_usd": 12,
+ "safety": "Box jellyfish and Irukandji stingers occur November-May; swim only in netted areas and wear a stinger suit. Beware of crocodiles; never swim in rivers or estuaries.",
+ "traveler_digest": {
+  "loved": [
+   "Reef and rainforest side by side",
+   "Good snorkelling",
+   "Friendly, relaxed vibe",
+   "Easy day trips"
+  ],
+  "complaints": [
+   "Reef trips are pricey",
+   "Stinger season restrictions",
+   "Hot and humid",
+   "Beaches near the city aren't great"
+  ],
+  "tips": [
+   "Visit June-October",
+   "Book outer reef with a small group",
+   "Wear a stinger suit in season",
+   "Drive to Port Douglas for scenery"
+  ],
+  "skip": [
+   "Cheap overcrowded reef boats",
+   "Swimming in rivers",
+   "Jan-March if you dislike heat"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, Esplanade lagoon, night market",
+  "Day 2: Great Barrier Reef day trip",
+  "Day 3: Daintree and Cape Tribulation",
+  "Day 4: Kuranda train and Skyrail, Port Douglas dinner"
+ ]
+}

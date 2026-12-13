@@ -1,0 +1,424 @@
+{
+ "slug": "aruba",
+ "updated": "2026-12",
+ "wiki_title": "Aruba",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, breezy, high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and busy; peak prices"
+  },
+  {
+   "m": 3,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break, sunny"
+  },
+  {
+   "m": 4,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Easter bump, then quieter"
+  },
+  {
+   "m": 5,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and calm; shoulder deals"
+  },
+  {
+   "m": 6,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, steady trade winds"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 2,
+   "note": "Summer visitors; breezy"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 80,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 2,
+   "note": "Hot; summer family peak"
+  },
+  {
+   "m": 9,
+   "hi_f": 92,
+   "lo_f": 79,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, calm; cheaper"
+  },
+  {
+   "m": 10,
+   "hi_f": 91,
+   "lo_f": 79,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 1,
+   "note": "Showers begin; cheaper"
+  },
+  {
+   "m": 11,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wettest start; low prices"
+  },
+  {
+   "m": 12,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Rainy spell; holiday peak late"
+  }
+ ],
+ "when_to_go": "Aruba sits outside the hurricane belt and is dry and breezy all year, so the choice is mostly price and crowds. December to April is peak season and expensive; June to August is busy with families and Latin American visitors. September to early December is cheaper and still sunny, though November and December see the most rain.",
+ "events": [
+  {
+   "name": "Carnival",
+   "month": 2,
+   "note": "Parades and parties through February"
+  },
+  {
+   "name": "Flag and Anthem Day",
+   "month": 3,
+   "note": "March 18 national holiday with festivities"
+  },
+  {
+   "name": "Dande (New Year music)",
+   "month": 12,
+   "note": "Traditional serenades around New Year"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Aruba Blue Village",
+   "area": "Eagle Beach",
+   "tier": "budget",
+   "style": "apartment",
+   "typical_usd": [
+    140,
+    230
+   ],
+   "known_for": "Simple apartment-style hotel a short walk from Eagle Beach.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Amsterdam Manor Beach Resort",
+   "area": "Eagle Beach",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Small Dutch-style resort across from Manchebo Beach with kitchens and a pool.",
+   "good_for": [
+    "value",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Manchebo Beach Resort",
+   "area": "Eagle Beach",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Low-rise beachfront resort on the quiet end of Eagle Beach.",
+   "good_for": [
+    "quiet",
+    "beach"
+   ]
+  },
+  {
+   "name": "Divi Aruba All Inclusive",
+   "area": "Druif Beach",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    240,
+    420
+   ],
+   "known_for": "Beachfront all-inclusive on Eagle Beach with pools and many dining options.",
+   "good_for": [
+    "beach",
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "Bucuti & Tara Beach Resort",
+   "area": "Eagle Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    500,
+    850
+   ],
+   "known_for": "Adults-only luxury resort on Eagle Beach known for sustainability and service.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hyatt Regency Aruba Resort",
+   "area": "Palm Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    420,
+    750
+   ],
+   "known_for": "Large resort with a spa and pool complex on Palm Beach.",
+   "good_for": [
+    "pool",
+    "luxury",
+    "families"
+   ]
+  },
+  {
+   "name": "The Ritz-Carlton, Aruba",
+   "area": "Palm Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    600,
+    1100
+   ],
+   "known_for": "Luxury hotel with casino, spa and beach on Palm Beach.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American Airlines",
+    "United Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Charlotte",
+   "Delta via Atlanta",
+   "JetBlue via New York or Fort Lauderdale",
+   "United via Newark or Houston"
+  ],
+  "typical_duration_h": 5,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "Nonstops from ORD are often seasonal; verify dates. IND and MDW usually connect. US preclearance at AUA means arrive at least 3 hours early for the flight home."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Resorts and the beaches are close together, but a car helps for Arikok National Park and the rugged east coast.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 60,
+   "suv": 85,
+   "minivan": 115
+  },
+  "notes": "Drive on the right. Roads are good on the west side but unpaved to some beaches and natural pools; jeeps are common. Check rental insurance and damage exclusions.",
+  "alternatives": "Public Arubus (cheap) between Palm Beach and downtown, taxis, jeep tours, and a UTV or ATV tour."
+ },
+ "things_to_do": [
+  {
+   "name": "Eagle Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Wide white-sand beach with the famous fofoti trees; quieter than Palm Beach."
+  },
+  {
+   "name": "Arikok National Park and Natural Pool",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 5,
+   "tip": "Rugged desert landscape and a rock pool; use a 4x4 tour or a rental with good clearance."
+  },
+  {
+   "name": "Snorkel the Antilla wreck",
+   "type": "tour",
+   "cost_usd": 65,
+   "time_h": 3,
+   "tip": "German freighter wreck near Palm Beach; shallow and good for snorkellers."
+  },
+  {
+   "name": "Baby Beach",
+   "type": "beach",
+   "cost_usd": 5,
+   "time_h": 3,
+   "tip": "Shallow, calm lagoon at the island's southern tip; good with kids."
+  },
+  {
+   "name": "Flamingo Beach on Renaissance Island",
+   "type": "beach",
+   "cost_usd": 110,
+   "time_h": 5,
+   "tip": "Day pass to a private island with pink flamingos; limited availability."
+  },
+  {
+   "name": "California Lighthouse and Alto Vista Chapel",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Sunset views and a small chapel on the north coast."
+  },
+  {
+   "name": "Oranjestad Dutch-colonial downtown",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Colourful buildings, shops and street art."
+  },
+  {
+   "name": "Sunset catamaran sail",
+   "type": "tour",
+   "cost_usd": 85,
+   "time_h": 3,
+   "tip": "Popular open-bar trips from Palm Beach; compare operators."
+  },
+  {
+   "name": "Donkey Sanctuary Aruba",
+   "type": "family",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Free entry; donations welcome. Kid-friendly stop on the east side."
+  },
+  {
+   "name": "Mangel Halto and Boca Catalina snorkelling",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Calm, clear bays with easy shore snorkelling."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh grilled fish or red snapper",
+   "where": "Zeerovers (Savaneta) or Surfside Beach Bar",
+   "cost_usd": 20
+  },
+  {
+   "name": "Keshi yena (stuffed cheese)",
+   "where": "Traditional restaurants such as The Old Fisherman or local eateries",
+   "cost_usd": 20
+  },
+  {
+   "name": "Pan bati and funchi",
+   "where": "Local snack shops",
+   "cost_usd": 8
+  },
+  {
+   "name": "Pastechi (fried pastry)",
+   "where": "Bakeries and gas stations",
+   "cost_usd": 3
+  },
+  {
+   "name": "Balashi beer and cocktails",
+   "where": "Beach bars",
+   "cost_usd": 7
+  },
+  {
+   "name": "Seafood tasting at the water",
+   "where": "Pelican Pier or Flying Fishbone",
+   "cost_usd": 70
+  }
+ ],
+ "getting_around": "From Queen Beatrix Airport, a taxi to Eagle Beach or Palm Beach is about $20-30 on fixed rates. The Arubus bus runs along the hotel strip for about $2.60 a ride. Taxis are metered by zone and a bit pricey, so plan day tours or rent a car for the east coast.",
+ "airport_transfer_usd": 25,
+ "safety": "Aruba is among the safest Caribbean islands, with petty theft from rental cars and beach bags the main issue; lock valuables out of sight. Beware strong currents on the windward coast, never leave belongings unattended, and heed sun and dehydration.",
+ "traveler_digest": {
+  "loved": [
+   "Reliable sunny weather and calm water",
+   "Safe, clean and easy for first-time Caribbean travellers",
+   "Eagle Beach is a favourite for relaxing",
+   "Lots of restaurants and nightlife"
+  ],
+  "complaints": [
+   "High prices for food and resorts",
+   "Strong winds can be annoying",
+   "Palm Beach is crowded and commercial",
+   "Limited authentic culture near the resorts"
+  ],
+  "tips": [
+   "Stay on Eagle Beach for quiet, Palm Beach for nightlife",
+   "Book dinner and sunset sails ahead in high season",
+   "Rent a 4x4 or book a tour for Arikok",
+   "Mind the ED card and sustainability fee"
+  ],
+  "skip": [
+   "Skip rental car insurance double-ups if your card covers it",
+   "Skip overpriced tourist trap beach clubs"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Eagle Beach, sunset dinner",
+  "Day 2: Snorkel Antilla wreck, Palm Beach afternoon",
+  "Day 3: Arikok National Park and Natural Pool, Baby Beach",
+  "Day 4: Oranjestad, Renaissance Island flamingos, sunset sail",
+  "Day 5: Mangel Halto snorkel, relaxed beach day"
+ ]
+}

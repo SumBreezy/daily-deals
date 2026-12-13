@@ -1,0 +1,420 @@
+{
+ "slug": "oaxaca-mexico",
+ "updated": "2026-12",
+ "wiki_title": "Oaxaca City",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 81,
+   "lo_f": 50,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, mild days, cool nights"
+  },
+  {
+   "m": 2,
+   "hi_f": 84,
+   "lo_f": 52,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry and sunny"
+  },
+  {
+   "m": 3,
+   "hi_f": 88,
+   "lo_f": 55,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry and warming"
+  },
+  {
+   "m": 4,
+   "hi_f": 90,
+   "lo_f": 59,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, Semana Santa"
+  },
+  {
+   "m": 5,
+   "hi_f": 89,
+   "lo_f": 61,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, rains starting"
+  },
+  {
+   "m": 6,
+   "hi_f": 85,
+   "lo_f": 61,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy season, green"
+  },
+  {
+   "m": 7,
+   "hi_f": 84,
+   "lo_f": 59,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Guelaguetza crowds"
+  },
+  {
+   "m": 8,
+   "hi_f": 84,
+   "lo_f": 59,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy afternoons"
+  },
+  {
+   "m": 9,
+   "hi_f": 83,
+   "lo_f": 60,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, quiet"
+  },
+  {
+   "m": 10,
+   "hi_f": 83,
+   "lo_f": 57,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Day of the Dead, book ahead"
+  },
+  {
+   "m": 11,
+   "hi_f": 82,
+   "lo_f": 53,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Day of the Dead, dry"
+  },
+  {
+   "m": 12,
+   "hi_f": 80,
+   "lo_f": 50,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday, Night of the Radishes"
+  }
+ ],
+ "when_to_go": "October to March is dry and pleasant with sunny days and cool nights. Late October to early November is Day of the Dead and is very popular, so book months ahead. July's Guelaguetza festival is also busy, while June to September is rainy but green.",
+ "events": [
+  {
+   "name": "Guelaguetza",
+   "month": 7,
+   "note": "Two Mondays in July; folk dance celebration, book early"
+  },
+  {
+   "name": "Day of the Dead",
+   "month": 11,
+   "note": "Oct 28-Nov 2; altars and cemetery visits"
+  },
+  {
+   "name": "Night of the Radishes",
+   "month": 12,
+   "note": "Dec 23; carved radish competition"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Las Mariposas",
+   "area": "Centro",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    50,
+    90
+   ],
+   "known_for": "Small courtyard hotel and long-time favorite for budget travelers.",
+   "good_for": [
+    "value",
+    "quiet",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Casa Antonieta",
+   "area": "Centro",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    60,
+    100
+   ],
+   "known_for": "Boutique guesthouse with courtyard and breakfast.",
+   "good_for": [
+    "value",
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Casa de las Bugambilias",
+   "area": "Centro",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Family-run B&B in a 19th-century house.",
+   "good_for": [
+    "quiet",
+    "foodies",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Los Amantes",
+   "area": "Centro",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Courtyard hotel with pool, short walk from the zócalo.",
+   "good_for": [
+    "couples",
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Parador San Agustín",
+   "area": "Centro",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    120,
+    200
+   ],
+   "known_for": "Quiet boutique hotel near Santo Domingo.",
+   "good_for": [
+    "quiet",
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Quinta Real Oaxaca",
+   "area": "Centro",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Converted 16th-century convent with courtyards and restaurant.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Casa Oaxaca El Hotel",
+   "area": "Centro",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Design hotel by chef Alejandro Ruiz's Casa Oaxaca restaurant.",
+   "good_for": [
+    "foodies",
+    "couples",
+    "luxury"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Dallas",
+   "United via Houston",
+   "Aeroméxico via Mexico City",
+   "Volaris via Mexico City"
+  ],
+  "typical_duration_h": 8.0,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   10,
+   11,
+   12,
+   7
+  ],
+  "booking_tip": "No nonstops from Chicago; the easiest are via Mexico City, Houston or Dallas. Day of the Dead flights sell out early."
+ },
+ "car": {
+  "needed": "no",
+  "why": "The historic center is walkable; day trips to ruins and villages are easily booked by tour or taxi.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 50,
+   "suv": 70,
+   "minivan": 90
+  },
+  "notes": "Mandatory liability insurance; mountain roads are winding; parking in the center is tight.",
+  "alternatives": "Walk, taxis, colectivos to villages, and day tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Monte Albán",
+   "type": "sight",
+   "cost_usd": 6,
+   "time_h": 3,
+   "tip": "Zapotec hilltop ruins; go early."
+  },
+  {
+   "name": "Templo de Santo Domingo",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1.5,
+   "tip": "Baroque church and cultural museum."
+  },
+  {
+   "name": "Mercado 20 de Noviembre",
+   "type": "food",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Smoke-filled grilled-meat alley."
+  },
+  {
+   "name": "Mezcal tasting",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Visit a palenque in Santiago Matatlán."
+  },
+  {
+   "name": "Hierve el Agua",
+   "type": "daytrip",
+   "cost_usd": 4,
+   "time_h": 6,
+   "tip": "Petrified waterfalls with swimming pools."
+  },
+  {
+   "name": "Teotitlán del Valle",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Weaving village with demonstrations."
+  },
+  {
+   "name": "Mole cooking class",
+   "type": "food",
+   "cost_usd": 70,
+   "time_h": 5,
+   "tip": "Often includes market visit."
+  },
+  {
+   "name": "Jardín Etnobotánico",
+   "type": "outdoors",
+   "cost_usd": 6,
+   "time_h": 1.5,
+   "tip": "Guided tour only."
+  },
+  {
+   "name": "Tule Tree",
+   "type": "sight",
+   "cost_usd": 1,
+   "time_h": 1,
+   "tip": "Huge ancient cypress."
+  },
+  {
+   "name": "Zócalo and Alcalá walk",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Pedestrian street with galleries."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Mole negro",
+   "where": "Casa Oaxaca or Los Danzantes",
+   "cost_usd": 14
+  },
+  {
+   "name": "Tlayuda",
+   "where": "Street stalls or La Biznaga",
+   "cost_usd": 7
+  },
+  {
+   "name": "Chapulines",
+   "where": "Mercado stalls",
+   "cost_usd": 3
+  },
+  {
+   "name": "Mezcal flight",
+   "where": "Mezcalerías like In Situ",
+   "cost_usd": 15
+  },
+  {
+   "name": "Oaxacan hot chocolate",
+   "where": "Mayordomo",
+   "cost_usd": 3
+  }
+ ],
+ "getting_around": "From Oaxaca airport, a taxi to the center costs about US$12-18. The historic center is walkable; taxis are cheap and colectivos serve nearby villages.",
+ "airport_transfer_usd": 15,
+ "safety": "Oaxaca City is generally safe for tourists, but pickpocketing happens in markets. Road blockades by protests occasionally disrupt travel to coastal areas.",
+ "traveler_digest": {
+  "loved": [
+   "Incredible food",
+   "Mezcal and crafts",
+   "Colorful colonial center",
+   "Affordable"
+  ],
+  "complaints": [
+   "Rough roads and protest blockades",
+   "Altitude and cool nights",
+   "Limited flights",
+   "Crowds during festivals"
+  ],
+  "tips": [
+   "Book Day of the Dead ahead",
+   "Take colectivos to villages",
+   "Try a cooking class",
+   "Bring layers"
+  ],
+  "skip": [
+   "Heavy tourist restaurants near zócalo",
+   "Day trips in rain"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, zócalo and dinner.",
+  "Day 2: Santo Domingo, markets and mole class.",
+  "Day 3: Monte Albán.",
+  "Day 4: Hierve el Agua and mezcal.",
+  "Day 5: Teotitlán and Tule Tree."
+ ]
+}

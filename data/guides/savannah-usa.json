@@ -1,0 +1,442 @@
+{
+ "slug": "savannah-usa",
+ "updated": "2026-12",
+ "wiki_title": "Savannah, Georgia",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 60,
+   "lo_f": 38,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, cheap and quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 63,
+   "lo_f": 41,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild and quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 70,
+   "lo_f": 48,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, azaleas bloom"
+  },
+  {
+   "m": 4,
+   "hi_f": 77,
+   "lo_f": 54,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, popular"
+  },
+  {
+   "m": 5,
+   "hi_f": 83,
+   "lo_f": 63,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 70,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid"
+  },
+  {
+   "m": 7,
+   "hi_f": 92,
+   "lo_f": 73,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, stormy"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 73,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, storm risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 86,
+   "lo_f": 69,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, hurricane risk"
+  },
+  {
+   "m": 10,
+   "hi_f": 78,
+   "lo_f": 58,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, popular"
+  },
+  {
+   "m": 11,
+   "hi_f": 70,
+   "lo_f": 49,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, great"
+  },
+  {
+   "m": 12,
+   "hi_f": 62,
+   "lo_f": 41,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, holiday lights"
+  }
+ ],
+ "when_to_go": "March-May and October-November are best. St. Patrick's Day (March) is huge and pricey. July and August are hot and humid; winter is mild and quiet.",
+ "events": [
+  {
+   "name": "Savannah St. Patrick's Day Parade",
+   "month": 3,
+   "note": "One of the largest in the US; book far ahead"
+  },
+  {
+   "name": "Savannah Music Festival",
+   "month": 3,
+   "note": "Concerts around town"
+  },
+  {
+   "name": "Savannah Film Festival",
+   "month": 10,
+   "note": "SCAD film event"
+  },
+  {
+   "name": "Savannah Book Festival",
+   "month": 2,
+   "note": "Author events in Telfair Square"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Mansion on Forsyth Park",
+   "area": "Historic District",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Art-filled luxury hotel beside Forsyth Park.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Marshall House",
+   "area": "Historic District",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Savannah's oldest hotel, with a Civil War-era building.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Alida, Curio Collection",
+   "area": "River Street",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Rooftop views of the river and design touches.",
+   "good_for": [
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Indigo Savannah Historic District",
+   "area": "Historic District",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Colorful boutique chain in the historic district.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The DeSoto",
+   "area": "Historic District",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    340
+   ],
+   "known_for": "Historic hotel with a pool near Forsyth Park.",
+   "good_for": [
+    "pool",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Perry Lane Hotel",
+   "area": "Historic District",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Modern luxury hotel with rooftop pool.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hampton Inn Savannah Historic District",
+   "area": "Historic District",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    250
+   ],
+   "known_for": "Free breakfast near River Street.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Quality Inn & Suites Midtown",
+   "area": "Midtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    160
+   ],
+   "known_for": "Cheaper rooms outside the historic district.",
+   "good_for": [
+    "value"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Charlotte",
+   "Southwest via Baltimore"
+  ],
+  "typical_duration_h": 4.0,
+  "cheapest_months": [
+   1,
+   2,
+   8,
+   9
+  ],
+  "priciest_months": [
+   3,
+   4,
+   10
+  ],
+  "booking_tip": "Savannah is a small airport; fares can be high. IND and MDW nonstops are not confirmed."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The historic district is walkable; a car is only needed for Tybee Island and Bonaventure.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Parking downtown is $10-25 a day; free spots are rare. Squares and one-way streets make driving tricky.",
+  "alternatives": "Walk, free DOT shuttle, rideshare, bikes."
+ },
+ "things_to_do": [
+  {
+   "name": "Forsyth Park and fountain",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Stroll the Spanish-moss paths; markets on Saturday."
+  },
+  {
+   "name": "Historic squares walk",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Chippewa, Monterey, Madison squares, plus Mercer House."
+  },
+  {
+   "name": "Bonaventure Cemetery",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Beautiful and eerie; tours available."
+  },
+  {
+   "name": "Ghost tour",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Savannah's haunted reputation is famous; try trolley or walking tours."
+  },
+  {
+   "name": "River Street",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Old cobblestone riverfront; touristy but fun."
+  },
+  {
+   "name": "Tybee Island",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "20 minutes away; lighthouse and beach."
+  },
+  {
+   "name": "Telfair Museums",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Art in historic buildings."
+  },
+  {
+   "name": "Mercer Williams House",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 1,
+   "tip": "Home from Midnight in the Garden of Good and Evil."
+  },
+  {
+   "name": "Wormsloe Historic Site",
+   "type": "outdoors",
+   "cost_usd": 12,
+   "time_h": 1.5,
+   "tip": "Famous oak avenue; arrive early."
+  },
+  {
+   "name": "Savannah's SCAD Museum of Art",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Contemporary art."
+  },
+  {
+   "name": "Dolphin tour from Tybee",
+   "type": "tour",
+   "cost_usd": 40,
+   "time_h": 2,
+   "tip": "Boat tours seeing dolphins."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Shrimp and grits",
+   "where": "Mrs. Wilkes' Dining Room or Huey's",
+   "cost_usd": 18
+  },
+  {
+   "name": "Southern fried chicken",
+   "where": "Mrs. Wilkes' Dining Room",
+   "cost_usd": 25
+  },
+  {
+   "name": "Pralines",
+   "where": "River Street Sweets",
+   "cost_usd": 6
+  },
+  {
+   "name": "Oysters",
+   "where": "The Pirates' House or The Ordinary",
+   "cost_usd": 20
+  },
+  {
+   "name": "Cocktails to-go",
+   "where": "Downtown bars",
+   "cost_usd": 10
+  },
+  {
+   "name": "Biscuits and brunch",
+   "where": "Collins Quarter",
+   "cost_usd": 16
+  }
+ ],
+ "getting_around": "From SAV, rideshare to the historic district takes about 20 minutes and costs $20-30. Downtown is very walkable; use rideshare for Tybee or Wormsloe.",
+ "airport_transfer_usd": 25,
+ "safety": "Savannah is safe in tourist areas but watch for pickpocketing at night and avoid wandering into unlit blocks. Open containers are allowed in the historic district; don't drive after drinking.",
+ "traveler_digest": {
+  "loved": [
+   "Charming squares and Spanish moss",
+   "Walkable and relaxed",
+   "Great Southern food"
+  ],
+  "complaints": [
+   "Heat and bugs in summer",
+   "Crowds on St. Patrick's weekends",
+   "Tourist traps on River Street"
+  ],
+  "tips": [
+   "Visit in spring or fall",
+   "Try Mrs. Wilkes' early to avoid lines",
+   "Book ghost tours ahead"
+  ],
+  "skip": [
+   "River Street chain restaurants",
+   "Peak St. Patrick's weekend unless you like parties",
+   "July heat"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Squares walk, Forsyth Park, dinner",
+  "Day 2: Bonaventure, Mercer House, River Street",
+  "Day 3: Tybee Island beach and dolphin tour",
+  "Day 4: Wormsloe, Telfair, shopping on Broughton"
+ ]
+}

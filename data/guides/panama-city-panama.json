@@ -1,0 +1,421 @@
+{
+ "wiki_title": "Panama City",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 90,
+   "lo_f": 73,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry season begins, hot and sunny"
+  },
+  {
+   "m": 2,
+   "hi_f": 91,
+   "lo_f": 73,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Driest, busy and hot"
+  },
+  {
+   "m": 3,
+   "hi_f": 92,
+   "lo_f": 74,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Driest, very hot; Carnaval often"
+  },
+  {
+   "m": 4,
+   "hi_f": 91,
+   "lo_f": 75,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry ends, showers begin"
+  },
+  {
+   "m": 5,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy season, afternoon storms"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Green and humid, quieter"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mid-year rains, school holidays"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Humid with heavy downpours"
+  },
+  {
+   "m": 9,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet and cheap, few tourists"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wettest months, flooding possible"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very wet, still warm"
+  },
+  {
+   "m": 12,
+   "hi_f": 88,
+   "lo_f": 74,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 3,
+   "note": "Showers ease, holiday arrivals"
+  }
+ ],
+ "when_to_go": "January to April is the dry season: hot, sunny and the best weather for canal visits and islands, but also the priciest. May to December is the rainy season, with short, heavy downpours most afternoons. It never gets cold, so any month works if you plan indoor activities.",
+ "events": [
+  {
+   "name": "Carnaval",
+   "month": 2,
+   "note": "Four days before Lent with parades and water play; dates vary"
+  },
+  {
+   "name": "Panama Jazz Festival",
+   "month": 1,
+   "note": "Concerts in Casco Viejo and across the city; dates vary"
+  },
+  {
+   "name": "Fiestas Patrias",
+   "month": 11,
+   "note": "Independence celebrations, Nov 3 and Nov 28"
+  },
+  {
+   "name": "Semana Santa",
+   "month": 4,
+   "note": "Easter holiday week; many locals leave the city"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel El Panamá",
+   "area": "El Cangrejo",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Large, long-running hotel with a casino and pool in the central banking district.",
+   "good_for": [
+    "business",
+    "value"
+   ]
+  },
+  {
+   "name": "Wyndham Garden Panama City",
+   "area": "Marbella / Bella Vista area",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    130
+   ],
+   "known_for": "Chain hotel near the business district with modern rooms and a pool.",
+   "good_for": [
+    "business",
+    "value"
+   ]
+  },
+  {
+   "name": "Tantalo Hotel",
+   "area": "Casco Viejo",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Design-forward hotel in Casco Viejo with a rooftop bar and lively crowd.",
+   "good_for": [
+    "nightlife",
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Central Panama",
+   "area": "Casco Viejo",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Historic hotel on Plaza Catedral with a restaurant and bar below.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "American Trade Hotel",
+   "area": "Casco Viejo",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    400
+   ],
+   "known_for": "Restored 19th-century building with lounges and live music in the old quarter.",
+   "good_for": [
+    "couples",
+    "nightlife",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Sofitel Legend Casco Viejo",
+   "area": "Casco Viejo",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    260,
+    450
+   ],
+   "known_for": "Luxury hotel in a converted historic complex with pools and several restaurants.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Bristol Panama",
+   "area": "Bella Vista",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Long-established luxury boutique hotel in the Bella Vista district.",
+   "good_for": [
+    "luxury",
+    "business"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Copa Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Copa via PTY from other US hubs",
+   "United via Houston (IAH)",
+   "American via Miami or Dallas",
+   "Delta via Atlanta"
+  ],
+  "typical_duration_h": 5.5,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   3
+  ],
+  "booking_tip": "I believe Copa runs a nonstop from ORD to PTY, but I did not verify current schedules. Copa's stopover program lets you add Panama to onward trips. Panama City's Tocumen airport (PTY) is a major hub, so connections to Costa Rica, Colombia and the Caribbean are easy."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Taxis and Ubers are cheap, and traffic and parking in the city are poor.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Drive on the right; US license accepted. Traffic is heavy and aggressive; toll roads (Corredor Norte/Sur) use electronic cards. Rental cars are only worth it for trips to El Valle de Antón or the Pacific coast.",
+  "alternatives": "Metro, Uber, taxis, hotel shuttles, and tours or buses for day trips."
+ },
+ "things_to_do": [
+  {
+   "name": "Miraflores Locks",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Visit in the morning for ship transits; the visitor center has a museum and film."
+  },
+  {
+   "name": "Casco Viejo",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Walk plazas, churches and rooftop bars; evenings are lively."
+  },
+  {
+   "name": "Panama Canal partial transit",
+   "type": "tour",
+   "cost_usd": 140,
+   "time_h": 6,
+   "tip": "Boats such as Panama Marine Adventures offer partial transits on weekends."
+  },
+  {
+   "name": "San Blas (Guna Yala) islands",
+   "type": "tour",
+   "cost_usd": 150,
+   "time_h": 12,
+   "tip": "Overnight is better than a day trip; book through reputable operators."
+  },
+  {
+   "name": "Gamboa rainforest and Soberanía National Park",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 5,
+   "tip": "Wildlife, birds and the Pipeline Road."
+  },
+  {
+   "name": "Biomuseo",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Frank Gehry building on the Amador Causeway."
+  },
+  {
+   "name": "Amador Causeway",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Rent bikes and ride with skyline views."
+  },
+  {
+   "name": "Cinta Costera",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Waterfront promenade for sunset walks."
+  },
+  {
+   "name": "Fish market (Mercado de Mariscos)",
+   "type": "food",
+   "cost_usd": 10,
+   "time_h": 1,
+   "tip": "Ceviche stands; go at midday."
+  },
+  {
+   "name": "Panama Viejo",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Ruins of the original city; short visit."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Sancocho",
+   "where": "Local fondas",
+   "cost_usd": 6
+  },
+  {
+   "name": "Ceviche",
+   "where": "Mercado de Mariscos",
+   "cost_usd": 8
+  },
+  {
+   "name": "Hojaldras and carimañolas",
+   "where": "Street vendors",
+   "cost_usd": 2
+  },
+  {
+   "name": "Casco Viejo dinner",
+   "where": "Casco restaurants",
+   "cost_usd": 35
+  },
+  {
+   "name": "Seco con coco or Panamanian cocktails",
+   "where": "Rooftop bars",
+   "cost_usd": 10
+  }
+ ],
+ "getting_around": "From PTY, a taxi to Casco Viejo or downtown is about 30 to 45 minutes and $30 to $40; Uber is typically cheaper. Metro Line 1 and 2 run through the city; fares are under $1 and you need a metro card. Taxis are plentiful but agree on the fare first.",
+ "airport_transfer_usd": 32,
+ "safety": "Casco Viejo and the business districts are fine, but nearby neighborhoods like El Chorrillo can be rough, so use rideshare at night and stay on main streets. Watch for pickpockets in crowded areas and tourist-targeted taxi overcharging.",
+ "traveler_digest": {
+  "loved": [
+   "Canal and skyline in one city",
+   "Casco Viejo's old-town mood",
+   "US dollars and easy logistics",
+   "Easy side trips to rainforest and islands"
+  ],
+  "complaints": [
+   "Humidity and traffic",
+   "Taxi pricing games",
+   "Casco Viejo can feel touristy and pricey",
+   "Rainy season downpours"
+  ],
+  "tips": [
+   "Use Uber or official taxis",
+   "Book canal visits at the right time of day",
+   "Bring cash small bills",
+   "Carry a rain layer"
+  ],
+  "skip": [
+   "Walking at night in rough areas",
+   "Doing San Blas as a rushed day trip"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, walk Casco Viejo and dinner on a rooftop.",
+  "Day 2: Miraflores Locks, Amador Causeway and Biomuseo.",
+  "Day 3: Gamboa rainforest or Panama Canal boat trip.",
+  "Day 4: San Blas islands overnight (optional).",
+  "Day 5: Return, fish market lunch, depart."
+ ],
+ "slug": "panama-city-panama",
+ "updated": "2026-12"
+}

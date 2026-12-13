@@ -1,0 +1,423 @@
+{
+ "slug": "st-thomas-usvi",
+ "updated": "2026-12",
+ "wiki_title": "Saint Thomas, U.S. Virgin Islands",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 82,
+   "lo_f": 73,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry-ish, sunny, high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 82,
+   "lo_f": 73,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Driest month; peak rates"
+  },
+  {
+   "m": 3,
+   "hi_f": 83,
+   "lo_f": 73,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break; busy"
+  },
+  {
+   "m": 4,
+   "hi_f": 84,
+   "lo_f": 75,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Easter bump and Carnival"
+  },
+  {
+   "m": 5,
+   "hi_f": 85,
+   "lo_f": 77,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, showery; deals"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 78,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane season starts; cheaper"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 79,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, showers; July 4 St John"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 79,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hottest; storm risk rising"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 79,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 78,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; closures"
+  },
+  {
+   "m": 11,
+   "hi_f": 85,
+   "lo_f": 77,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wetter; storm risk fading"
+  },
+  {
+   "m": 12,
+   "hi_f": 83,
+   "lo_f": 75,
+   "rain_days": 16,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak; book early"
+  }
+ ],
+ "when_to_go": "December to May is dry, breezy and the best time, but also the most expensive, with Christmas and spring-break weeks the priciest. June to November is hot and wetter with hurricane risk, peaking September and October, when some restaurants and hotels close for repairs or holiday. Hurricane Irma and Maria hit in 2017, so check hotel renovation status.",
+ "events": [
+  {
+   "name": "St. Thomas Carnival",
+   "month": 4,
+   "note": "Late April to early May parade and calypso"
+  },
+  {
+   "name": "Rolex Cup Regatta",
+   "month": 3,
+   "note": "Yachting event in Charlotte Amalie harbour; dates vary"
+  },
+  {
+   "name": "St. John Festival",
+   "month": 7,
+   "note": "Around July 4 with parades and fireworks"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Island Beachcomber Hotel",
+   "area": "Lindbergh Bay",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    260
+   ],
+   "known_for": "Simple beachfront hotel close to the airport, good for budget travellers.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Bolongo Bay Beach Resort",
+   "area": "Bolongo Bay",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Family-run resort on a calm bay with watersports and a beach bar.",
+   "good_for": [
+    "beach",
+    "families",
+    "value"
+   ]
+  },
+  {
+   "name": "Secret Harbour Beach Resort",
+   "area": "Nazareth Bay",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    280,
+    480
+   ],
+   "known_for": "Villa-style beachfront resort on a quiet bay, with kitchens in many rooms.",
+   "good_for": [
+    "quiet",
+    "couples",
+    "families"
+   ]
+  },
+  {
+   "name": "Point Pleasant Resort",
+   "area": "East End",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Hillside villa-style resort with views and pools, near Red Hook.",
+   "good_for": [
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Wyndham Margaritaville Vacation Club St. Thomas",
+   "area": "Smith Bay",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    260,
+    440
+   ],
+   "known_for": "Timeshare-style resort with kitchens and a pool, next to Coki Beach.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Frenchman's Reef Marriott",
+   "area": "Frenchman's Bay",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    380,
+    700
+   ],
+   "known_for": "Large hilltop resort with pools and a beach, near Charlotte Amalie.",
+   "good_for": [
+    "pool",
+    "views",
+    "families"
+   ]
+  },
+  {
+   "name": "Elysian Beach Resort",
+   "area": "Cowpet Bay",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    420,
+    780
+   ],
+   "known_for": "Beachfront resort on the East End with pools and restaurants.",
+   "good_for": [
+    "beach",
+    "luxury",
+    "families"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American Airlines",
+    "United Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Charlotte",
+   "Delta via Atlanta",
+   "United via Newark",
+   "JetBlue via San Juan or New York"
+  ],
+  "typical_duration_h": 6,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "Nonstops from ORD are seasonal; verify for your dates. Most trips connect. US territory: no passport needed (REAL ID works), and no customs on return."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Taxi shares and ferries cover most trips, but renting gives freedom for beaches; driving is on the left and hilly.",
+  "per_day_usd": {
+   "economy": 65,
+   "midsize": 75,
+   "suv": 95,
+   "minivan": 125
+  },
+  "notes": "Drive on the left, but vehicles are US-style left-hand drive, so the first hours feel odd. Roads are steep, narrow and potholed; many jeeps come with soft tops. Rental inventory is limited and pricey; book early.",
+  "alternatives": "Open-air safari taxis, ferries to St. John from Red Hook, and car barge/ferry for car rentals."
+ },
+ "things_to_do": [
+  {
+   "name": "Magens Bay",
+   "type": "beach",
+   "cost_usd": 7,
+   "time_h": 4,
+   "tip": "One of the Caribbean's loveliest beaches; small entrance fee and cruise crowds at midday."
+  },
+  {
+   "name": "Ferry to St. John and Trunk Bay",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 7,
+   "tip": "Ferry from Red Hook to Cruz Bay; then a safari taxi to Trunk Bay snorkel trail. Park pass required."
+  },
+  {
+   "name": "Coki Point snorkelling",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Small beach with colourful fish; go early before it gets busy."
+  },
+  {
+   "name": "Charlotte Amalie historic walk",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Danish colonial buildings, Fort Christian and shops."
+  },
+  {
+   "name": "Skyline Drive and 99 Steps",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Views over the harbour; steep steps up to Blackbeard's Castle."
+  },
+  {
+   "name": "Mountain Top viewpoint",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Famous for banana daiquiris and sweeping views."
+  },
+  {
+   "name": "Water Island day",
+   "type": "beach",
+   "cost_usd": 5,
+   "time_h": 4,
+   "tip": "Quiet island reached by small ferry with Honeymoon Beach."
+  },
+  {
+   "name": "Sailing or snorkel trip to BVI",
+   "type": "tour",
+   "cost_usd": 180,
+   "time_h": 8,
+   "tip": "Day trips to the British Virgin Islands (passport required)."
+  },
+  {
+   "name": "Sapphire Beach and watersports",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Calm water, watersports rentals and snorkelling."
+  },
+  {
+   "name": "Duty-free shopping in Charlotte Amalie",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Jewellery and liquor; compare prices before buying."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh fish sandwich or conch fritters",
+   "where": "Caribbean Fish Market or beach shacks",
+   "cost_usd": 14
+  },
+  {
+   "name": "Pate (fried pastry) and johnny cakes",
+   "where": "Local bakeries",
+   "cost_usd": 4
+  },
+  {
+   "name": "Banana daiquiri",
+   "where": "Mountain Top",
+   "cost_usd": 12
+  },
+  {
+   "name": "Pizza and burgers at Red Hook",
+   "where": "Red Hook restaurants",
+   "cost_usd": 15
+  },
+  {
+   "name": "Local rum drinks",
+   "where": "Beach bars",
+   "cost_usd": 9
+  },
+  {
+   "name": "West Indian lunch",
+   "where": "Local roti and stew shops",
+   "cost_usd": 14
+  }
+ ],
+ "getting_around": "From Cyril E. King Airport, taxis are fixed-rate: roughly $12-15 per person to Charlotte Amalie, $20-25 to Red Hook. Open-air safari taxis share rides. Ferries run from Red Hook to St. John about every 30 minutes. Many people rent a Jeep for flexibility.",
+ "airport_transfer_usd": 25,
+ "safety": "Tourist areas are mostly safe but there is petty crime and some violent crime in parts of the island, so avoid walking at night in Charlotte Amalie and don't leave valuables in cars. Beware of strong currents and sea urchins when snorkelling.",
+ "traveler_digest": {
+  "loved": [
+   "No passport needed; easy US territory travel",
+   "Beautiful beaches including Magens Bay",
+   "Easy ferry to St. John's national park beaches",
+   "Great snorkelling spots"
+  ],
+  "complaints": [
+   "Very high prices for hotels and food",
+   "Driving on the left in hilly terrain",
+   "Cruise-ship crowds in Charlotte Amalie",
+   "Some hotels still show wear after hurricanes"
+  ],
+  "tips": [
+   "Consider villas or Airbnbs for value",
+   "Book St. John snorkel and ferry times ahead",
+   "Fly in early to maximise beach time",
+   "Bring reef-safe sunscreen"
+  ],
+  "skip": [
+   "Skip the touristy duty-free shops unless you want jewellery",
+   "Skip driving at night on unfamiliar roads"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, check in, Magens Bay at sunset",
+  "Day 2: Charlotte Amalie: Fort Christian, 99 Steps, Mountain Top",
+  "Day 3: Ferry to St. John: Trunk Bay snorkel, Cinnamon Bay",
+  "Day 4: Water Island or Sapphire Beach, watersports",
+  "Day 5: Coki Point snorkelling, relaxing afternoon"
+ ]
+}

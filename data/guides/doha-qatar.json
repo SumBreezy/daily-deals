@@ -1,0 +1,417 @@
+{
+ "slug": "doha-qatar",
+ "updated": "2026-12",
+ "wiki_title": "Doha",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 72,
+   "lo_f": 58,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 74,
+   "lo_f": 60,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Sunny and mild"
+  },
+  {
+   "m": 3,
+   "hi_f": 81,
+   "lo_f": 65,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and busy"
+  },
+  {
+   "m": 4,
+   "hi_f": 91,
+   "lo_f": 72,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Getting hot, shoulder"
+  },
+  {
+   "m": 5,
+   "hi_f": 100,
+   "lo_f": 80,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, cheap"
+  },
+  {
+   "m": 6,
+   "hi_f": 105,
+   "lo_f": 85,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Extreme heat"
+  },
+  {
+   "m": 7,
+   "hi_f": 106,
+   "lo_f": 88,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hottest, lowest prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 105,
+   "lo_f": 87,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot and humid, cheap"
+  },
+  {
+   "m": 9,
+   "hi_f": 101,
+   "lo_f": 83,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Still hot, rates rise"
+  },
+  {
+   "m": 10,
+   "hi_f": 94,
+   "lo_f": 77,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant again"
+  },
+  {
+   "m": 11,
+   "hi_f": 83,
+   "lo_f": 68,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Great weather, busy"
+  },
+  {
+   "m": 12,
+   "hi_f": 75,
+   "lo_f": 61,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak, top prices"
+  }
+ ],
+ "when_to_go": "Nov to Mar has the best weather and the highest prices, especially around National Day (Dec 18). Apr and Oct are shoulder months, while Jun to Sep is very hot and humid. Doha is great as a 2 to 4 night stopover, not a long beach holiday.",
+ "events": [
+  {
+   "name": "Qatar National Day",
+   "month": 12,
+   "note": "Dec 18 parades and festivities"
+  },
+  {
+   "name": "Doha Film Institute events",
+   "month": 11,
+   "note": "Film programs and cultural events"
+  },
+  {
+   "name": "Katara Cultural Village events",
+   "month": 1,
+   "note": "Various festivals during winter"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Mercure Grand Hotel Doha City Centre",
+   "area": "West Bay",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    150
+   ],
+   "known_for": "Chain hotel near City Centre Mall with a pool.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Holiday Inn Doha – The Business Park",
+   "area": "Business Park",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    140
+   ],
+   "known_for": "Reliable chain hotel on the Doha Business Park with a pool.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Souq Waqif Boutique Hotels by Tivoli",
+   "area": "Souq Waqif",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    150,
+    300
+   ],
+   "known_for": "Traditional Qatari style hotels in the heart of the souq.",
+   "good_for": [
+    "couples",
+    "walkable",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Sheraton Grand Doha Resort & Convention Hotel",
+   "area": "West Bay",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    300
+   ],
+   "known_for": "Large landmark hotel with private beach and several restaurants.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Mandarin Oriental Doha",
+   "area": "Msheireb",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Modern luxury hotel in Msheireb Downtown with a spa.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "W Doha",
+   "area": "West Bay",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    250,
+    500
+   ],
+   "known_for": "Design hotel with a nightlife vibe and views of the Corniche.",
+   "good_for": [
+    "nightlife",
+    "views"
+   ]
+  },
+  {
+   "name": "Marsa Malaz Kempinski The Pearl",
+   "area": "The Pearl",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    650
+   ],
+   "known_for": "Mediterranean-style luxury resort on The Pearl.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Qatar Airways"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Emirates via Dubai",
+   "Turkish Airlines via Istanbul",
+   "Etihad via Abu Dhabi"
+  ],
+  "typical_duration_h": 14,
+  "cheapest_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "booking_tip": "Qatar Airways flies nonstop from ORD. Qatar often offers stopover packages with low hotel rates."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Metro and taxis work well in the centre, but a car helps for desert trips.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 75,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. An IDP is recommended; speeding is enforced by cameras. Zero tolerance for alcohol. Parking is plentiful.",
+  "alternatives": "Doha Metro, Karwa taxis, Uber and Careem, buses."
+ },
+ "things_to_do": [
+  {
+   "name": "Museum of Islamic Art",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "Free entry for the permanent collection; waterfront setting."
+  },
+  {
+   "name": "Souq Waqif",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Best in the evening for dinner and shisha."
+  },
+  {
+   "name": "National Museum of Qatar",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 2.5,
+   "tip": "Desert rose building with immersive galleries."
+  },
+  {
+   "name": "Desert safari to Khor Al Adaid (Inland Sea)",
+   "type": "tour",
+   "cost_usd": 120,
+   "time_h": 7,
+   "tip": "4x4 convoy; book a reputable operator."
+  },
+  {
+   "name": "The Pearl-Qatar",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Marina promenade and shops."
+  },
+  {
+   "name": "Katara Cultural Village",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Beach, amphitheatre and galleries."
+  },
+  {
+   "name": "Corniche walk",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Seafront promenade with skyline views."
+  },
+  {
+   "name": "Education City and Mathaf",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Art and architecture, good for design lovers."
+  },
+  {
+   "name": "Falcon Souq",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "See falcons and a falcon hospital."
+  },
+  {
+   "name": "Souq Waqif cooking class or street food tour",
+   "type": "food",
+   "cost_usd": 50,
+   "time_h": 3,
+   "tip": "Introduction to Qatari cuisine."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Machboos",
+   "where": "Local Qatari restaurants",
+   "cost_usd": 20
+  },
+  {
+   "name": "Karak chai",
+   "where": "Cafeterias",
+   "cost_usd": 1.5
+  },
+  {
+   "name": "Shawarma",
+   "where": "Street stands",
+   "cost_usd": 3
+  },
+  {
+   "name": "Arabic mezze",
+   "where": "Souq Waqif restaurants",
+   "cost_usd": 25
+  },
+  {
+   "name": "Brunch",
+   "where": "Hotel brunches",
+   "cost_usd": 80
+  }
+ ],
+ "getting_around": "From DOH, the Metro Gold Line connects to the centre for about $1 to $2 and taxis cost about $10 to $15. The Metro is clean and cheap and taxis are easy. Distances are spread out, so plan transport.",
+ "airport_transfer_usd": 15,
+ "safety": "Doha is very safe with low crime, but laws are strict about public behavior, alcohol and drugs. Dress modestly in public places and avoid public displays of affection.",
+ "traveler_digest": {
+  "loved": [
+   "Impressive museums",
+   "Clean, safe and modern",
+   "Great stopover",
+   "Souq Waqif is atmospheric"
+  ],
+  "complaints": [
+   "Hot and humid in summer",
+   "Limited alcohol and nightlife",
+   "Spread out",
+   "Some attractions feel new and a bit empty"
+  ],
+  "tips": [
+   "Go in winter",
+   "Use the Metro",
+   "Book museum tickets online",
+   "Dress modestly"
+  ],
+  "skip": [
+   "Overpaying for desert safaris",
+   "Spending too long in malls"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Corniche walk, Souq Waqif dinner.",
+  "Day 2: Museum of Islamic Art, Falcon Souq.",
+  "Day 3: National Museum of Qatar, Katara.",
+  "Day 4: Desert safari to the Inland Sea.",
+  "Day 5: The Pearl and depart."
+ ]
+}

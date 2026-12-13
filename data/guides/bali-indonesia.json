@@ -1,0 +1,415 @@
+{
+ "slug": "bali-indonesia",
+ "updated": "2026-12",
+ "wiki_title": "Bali",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wet season; cheap, humid"
+  },
+  {
+   "m": 2,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet; low season"
+  },
+  {
+   "m": 3,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Showery; quiet"
+  },
+  {
+   "m": 4,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Drier; Easter bump"
+  },
+  {
+   "m": 5,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry season; pleasant"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 75,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny; peak begins"
+  },
+  {
+   "m": 7,
+   "hi_f": 86,
+   "lo_f": 74,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak dry season"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 74,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak; busy, expensive"
+  },
+  {
+   "m": 9,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry; still busy"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Drier, fewer crowds"
+  },
+  {
+   "m": 11,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rains return; good value"
+  },
+  {
+   "m": 12,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 16,
+   "crowds": 3,
+   "price": 3,
+   "note": "Wet but busy over Christmas and NYE"
+  }
+ ],
+ "when_to_go": "April to October is the dry season, with July and August the busiest and priciest; May, June and September are the sweet spot. November to March is wetter and greener with fewer people and deals, though sea conditions can be rough.",
+ "events": [
+  {
+   "name": "Nyepi (Day of Silence)",
+   "month": 3,
+   "note": "Whole island shuts down for 24 hours; airport closed; Ogoh-ogoh parades the night before"
+  },
+  {
+   "name": "Galungan and Kuningan",
+   "month": 7,
+   "note": "Hindu festivals; dates shift by the Balinese calendar"
+  },
+  {
+   "name": "Bali Arts Festival",
+   "month": 6,
+   "note": "Month-long festival in Denpasar from mid-June"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "ibis Styles Bali Legian",
+   "area": "Legian",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    35,
+    65
+   ],
+   "known_for": "Simple, modern hotel near Legian beach and shops.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Puri Garden Hotel & Villas",
+   "area": "Ubud",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    40,
+    80
+   ],
+   "known_for": "Garden hotel with a pool near Ubud's Monkey Forest.",
+   "good_for": [
+    "value",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Alaya Resort Ubud",
+   "area": "Ubud",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    90,
+    160
+   ],
+   "known_for": "Boutique resort near Ubud's center.",
+   "good_for": [
+    "couples",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Indigo Bali Seminyak Beach",
+   "area": "Seminyak",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Beachside hotel with a pool and a good location.",
+   "good_for": [
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "The Legian Seminyak",
+   "area": "Seminyak",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    520
+   ],
+   "known_for": "Beachfront luxury suites and an excellent pool.",
+   "good_for": [
+    "luxury",
+    "beach"
+   ]
+  },
+  {
+   "name": "COMO Uma Ubud",
+   "area": "Ubud",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Wellness-focused resort in a green valley.",
+   "good_for": [
+    "quiet",
+    "couples",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Four Seasons Resort Bali at Sayan",
+   "area": "Ubud",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    800,
+    1300
+   ],
+   "known_for": "Famous jungle-valley resort with infinity pool.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Singapore Airlines via Singapore",
+   "Qatar Airways via Doha",
+   "Cathay via Hong Kong",
+   "EVA via Taipei"
+  ],
+  "typical_duration_h": 27,
+  "cheapest_months": [
+   2,
+   3,
+   4,
+   10,
+   11
+  ],
+  "priciest_months": [
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "No nonstop from Chicago; expect two flights and 24+ hours. Look at multi-city flights through Singapore or Tokyo. Check visa on arrival and entry fee requirements for Indonesia."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Taxis and drivers are cheap; a private driver for $40-60 a day often beats driving yourself.",
+  "per_day_usd": {
+   "economy": 20,
+   "midsize": 30,
+   "suv": 45,
+   "minivan": 70
+  },
+  "notes": "Drive on the left; an International Driving Permit is required. Traffic is heavy in Kuta, Seminyak and Canggu, and scooters weave through. Many tourists crash scooters; insurance often excludes them.",
+  "alternatives": "Grab, Gojek, private drivers, shuttle buses between Ubud and the coast."
+ },
+ "things_to_do": [
+  {
+   "name": "Ubud Monkey Forest",
+   "type": "sight",
+   "cost_usd": 7,
+   "time_h": 1.5,
+   "tip": "Do not carry food; monkeys grab items."
+  },
+  {
+   "name": "Tegallalang Rice Terraces",
+   "type": "outdoors",
+   "cost_usd": 2,
+   "time_h": 2,
+   "tip": "Go early; swings are optional and busy."
+  },
+  {
+   "name": "Tirta Empul water temple",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1.5,
+   "tip": "Purification ritual; sarong required."
+  },
+  {
+   "name": "Uluwatu Temple and Kecak dance",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 2.5,
+   "tip": "Sunset show; watch your sunglasses with monkeys."
+  },
+  {
+   "name": "Nusa Penida day trip",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 10,
+   "tip": "Kelingking Beach is spectacular but rough; boats can be rough."
+  },
+  {
+   "name": "Mount Batur sunrise trek",
+   "type": "outdoors",
+   "cost_usd": 45,
+   "time_h": 6,
+   "tip": "Start at 3 am; book a guide."
+  },
+  {
+   "name": "Seminyak beach clubs",
+   "type": "nightlife",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Potato Head and Ku De Ta type places."
+  },
+  {
+   "name": "Canggu surf and cafes",
+   "type": "beach",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Surf lessons about $30."
+  },
+  {
+   "name": "Ubud cooking class",
+   "type": "tour",
+   "cost_usd": 35,
+   "time_h": 4,
+   "tip": "Includes a market visit."
+  },
+  {
+   "name": "Campuhan Ridge Walk",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Easy morning walk in Ubud."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Babi guling (suckling pig)",
+   "where": "Ibu Oka in Ubud",
+   "cost_usd": 6
+  },
+  {
+   "name": "Nasi campur",
+   "where": "Warung stalls in Ubud and Canggu",
+   "cost_usd": 3
+  },
+  {
+   "name": "Satay and sate lilit",
+   "where": "Local warungs",
+   "cost_usd": 5
+  },
+  {
+   "name": "Fresh juices and smoothie bowls",
+   "where": "Canggu cafes",
+   "cost_usd": 5
+  },
+  {
+   "name": "Bintang beer",
+   "where": "Beach clubs and warungs",
+   "cost_usd": 3
+  }
+ ],
+ "getting_around": "From Ngurah Rai Airport, taxis or Grab to Seminyak cost about $10-15, and to Ubud $30-40 in a hour-plus trip. A private driver for a day costs about $40-60.",
+ "airport_transfer_usd": 15,
+ "safety": "Common issues include scooter accidents, 'Bali belly', pushy touts, money changer scams (use authorized ones), and snatch theft on scooters. Avoid methanol-laced cocktails (stick to sealed bottles).",
+ "traveler_digest": {
+  "loved": [
+   "Rice terraces, temples and surf",
+   "Great value for villas",
+   "Spa and wellness",
+   "Friendly locals"
+  ],
+  "complaints": [
+   "Traffic in the south",
+   "Overtourism at popular spots",
+   "Rainy season",
+   "Scooter accidents"
+  ],
+  "tips": [
+   "Hire a driver for day trips",
+   "Stay in Ubud and the coast",
+   "Respect temple dress codes",
+   "Pay the tourist levy online"
+  ],
+  "skip": [
+   "Kuta nightlife if you want quiet",
+   "Midday at Tegallalang"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive; Seminyak beach sunset.",
+  "Day 2: Uluwatu Temple, Kecak dance.",
+  "Day 3: Transfer to Ubud; Monkey Forest, Campuhan Ridge Walk.",
+  "Day 4: Tegallalang, Tirta Empul, cooking class.",
+  "Day 5: Mount Batur sunrise or Nusa Penida."
+ ]
+}

@@ -1,0 +1,447 @@
+{
+ "slug": "san-juan-puerto-rico",
+ "updated": "2026-12",
+ "wiki_title": "San Juan, Puerto Rico",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 83,
+   "lo_f": 70,
+   "rain_days": 15,
+   "crowds": 3,
+   "price": 3,
+   "note": "San Sebastián Street Festival; dry-ish"
+  },
+  {
+   "m": 2,
+   "hi_f": 83,
+   "lo_f": 70,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry season; busy and warm"
+  },
+  {
+   "m": 3,
+   "hi_f": 84,
+   "lo_f": 71,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break; warm and sunny"
+  },
+  {
+   "m": 4,
+   "hi_f": 86,
+   "lo_f": 73,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Easter bump; still pleasant"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 75,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and wet; shoulder deals"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, rainy; hurricane season starts"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid; Fourth of July trips"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hottest; storm risk rising"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; rainy"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wetter; fewer visitors"
+  },
+  {
+   "m": 12,
+   "hi_f": 84,
+   "lo_f": 72,
+   "rain_days": 17,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas season runs to mid-January"
+  }
+ ],
+ "when_to_go": "December to April is the driest, most comfortable and most expensive window, with the San Sebastián Street Festival in January a highlight. May and June are good value with occasional rain, while September and October are peak hurricane season. Puerto Rico's Christmas season is long, lasting into mid-January.",
+ "events": [
+  {
+   "name": "Fiestas de la Calle San Sebastián",
+   "month": 1,
+   "note": "Huge street festival in Old San Juan, late January"
+  },
+  {
+   "name": "Noche de San Juan",
+   "month": 6,
+   "note": "June 23 midnight beach tradition"
+  },
+  {
+   "name": "Casals Festival",
+   "month": 3,
+   "note": "Classical music festival; dates vary"
+  },
+  {
+   "name": "Christmas season",
+   "month": 12,
+   "note": "Parrandas and lights from Thanksgiving to mid-January"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Villa del Sol",
+   "area": "Isla Verde",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Simple, family-run hotel a short walk from Isla Verde's beach and restaurants.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Numero Uno Guest House",
+   "area": "Ocean Park",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Small guest house a few steps from the beach in the Ocean Park neighbourhood.",
+   "good_for": [
+    "quiet",
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Sheraton Old San Juan Hotel",
+   "area": "Old San Juan",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    190,
+    330
+   ],
+   "known_for": "Waterfront hotel near the cruise piers with pool and city views.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "Embassy Suites by Hilton San Juan",
+   "area": "Isla Verde",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "All-suite hotel with beach access, casino and free breakfast.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "La Concha Renaissance San Juan",
+   "area": "Condado",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Mid-century modern resort on Condado beach with oceanfront pools.",
+   "good_for": [
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel El Convento",
+   "area": "Old San Juan",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    280,
+    480
+   ],
+   "known_for": "Converted Carmelite convent in Old San Juan with a courtyard and rooftop pool.",
+   "good_for": [
+    "couples",
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Caribe Hilton",
+   "area": "Puerta de Tierra",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    520
+   ],
+   "known_for": "Long-running resort on a private beach, home of the piña colada.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Condado Vanderbilt Hotel",
+   "area": "Condado",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    320,
+    560
+   ],
+   "known_for": "Grand 1919 hotel on Condado beach with spa and pool.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American Airlines",
+    "United Airlines",
+    "Spirit Airlines"
+   ],
+   "MDW": [
+    "Southwest Airlines"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "Delta via Atlanta",
+   "JetBlue via New York or Fort Lauderdale",
+   "United via Newark"
+  ],
+  "typical_duration_h": 4.5,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "ORD and MDW have several nonstops that vary by season; compare fares across both. IND usually has one connection, though a seasonal nonstop sometimes appears. US territory: no passport needed (REAL ID works)."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Old San Juan, Condado and Isla Verde are walkable and easy with Uber, but El Yunque, the south and west coasts need a car.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Drive on the right with US-style rules, but speeds are in mph and distances in kilometres on signs. Traffic and parking in Old San Juan are tough; use hotel garages. Expect toll roads (AutoExpreso) with transponder fees through the rental company.",
+  "alternatives": "Uber and taxis, the Tren Urbano rail, ferries to Culebra and Vieques from Ceiba, and tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Old San Juan and Castillo San Felipe del Morro",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 4,
+   "tip": "UNESCO fortress with sea views; combine with San Cristóbal on one ticket."
+  },
+  {
+   "name": "El Yunque National Forest",
+   "type": "outdoors",
+   "cost_usd": 10,
+   "time_h": 5,
+   "tip": "Rainforest hikes and waterfalls; timed reservations are required for the main road."
+  },
+  {
+   "name": "Bioluminescent bay kayak tour (Laguna Grande)",
+   "type": "tour",
+   "cost_usd": 65,
+   "time_h": 3,
+   "tip": "Glowing water at night in Fajardo; avoid the full moon for brightness."
+  },
+  {
+   "name": "Culebra's Flamenco Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 8,
+   "tip": "Day trip by ferry or small plane to a world-famous beach."
+  },
+  {
+   "name": "Condado Beach and lagoon paddleboard",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Resort strip and calmer lagoon for paddleboarding."
+  },
+  {
+   "name": "Casa Bacardí distillery",
+   "type": "tour",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Tour and tasting across the bay; tickets include a cocktail."
+  },
+  {
+   "name": "Ocean Park and Isla Verde beaches",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Quieter Ocean Park or livelier Isla Verde for beach days."
+  },
+  {
+   "name": "Piña colada at Barrachina or Caribe Hilton",
+   "type": "food",
+   "cost_usd": 12,
+   "time_h": 1,
+   "tip": "Birthplace claims vary; both are popular."
+  },
+  {
+   "name": "Mofongo and local food tour",
+   "type": "food",
+   "cost_usd": 65,
+   "time_h": 3,
+   "tip": "Guided tours of Old San Juan eateries."
+  },
+  {
+   "name": "Day trip to Rincón",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 10,
+   "tip": "Surf town with sunset views; far from San Juan (2.5 hours)."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Mofongo (mashed plantain with meat or shrimp)",
+   "where": "La Casita Blanca or Raíces in Old San Juan",
+   "cost_usd": 20
+  },
+  {
+   "name": "Tostones, alcapurrias and street fritters",
+   "where": "Piñones kiosks",
+   "cost_usd": 8
+  },
+  {
+   "name": "Pastelillos and local snacks",
+   "where": "Old San Juan cafes",
+   "cost_usd": 4
+  },
+  {
+   "name": "Piña colada",
+   "where": "Barrachina or Caribe Hilton",
+   "cost_usd": 12
+  },
+  {
+   "name": "Fresh fish at the beach",
+   "where": "Ocean Park and Piñones",
+   "cost_usd": 20
+  },
+  {
+   "name": "Puerto Rican coffee",
+   "where": "Café Cuatro Sombras or local cafes",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "From Luis Muñoz Marín Airport, Uber or taxi to Condado, Isla Verde or Old San Juan costs about $15-25, with fixed taxi zones. Within Old San Juan walk or use free trolleys. A rental car is best for El Yunque and the island, and Uber covers the metro area.",
+ "airport_transfer_usd": 20,
+ "safety": "Tourist areas like Condado, Isla Verde and Old San Juan are generally safe, but petty theft and car break-ins happen, so leave nothing in rental cars. Avoid walking alone at night in poorly lit areas and take care with strong surf and rip currents.",
+ "traveler_digest": {
+  "loved": [
+   "Great food and culture without needing a passport",
+   "Old San Juan's colourful streets and fortresses",
+   "El Yunque and bioluminescent bays",
+   "Often cheap nonstops from Chicago"
+  ],
+  "complaints": [
+   "Traffic and parking in Old San Juan",
+   "Some infrastructure issues like power outages",
+   "Beach conditions vary; seaweed and strong surf",
+   "Resort fees and rental car add-ons"
+  ],
+  "tips": [
+   "Stay in Old San Juan for walkability or Condado for beach plus restaurants",
+   "Reserve El Yunque and bio bay tours ahead",
+   "Rent a car for a few days only",
+   "Learn a few Spanish phrases"
+  ],
+  "skip": [
+   "Skip driving in Old San Juan if you can",
+   "Skip leaving belongings in the car at any beach"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Condado walk and dinner",
+  "Day 2: Old San Juan: El Morro, San Cristóbal, mofongo lunch",
+  "Day 3: El Yunque rainforest, evening bioluminescent bay tour in Fajardo",
+  "Day 4: Culebra Flamenco Beach day trip",
+  "Day 5: Casa Bacardí, Isla Verde beach, farewell piña colada"
+ ]
+}

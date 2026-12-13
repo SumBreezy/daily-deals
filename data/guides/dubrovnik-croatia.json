@@ -1,0 +1,417 @@
+{
+ "slug": "dubrovnik-croatia",
+ "updated": "2026-12",
+ "wiki_title": "Dubrovnik",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 54,
+   "lo_f": 44,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, rainy, many closures"
+  },
+  {
+   "m": 2,
+   "hi_f": 55,
+   "lo_f": 44,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, quiet, low prices"
+  },
+  {
+   "m": 3,
+   "hi_f": 59,
+   "lo_f": 47,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Spring starts, some closures"
+  },
+  {
+   "m": 4,
+   "hi_f": 65,
+   "lo_f": 52,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easter, mild, open"
+  },
+  {
+   "m": 5,
+   "hi_f": 73,
+   "lo_f": 59,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, great weather"
+  },
+  {
+   "m": 6,
+   "hi_f": 80,
+   "lo_f": 66,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, sunny, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 85,
+   "lo_f": 70,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, crowds, peak prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 85,
+   "lo_f": 70,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, packed, cruise ships"
+  },
+  {
+   "m": 9,
+   "hi_f": 78,
+   "lo_f": 64,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, fewer crowds"
+  },
+  {
+   "m": 10,
+   "hi_f": 70,
+   "lo_f": 58,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, quieter, good value"
+  },
+  {
+   "m": 11,
+   "hi_f": 62,
+   "lo_f": 52,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, mild"
+  },
+  {
+   "m": 12,
+   "hi_f": 56,
+   "lo_f": 47,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Festive lights, quiet"
+  }
+ ],
+ "when_to_go": "May, June and September-early October are best: warm and manageable crowds, and the sea is swimmable. July-August is hot, packed with cruise passengers, and pricey. Winter is mild but many restaurants and ferries close.",
+ "events": [
+  {
+   "name": "Dubrovnik Summer Festival",
+   "month": 7,
+   "note": "July 10 - Aug 25, concerts and theater"
+  },
+  {
+   "name": "Feast of St. Blaise",
+   "month": 2,
+   "note": "Feb 3, parade in the Old Town"
+  },
+  {
+   "name": "Dubrovnik Winter Festival",
+   "month": 12,
+   "note": "Christmas market and concerts, Dec"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hostel Angelina Old Town",
+   "area": "Old Town",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    40,
+    100
+   ],
+   "known_for": "Small hostel inside the walls.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Lapad",
+   "area": "Lapad",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    160
+   ],
+   "known_for": "Simple hotel near Lapad beach and bus line to the old town.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Hotel Lero",
+   "area": "Pile",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    260
+   ],
+   "known_for": "Comfortable mid-range hotel near the Old Town with a pool.",
+   "good_for": [
+    "pool",
+    "value"
+   ]
+  },
+  {
+   "name": "Valamar Lacroma Dubrovnik",
+   "area": "Babin Kuk",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    150,
+    300
+   ],
+   "known_for": "Large resort hotel with sea views and pools.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Excelsior",
+   "area": "Ploče",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Elegant hotel with Old Town views from the cliff.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Villa Dubrovnik",
+   "area": "Ploče",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    350,
+    650
+   ],
+   "known_for": "Quiet boutique-style hotel with a private beach club.",
+   "good_for": [
+    "luxury",
+    "quiet",
+    "views"
+   ]
+  },
+  {
+   "name": "Hilton Imperial Dubrovnik",
+   "area": "Pile",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    300,
+    600
+   ],
+   "known_for": "Restored historic hotel at Pile Gate.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "Swiss via Zurich",
+   "Austrian via Vienna",
+   "United via Newark or Frankfurt (seasonal)"
+  ],
+  "typical_duration_h": 14,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstop from Chicago to Dubrovnik. United sometimes operates seasonal service from Newark; otherwise connect in Europe. Book early for summer."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The Old Town is car-free; a car helps for day trips along the coast but parking is scarce.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 120
+  },
+  "notes": "Right-hand traffic. Border crossings with Bosnia (Neum) on the coast road; check rental rules. Narrow streets and expensive parking in Old Town.",
+  "alternatives": "Buses, ferries to Lokrum and Elaphiti Islands, taxis, tours to Kotor, Mostar and Ston."
+ },
+ "things_to_do": [
+  {
+   "name": "Walk the city walls",
+   "type": "sight",
+   "cost_usd": 35,
+   "time_h": 2,
+   "tip": "Go at opening (8am) to beat heat and crowds; ticket price is high."
+  },
+  {
+   "name": "Cable car to Mount Srđ",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Sunset views; or hike the zigzag path up."
+  },
+  {
+   "name": "Kayak to Lokrum Island",
+   "type": "outdoors",
+   "cost_usd": 45,
+   "time_h": 3,
+   "tip": "Sea kayak tour with a stop for swimming."
+  },
+  {
+   "name": "Game of Thrones tour",
+   "type": "tour",
+   "cost_usd": 35,
+   "time_h": 2,
+   "tip": "Walking tour of filming spots like Fort Lovrijenac."
+  },
+  {
+   "name": "Fort Lovrijenac",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 1,
+   "tip": "Included in the walls ticket; great views."
+  },
+  {
+   "name": "Lokrum Island ferry",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "Botanical garden, swimming and peacocks."
+  },
+  {
+   "name": "Day trip to Kotor, Montenegro",
+   "type": "daytrip",
+   "cost_usd": 70,
+   "time_h": 10,
+   "tip": "Long day; bring your passport."
+  },
+  {
+   "name": "Ston oyster and wall tour",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 8,
+   "tip": "Taste oysters in Ston, walk the long wall."
+  },
+  {
+   "name": "Rector's Palace",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 1,
+   "tip": "Small museum in the Old Town."
+  },
+  {
+   "name": "Banje Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Popular and crowded; lounger rentals cost 20-40 EUR."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Black risotto",
+   "where": "Lokanda Peskarija",
+   "cost_usd": 20
+  },
+  {
+   "name": "Fresh oysters from Ston",
+   "where": "Bota Šare",
+   "cost_usd": 15
+  },
+  {
+   "name": "Seafood platter",
+   "where": "Proto",
+   "cost_usd": 50
+  },
+  {
+   "name": "Rozata pudding",
+   "where": "Dubrovnik cafes",
+   "cost_usd": 6
+  },
+  {
+   "name": "Croatian wine tasting",
+   "where": "D'Vino wine bar",
+   "cost_usd": 20
+  },
+  {
+   "name": "Peka (slow-cooked lamb)",
+   "where": "Taverna Arsenal",
+   "cost_usd": 25
+  }
+ ],
+ "getting_around": "The Old Town is walkable and car-free; buses (about 2-3 USD) connect to Lapad and Babin Kuk. From DBV, the airport shuttle bus to Pile Gate costs about 10 USD (30 minutes); taxis are about 40-45 EUR. Uber is limited; use Cammeo.",
+ "airport_transfer_usd": 40,
+ "safety": "Dubrovnik is very safe, but the main hazard is crowd and heat on the walls. Beware of overpriced restaurants and taxi touts near the port.",
+ "traveler_digest": {
+  "loved": [
+   "Spectacular medieval walls",
+   "Crystal-clear sea",
+   "Island ferries and kayaking",
+   "Photogenic streets"
+  ],
+  "complaints": [
+   "Cruise-ship crowds",
+   "Prices are high for Croatia",
+   "Steep stairs",
+   "Summer heat"
+  ],
+  "tips": [
+   "Visit early or late",
+   "Check the cruise ship schedule",
+   "Stay in Lapad for lower prices",
+   "Book day tours ahead"
+  ],
+  "skip": [
+   "Midday Old Town in July-August",
+   "Overpriced cliff-top bars"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Walk the walls at opening, Stradun, Rector's Palace, sunset cable car.",
+  "Day 2: Kayak to Lokrum, swim, seafood dinner.",
+  "Day 3: Day trip to Kotor or Ston.",
+  "Day 4: Banje Beach, Old Town alleys, Game of Thrones tour."
+ ]
+}

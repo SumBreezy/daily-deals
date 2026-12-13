@@ -1,0 +1,426 @@
+{
+ "wiki_title": "Santorini",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 57,
+   "lo_f": 50,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, windy, mostly closed"
+  },
+  {
+   "m": 2,
+   "hi_f": 58,
+   "lo_f": 50,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet, many closed"
+  },
+  {
+   "m": 3,
+   "hi_f": 61,
+   "lo_f": 52,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Opening up, still cool"
+  },
+  {
+   "m": 4,
+   "hi_f": 67,
+   "lo_f": 56,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easter, spring blooms"
+  },
+  {
+   "m": 5,
+   "hi_f": 74,
+   "lo_f": 62,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, great hiking"
+  },
+  {
+   "m": 6,
+   "hi_f": 81,
+   "lo_f": 69,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, sunset crowds"
+  },
+  {
+   "m": 7,
+   "hi_f": 85,
+   "lo_f": 73,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and packed"
+  },
+  {
+   "m": 8,
+   "hi_f": 85,
+   "lo_f": 73,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak crowds and prices"
+  },
+  {
+   "m": 9,
+   "hi_f": 80,
+   "lo_f": 69,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, still busy"
+  },
+  {
+   "m": 10,
+   "hi_f": 73,
+   "lo_f": 64,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, season winds down"
+  },
+  {
+   "m": 11,
+   "hi_f": 65,
+   "lo_f": 58,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mostly closed, windy"
+  },
+  {
+   "m": 12,
+   "hi_f": 59,
+   "lo_f": 53,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet, rain and wind"
+  }
+ ],
+ "when_to_go": "May-June and September-mid October are best: warm, swimmable, with fewer cruise crowds than July-August. Most hotels, restaurants and boats shut from November to March, and the wind and rain make winter a dud. Sunset crowds in Oia are intense in summer.",
+ "events": [
+  {
+   "name": "Orthodox Easter",
+   "month": 4,
+   "note": "Processions and fireworks; dates vary"
+  },
+  {
+   "name": "Season opens",
+   "month": 5,
+   "note": "Hotels and restaurants reopen; great value shoulder month"
+  },
+  {
+   "name": "Assumption of Mary",
+   "month": 8,
+   "note": "Aug 15 holiday with village feasts"
+  },
+  {
+   "name": "Harvest and wine season",
+   "month": 9,
+   "note": "Grape harvest at island wineries"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Thireas",
+   "area": "Fira",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Simple, central Fira hotel with a pool, a short walk from the caldera edge.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Matina",
+   "area": "Kamari",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Family-run beach hotel with a garden pool, a short walk from Kamari's black-sand beach.",
+   "good_for": [
+    "value",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Dana Villas",
+   "area": "Firostefani",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    190,
+    380
+   ],
+   "known_for": "Terraced villa hotel on the caldera edge between Fira and Imerovigli, with views and a pool.",
+   "good_for": [
+    "views",
+    "couples",
+    "pool"
+   ]
+  },
+  {
+   "name": "Aressana Spa Hotel",
+   "area": "Fira",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    300
+   ],
+   "known_for": "Whitewashed hotel with a pool and spa, a few minutes' walk from central Fira.",
+   "good_for": [
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Katikies Santorini",
+   "area": "Oia",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    650,
+    1400
+   ],
+   "known_for": "One of the island's best-known luxury cliffside hotels with infinity pools and Oia views.",
+   "good_for": [
+    "luxury",
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Grace Hotel Santorini",
+   "area": "Imerovigli",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    500,
+    1100
+   ],
+   "known_for": "Luxury Auberge hotel with caldera views, a pool and a spa; quieter than Oia.",
+   "good_for": [
+    "luxury",
+    "quiet",
+    "couples"
+   ]
+  },
+  {
+   "name": "Canaves Oia Epitome",
+   "area": "Oia",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    600,
+    1300
+   ],
+   "known_for": "Cave-style suites and pools in the heart of Oia with sunset views.",
+   "good_for": [
+    "luxury",
+    "views",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt, then to Athens, then a flight to Santorini",
+   "Delta via Amsterdam or Paris to Athens, then Aegean/Olympic to JTR",
+   "United via Frankfurt or Newark to Athens and onward"
+  ],
+  "typical_duration_h": 17,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstops from Chicago. Most itineraries connect in Athens or a European hub, then take a short Aegean/Olympic flight (about 45 minutes) or an overnight/long ferry. Check cheap seasonal flights from Athens in summer."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The island is small and well connected by bus and taxi, but an ATV or small car is handy for beaches and wineries.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 110
+  },
+  "notes": "Greece requires an International Driving Permit with your US license; they drive on the right. Roads are narrow and winding with limited parking in Oia and Fira. ATVs are popular but accidents are common; wear a helmet.",
+  "alternatives": "KTEL buses from Fira (cheap, packed in summer), taxis, hotel transfers; guided island tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Oia sunset",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Arrive 90 minutes early; the castle ruins and the lanes below get crowded."
+  },
+  {
+   "name": "Fira to Oia caldera hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3.5,
+   "tip": "About 10 km; start early and wear sun protection, no shade."
+  },
+  {
+   "name": "Catamaran caldera cruise",
+   "type": "tour",
+   "cost_usd": 130,
+   "time_h": 5,
+   "tip": "Includes swimming, hot springs and sunset options; book a small-group boat."
+  },
+  {
+   "name": "Akrotiri archaeological site",
+   "type": "sight",
+   "cost_usd": 14,
+   "time_h": 1.5,
+   "tip": "A Minoan town buried by the eruption, partly covered and shady."
+  },
+  {
+   "name": "Red Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Short walk over rocks; rockfall risk, go early."
+  },
+  {
+   "name": "Santo Wines tasting",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Caldera views and local Assyrtiko; sunset slots book up."
+  },
+  {
+   "name": "Ancient Thera ruins",
+   "type": "sight",
+   "cost_usd": 6,
+   "time_h": 2,
+   "tip": "Hilltop city above Kamari; go in the morning."
+  },
+  {
+   "name": "Imerovigli and Skaros rock",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Quieter caldera views than Oia."
+  },
+  {
+   "name": "Museum of Prehistoric Thera",
+   "type": "museum",
+   "cost_usd": 8,
+   "time_h": 1,
+   "tip": "Short, good for artifacts from Akrotiri."
+  },
+  {
+   "name": "Vlychada and Perissa beaches",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Black-sand beaches on the south coast; sunbeds are paid."
+  },
+  {
+   "name": "Pyrgos village",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Quiet hilltop town with views, away from crowds."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fava, tomato fritters and fresh fish",
+   "where": "Tavernas in Pyrgos and Ammoudi Bay",
+   "cost_usd": 20
+  },
+  {
+   "name": "Souvlaki",
+   "where": "Lucky's Souvlakis in Fira",
+   "cost_usd": 6
+  },
+  {
+   "name": "Assyrtiko wine",
+   "where": "Santo Wines or Domaine Sigalas",
+   "cost_usd": 12
+  },
+  {
+   "name": "Greek salad with local cherry tomatoes",
+   "where": "Local tavernas across the island",
+   "cost_usd": 12
+  },
+  {
+   "name": "Baklava",
+   "where": "Fira bakeries",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "Buses run from Fira's station to Oia, Kamari and Perissa for about 2 to 3 euro, but they get crowded in summer. Taxis are scarce and costly (about 30 euro Fira to Oia), so book ahead or arrange hotel transfers. From JTR airport, a taxi to Fira is about 30 euro; ferries arrive at Athinios port and take about 30 minutes by bus or taxi.",
+ "airport_transfer_usd": 35,
+ "safety": "Santorini is very safe, but watch ATV riding on twisty roads and slippery marble steps. Beware of pricey sunset restaurants, 'free' photo spots that expect payment, and inflated taxi fares in peak season.",
+ "traveler_digest": {
+  "loved": [
+   "Caldera views and sunsets",
+   "Quiet moments in Imerovigli and off-season",
+   "Great wine and fresh seafood",
+   "Easy hiking along the rim"
+  ],
+  "complaints": [
+   "Heavy crowds, especially cruise passengers",
+   "Very high prices in Oia",
+   "Steep stairs and transport limits",
+   "Many places closed in winter"
+  ],
+  "tips": [
+   "Stay in Imerovigli or Firostefani for views with fewer crowds",
+   "Visit in May-June or late September",
+   "Book caldera cruises and sunset restaurants ahead",
+   "Arrive early to Oia for photos"
+  ],
+  "skip": [
+   "Watching the Oia sunset with the main crowd",
+   "Staying in Perissa/Kamari for caldera views"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive, Fira stroll and sunset from Firostefani.",
+  "Day 2: Fira to Oia hike, lunch in Oia, Oia sunset.",
+  "Day 3: Catamaran cruise with hot springs and dinner in Ammoudi Bay.",
+  "Day 4: Akrotiri, Red Beach and Santo Wines for sunset."
+ ],
+ "slug": "santorini-greece",
+ "updated": "2026-12",
+ "threads": []
+}

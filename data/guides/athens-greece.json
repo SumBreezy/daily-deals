@@ -1,0 +1,425 @@
+{
+ "wiki_title": "Athens",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 56,
+   "lo_f": 46,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, wet, quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 57,
+   "lo_f": 46,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, cheap"
+  },
+  {
+   "m": 3,
+   "hi_f": 61,
+   "lo_f": 49,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Almonds bloom, mild"
+  },
+  {
+   "m": 4,
+   "hi_f": 68,
+   "lo_f": 54,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring flowers, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 77,
+   "lo_f": 62,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, ideal"
+  },
+  {
+   "m": 6,
+   "hi_f": 86,
+   "lo_f": 70,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 92,
+   "lo_f": 75,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Very hot"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 75,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Very hot, locals away"
+  },
+  {
+   "m": 9,
+   "hi_f": 83,
+   "lo_f": 68,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, still busy"
+  },
+  {
+   "m": 10,
+   "hi_f": 74,
+   "lo_f": 61,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, fewer crowds"
+  },
+  {
+   "m": 11,
+   "hi_f": 65,
+   "lo_f": 54,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 58,
+   "lo_f": 49,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 2,
+   "note": "Festive, rainy"
+  }
+ ],
+ "when_to_go": "April-June and late September-October balance warm weather and open sights. July and August are brutally hot, with heat waves that sometimes close the Acropolis in the afternoon. Winter is mild and cheap but wet, and it is the quietest time to see ancient sites.",
+ "events": [
+  {
+   "name": "Orthodox Easter",
+   "month": 4,
+   "note": "Midnight service and lamb feasts; dates vary"
+  },
+  {
+   "name": "Athens Epidaurus Festival",
+   "month": 7,
+   "note": "Theatre and music at ancient venues, summer-long"
+  },
+  {
+   "name": "Ohi Day",
+   "month": 10,
+   "note": "Oct 28 national holiday and parades"
+  },
+  {
+   "name": "Athens Classic Marathon",
+   "month": 11,
+   "note": "Early November race; hotels fill"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Athens Backpackers",
+   "area": "Makrygianni",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    110
+   ],
+   "known_for": "Social hostel with a rooftop bar and a view of the Acropolis near the Acropolis Museum.",
+   "good_for": [
+    "value",
+    "nightlife",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Adrian",
+   "area": "Plaka",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    85,
+    150
+   ],
+   "known_for": "Simple Plaka hotel on a pedestrian street, with Acropolis glimpses.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Herodion Hotel",
+   "area": "Makrygianni",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Comfortable hotel with a rooftop pool and Acropolis views, steps from the Acropolis Museum.",
+   "good_for": [
+    "views",
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Athens Gate Hotel",
+   "area": "Makrygianni",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    230
+   ],
+   "known_for": "Hotel with a rooftop bar facing the Temple of Olympian Zeus.",
+   "good_for": [
+    "views",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Electra Palace Athens",
+   "area": "Plaka",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    240,
+    450
+   ],
+   "known_for": "Upscale Plaka hotel with a rooftop pool and Acropolis views.",
+   "good_for": [
+    "luxury",
+    "views",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Grande Bretagne",
+   "area": "Syntagma",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    900
+   ],
+   "known_for": "Athens' grandest historic hotel on Syntagma Square with a rooftop restaurant.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Acropolis Select",
+   "area": "Koukaki",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Modern, quiet hotel in Koukaki near the Acropolis.",
+   "good_for": [
+    "value",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "Swiss via Zurich",
+   "Delta via Amsterdam or Paris",
+   "United via Newark or Frankfurt"
+  ],
+  "typical_duration_h": 13,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "Nonstop service between Chicago and Athens may run seasonally; I could not verify it, so check Google Flights for ORD-ATH in summer. Otherwise one connection via Europe is standard."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Athens is dense and congested; the metro and walking cover sights, and island ferries don't need a car.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 50,
+   "suv": 80,
+   "minivan": 115
+  },
+  "notes": "Only rent for a mainland road trip (Delphi, Peloponnese) and pick up at the airport or on departure. Drive on the right; Greece requires an International Driving Permit. Parking in central Athens is scarce and tolls on the Attiki Odos are small.",
+  "alternatives": "Metro, trams, buses, cheap taxis, Uber/Beat apps; KTEL buses to Delphi and Nafplio; ferries from Piraeus."
+ },
+ "things_to_do": [
+  {
+   "name": "Acropolis and Parthenon",
+   "type": "sight",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Go at opening (8am) to beat heat and tour groups; wear grippy shoes on slippery marble."
+  },
+  {
+   "name": "Acropolis Museum",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "One of the best archaeological museums; book to skip lines."
+  },
+  {
+   "name": "Ancient Agora and Temple of Hephaestus",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Combined ticket with the Acropolis; quieter and shaded in places."
+  },
+  {
+   "name": "Plaka and Anafiotika",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Wander the lanes at dusk; the Anafiotika corner feels like a Cycladic village."
+  },
+  {
+   "name": "National Archaeological Museum",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 2.5,
+   "tip": "Huge collection incl. the Mask of Agamemnon."
+  },
+  {
+   "name": "Monastiraki flea market and Psyrri",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Browse, then eat in Psyrri; busiest Sunday."
+  },
+  {
+   "name": "Cape Sounion sunset trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 5,
+   "tip": "Bus or taxi tour to the Temple of Poseidon; go for sunset."
+  },
+  {
+   "name": "Lycabettus Hill",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Walk or funicular for the best city view."
+  },
+  {
+   "name": "Delphi day trip",
+   "type": "daytrip",
+   "cost_usd": 110,
+   "time_h": 10,
+   "tip": "Guided tour or bus; the museum and site are excellent."
+  },
+  {
+   "name": "Greek food tour",
+   "type": "tour",
+   "cost_usd": 85,
+   "time_h": 3.5,
+   "tip": "Covers markets, souvlaki, sweets and local wine."
+  },
+  {
+   "name": "Hydra or Aegina day trip",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 8,
+   "tip": "Ferry from Piraeus; Aegina is closest and easy."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Souvlaki and gyros",
+   "where": "Kostas, O Thanasis or Bairaktaris in Monastiraki",
+   "cost_usd": 5
+  },
+  {
+   "name": "Greek salad and grilled fish",
+   "where": "Tavernas in Plaka and Koukaki, e.g. Strofi",
+   "cost_usd": 15
+  },
+  {
+   "name": "Spanakopita and bougatsa",
+   "where": "Bakeries such as Ariston",
+   "cost_usd": 3
+  },
+  {
+   "name": "Loukoumades",
+   "where": "Krinos or Lukumades",
+   "cost_usd": 6
+  },
+  {
+   "name": "Mezze and ouzo",
+   "where": "Ouzeri in Psyrri and Exarchia",
+   "cost_usd": 20
+  }
+ ],
+ "getting_around": "Athens' center is walkable, with an efficient metro and tram. Metro Line 3 from the airport to Syntagma takes about 40 minutes and costs about 9 euro, the X95 bus is about 6 euro, and a fixed-fare taxi is about 40 to 45 euro. Ferries to the islands leave from Piraeus, Rafina and Lavrio.",
+ "airport_transfer_usd": 45,
+ "safety": "Athens is generally safe, but pickpockets work the metro and the Acropolis area, especially at Monastiraki and Syntagma. Watch for taxi overcharging, bar scams in tourist areas, and avoid wandering at night in parts of Omonia.",
+ "traveler_digest": {
+  "loved": [
+   "The Acropolis at sunrise and the new museum",
+   "Cheap, excellent food and rooftop views",
+   "Easy hub for island day trips and ferries",
+   "Friendly locals and lively evenings"
+  ],
+  "complaints": [
+   "Summer heat and crowded Acropolis",
+   "Graffiti and a gritty edge in some districts",
+   "Trash strikes and occasional transport strikes",
+   "Slippery marble and uneven paths"
+  ],
+  "tips": [
+   "Buy the combined archaeological ticket and go early",
+   "Stay near Plaka or Koukaki and walk",
+   "Allow 2-3 nights before islands",
+   "Check for strikes before booking ferries"
+  ],
+  "skip": [
+   "Tourist tavernas in central Plaka with touts",
+   "Midday Acropolis in July"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Acropolis at opening, Acropolis Museum, lunch in Koukaki, Plaka and Anafiotika at dusk.",
+  "Day 2: Ancient Agora, Monastiraki market, food tour, Lycabettus sunset.",
+  "Day 3: Cape Sounion half-day or National Archaeological Museum.",
+  "Day 4: Day trip to Delphi or Aegina; last night in Psyrri tavernas."
+ ],
+ "slug": "athens-greece",
+ "updated": "2026-12",
+ "threads": []
+}

@@ -1,0 +1,431 @@
+{
+ "slug": "sydney-australia",
+ "updated": "2026-12",
+ "wiki_title": "Sydney",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 79,
+   "lo_f": 66,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, high prices"
+  },
+  {
+   "m": 2,
+   "hi_f": 78,
+   "lo_f": 66,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, beaches busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 76,
+   "lo_f": 64,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, still lovely"
+  },
+  {
+   "m": 4,
+   "hi_f": 72,
+   "lo_f": 59,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cooler, Easter busy"
+  },
+  {
+   "m": 5,
+   "hi_f": 67,
+   "lo_f": 54,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, quiet"
+  },
+  {
+   "m": 6,
+   "hi_f": 63,
+   "lo_f": 49,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, Vivid Sydney"
+  },
+  {
+   "m": 7,
+   "hi_f": 62,
+   "lo_f": 46,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold-ish, cheapest"
+  },
+  {
+   "m": 8,
+   "hi_f": 65,
+   "lo_f": 48,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, windy"
+  },
+  {
+   "m": 9,
+   "hi_f": 69,
+   "lo_f": 52,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring blossoms, warm"
+  },
+  {
+   "m": 10,
+   "hi_f": 72,
+   "lo_f": 57,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, Spring crowds"
+  },
+  {
+   "m": 11,
+   "hi_f": 75,
+   "lo_f": 61,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, nice"
+  },
+  {
+   "m": 12,
+   "hi_f": 77,
+   "lo_f": 64,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Summer, Christmas and NYE peak"
+  }
+ ],
+ "when_to_go": "October-April is the best period: warm, sunny and beach-friendly. September-November has mild spring weather and fewer crowds, while December-February is hot and pricey. June-August is cool but rarely cold, with lower prices and Vivid Sydney.",
+ "events": [
+  {
+   "name": "Sydney New Year's Eve fireworks",
+   "month": 12,
+   "note": "Book accommodation 6+ months ahead; tickets for prime spots"
+  },
+  {
+   "name": "Sydney Gay and Lesbian Mardi Gras",
+   "month": 2,
+   "note": "Late February parade and parties"
+  },
+  {
+   "name": "Vivid Sydney",
+   "month": 6,
+   "note": "Light festival around the harbour, late May to June"
+  },
+  {
+   "name": "Sydney Festival",
+   "month": 1,
+   "note": "Free outdoor performances throughout January"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Wake Up! Sydney Central",
+   "area": "Haymarket",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    100
+   ],
+   "known_for": "Big hostel with private rooms near Central Station and Chinatown.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Sydney Harbour YHA",
+   "area": "The Rocks",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    120
+   ],
+   "known_for": "Hostel with rooftop views of the Opera House and Harbour Bridge.",
+   "good_for": [
+    "views",
+    "value"
+   ]
+  },
+  {
+   "name": "Vibe Hotel Sydney Darling Harbour",
+   "area": "Darling Harbour",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    200
+   ],
+   "known_for": "Modern hotel near Darling Harbour with a rooftop pool.",
+   "good_for": [
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "Ovolo 1888 Darling Harbour",
+   "area": "Pyrmont",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Converted wool store with exposed brick and a lively bar.",
+   "good_for": [
+    "couples"
+   ]
+  },
+  {
+   "name": "The Langham Sydney",
+   "area": "The Rocks",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Elegant hotel in The Rocks with a spa and good afternoon tea.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Park Hyatt Sydney",
+   "area": "The Rocks",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    600,
+    1000
+   ],
+   "known_for": "Waterfront hotel with views of the Opera House and Harbour Bridge.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Shangri-La Sydney",
+   "area": "The Rocks",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    320,
+    550
+   ],
+   "known_for": "Large luxury hotel in The Rocks with harbour views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "QT Sydney",
+   "area": "CBD",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Boutique design hotel in historic buildings near Pitt Street.",
+   "good_for": [
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Qantas via Dallas or Los Angeles",
+   "United via San Francisco or Los Angeles",
+   "American via Dallas",
+   "Delta via LAX or Atlanta"
+  ],
+  "typical_duration_h": 20,
+  "cheapest_months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "priciest_months": [
+   12,
+   1,
+   4
+  ],
+  "booking_tip": "No Chicago nonstops; most itineraries connect via LAX, SFO or DFW. Cheaper in the Australian winter (May-August); book 4-6 months ahead. Many routes cross the date line so you land two days after leaving."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Public transport covers the centre; rent for the Blue Mountains or coast.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 120
+  },
+  "notes": "Drive on the left; International Driving Permit needed only if your licence isn't in English. Tolls are electronic and parking is pricey.",
+  "alternatives": "Trains, ferries, light rail, buses; Opal tap-on with a credit card."
+ },
+ "things_to_do": [
+  {
+   "name": "Sydney Opera House tour",
+   "type": "sight",
+   "cost_usd": 40,
+   "time_h": 1,
+   "tip": "Book a backstage tour; or see a show for the full experience."
+  },
+  {
+   "name": "Bondi to Coogee coastal walk",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "6 km one-way; bring water and sun protection."
+  },
+  {
+   "name": "Sydney Harbour Bridge Climb",
+   "type": "tour",
+   "cost_usd": 250,
+   "time_h": 3.5,
+   "tip": "Pricey; consider the pylon lookout for a cheaper view."
+  },
+  {
+   "name": "Manly ferry",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 3,
+   "tip": "Great harbour views on the 30-minute ride."
+  },
+  {
+   "name": "Blue Mountains day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 9,
+   "tip": "Take the train from Central; see Three Sisters."
+  },
+  {
+   "name": "Taronga Zoo",
+   "type": "family",
+   "cost_usd": 35,
+   "time_h": 4,
+   "tip": "Take the ferry from Circular Quay."
+  },
+  {
+   "name": "Royal Botanic Garden and Mrs Macquarie's Chair",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Beautiful sunset spot."
+  },
+  {
+   "name": "Art Gallery of NSW",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free general admission."
+  },
+  {
+   "name": "The Rocks Markets",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Weekend markets."
+  },
+  {
+   "name": "Hunter Valley wine day tour",
+   "type": "daytrip",
+   "cost_usd": 120,
+   "time_h": 10,
+   "tip": "Book a guided tour if you drink."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Meat pie",
+   "where": "Harry's Cafe de Wheels",
+   "cost_usd": 5
+  },
+  {
+   "name": "Flat white",
+   "where": "Any specialty cafe",
+   "cost_usd": 4
+  },
+  {
+   "name": "Fish and chips",
+   "where": "Doyles on the Beach",
+   "cost_usd": 20
+  },
+  {
+   "name": "Tim Tams or lamingtons",
+   "where": "Supermarkets",
+   "cost_usd": 3
+  },
+  {
+   "name": "Asian food in Chinatown",
+   "where": "Haymarket",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "Opal card or contactless card works on trains, buses, ferries and light rail; there are daily and Sunday caps. From the airport, the train to Central or Circular Quay costs about $12-15 including the airport station fee. Taxis/Uber are about $50-70.",
+ "airport_transfer_usd": 15,
+ "safety": "Sydney is safe, but watch for sun, rips at beaches (swim between the flags) and pickpockets in crowds. Weather and bush fire smoke can affect air quality in summer.",
+ "traveler_digest": {
+  "loved": [
+   "Harbour views and beaches",
+   "Coastal walks and ferries",
+   "Easy public transport",
+   "Great cafe and dining scene"
+  ],
+  "complaints": [
+   "Very expensive",
+   "Long flights and jet lag",
+   "Crowded summers",
+   "Pricey accommodation near NYE"
+  ],
+  "tips": [
+   "Use Opal contactless",
+   "Swim between the flags",
+   "Book Opera House tours ahead",
+   "Visit the Blue Mountains by train"
+  ],
+  "skip": [
+   "NYE prime locations unless booked far ahead",
+   "Harbour cruises with hard sells",
+   "Bridge climb if on a tight budget"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, Circular Quay, Opera House and The Rocks",
+  "Day 2: Bondi to Coogee walk, beach time",
+  "Day 3: Blue Mountains day trip",
+  "Day 4: Manly ferry, Taronga Zoo",
+  "Day 5: Botanic Garden, Art Gallery, Darling Harbour"
+ ]
+}

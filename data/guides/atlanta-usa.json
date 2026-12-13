@@ -1,0 +1,447 @@
+{
+ "slug": "atlanta-usa",
+ "updated": "2026-12",
+ "wiki_title": "Atlanta",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 53,
+   "lo_f": 34,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 57,
+   "lo_f": 37,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, mild"
+  },
+  {
+   "m": 3,
+   "hi_f": 65,
+   "lo_f": 44,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, spring, pollen"
+  },
+  {
+   "m": 4,
+   "hi_f": 73,
+   "lo_f": 51,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, dogwoods"
+  },
+  {
+   "m": 5,
+   "hi_f": 80,
+   "lo_f": 60,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, green"
+  },
+  {
+   "m": 6,
+   "hi_f": 86,
+   "lo_f": 68,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 71,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 70,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid"
+  },
+  {
+   "m": 9,
+   "hi_f": 82,
+   "lo_f": 64,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant"
+  },
+  {
+   "m": 10,
+   "hi_f": 73,
+   "lo_f": 53,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Lovely"
+  },
+  {
+   "m": 11,
+   "hi_f": 63,
+   "lo_f": 43,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool"
+  },
+  {
+   "m": 12,
+   "hi_f": 55,
+   "lo_f": 37,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, holiday lights"
+  }
+ ],
+ "when_to_go": "April-May and September-October are best: warm and comfortable. Summers are hot and humid; winters are mild and cheap, with occasional ice storms.",
+ "events": [
+  {
+   "name": "Dogwood Festival",
+   "month": 4,
+   "note": "Spring events in Piedmont Park"
+  },
+  {
+   "name": "Atlanta Pride",
+   "month": 10,
+   "note": "Large festival in Piedmont Park"
+  },
+  {
+   "name": "Peach Drop at Underground Atlanta",
+   "month": 12,
+   "note": "New Year's tradition"
+  },
+  {
+   "name": "Atlanta Jazz Festival",
+   "month": 5,
+   "note": "Free festival in Piedmont Park, Memorial Day weekend"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Georgian Terrace",
+   "area": "Midtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Historic hotel across from the Fox Theatre.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Loews Atlanta Hotel",
+   "area": "Midtown",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    260,
+    450
+   ],
+   "known_for": "Upscale stay with a restaurant and pool.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Clermont",
+   "area": "Poncey-Highland",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Quirky boutique hotel with a basement bar.",
+   "good_for": [
+    "nightlife",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hyatt Regency Atlanta",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    280
+   ],
+   "known_for": "Big downtown hotel near attractions.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Aloft Atlanta Downtown",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Modern hotel near the Aquarium.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Whitley, a Luxury Collection Hotel",
+   "area": "Buckhead",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Luxury hotel in Buckhead.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Hampton Inn & Suites Atlanta-Midtown",
+   "area": "Midtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Free breakfast near Piedmont Park.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Days Inn by Wyndham Atlanta Downtown",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Basic rooms near MARTA.",
+   "good_for": [
+    "value"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Delta",
+    "United",
+    "American"
+   ],
+   "MDW": [
+    "Southwest",
+    "Delta"
+   ],
+   "IND": [
+    "Delta",
+    "Southwest"
+   ]
+  },
+  "common_connections": [
+   "Southwest from MDW or IND is nonstop",
+   "American via Charlotte"
+  ],
+  "typical_duration_h": 2.0,
+  "cheapest_months": [
+   1,
+   2,
+   8,
+   11
+  ],
+  "priciest_months": [
+   3,
+   4,
+   10
+  ],
+  "booking_tip": "Delta dominates ATL; compare with Southwest and Spirit. Many nonstops available."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Downtown, Midtown and Buckhead have MARTA, but traffic is heavy and some attractions are spread out.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Traffic is notorious; avoid rush hours. Parking costs $20-40 downtown. Watch for toll lanes.",
+  "alternatives": "MARTA rail, Atlanta Streetcar, rideshare, BeltLine."
+ },
+ "things_to_do": [
+  {
+   "name": "Georgia Aquarium",
+   "type": "family",
+   "cost_usd": 50,
+   "time_h": 4,
+   "tip": "One of the largest aquariums; book timed tickets."
+  },
+  {
+   "name": "Martin Luther King Jr. National Historical Park",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Free visitor center and birth home tour."
+  },
+  {
+   "name": "Atlanta BeltLine",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Walk, bike and eat along Eastside Trail."
+  },
+  {
+   "name": "World of Coca-Cola",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Taste soda from around the world."
+  },
+  {
+   "name": "Centennial Olympic Park",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Fountain and park."
+  },
+  {
+   "name": "High Museum of Art",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Strong collection."
+  },
+  {
+   "name": "Ponce City Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Food hall and rooftop games."
+  },
+  {
+   "name": "Piedmont Park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Skyline views and events."
+  },
+  {
+   "name": "Fox Theatre",
+   "type": "show",
+   "cost_usd": 40,
+   "time_h": 3,
+   "tip": "Historic theater."
+  },
+  {
+   "name": "Stone Mountain Park",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 4,
+   "tip": "Hike or ride to the summit."
+  },
+  {
+   "name": "Center for Civil and Human Rights",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Moving exhibits."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fried chicken",
+   "where": "Busy Bee Cafe or Mary Mac's Tea Room",
+   "cost_usd": 18
+  },
+  {
+   "name": "Wings",
+   "where": "Atlanta-style lemon pepper at Wings spots",
+   "cost_usd": 14
+  },
+  {
+   "name": "BBQ",
+   "where": "Fox Bros. Bar-B-Q",
+   "cost_usd": 20
+  },
+  {
+   "name": "Peach cobbler",
+   "where": "Mary Mac's Tea Room",
+   "cost_usd": 8
+  },
+  {
+   "name": "Soul food",
+   "where": "Paschal's",
+   "cost_usd": 18
+  },
+  {
+   "name": "Brewery",
+   "where": "Monday Night Brewing",
+   "cost_usd": 7
+  }
+ ],
+ "getting_around": "From ATL, MARTA rail to Midtown or downtown costs $2.50 and takes 15-25 minutes; rideshare costs $30-45. MARTA covers key areas; for the rest use rideshare.",
+ "airport_transfer_usd": 25,
+ "safety": "Atlanta is generally safe in tourist zones, but car break-ins happen. Avoid wandering at night away from busy areas.",
+ "traveler_digest": {
+  "loved": [
+   "Civil rights history and food",
+   "BeltLine and parks",
+   "Easy connections"
+  ],
+  "complaints": [
+   "Heavy traffic",
+   "Heat and humidity",
+   "Spread-out attractions"
+  ],
+  "tips": [
+   "Use MARTA",
+   "Reserve aquarium tickets",
+   "Avoid rush hour"
+  ],
+  "skip": [
+   "Driving at peak",
+   "Tourist traps around CNN Center",
+   "Peak summer"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: MLK Historic Park, Centennial Park, Aquarium",
+  "Day 2: BeltLine, Ponce City Market, Piedmont Park",
+  "Day 3: High Museum, Fox Theatre, dinner",
+  "Day 4: Stone Mountain or Buckhead shopping"
+ ]
+}

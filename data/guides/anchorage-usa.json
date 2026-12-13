@@ -1,0 +1,461 @@
+{
+ "slug": "anchorage-usa",
+ "updated": "2026-12",
+ "wiki_title": "Anchorage, Alaska",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 22,
+   "lo_f": 10,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, dark, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 26,
+   "lo_f": 11,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, northern lights chance"
+  },
+  {
+   "m": 3,
+   "hi_f": 34,
+   "lo_f": 19,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, longer days"
+  },
+  {
+   "m": 4,
+   "hi_f": 44,
+   "lo_f": 29,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Spring thaw, shoulder season"
+  },
+  {
+   "m": 5,
+   "hi_f": 56,
+   "lo_f": 40,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, long days, busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 63,
+   "lo_f": 48,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Long days, peak starts"
+  },
+  {
+   "m": 7,
+   "hi_f": 66,
+   "lo_f": 52,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy and pricey"
+  },
+  {
+   "m": 8,
+   "hi_f": 64,
+   "lo_f": 50,
+   "rain_days": 15,
+   "crowds": 3,
+   "price": 3,
+   "note": "Rainy, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 55,
+   "lo_f": 42,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fall colors, rainy"
+  },
+  {
+   "m": 10,
+   "hi_f": 40,
+   "lo_f": 29,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, snow starts"
+  },
+  {
+   "m": 11,
+   "hi_f": 28,
+   "lo_f": 18,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark, cold"
+  },
+  {
+   "m": 12,
+   "hi_f": 22,
+   "lo_f": 10,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Holiday lights, cold"
+  }
+ ],
+ "when_to_go": "Mid-June to mid-August is the sweet spot: long daylight, open tours and wildlife. May and September are cheaper but some services close. Winter is dark and cold but good for northern lights and skiing.",
+ "events": [
+  {
+   "name": "Fur Rendezvous Festival",
+   "month": 2,
+   "note": "Winter carnival with sled dog races"
+  },
+  {
+   "name": "Iditarod Ceremonial Start",
+   "month": 3,
+   "note": "Downtown dog sled race kickoff"
+  },
+  {
+   "name": "Anchorage Folk Festival",
+   "month": 1,
+   "note": "Music event in January"
+  },
+  {
+   "name": "Alaska State Fair",
+   "month": 8,
+   "note": "Fair in Palmer, north of Anchorage"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Captain Cook",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    400
+   ],
+   "known_for": "Anchorage's landmark hotel with big rooms and views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Sheraton Anchorage Hotel & Spa",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    380
+   ],
+   "known_for": "Large hotel near downtown with a spa.",
+   "good_for": [
+    "business",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Hilton Anchorage",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    330
+   ],
+   "known_for": "Central hotel with city views.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Voyager Hotel",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    280
+   ],
+   "known_for": "Suites with kitchenettes near the Coastal Trail.",
+   "good_for": [
+    "families",
+    "value"
+   ]
+  },
+  {
+   "name": "Springhill Suites Anchorage Midtown",
+   "area": "Midtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    280
+   ],
+   "known_for": "Free breakfast and suites.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Hotel Alyeska",
+   "area": "Girdwood",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    500
+   ],
+   "known_for": "Ski resort hotel 40 miles south with tram.",
+   "good_for": [
+    "views",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Copper Whale Inn",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    170,
+    300
+   ],
+   "known_for": "Small inn overlooking Cook Inlet.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Historic Anchorage Hotel",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Small 1916 hotel in the heart of downtown.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Comfort Inn Ship Creek",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    190
+   ],
+   "known_for": "Chain hotel near the railroad depot.",
+   "good_for": [
+    "value"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American (seasonal)"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Seattle or Minneapolis",
+   "Alaska via Seattle",
+   "United via Denver"
+  ],
+  "typical_duration_h": 8.0,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "Summer fares are high; best deals are in May and September. Alaska Airlines routes through Seattle; some nonstops are seasonal, so confirm."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Anchorage is spread out and the best sights (Seward, Denali, Talkeetna) are far apart.",
+  "per_day_usd": {
+   "economy": 80,
+   "midsize": 95,
+   "suv": 130,
+   "minivan": 175
+  },
+  "notes": "Rental cars sell out in summer, so book early. Watch for moose on roads. Gas is pricier outside the city. Check weather on passes in winter.",
+  "alternatives": "Alaska Railroad to Seward, Talkeetna and Denali, shuttle buses, tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Kenai Fjords cruise from Seward",
+   "type": "tour",
+   "cost_usd": 150,
+   "time_h": 8,
+   "tip": "Whales, glaciers and puffins; reserve early."
+  },
+  {
+   "name": "Denali National Park",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 12,
+   "tip": "Five hours from Anchorage; book bus ahead."
+  },
+  {
+   "name": "Alaska Native Heritage Center",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Culture and craft demonstrations."
+  },
+  {
+   "name": "Portage Glacier cruise",
+   "type": "tour",
+   "cost_usd": 40,
+   "time_h": 3,
+   "tip": "Short and scenic boat trip."
+  },
+  {
+   "name": "Tony Knowles Coastal Trail",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Bike or walk along the water, moose sightings."
+  },
+  {
+   "name": "Flightseeing over Denali",
+   "type": "tour",
+   "cost_usd": 400,
+   "time_h": 2,
+   "tip": "Expensive; includes glacier landings."
+  },
+  {
+   "name": "Alaska Wildlife Conservation Center",
+   "type": "family",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Drive-through wildlife park."
+  },
+  {
+   "name": "Chugach State Park hikes",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 4,
+   "tip": "Flattop Mountain and others."
+  },
+  {
+   "name": "Anchorage Museum",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Art and science."
+  },
+  {
+   "name": "Girdwood and Alyeska Tram",
+   "type": "outdoors",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Mountain tram and hikes."
+  },
+  {
+   "name": "Northern lights tour",
+   "type": "tour",
+   "cost_usd": 150,
+   "time_h": 6,
+   "tip": "Best August-April; clear nights only."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh Alaska salmon",
+   "where": "Simon & Seafort's Saloon & Grill",
+   "cost_usd": 35
+  },
+  {
+   "name": "Halibut fish and chips",
+   "where": "Humpy's Great Alaskan Alehouse",
+   "cost_usd": 22
+  },
+  {
+   "name": "Reindeer sausage",
+   "where": "Street carts downtown",
+   "cost_usd": 8
+  },
+  {
+   "name": "King crab legs",
+   "where": "Phyllis's Cafe & Salmon Bake",
+   "cost_usd": 45
+  },
+  {
+   "name": "Craft beer",
+   "where": "Anchorage Brewing or Glacier Brewhouse",
+   "cost_usd": 8
+  },
+  {
+   "name": "Alaskan breakfast",
+   "where": "Snow City Cafe",
+   "cost_usd": 18
+  }
+ ],
+ "getting_around": "From ANC, a taxi to downtown costs about $30-35 and takes 15 minutes; rideshare is similar. The People Mover bus covers the city. Most trips outside town need a car or tour.",
+ "airport_transfer_usd": 35,
+ "safety": "Wildlife is the main hazard: keep distance from moose and bears and carry bear spray on trails. Winter roads can be icy; some neighborhoods have street crime late at night.",
+ "traveler_digest": {
+  "loved": [
+   "Spectacular scenery and wildlife",
+   "Long daylight in summer",
+   "Easy day trips to glaciers"
+  ],
+  "complaints": [
+   "Very high summer prices",
+   "Rainy weather",
+   "Long drives"
+  ],
+  "tips": [
+   "Book rental cars and tours months ahead",
+   "Pack layers and rain gear",
+   "Fly into Anchorage and rail to Seward"
+  ],
+  "skip": [
+   "Downtown gift shops",
+   "Late-August rain",
+   "Winter cruise-only options"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Coastal Trail, downtown dinner",
+  "Day 2: Drive to Seward, Kenai Fjords cruise",
+  "Day 3: Return via Portage Glacier, Girdwood",
+  "Day 4: Alaska Native Heritage Center, Chugach hike",
+  "Day 5: Denali day trip or flightseeing"
+ ]
+}

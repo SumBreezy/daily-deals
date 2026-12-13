@@ -1,0 +1,433 @@
+{
+ "slug": "siem-reap-cambodia",
+ "updated": "2026-12",
+ "wiki_title": "Siem Reap",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 88,
+   "lo_f": 68,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, cooler, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 91,
+   "lo_f": 70,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and pleasant, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 94,
+   "lo_f": 74,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid"
+  },
+  {
+   "m": 4,
+   "hi_f": 96,
+   "lo_f": 77,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hottest, very hot temples"
+  },
+  {
+   "m": 5,
+   "hi_f": 93,
+   "lo_f": 77,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rains arrive, green"
+  },
+  {
+   "m": 6,
+   "hi_f": 91,
+   "lo_f": 77,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, hot, cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 76,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, fewer crowds"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 76,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, cheapest"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, still manageable"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 74,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy, ends soon"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 71,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry begins, good weather"
+  },
+  {
+   "m": 12,
+   "hi_f": 86,
+   "lo_f": 68,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool and dry, peak prices"
+  }
+ ],
+ "when_to_go": "November-February is the best weather but busiest. March-May is very hot, and temples are brutal by midday. June-October is rainy but lush, with fewer tourists and lower prices.",
+ "events": [
+  {
+   "name": "Khmer New Year",
+   "month": 4,
+   "note": "Mid-April water-splashing celebrations; some closures"
+  },
+  {
+   "name": "Angkor Wat Half Marathon",
+   "month": 12,
+   "note": "Early December; roads close near the temples"
+  },
+  {
+   "name": "Pchum Ben",
+   "month": 9,
+   "note": "Late September-October; Buddhist festival with offerings"
+  },
+  {
+   "name": "Water Festival",
+   "month": 11,
+   "note": "Boat races mostly in Phnom Penh"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Mad Monkey Siem Reap",
+   "area": "Old Market area",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    8,
+    30
+   ],
+   "known_for": "Large social hostel with pool and private rooms.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Garden Village Guesthouse",
+   "area": "Wat Bo",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    15,
+    35
+   ],
+   "known_for": "Friendly guesthouse with pool and tuk-tuk bookings.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Central Indochine D'Angkor Hotel",
+   "area": "Old Market area",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    100
+   ],
+   "known_for": "Central hotel with large rooms and a pool; walk to Pub Street.",
+   "good_for": [
+    "walkable",
+    "pool"
+   ]
+  },
+  {
+   "name": "Palace Gate Hotel & Resort",
+   "area": "Wat Bo",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Popular resort-style hotel with a courtyard pool and spa.",
+   "good_for": [
+    "pool",
+    "couples"
+   ]
+  },
+  {
+   "name": "Park Hyatt Siem Reap",
+   "area": "Old Market area",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Luxury hotel in a restored French-style building with a courtyard pool.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Raffles Grand Hotel d'Angkor",
+   "area": "Central",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Historic 1932 grand hotel with colonial-era charm.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Shinta Mani Angkor",
+   "area": "Old Market area",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Boutique luxury with a strong community focus.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Sokha Siem Reap Resort & Convention Center",
+   "area": "Central",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Large resort hotel with pools and gardens, close to central.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Korean Air via Seoul",
+   "EVA Air via Taipei",
+   "Singapore Airlines via Singapore",
+   "Cathay Pacific via Hong Kong"
+  ],
+  "typical_duration_h": 25,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   7
+  ],
+  "booking_tip": "No Chicago nonstops. The usual route is via Seoul, Taipei or Bangkok/Singapore, then a short regional flight. Check Siem Reap-Angkor International Airport (SAI) availability since the newer airport has fewer flights than Phnom Penh."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Tuk-tuks and drivers are cheap and standard for temples.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 75,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Car rentals are not common; a hired car with driver costs $40-80 per day. Foreigners cannot easily rent motorbikes legally. Rates shown are for a car with driver (chauffeur), the practical option.",
+  "alternatives": "Tuk-tuks ($15-25/day), bicycles, hired drivers for Angkor."
+ },
+ "things_to_do": [
+  {
+   "name": "Angkor Wat at sunrise",
+   "type": "sight",
+   "cost_usd": 37,
+   "time_h": 3,
+   "tip": "Buy the Angkor pass online; arrive by 5am."
+  },
+  {
+   "name": "Bayon Temple",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Included in pass; best in morning light."
+  },
+  {
+   "name": "Ta Prohm (tree roots temple)",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Go early to avoid crowds."
+  },
+  {
+   "name": "Banteay Srei",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Pink sandstone carvings; 45 minutes north."
+  },
+  {
+   "name": "Kulen Mountain",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 5,
+   "tip": "River of 1,000 lingas and waterfall; separate fee."
+  },
+  {
+   "name": "Tonle Sap floating villages",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 4,
+   "tip": "Choose Kampong Phluk; avoid exploitative tours."
+  },
+  {
+   "name": "Phare Cambodian Circus",
+   "type": "show",
+   "cost_usd": 20,
+   "time_h": 1.5,
+   "tip": "Excellent acrobatic shows; book ahead."
+  },
+  {
+   "name": "Angkor National Museum",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Context for temples; skip if short on time."
+  },
+  {
+   "name": "Pub Street and Night Market",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Lively at night; try street snacks."
+  },
+  {
+   "name": "Cooking class and market tour",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 4,
+   "tip": "Great intro to Khmer food."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fish amok",
+   "where": "Haven or Marum",
+   "cost_usd": 8
+  },
+  {
+   "name": "Khmer curry",
+   "where": "Local restaurants near Old Market",
+   "cost_usd": 5
+  },
+  {
+   "name": "Lok lak",
+   "where": "Any local restaurant",
+   "cost_usd": 5
+  },
+  {
+   "name": "Fresh coconut",
+   "where": "Roadside stalls",
+   "cost_usd": 1
+  },
+  {
+   "name": "Num banh chok (noodles)",
+   "where": "Morning markets",
+   "cost_usd": 1
+  }
+ ],
+ "getting_around": "Tuk-tuks are the standard way around: $2-4 within town and $15-25 for a full temple day. Airport transfer is about $9-12 in an official taxi or tuk-tuk. Bicycles and e-scooters are possible but hot.",
+ "airport_transfer_usd": 10,
+ "safety": "Petty theft, bag snatches from tuk-tuks and street scams are the main issues; keep bags secure. Hawkers and child beggars are common at temples; do not give money to children.",
+ "traveler_digest": {
+  "loved": [
+   "Angkor is unforgettable",
+   "Cheap tuk-tuks and friendly people",
+   "Good food and Phare Circus",
+   "Relaxed town"
+  ],
+  "complaints": [
+   "Heat",
+   "Aggressive hawkers at temples",
+   "Crowds at sunrise",
+   "Transport scams"
+  ],
+  "tips": [
+   "Buy a 3-day Angkor pass",
+   "Start early and nap midday",
+   "Dress modestly (shoulders, knees)",
+   "Use USD cash, small bills"
+  ],
+  "skip": [
+   "Angkor sunrise crowds if you dislike them",
+   "April-May heat",
+   "Exploitative orphanage visits"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, Old Market evening and Phare Circus",
+  "Day 2: Angkor sunrise, Bayon, Ta Prohm",
+  "Day 3: Banteay Srei, Kulen or floating village",
+  "Day 4: Cooking class, depart"
+ ]
+}

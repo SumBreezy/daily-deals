@@ -1,0 +1,398 @@
+{
+ "slug": "madrid-spain",
+ "wiki_title": "Madrid",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 49,
+   "lo_f": 35,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold and crisp, low season"
+  },
+  {
+   "m": 2,
+   "hi_f": 53,
+   "lo_f": 36,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Chilly, cheap, good museum time"
+  },
+  {
+   "m": 3,
+   "hi_f": 60,
+   "lo_f": 41,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, Easter can be busy"
+  },
+  {
+   "m": 4,
+   "hi_f": 64,
+   "lo_f": 44,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring showers, lovely light"
+  },
+  {
+   "m": 5,
+   "hi_f": 72,
+   "lo_f": 51,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "San Isidro, pleasant and busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 82,
+   "lo_f": 59,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, long evenings"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 64,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Very hot, locals leave"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 64,
+   "rain_days": 2,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hottest, city empties out"
+  },
+  {
+   "m": 9,
+   "hi_f": 79,
+   "lo_f": 57,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, great all round"
+  },
+  {
+   "m": 10,
+   "hi_f": 67,
+   "lo_f": 49,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Golden autumn, good value"
+  },
+  {
+   "m": 11,
+   "hi_f": 56,
+   "lo_f": 41,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 1,
+   "note": "Cool, quiet, good deals"
+  },
+  {
+   "m": 12,
+   "hi_f": 49,
+   "lo_f": 36,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 2,
+   "note": "Christmas lights, festive bump"
+  }
+ ],
+ "when_to_go": "March-June and September-November are the best: warm, sunny and walkable. July-August can top 95F and many locals leave town. Winter is cold but clear and good for museums.",
+ "events": [
+  {
+   "name": "San Isidro festival",
+   "month": 5,
+   "note": "Mid-May citywide celebrations"
+  },
+  {
+   "name": "Madrid Pride (MADO)",
+   "month": 7,
+   "note": "Huge, hotels fill early"
+  },
+  {
+   "name": "Christmas lights and markets, Plaza Mayor",
+   "month": 12,
+   "note": "Festive, busy"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hostal Persal",
+   "area": "Sol",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    65,
+    115
+   ],
+   "known_for": "Well-located, simple hostal near Puerta del Sol and Plaza Mayor.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Hat Madrid",
+   "area": "La Latina",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    40,
+    130
+   ],
+   "known_for": "Boutique hostel with private rooms and a rooftop in the old center.",
+   "good_for": [
+    "value",
+    "nightlife",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Room Mate Oscar",
+   "area": "Chueca",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    120,
+    210
+   ],
+   "known_for": "Design hotel with a rooftop pool and bar in lively Chueca.",
+   "good_for": [
+    "nightlife",
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Regente",
+   "area": "Gran Via",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Classic hotel on Gran Via, close to Sol and theaters.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Santo Mauro, a Luxury Collection Hotel",
+   "area": "Chamberi",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    650
+   ],
+   "known_for": "Palatial townhouse hotel with garden and acclaimed restaurant.",
+   "good_for": [
+    "luxury",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Mandarin Oriental Ritz, Madrid",
+   "area": "Retiro/Prado",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    600,
+    1100
+   ],
+   "known_for": "Grand 1910 landmark hotel across from the Prado.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Iberia",
+    "American Airlines",
+    "United Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via JFK/Atlanta",
+   "United via Newark/Washington",
+   "Air France or KLM via Paris/Amsterdam",
+   "Iberia/American via Miami or Dallas"
+  ],
+  "typical_duration_h": 8.5,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "Chicago to Madrid is a well-served nonstop, though some carriers are seasonal. Compare Iberia, American and United, and check whether sale fares include bags."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Madrid is walkable with excellent metro and trains; parking and low-emission zones are a headache.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 70,
+   "minivan": 95
+  },
+  "notes": "Drive on the right. The center has Zonas de Bajas Emisiones; rental cars with an eco label are fine but parking is expensive. Toll roads (R-roads) exist near Madrid. An IDP is recommended.",
+  "alternatives": "Metro, Cercanias trains, Renfe AVE/Avlo high-speed trains to Toledo, Segovia and beyond."
+ },
+ "things_to_do": [
+  {
+   "name": "Prado Museum",
+   "type": "museum",
+   "cost_usd": 16,
+   "time_h": 3,
+   "tip": "Free entry the last two hours of the day (check hours)."
+  },
+  {
+   "name": "Reina Sofia (Guernica)",
+   "type": "museum",
+   "cost_usd": 14,
+   "time_h": 2.5,
+   "tip": "Free in the evenings several days a week."
+  },
+  {
+   "name": "Retiro Park and Crystal Palace",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Row boats on the lake; weekends are busy."
+  },
+  {
+   "name": "Royal Palace",
+   "type": "sight",
+   "cost_usd": 14,
+   "time_h": 1.5,
+   "tip": "Closed during state events; buy online."
+  },
+  {
+   "name": "Plaza Mayor and Mercado de San Miguel",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Market is touristy; go for a single bite."
+  },
+  {
+   "name": "Tapas crawl on Calle Cava Baja",
+   "type": "food",
+   "cost_usd": 35,
+   "time_h": 2.5,
+   "tip": "Go after 8pm; order one tapa per bar."
+  },
+  {
+   "name": "Toledo day trip",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 8,
+   "tip": "Train from Atocha about 35 minutes."
+  },
+  {
+   "name": "Segovia day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 8,
+   "tip": "Roman aqueduct and roast suckling pig; fast train from Chamartin."
+  },
+  {
+   "name": "Flamenco show",
+   "type": "show",
+   "cost_usd": 40,
+   "time_h": 1.5,
+   "tip": "Cardamomo or Corral de la Moreria; book ahead."
+  },
+  {
+   "name": "Sunset at Templo de Debod",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Free; crowds gather at golden hour."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Churros con chocolate",
+   "where": "Chocolateria San Gines",
+   "cost_usd": 6
+  },
+  {
+   "name": "Bocadillo de calamares",
+   "where": "Bars near Plaza Mayor",
+   "cost_usd": 6
+  },
+  {
+   "name": "Cocido madrileno",
+   "where": "Lhardy or traditional tabernas",
+   "cost_usd": 25
+  },
+  {
+   "name": "Tortilla de patatas",
+   "where": "Casa Dani or any local bar",
+   "cost_usd": 4
+  },
+  {
+   "name": "Menu del dia lunch",
+   "where": "Almost anywhere weekdays",
+   "cost_usd": 15
+  }
+ ],
+ "getting_around": "The metro is the easiest way around; get a Tarjeta Multi card. From Madrid-Barajas the 5 EUR Airport Express bus or Metro line 8 plus the 5 EUR airport supplement reaches the center quickly, and taxis to the center are a flat rate of 33 EUR.",
+ "airport_transfer_usd": 38,
+ "safety": "Madrid is generally safe, but pickpockets operate around Sol, Gran Via, the metro and Prado. Watch for the 'helpful' stranger or spilled-drink distractions.",
+ "traveler_digest": {
+  "loved": [
+   "Great museums, parks and lively late-night tapas",
+   "Walkable and well connected by metro",
+   "Easy day trips by train"
+  ],
+  "complaints": [
+   "Summer heat is intense",
+   "Very late meal times can catch you out",
+   "Tourist-trap restaurants near Plaza Mayor"
+  ],
+  "tips": [
+   "Eat where locals eat; lunch menu del dia is the bargain",
+   "Book major museums online",
+   "Use the metro rather than taxis"
+  ],
+  "skip": [
+   "Skip meal at Plaza Mayor restaurants with touts",
+   "Do not visit in mid-August"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Plaza Mayor, Royal Palace, tapas on Cava Baja",
+  "Day 2: Prado, Retiro Park, Reina Sofia",
+  "Day 3: Toledo day trip",
+  "Day 4: Segovia day trip or Salamanca neighborhood and Templo de Debod"
+ ],
+ "updated": "2026-12"
+}

@@ -1,0 +1,433 @@
+{
+ "slug": "calgary-canada",
+ "updated": "2026-12",
+ "wiki_title": "Calgary",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 28,
+   "lo_f": 10,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, sunny; ski season in Banff"
+  },
+  {
+   "m": 2,
+   "hi_f": 32,
+   "lo_f": 13,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Skiing, Chinooks, good winter value"
+  },
+  {
+   "m": 3,
+   "hi_f": 41,
+   "lo_f": 20,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Snow lingers; spring skiing"
+  },
+  {
+   "m": 4,
+   "hi_f": 53,
+   "lo_f": 29,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Shoulder; lakes still frozen, roads icy"
+  },
+  {
+   "m": 5,
+   "hi_f": 63,
+   "lo_f": 38,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet; many hikes still snowy"
+  },
+  {
+   "m": 6,
+   "hi_f": 70,
+   "lo_f": 44,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Moraine Lake road opens; peak crowds"
+  },
+  {
+   "m": 7,
+   "hi_f": 76,
+   "lo_f": 48,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, book months ahead"
+  },
+  {
+   "m": 8,
+   "hi_f": 75,
+   "lo_f": 46,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak; wildfire smoke possible"
+  },
+  {
+   "m": 9,
+   "hi_f": 66,
+   "lo_f": 38,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fall larches begin; fewer crowds"
+  },
+  {
+   "m": 10,
+   "hi_f": 54,
+   "lo_f": 29,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet; some closures start"
+  },
+  {
+   "m": 11,
+   "hi_f": 38,
+   "lo_f": 18,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Coldest, cheapest; roads icy"
+  },
+  {
+   "m": 12,
+   "hi_f": 29,
+   "lo_f": 10,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Lake Louise Xmas, high prices"
+  }
+ ],
+ "when_to_go": "June to September is peak Rockies season for lakes, hiking and gondolas, but Banff hotels are very expensive and booked well ahead. Late September for golden larches or January to February for skiing are great alternatives. April and November are the quiet, in-between months with limited access and some closures.",
+ "events": [
+  {
+   "name": "Calgary Stampede",
+   "month": 7,
+   "note": "Ten days of rodeo and parties in early July; Calgary hotels double"
+  },
+  {
+   "name": "Banff Winter Carnival",
+   "month": 1,
+   "note": "Ice sculptures and winter events around Banff"
+  },
+  {
+   "name": "Larch season in Banff",
+   "month": 9,
+   "note": "Late September golden larches around Larch Valley and Sunshine Meadows"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Banff Y Mountain Lodge",
+   "area": "Banff townsite",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    100,
+    200
+   ],
+   "known_for": "Basic private rooms and dorms a short walk from Banff Avenue; the most affordable bed in town.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "HI Banff Alpine Centre",
+   "area": "Banff townsite",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    90,
+    190
+   ],
+   "known_for": "Hostel with private rooms and big common areas near Cascade Mountain views.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Sandman Hotel Calgary City Centre",
+   "area": "Downtown Calgary",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    190
+   ],
+   "known_for": "Downtown Calgary budget option near the Stampede grounds and the Plus 15 walkways.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel Arts",
+   "area": "Calgary Beltline",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    200,
+    330
+   ],
+   "known_for": "Boutique, art-focused hotel on 11 Avenue with a good restaurant and rooftop pool.",
+   "good_for": [
+    "couples",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Banff Caribou Lodge & Spa",
+   "area": "Banff townsite",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Rustic mountain lodge in town with outdoor hot tubs and easy walks to Banff Avenue.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Fairmont Palliser",
+   "area": "Downtown Calgary",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    250,
+    400
+   ],
+   "known_for": "Historic 1914 landmark hotel in downtown Calgary.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Fairmont Banff Springs",
+   "area": "Banff",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    850
+   ],
+   "known_for": "The 'castle in the Rockies' with a spa and golf course, set above the Bow River.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Fairmont Chateau Lake Louise",
+   "area": "Lake Louise",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    600,
+    1100
+   ],
+   "known_for": "Lakeside luxury with direct views of Victoria Glacier; one of the most photographed hotels in Canada.",
+   "good_for": [
+    "luxury",
+    "views",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Air Canada",
+    "United",
+    "WestJet"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air Canada via Toronto or Vancouver",
+   "United via Denver",
+   "Delta via Minneapolis or Salt Lake City"
+  ],
+  "typical_duration_h": 4,
+  "cheapest_months": [
+   1,
+   4,
+   5,
+   10,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "Nonstops from Chicago run about 3.5 hours but can be seasonal, so confirm for your dates. Winter and shoulder months are cheapest; summer fares to Calgary are far higher."
+ },
+ "car": {
+  "needed": "essential",
+  "why": "Banff, Lake Louise and Kananaskis are 1-2 hours away and public transport between sights is limited.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 75,
+   "suv": 105,
+   "minivan": 140
+  },
+  "notes": "Drive on the right. Banff National Park needs a Parks Canada pass (about C$11 per adult per day, or C$22-23 for a family car per day). Moraine Lake is closed to private vehicles and requires a shuttle. Winter tires are advisable October to April, and wildlife on the road is a real hazard at dusk.",
+  "alternatives": "Banff Roam transit, Parks Canada shuttles, Brewster Express and Banff Airporter shuttle from Calgary airport (about C$75-90 per person each way)."
+ },
+ "things_to_do": [
+  {
+   "name": "Banff Gondola",
+   "type": "sight",
+   "cost_usd": 65,
+   "time_h": 2,
+   "tip": "Go early or late for fewer crowds; combine with the Cave and Basin site."
+  },
+  {
+   "name": "Lake Louise lakeshore",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Parking lot fills by 7 am in summer; use the Parks Canada shuttle."
+  },
+  {
+   "name": "Moraine Lake",
+   "type": "outdoors",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Shuttle only; book Parks Canada shuttle early in the season."
+  },
+  {
+   "name": "Johnston Canyon",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Catwalks to the lower and upper falls; go early to beat tour buses."
+  },
+  {
+   "name": "Icefields Parkway drive",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 8,
+   "tip": "Drive to the Columbia Icefield, fill your tank in Lake Louise first."
+  },
+  {
+   "name": "Banff Upper Hot Springs",
+   "type": "sight",
+   "cost_usd": 12,
+   "time_h": 1.5,
+   "tip": "Soak with Rocky Mountain views; best at dusk or in winter."
+  },
+  {
+   "name": "Calgary Zoo",
+   "type": "family",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Large and kid-friendly; the Prehistoric Park is a highlight."
+  },
+  {
+   "name": "Heritage Park Historical Village",
+   "type": "museum",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Open late spring to fall; working steam train and costumed staff."
+  },
+  {
+   "name": "Calgary Tower and Prince's Island Park",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Evening walk along the Bow River to Eau Claire Market."
+  },
+  {
+   "name": "Kananaskis hiking",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Less crowded than Banff for trails; try Troll Falls or Grassi Lakes."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Alberta beef steak",
+   "where": "Calgary steakhouses such as Caesar's",
+   "cost_usd": 50
+  },
+  {
+   "name": "Bison or elk dishes",
+   "where": "Banff Avenue restaurants and Park Distillery",
+   "cost_usd": 35
+  },
+  {
+   "name": "Beef on a bun or bison burger",
+   "where": "Banff townsite casual spots",
+   "cost_usd": 18
+  },
+  {
+   "name": "Poutine",
+   "where": "Calgary pubs",
+   "cost_usd": 12
+  },
+  {
+   "name": "Craft beer",
+   "where": "Calgary breweries in Inglewood and Banff Avenue Brewing",
+   "cost_usd": 9
+  }
+ ],
+ "getting_around": "From Calgary airport, ground shuttles run to Banff for about C$75-90 per person each way, or rent a car for 90 minutes of highway driving to Banff. Calgary downtown is reachable by taxi (about C$45) or the Route 300 bus (C$11). Within Banff, the Roam bus network is cheap and walkable, but a car gives the most flexibility.",
+ "airport_transfer_usd": 48,
+ "safety": "Very safe for tourists. The main hazards are wildlife (bears and elk) on trails and roads, rapidly changing mountain weather, and car break-ins at trailhead parking lots.",
+ "traveler_digest": {
+  "loved": [
+   "Turquoise lakes and mountain scenery are as good as the photos",
+   "Banff town is walkable and has plenty of restaurants",
+   "Wildlife sightings",
+   "Calgary is a handy, low-stress airport gateway"
+  ],
+  "complaints": [
+   "Banff hotel prices in summer",
+   "Lake Louise and Moraine Lake crowds and parking",
+   "Smoky skies some summers",
+   "Winter driving conditions"
+  ],
+  "tips": [
+   "Book summer lodging in winter",
+   "Start hikes before 7 am",
+   "Buy a Parks Canada pass online",
+   "Rent the car at the airport, not in town"
+  ],
+  "skip": [
+   "Staying in Calgary if you mainly want Banff",
+   "Moraine Lake midday in July"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land in Calgary, drive to Banff; evening on Banff Avenue and Upper Hot Springs.",
+  "Day 2: Banff Gondola, Cave and Basin, Bow Falls.",
+  "Day 3: Lake Louise and Moraine Lake early, then Johnston Canyon.",
+  "Day 4: Icefields Parkway to Columbia Icefield and back.",
+  "Day 5: Kananaskis or Calgary Zoo before the flight home."
+ ]
+}

@@ -1,0 +1,467 @@
+{
+ "slug": "boston-usa",
+ "updated": "2026-12",
+ "wiki_title": "Boston",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 36,
+   "lo_f": 22,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, snowy, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 39,
+   "lo_f": 24,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 46,
+   "lo_f": 31,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Chilly, winter fading"
+  },
+  {
+   "m": 4,
+   "hi_f": 57,
+   "lo_f": 40,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring begins, marathon"
+  },
+  {
+   "m": 5,
+   "hi_f": 67,
+   "lo_f": 50,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, graduation crowds"
+  },
+  {
+   "m": 6,
+   "hi_f": 77,
+   "lo_f": 59,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 82,
+   "lo_f": 65,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, humid, busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 81,
+   "lo_f": 64,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, humid, peak"
+  },
+  {
+   "m": 9,
+   "hi_f": 74,
+   "lo_f": 57,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Lovely, back-to-school"
+  },
+  {
+   "m": 10,
+   "hi_f": 63,
+   "lo_f": 47,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Fall foliage, crowded"
+  },
+  {
+   "m": 11,
+   "hi_f": 52,
+   "lo_f": 39,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, early holiday"
+  },
+  {
+   "m": 12,
+   "hi_f": 41,
+   "lo_f": 29,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, holiday lights"
+  }
+ ],
+ "when_to_go": "Late spring and early fall are the best: May-June and September-October are comfortable, with October foliage a highlight. Summer is warm and lively; winter is cold, snowy and cheaper but good for museums.",
+ "events": [
+  {
+   "name": "Boston Marathon and Patriots' Day",
+   "month": 4,
+   "note": "Hotels book out; third Monday of April"
+  },
+  {
+   "name": "Fourth of July Boston Pops",
+   "month": 7,
+   "note": "Esplanade concert and fireworks; crowded"
+  },
+  {
+   "name": "Head of the Charles Regatta",
+   "month": 10,
+   "note": "Huge rowing event on the river"
+  },
+  {
+   "name": "First Night / holiday lights",
+   "month": 12,
+   "note": "Winter festivals and Faneuil Hall tree"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Liberty, a Luxury Collection Hotel",
+   "area": "Beacon Hill",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    650
+   ],
+   "known_for": "Former jail turned luxury hotel by the Charles River.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Boston Harbor Hotel",
+   "area": "Waterfront",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    750
+   ],
+   "known_for": "Waterfront luxury hotel with harbor views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "The Newbury Boston",
+   "area": "Back Bay",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    750
+   ],
+   "known_for": "Elegant hotel overlooking the Public Garden.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Revere Hotel Boston Common",
+   "area": "Theater District",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Rooftop pool and views, near the Common.",
+   "good_for": [
+    "nightlife",
+    "pool"
+   ]
+  },
+  {
+   "name": "Kimpton Nine Zero",
+   "area": "Downtown Crossing",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Boutique hotel by the Common with a lively bar.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Commonwealth",
+   "area": "Kenmore Square",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    230,
+    400
+   ],
+   "known_for": "Elegant boutique hotel next to Fenway Park.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Indigo Boston Garden",
+   "area": "North End",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Modern hotel near TD Garden and the North End.",
+   "good_for": [
+    "foodies",
+    "value"
+   ]
+  },
+  {
+   "name": "Harborside Inn of Boston",
+   "area": "Faneuil Hall",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    170,
+    290
+   ],
+   "known_for": "Small brick-warehouse inn steps from the waterfront and Faneuil Hall.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Copley Square Hotel",
+   "area": "Back Bay",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    170,
+    300
+   ],
+   "known_for": "Older Back Bay hotel at a lower price point than its neighbors.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Delta",
+    "JetBlue"
+   ],
+   "MDW": [
+    "Southwest",
+    "JetBlue"
+   ],
+   "IND": [
+    "Delta",
+    "JetBlue"
+   ]
+  },
+  "common_connections": [
+   "American via Philadelphia",
+   "Southwest via Baltimore"
+  ],
+  "typical_duration_h": 3.0,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "booking_tip": "Boston has frequent flights, so prices are fair out of season. IND options vary; I'm not fully certain."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Boston is one of the best walking and transit cities; driving and parking is miserable and expensive.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 65,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Parking at hotels costs $50-75 a night. Local drivers are aggressive. Rent a car only for Cape Cod, Salem or foliage trips.",
+  "alternatives": "The T subway, buses, commuter rail, water taxis, walking."
+ },
+ "things_to_do": [
+  {
+   "name": "Freedom Trail",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Follow the red line; 16 sites; guided tours are around $20."
+  },
+  {
+   "name": "Fenway Park tour or game",
+   "type": "show",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Tour costs about $25; games are packed."
+  },
+  {
+   "name": "Harvard and Cambridge",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Walk the Yard and Harvard Square; free student-led tours."
+  },
+  {
+   "name": "Museum of Fine Arts",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Strong Impressionist and Egyptian collections."
+  },
+  {
+   "name": "Boston Public Garden swan boats",
+   "type": "family",
+   "cost_usd": 4,
+   "time_h": 0.5,
+   "tip": "Seasonal and short; pair with the Common."
+  },
+  {
+   "name": "North End food crawl",
+   "type": "food",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Cannoli, pizza and pasta along Hanover Street."
+  },
+  {
+   "name": "USS Constitution Museum",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free museum and ship tour in Charlestown."
+  },
+  {
+   "name": "Boston Harbor Islands",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 5,
+   "tip": "Ferry in summer to Spectacle or Georges Island."
+  },
+  {
+   "name": "Salem day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 6,
+   "tip": "Commuter rail from North Station; busy in October."
+  },
+  {
+   "name": "Cape Cod day trip",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 10,
+   "tip": "Provincetown ferry in summer; drive to the Cape otherwise."
+  },
+  {
+   "name": "Duck boat or harbor cruise",
+   "type": "tour",
+   "cost_usd": 30,
+   "time_h": 1.5,
+   "tip": "Fun but touristy; good for first-timers."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Lobster roll",
+   "where": "Neptune Oyster or James Hook",
+   "cost_usd": 30
+  },
+  {
+   "name": "Clam chowder",
+   "where": "Legal Sea Foods or Union Oyster House",
+   "cost_usd": 14
+  },
+  {
+   "name": "Cannoli",
+   "where": "Mike's Pastry or Modern Pastry",
+   "cost_usd": 5
+  },
+  {
+   "name": "Italian in the North End",
+   "where": "Giacomo's or Carmelina's",
+   "cost_usd": 30
+  },
+  {
+   "name": "Boston cream pie",
+   "where": "Omni Parker House",
+   "cost_usd": 10
+  },
+  {
+   "name": "Fresh oysters",
+   "where": "Row 34 or Neptune Oyster",
+   "cost_usd": 25
+  }
+ ],
+ "getting_around": "From Logan, the Blue Line or Silver Line is about $2.40 into the city; a taxi or rideshare costs $25-40. Get a CharlieCard or use contactless. Boston is compact enough to walk much of it.",
+ "airport_transfer_usd": 30,
+ "safety": "Boston is generally safe, though pickpocketing can happen on the T and in crowded sights. Winter ice and aggressive drivers are bigger hazards; cross carefully.",
+ "traveler_digest": {
+  "loved": [
+   "Walkable history and food",
+   "Fall foliage",
+   "Great museums and universities"
+  ],
+  "complaints": [
+   "Cold, snowy winters",
+   "Expensive hotels",
+   "Aggressive drivers and confusing streets"
+  ],
+  "tips": [
+   "Stay near a T stop",
+   "Book hotels months ahead for graduation or foliage weekends",
+   "Buy tickets for Fenway or Salem ahead"
+  ],
+  "skip": [
+   "Renting a car in the city",
+   "Faneuil Hall chain restaurants",
+   "Peak graduation weekend"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Freedom Trail, North End dinner",
+  "Day 2: Harvard, MIT and Cambridge, Back Bay shopping",
+  "Day 3: Fenway Park, Museum of Fine Arts, seafood",
+  "Day 4: Salem or Cape Cod day trip"
+ ]
+}

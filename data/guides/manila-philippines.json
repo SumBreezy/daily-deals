@@ -1,0 +1,435 @@
+{
+ "slug": "manila-philippines",
+ "updated": "2026-12",
+ "wiki_title": "Manila",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, cool-ish, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, Sinulog nearby, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 91,
+   "lo_f": 77,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and dry, great beach weather"
+  },
+  {
+   "m": 4,
+   "hi_f": 93,
+   "lo_f": 79,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Very hot, Holy Week crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 92,
+   "lo_f": 79,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Start of rains, still beachy"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy season, fewer tourists"
+  },
+  {
+   "m": 7,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 22,
+   "crowds": 1,
+   "price": 1,
+   "note": "Heavy rain, typhoon risk"
+  },
+  {
+   "m": 8,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 22,
+   "crowds": 1,
+   "price": 1,
+   "note": "Heavy rain, typhoon risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 21,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rain and typhoons, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Typhoon-prone, shoulder"
+  },
+  {
+   "m": 11,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rains easing, good value"
+  },
+  {
+   "m": 12,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas season, festive, pricey"
+  }
+ ],
+ "when_to_go": "December to April is the dry season, best for Manila plus the islands (Palawan, Boracay, Cebu). March-May gets very hot. June-October is typhoon-prone and flights to islands may be cancelled. Filipino Christmas starts in September, so December is festive but pricey.",
+ "events": [
+  {
+   "name": "Feast of the Black Nazarene",
+   "month": 1,
+   "note": "Jan 9 procession in Quiapo; huge crowds"
+  },
+  {
+   "name": "Sinulog Festival (Cebu)",
+   "month": 1,
+   "note": "Third Sunday of January; popular add-on from Manila"
+  },
+  {
+   "name": "Holy Week",
+   "month": 4,
+   "note": "Many closures and crowds; flagellation rituals in Pampanga"
+  },
+  {
+   "name": "Christmas season",
+   "month": 12,
+   "note": "Giant parols (lanterns) and Misa de Gallo dawn masses"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Lub d Philippines Makati",
+   "area": "Makati",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    20,
+    55
+   ],
+   "known_for": "Modern hostel with private rooms and a lively common area near Makati's bars.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Red Planet Makati",
+   "area": "Makati",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    35,
+    60
+   ],
+   "known_for": "No-frills clean rooms in Makati; good transit access.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Citadines Salcedo Makati",
+   "area": "Makati",
+   "tier": "mid",
+   "style": "apartment",
+   "typical_usd": [
+    70,
+    110
+   ],
+   "known_for": "Apartment-hotel with kitchens in Salcedo Village, quiet and central.",
+   "good_for": [
+    "families",
+    "value"
+   ]
+  },
+  {
+   "name": "Seda BGC",
+   "area": "BGC",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Modern hotel in Bonifacio Global City, walkable to malls and dining.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "Raffles Makati",
+   "area": "Makati",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Luxury suites hotel connected to Makati's Ayala triangle.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Peninsula Manila",
+   "area": "Makati",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Long-running luxury hotel with a grand lobby and afternoon tea.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Shangri-La The Fort",
+   "area": "BGC",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    260,
+    420
+   ],
+   "known_for": "Tall hotel in BGC with sprawling rooms and a strong spa.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Sofitel Philippine Plaza Manila",
+   "area": "Pasay/Manila Bay",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    160,
+    280
+   ],
+   "known_for": "Big resort-style hotel with pools facing Manila Bay sunsets.",
+   "good_for": [
+    "families",
+    "pool",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Philippine Airlines via Los Angeles or San Francisco",
+   "United via SFO",
+   "Delta via Seoul or Tokyo",
+   "Korean Air via Seoul"
+  ],
+  "typical_duration_h": 20,
+  "cheapest_months": [
+   2,
+   3,
+   5,
+   6,
+   9
+  ],
+  "priciest_months": [
+   11,
+   12,
+   1,
+   4
+  ],
+  "booking_tip": "No Chicago nonstops. Philippine Airlines flies nonstop from US West Coast hubs, so get a cheap fare to LAX or SFO and connect. Christmas travel is very expensive; book 5-6 months early."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Traffic is brutal; rent a car with driver for day trips rather than self-driving.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Traffic drives on the right, but Manila is congested and chaotic; most visitors hire a driver for $50-80/day. Tolls are electronic (RFID).",
+  "alternatives": "Grab (rideshare), MRT/LRT, jeepneys; domestic flights for islands."
+ },
+ "things_to_do": [
+  {
+   "name": "Intramuros walled city",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 3,
+   "tip": "Rent a bike or take a kalesa carriage ride; Fort Santiago has a small fee."
+  },
+  {
+   "name": "Binondo food crawl",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Oldest Chinatown in the world; try a guided tour for access to the best stalls."
+  },
+  {
+   "name": "National Museum of Fine Arts",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free entry; the Spoliarium by Luna is the highlight."
+  },
+  {
+   "name": "Manila American Cemetery",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Moving WWII memorial in Fort Bonifacio; free."
+  },
+  {
+   "name": "Taal Volcano day trip",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 8,
+   "tip": "Check PHIVOLCS activity first; tours often include Tagaytay and Taal Lake."
+  },
+  {
+   "name": "Escolta and Makati street art",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Revived historic district; cool cafes and galleries."
+  },
+  {
+   "name": "Manila Bay sunset",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Evening promenade at Baywalk; skip if it rains."
+  },
+  {
+   "name": "Fly to El Nido, Palawan",
+   "type": "daytrip",
+   "cost_usd": 100,
+   "time_h": 24,
+   "tip": "Short flights from MNL; plan 3+ nights, not a day trip."
+  },
+  {
+   "name": "Rizal Park",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free green space; Chinese Garden inside."
+  },
+  {
+   "name": "Poblacion Makati nightlife",
+   "type": "nightlife",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Bars and live music; use Grab to return."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Adobo",
+   "where": "Barrio Fiesta or local carinderias",
+   "cost_usd": 8
+  },
+  {
+   "name": "Sinigang",
+   "where": "Any Filipino casual dining",
+   "cost_usd": 8
+  },
+  {
+   "name": "Halo-halo",
+   "where": "Milky Way Cafe or any mall stall",
+   "cost_usd": 3
+  },
+  {
+   "name": "Lechon kawali",
+   "where": "Local eateries",
+   "cost_usd": 8
+  },
+  {
+   "name": "Kare-kare",
+   "where": "Max's Restaurant",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "Use Grab for most trips; traffic makes the MRT/LRT useful for specific corridors. From NAIA, Grab or the airport taxi to Makati or BGC costs about $10-20 and can take 45-90 minutes in traffic. Domestic flights to the islands are cheap and frequent from the terminals.",
+ "airport_transfer_usd": 15,
+ "safety": "Common issues are pickpockets in crowded places and taxi overcharging; use Grab and keep valuables out of sight. Typhoons can disrupt travel June-October, and some neighbourhoods are best avoided at night; ask your hotel.",
+ "traveler_digest": {
+  "loved": [
+   "Friendly, English-speaking locals",
+   "Cheap food and domestic flights",
+   "Gateway to world-class islands",
+   "Great nightlife in Makati/Poblacion"
+  ],
+  "complaints": [
+   "Traffic is exhausting",
+   "Manila itself has little polish",
+   "Heat and humidity",
+   "Typhoon cancellations"
+  ],
+  "tips": [
+   "Spend 2 nights in Manila max, then head to the islands",
+   "Use Grab, not street taxis",
+   "Register on eTravel within 72 hours before arrival",
+   "Carry cash for small shops"
+  ],
+  "skip": [
+   "Peak rainy season for island travel",
+   "Driving yourself in Metro Manila",
+   "Overpriced tourist taxis at NAIA"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Makati dinner at Poblacion",
+  "Day 2: Intramuros, Fort Santiago, Binondo food crawl",
+  "Day 3: Taal day trip or BGC museum day",
+  "Day 4: Fly to Palawan (El Nido) or Cebu"
+ ]
+}

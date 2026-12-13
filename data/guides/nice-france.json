@@ -1,0 +1,392 @@
+{
+ "slug": "nice-france",
+ "wiki_title": "Nice",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 55,
+   "lo_f": 43,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, quiet, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 56,
+   "lo_f": 43,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Carnival, mild, low prices"
+  },
+  {
+   "m": 3,
+   "hi_f": 59,
+   "lo_f": 46,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warming up, Easter early"
+  },
+  {
+   "m": 4,
+   "hi_f": 63,
+   "lo_f": 50,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring bloom, Easter bump"
+  },
+  {
+   "m": 5,
+   "hi_f": 69,
+   "lo_f": 56,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cannes Festival, peak starts"
+  },
+  {
+   "m": 6,
+   "hi_f": 76,
+   "lo_f": 62,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 81,
+   "lo_f": 66,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 81,
+   "lo_f": 66,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hottest, crowded, pricey"
+  },
+  {
+   "m": 9,
+   "hi_f": 75,
+   "lo_f": 62,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, easing crowds"
+  },
+  {
+   "m": 10,
+   "hi_f": 68,
+   "lo_f": 56,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, good value"
+  },
+  {
+   "m": 11,
+   "hi_f": 60,
+   "lo_f": 49,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, rainy spells"
+  },
+  {
+   "m": 12,
+   "hi_f": 56,
+   "lo_f": 45,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 2,
+   "note": "Festive, quiet"
+  }
+ ],
+ "when_to_go": "May-June and September-October have warm weather, open beaches and lower prices than July-August. Winters are mild and quiet, with Carnival in February. August is crowded and hot.",
+ "events": [
+  {
+   "name": "Nice Carnival",
+   "month": 2,
+   "note": "Parades and flower battles"
+  },
+  {
+   "name": "Cannes Film Festival",
+   "month": 5,
+   "note": "Hotels along the coast spike"
+  },
+  {
+   "name": "Monaco Grand Prix",
+   "month": 5,
+   "note": "Huge crowds; very expensive"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Les Cigales",
+   "area": "Carre d'Or",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Small, friendly hotel near the Promenade des Anglais and Old Town.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "ibis Nice Centre Gare",
+   "area": "Near Gare Nice-Ville",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    85,
+    150
+   ],
+   "known_for": "Practical hotel near the train station for day trips.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Windsor",
+   "area": "Central Nice",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    120,
+    220
+   ],
+   "known_for": "Artist-decorated hotel with a garden and pool.",
+   "good_for": [
+    "pool",
+    "quiet",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Villa Rivoli",
+   "area": "Carre d'Or",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    130,
+    240
+   ],
+   "known_for": "Charming Belle Epoque hotel near the beach.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel La Perouse",
+   "area": "Castle Hill",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    300,
+    600
+   ],
+   "known_for": "Cliffside hotel with a pool and sea views at the foot of Castle Hill.",
+   "good_for": [
+    "views",
+    "couples",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Hotel Negresco",
+   "area": "Promenade des Anglais",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    800
+   ],
+   "known_for": "Iconic 1913 palace hotel on the Promenade des Anglais.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air France via Paris",
+   "Delta/KLM via Amsterdam",
+   "United via Newark/Frankfurt",
+   "Lufthansa via Frankfurt"
+  ],
+  "typical_duration_h": 12,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No year-round nonstop from Chicago that I can confirm; connect via Paris, Amsterdam or Frankfurt. A seasonal service may exist; check."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Nice and the coast are well-served by trains and buses; a car helps for hill villages.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 120
+  },
+  "notes": "Drive on the right. Parking is expensive and traffic is heavy in summer. Monaco and Cannes are easy by train.",
+  "alternatives": "TER trains along the coast, Lignes d'Azur buses and tram, rideshare."
+ },
+ "things_to_do": [
+  {
+   "name": "Promenade des Anglais",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Rent a bike or walk."
+  },
+  {
+   "name": "Castle Hill (Colline du Chateau)",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Free; waterfall and views."
+  },
+  {
+   "name": "Vieux Nice and Cours Saleya market",
+   "type": "food",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Market closed Mondays for flowers; antiques."
+  },
+  {
+   "name": "Monaco and Monte Carlo",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 6,
+   "tip": "Train from Nice about 25 minutes."
+  },
+  {
+   "name": "Eze village",
+   "type": "daytrip",
+   "cost_usd": 10,
+   "time_h": 3,
+   "tip": "Bus 82 or train and hike; the Nietzsche path is steep."
+  },
+  {
+   "name": "Antibes and Cannes",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 6,
+   "tip": "Train; Picasso Museum in Antibes."
+  },
+  {
+   "name": "Musee Matisse",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "In Cimiez; garden and Roman ruins nearby."
+  },
+  {
+   "name": "Villefranche-sur-Mer",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Colorful harbor town, quick bus or train."
+  },
+  {
+   "name": "Chagall Museum",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Biblical Message collection."
+  },
+  {
+   "name": "Mont Boron walk or Corniche drive",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Coastal views."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Socca",
+   "where": "Chez Theresa at Cours Saleya",
+   "cost_usd": 5
+  },
+  {
+   "name": "Salade nicoise",
+   "where": "Cafes in Vieux Nice",
+   "cost_usd": 16
+  },
+  {
+   "name": "Pissaladiere",
+   "where": "Bakeries",
+   "cost_usd": 4
+  },
+  {
+   "name": "Ratatouille and stuffed vegetables (petits farcis)",
+   "where": "Local bistros",
+   "cost_usd": 14
+  },
+  {
+   "name": "Tarte de blettes",
+   "where": "Pastry shops",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "Trams (lines 2 and 3) and buses are cheap; tram line 2 connects the airport to the center in about 30 minutes for about 1.70 EUR. Taxis to the center cost roughly 35-40 EUR. Regional trains reach Monaco, Cannes and Antibes inexpensively.",
+ "airport_transfer_usd": 40,
+ "safety": "Nice is generally safe; pickpocketing in crowds and the promenade, and bag snatching from scooters. Watch belongings on beaches.",
+ "traveler_digest": {
+  "loved": [
+   "Stunning seafront and old town",
+   "Easy train access to Monaco, Cannes, Antibes",
+   "Mild weather"
+  ],
+  "complaints": [
+   "High prices",
+   "Pebbly beaches",
+   "Busy in July-August"
+  ],
+  "tips": [
+   "Use the train for day trips",
+   "Visit in shoulder season",
+   "Bring water shoes"
+  ],
+  "skip": [
+   "Skip beach clubs in peak season unless you want to splurge"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Promenade, Castle Hill, Vieux Nice and socca",
+  "Day 2: Monaco and Eze",
+  "Day 3: Antibes and Cannes day trip",
+  "Day 4: Villefranche and Matisse Museum"
+ ],
+ "updated": "2026-12"
+}

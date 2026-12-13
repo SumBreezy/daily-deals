@@ -1,0 +1,416 @@
+{
+ "slug": "split-croatia",
+ "updated": "2026-12",
+ "wiki_title": "Split, Croatia",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 52,
+   "lo_f": 40,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, quiet, many closures"
+  },
+  {
+   "m": 2,
+   "hi_f": 54,
+   "lo_f": 41,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, quiet, cheap"
+  },
+  {
+   "m": 3,
+   "hi_f": 59,
+   "lo_f": 45,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Spring starts"
+  },
+  {
+   "m": 4,
+   "hi_f": 66,
+   "lo_f": 50,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easter, pleasant"
+  },
+  {
+   "m": 5,
+   "hi_f": 74,
+   "lo_f": 57,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and sunny, ideal"
+  },
+  {
+   "m": 6,
+   "hi_f": 82,
+   "lo_f": 64,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, busy, long days"
+  },
+  {
+   "m": 7,
+   "hi_f": 87,
+   "lo_f": 68,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 87,
+   "lo_f": 68,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, peak prices"
+  },
+  {
+   "m": 9,
+   "hi_f": 79,
+   "lo_f": 61,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, fewer crowds"
+  },
+  {
+   "m": 10,
+   "hi_f": 70,
+   "lo_f": 54,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, harvest"
+  },
+  {
+   "m": 11,
+   "hi_f": 60,
+   "lo_f": 48,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, mild"
+  },
+  {
+   "m": 12,
+   "hi_f": 54,
+   "lo_f": 43,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Festive, quiet"
+  }
+ ],
+ "when_to_go": "May-June and September are best: warm and sunny with ferries running and fewer crowds. July-August is hot, crowded and pricey; Hvar and Split are packed with party travelers. Winter is mild and quiet but the islands slow down.",
+ "events": [
+  {
+   "name": "Split Summer Festival",
+   "month": 7,
+   "note": "July-August, theater, opera and music in the palace"
+  },
+  {
+   "name": "Feast of St. Duje",
+   "month": 5,
+   "note": "May 7, city patron festival with parade"
+  },
+  {
+   "name": "Christmas Market",
+   "month": 12,
+   "note": "Riva promenade and Diocletian's Palace"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Goli & Bosi Hostel",
+   "area": "Old Town",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    30,
+    90
+   ],
+   "known_for": "Design hostel with private rooms near the bus station.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Bačvice",
+   "area": "Bačvice",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    170
+   ],
+   "known_for": "Simple hotel steps from Bačvice beach.",
+   "good_for": [
+    "beach",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Peristil",
+   "area": "Old Town",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    150,
+    280
+   ],
+   "known_for": "Boutique hotel within Diocletian's Palace.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Bifora Boutique Hotel",
+   "area": "Old Town",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    150,
+    280
+   ],
+   "known_for": "Small boutique hotel in the Old Town.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Cornaro Hotel",
+   "area": "Old Town edge",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Design hotel with a rooftop terrace and spa.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Vestibul Palace",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Luxury hotel in Diocletian's Palace.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Le Méridien Lav",
+   "area": "Podstrana",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    500
+   ],
+   "known_for": "Large beachfront resort with pools and spa, south of Split.",
+   "good_for": [
+    "families",
+    "pool",
+    "luxury"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "Swiss via Zurich",
+   "Austrian via Vienna",
+   "Air France via Paris"
+  ],
+  "typical_duration_h": 14,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstop from Chicago to Split. Connect via Frankfurt, Zurich, Vienna or Paris; ferries from Italy are also possible."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Split's Old Town is car-free, but a car helps for Krka, Trogir and coastal day trips; parking is expensive.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 120
+  },
+  "notes": "Right-hand traffic. Motorway tolls on A1 (about 10-20 EUR). Narrow streets in Old Town. Check cross-border rules for Bosnia. Parking near Riva is expensive.",
+  "alternatives": "Buses, catamarans to Hvar and Brač, local taxis, and Uber."
+ },
+ "things_to_do": [
+  {
+   "name": "Diocletian's Palace",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Walk the cellars and Peristyle; free entry to streets."
+  },
+  {
+   "name": "Ferry to Hvar",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 10,
+   "tip": "Catamaran 1 hour; book ahead in summer."
+  },
+  {
+   "name": "Krka National Park waterfalls",
+   "type": "outdoors",
+   "cost_usd": 35,
+   "time_h": 7,
+   "tip": "Swimming has been restricted at Skradinski buk; go in the morning."
+  },
+  {
+   "name": "Blue Cave and Vis boat trip",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 10,
+   "tip": "Full-day boat; book ahead in summer."
+  },
+  {
+   "name": "Marjan Hill hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Forested hill with city views."
+  },
+  {
+   "name": "Trogir day trip",
+   "type": "daytrip",
+   "cost_usd": 10,
+   "time_h": 4,
+   "tip": "UNESCO old town 30 minutes by bus."
+  },
+  {
+   "name": "Plitvice Lakes day trip",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 12,
+   "tip": "Long drive; better as an overnight."
+  },
+  {
+   "name": "Bačvice Beach and picigin",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Sandy city beach; try picigin ball game."
+  },
+  {
+   "name": "Gregory of Nin statue and Golden Gate",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Rub the toe for luck."
+  },
+  {
+   "name": "Klis Fortress",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 1.5,
+   "tip": "Game of Thrones filming; 20 minutes by bus."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Black risotto",
+   "where": "Konoba Fetivi",
+   "cost_usd": 15
+  },
+  {
+   "name": "Pašticada (beef stew)",
+   "where": "Konoba Hvaranin",
+   "cost_usd": 18
+  },
+  {
+   "name": "Grilled fish",
+   "where": "Villa Spiza or Bokeria",
+   "cost_usd": 25
+  },
+  {
+   "name": "Soparnik pie",
+   "where": "Stalls on the Green Market",
+   "cost_usd": 4
+  },
+  {
+   "name": "Gelato",
+   "where": "Luka Ice Cream",
+   "cost_usd": 3
+  },
+  {
+   "name": "Dalmatian wine",
+   "where": "Zinfandel Food & Wine Bar",
+   "cost_usd": 10
+  }
+ ],
+ "getting_around": "The Old Town is walkable; buses link outlying suburbs. From SPU, the Pleso bus to the ferry port costs about 6 USD (30 minutes), taxi 40-50 EUR. Uber and Bolt are available.",
+ "airport_transfer_usd": 40,
+ "safety": "Split is safe; watch for pickpockets in crowds and taxi overcharging. Drink spiking is possible in party hostels and clubs.",
+ "traveler_digest": {
+  "loved": [
+   "Roman palace vibe",
+   "Hub for islands and national parks",
+   "Great seafood",
+   "Walkable and compact"
+  ],
+  "complaints": [
+   "Crowded in July-August",
+   "High prices in peak season",
+   "Taxi and ticket scams",
+   "Hot summers"
+  ],
+  "tips": [
+   "Book ferries in advance",
+   "Visit Krka early",
+   "Stay a night on Hvar or Vis",
+   "Avoid Aug if possible"
+  ],
+  "skip": [
+   "Overpriced restaurants on the Riva",
+   "Party boat tours"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Diocletian's Palace, Peristyle, Riva, Marjan sunset.",
+  "Day 2: Krka waterfalls day trip.",
+  "Day 3: Ferry to Hvar or Blue Cave tour.",
+  "Day 4: Trogir half-day, Bačvice beach."
+ ]
+}

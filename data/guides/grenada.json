@@ -1,0 +1,430 @@
+{
+ "slug": "grenada",
+ "updated": "2026-12",
+ "wiki_title": "Grenada",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 85,
+   "lo_f": 75,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 85,
+   "lo_f": 75,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Driest, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 86,
+   "lo_f": 75,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wetter, quieter"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy season, low prices"
+  },
+  {
+   "m": 7,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, cheap"
+  },
+  {
+   "m": 8,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, cheap"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rain, hurricane lower risk"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rain, many places closed"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rain easing"
+  },
+  {
+   "m": 12,
+   "hi_f": 86,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry again, holiday rates"
+  }
+ ],
+ "when_to_go": "December to May is dry and sunny and the busiest. June to November is the wet season with heavy showers but lower rates, and Grenada is south of the main hurricane belt, though not immune. Late January and early February are especially pleasant.",
+ "events": [
+  {
+   "name": "Grenada Carnival (Spicemas)",
+   "month": 8,
+   "note": "Second week of August; J'ouvert, costumed bands"
+  },
+  {
+   "name": "Grenada Sailing Festival",
+   "month": 1,
+   "note": "Late Jan-early Feb; regatta events"
+  },
+  {
+   "name": "Pure Grenada Music Festival",
+   "month": 5,
+   "note": "Typically in May, check date"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Blue Horizons Garden Resort",
+   "area": "Grand Anse",
+   "tier": "budget",
+   "style": "apartment",
+   "typical_usd": [
+    120,
+    200
+   ],
+   "known_for": "Family-run garden resort a short walk from Grand Anse beach.",
+   "good_for": [
+    "value",
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Gem Holiday Beach Resort",
+   "area": "Morne Rouge",
+   "tier": "budget",
+   "style": "apartment",
+   "typical_usd": [
+    100,
+    180
+   ],
+   "known_for": "Simple self-catering rooms beside Morne Rouge beach.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "True Blue Bay Resort",
+   "area": "True Blue",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    200,
+    360
+   ],
+   "known_for": "Boutique resort with a marina, pool and walkable restaurants near the airport.",
+   "good_for": [
+    "pool",
+    "foodies",
+    "couples"
+   ]
+  },
+  {
+   "name": "Radisson Grenada Beach Resort",
+   "area": "Grand Anse",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    440
+   ],
+   "known_for": "Large resort right on Grand Anse beach with multiple restaurants.",
+   "good_for": [
+    "beach",
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Coyaba Beach Resort",
+   "area": "Grand Anse",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Quiet beachfront with casual restaurant and a good pool.",
+   "good_for": [
+    "beach",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Spice Island Beach Resort",
+   "area": "Grand Anse",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    650,
+    1100
+   ],
+   "known_for": "Upscale beachfront suites known for all-inclusive packages.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Calabash Hotel",
+   "area": "L'Anse aux Epines",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Intimate beachside suites on a calm bay in the south.",
+   "good_for": [
+    "couples",
+    "quiet",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Sandals Grenada",
+   "area": "Pink Gin Beach",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    600,
+    1100
+   ],
+   "known_for": "Adults-only all-inclusive on Pink Gin Beach (formerly Sandals LaSource).",
+   "good_for": [
+    "couples",
+    "luxury",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "Delta via Atlanta",
+   "JetBlue via JFK",
+   "United via Newark"
+  ],
+  "typical_duration_h": 9.5,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "booking_tip": "No Chicago nonstops I can confirm; Miami, Atlanta and JFK are the common gateways. Grenada is a long way south, so allow a full day."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The south and west beaches are reachable by taxi and bus; a car helps for the interior.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 65,
+   "suv": 80,
+   "minivan": 100
+  },
+  "notes": "Drive on the left. A local permit is required (about US$30); roads are narrow, steep and winding.",
+  "alternatives": "Route taxis and minibuses are cheap and frequent in the south; taxis for island tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Grand Anse Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Two-mile beach with calm water."
+  },
+  {
+   "name": "Underwater Sculpture Park",
+   "type": "tour",
+   "cost_usd": 40,
+   "time_h": 2,
+   "tip": "Snorkel or glass-bottom boat at Molinere Bay."
+  },
+  {
+   "name": "Grand Etang National Park",
+   "type": "outdoors",
+   "cost_usd": 3,
+   "time_h": 2,
+   "tip": "Crater lake and rainforest trails; monkeys."
+  },
+  {
+   "name": "Annandale Falls",
+   "type": "outdoors",
+   "cost_usd": 3,
+   "time_h": 1,
+   "tip": "Easy waterfall stop with cliff jumpers."
+  },
+  {
+   "name": "Belmont Estate",
+   "type": "food",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Working cocoa and nutmeg estate with chocolate tour."
+  },
+  {
+   "name": "Gouyave Fish Friday",
+   "type": "food",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Friday-night street party with local seafood."
+  },
+  {
+   "name": "St. George's and Fort George",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Colorful harbor town; walk to forts."
+  },
+  {
+   "name": "River Antoine Rum Distillery",
+   "type": "tour",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "One of the oldest water-powered rum distilleries."
+  },
+  {
+   "name": "Carriacou day trip",
+   "type": "daytrip",
+   "cost_usd": 120,
+   "time_h": 9,
+   "tip": "Ferry or flight to quiet island with beaches."
+  },
+  {
+   "name": "Diving in Grenada",
+   "type": "outdoors",
+   "cost_usd": 110,
+   "time_h": 4,
+   "tip": "Reefs and the Bianca C wreck."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Oil down",
+   "where": "Local restaurants",
+   "cost_usd": 12
+  },
+  {
+   "name": "Nutmeg ice cream",
+   "where": "Gouyave and St. George's",
+   "cost_usd": 4
+  },
+  {
+   "name": "Fresh fish plate",
+   "where": "Gouyave Fish Friday",
+   "cost_usd": 12
+  },
+  {
+   "name": "Cocoa tea",
+   "where": "Local cafes",
+   "cost_usd": 3
+  }
+ ],
+ "getting_around": "From Maurice Bishop airport it is 20-30 minutes by taxi to Grand Anse for roughly US$25-35. Route taxis and buses (the white minibuses) are inexpensive for short hops.",
+ "airport_transfer_usd": 30,
+ "safety": "Grenada is relatively low-crime, but petty theft can happen on beaches and don't leave valuables in cars. Some seas can be strong on Atlantic beaches.",
+ "traveler_digest": {
+  "loved": [
+   "Quiet, friendly and less touristy",
+   "Spice plantations and chocolate",
+   "Beautiful beaches",
+   "Underwater sculpture park"
+  ],
+  "complaints": [
+   "Long travel from Chicago",
+   "Not many nightlife options",
+   "Roads are rough",
+   "Expensive resorts"
+  ],
+  "tips": [
+   "Do a island tour with a driver",
+   "Go on a Friday for Gouyave",
+   "Book a boat tour in advance",
+   "Bring bug spray"
+  ],
+  "skip": [
+   "Rainy-season travel if you want only sun",
+   "Staying only at one resort"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Grand Anse beach.",
+  "Day 2: Island tour: Grand Etang, Annandale Falls, nutmeg and rum.",
+  "Day 3: Sculpture park snorkel, Belmont Estate.",
+  "Day 4: Carriacou or diving day.",
+  "Day 5: Fish Friday in Gouyave if Friday, else St. George's walk."
+ ]
+}

@@ -1,0 +1,430 @@
+{
+ "wiki_title": "Reykjavík",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 36,
+   "lo_f": 28,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark, northern lights, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 38,
+   "lo_f": 29,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 1,
+   "note": "Aurora, ice caves, cheap"
+  },
+  {
+   "m": 3,
+   "hi_f": 40,
+   "lo_f": 31,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 1,
+   "note": "Aurora and lengthening days"
+  },
+  {
+   "m": 4,
+   "hi_f": 44,
+   "lo_f": 34,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, variable weather"
+  },
+  {
+   "m": 5,
+   "hi_f": 50,
+   "lo_f": 39,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Bright nights, puffins soon"
+  },
+  {
+   "m": 6,
+   "hi_f": 54,
+   "lo_f": 44,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Midnight sun, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 58,
+   "lo_f": 47,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warmest, peak crowds"
+  },
+  {
+   "m": 8,
+   "hi_f": 57,
+   "lo_f": 46,
+   "rain_days": 15,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak season, long days"
+  },
+  {
+   "m": 9,
+   "hi_f": 52,
+   "lo_f": 42,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fall color, aurora returns"
+  },
+  {
+   "m": 10,
+   "hi_f": 46,
+   "lo_f": 37,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark, aurora, quiet"
+  },
+  {
+   "m": 11,
+   "hi_f": 40,
+   "lo_f": 32,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark and cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 37,
+   "lo_f": 29,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "Holiday lights, festive"
+  }
+ ],
+ "when_to_go": "June-August gives midnight sun, open highland roads and the best hiking, but peak prices. September-March is aurora season and much cheaper, with ice caves from about November to March. Winter driving can be treacherous, so check road.is and safetravel.is.",
+ "events": [
+  {
+   "name": "Reykjavik Pride",
+   "month": 8,
+   "note": "Colourful parade; also a good time to visit"
+  },
+  {
+   "name": "Iceland Airwaves",
+   "month": 11,
+   "note": "Music festival in Reykjavik; book early"
+  },
+  {
+   "name": "Winter Lights Festival",
+   "month": 2,
+   "note": "City-wide light installations"
+  },
+  {
+   "name": "Reykjavik Culture Night",
+   "month": 8,
+   "note": "Free events across downtown; large crowds"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Kex Hostel",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    80,
+    200
+   ],
+   "known_for": "Quirky hostel in a former biscuit factory with a lively bar and live music.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hlemmur Square",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    120,
+    230
+   ],
+   "known_for": "Design-forward hostel and hotel above Hlemmur food hall, good for solo and couples on a budget.",
+   "good_for": [
+    "value",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Canopy by Hilton Reykjavik City Centre",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    190,
+    340
+   ],
+   "known_for": "Modern chain hotel on Laugavegur with a bar and rooftop terrace.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Reykjavik Natura",
+   "area": "Nauthólsvík",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    170,
+    310
+   ],
+   "known_for": "Quiet hotel near the geothermal beach and domestic airport, with a pool.",
+   "good_for": [
+    "quiet",
+    "pool"
+   ]
+  },
+  {
+   "name": "Reykjavik EDITION",
+   "area": "Harpa",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    450,
+    900
+   ],
+   "known_for": "Luxury hotel beside Harpa concert hall with a rooftop bar.",
+   "good_for": [
+    "luxury",
+    "views",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hotel Borg by Keahotels",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    260,
+    480
+   ],
+   "known_for": "Art Deco classic on Austurvollur square, steps from everything.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Iceland Parliament Hotel, Curio Collection",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    600
+   ],
+   "known_for": "Elegant hotel beside Alþingi with an excellent restaurant.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Icelandair"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United or Delta via New York or Boston",
+   "Delta via Minneapolis (seasonal)"
+  ],
+  "typical_duration_h": 7,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   10,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "Icelandair's nonstop from Chicago (ORD) is the standard option and often cheap. Sales are common and a free stopover in Iceland on Europe trips is worth using. No nonstop from MDW or IND."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Iceland's highlights are scattered and public transport is thin; tours work for a short trip but a car is better for the South Coast.",
+  "per_day_usd": {
+   "economy": 70,
+   "midsize": 85,
+   "suv": 120,
+   "minivan": 160
+  },
+  "notes": "Drive on the right; gravel and F-roads need a 4x4 and are mostly closed in winter. Rental firms upsell gravel-protection and sand/ash insurance, and speeding fines are huge. Check road.is and safetravel.is for conditions and closures.",
+  "alternatives": "Flybus airport transfer, city buses, and guided day tours for the Golden Circle, South Coast and Blue Lagoon."
+ },
+ "things_to_do": [
+  {
+   "name": "Golden Circle: Thingvellir, Geysir, Gullfoss",
+   "type": "daytrip",
+   "cost_usd": 90,
+   "time_h": 8,
+   "tip": "Self-drive or tour; go early or late to avoid tour buses."
+  },
+  {
+   "name": "Blue Lagoon or Sky Lagoon",
+   "type": "outdoors",
+   "cost_usd": 80,
+   "time_h": 3,
+   "tip": "Book ahead; Blue Lagoon is near the airport, Sky Lagoon is in Reykjavik."
+  },
+  {
+   "name": "South Coast waterfalls and black-sand beach",
+   "type": "daytrip",
+   "cost_usd": 110,
+   "time_h": 10,
+   "tip": "Seljalandsfoss, Skogafoss and Reynisfjara; beware of sneaker waves."
+  },
+  {
+   "name": "Northern lights tour",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 4,
+   "tip": "Winter only; cloud cover decides, so give yourself several nights."
+  },
+  {
+   "name": "Hallgrimskirkja tower",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 0.75,
+   "tip": "View over the colorful rooftops."
+  },
+  {
+   "name": "Harpa concert hall",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Striking glass facade; free to enter."
+  },
+  {
+   "name": "Glacier hike or ice cave",
+   "type": "tour",
+   "cost_usd": 120,
+   "time_h": 5,
+   "tip": "Book with a certified guide; ice caves are winter only."
+  },
+  {
+   "name": "Whale watching",
+   "type": "tour",
+   "cost_usd": 95,
+   "time_h": 3,
+   "tip": "Departs from Reykjavik Old Harbour; best April-October."
+  },
+  {
+   "name": "Reykjavik Old Harbour and Laugavegur shopping",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Stroll the harbour, the colorful old town and shops."
+  },
+  {
+   "name": "Snaefellsnes Peninsula day trip",
+   "type": "daytrip",
+   "cost_usd": 120,
+   "time_h": 11,
+   "tip": "Mini-Iceland: lava fields, black church and Kirkjufell."
+  },
+  {
+   "name": "Perlan Museum",
+   "type": "museum",
+   "cost_usd": 40,
+   "time_h": 2,
+   "tip": "Glacier exhibits, an ice cave and views."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Lamb soup (kjotsupa)",
+   "where": "Svarta Kaffid",
+   "cost_usd": 16
+  },
+  {
+   "name": "Hot dog (pylsur)",
+   "where": "Baejarins Beztu Pylsur",
+   "cost_usd": 5
+  },
+  {
+   "name": "Fresh fish and lobster soup",
+   "where": "Sea Baron or Sægreifinn",
+   "cost_usd": 30
+  },
+  {
+   "name": "Skyr and local dairy",
+   "where": "Any supermarket",
+   "cost_usd": 4
+  },
+  {
+   "name": "Fermented shark sample",
+   "where": "Hakarl at tourist cafes",
+   "cost_usd": 8
+  },
+  {
+   "name": "Craft beer",
+   "where": "Skuli or Mikkeller & Friends",
+   "cost_usd": 10
+  }
+ ],
+ "getting_around": "Reykjavik's downtown is small enough to walk; city buses run (Straeto) with tickets around 6 USD. The Flybus from Keflavik takes about 45 minutes and costs about 25 USD each way; a taxi is around 150 USD. Most sights outside the city need a rental car or a guided tour.",
+ "airport_transfer_usd": 60,
+ "safety": "Iceland is very safe for crime; the danger is nature: sneaker waves at Reynisfjara, icy roads, unstable glacier terrain and sudden weather changes. Check conditions at safetravel.is and don't drive F-roads in winter.",
+ "traveler_digest": {
+  "loved": [
+   "Waterfalls, lagoons and hot springs",
+   "Northern lights and ice caves in winter",
+   "Clean, safe, easy to navigate",
+   "Icelandair stopovers"
+  ],
+  "complaints": [
+   "Very high prices for food and drinks",
+   "Weather swings and cancelled tours",
+   "Crowded Golden Circle and Blue Lagoon",
+   "Rental car insurance extras"
+  ],
+  "tips": [
+   "Buy groceries at Bonus or Kronan",
+   "Pre-book lagoons and tours",
+   "Bring layers and waterproofs",
+   "Give yourself several nights for northern lights"
+  ],
+  "skip": [
+   "Driving highland F-roads without a 4x4",
+   "Staying only 1-2 nights if you want the South Coast"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive, Blue Lagoon on the way, downtown stroll and dinner.",
+  "Day 2: Golden Circle by car or tour, Reykjavik Sky Lagoon in the evening.",
+  "Day 3: South Coast waterfalls, Reynisfjara and glacier walk.",
+  "Day 4: Whale watching, Harpa, Hallgrimskirkja; northern lights tour at night."
+ ],
+ "slug": "reykjavik-iceland",
+ "updated": "2026-12",
+ "threads": []
+}

@@ -1,0 +1,418 @@
+{
+ "slug": "zurich-switzerland",
+ "updated": "2026-12",
+ "wiki_title": "Zürich",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 37,
+   "lo_f": 28,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 2,
+   "note": "Cold, quiet, ski trips"
+  },
+  {
+   "m": 2,
+   "hi_f": 41,
+   "lo_f": 29,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 2,
+   "note": "Cold, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 50,
+   "lo_f": 35,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Chilly, spring starts"
+  },
+  {
+   "m": 4,
+   "hi_f": 57,
+   "lo_f": 40,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 3,
+   "note": "Spring, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 66,
+   "lo_f": 48,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Fresh, flowers, busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 72,
+   "lo_f": 54,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, lake swimming"
+  },
+  {
+   "m": 7,
+   "hi_f": 77,
+   "lo_f": 58,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, peak prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 75,
+   "lo_f": 57,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, busy, lake"
+  },
+  {
+   "m": 9,
+   "hi_f": 68,
+   "lo_f": 51,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Golden and mild"
+  },
+  {
+   "m": 10,
+   "hi_f": 57,
+   "lo_f": 44,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, fall color"
+  },
+  {
+   "m": 11,
+   "hi_f": 45,
+   "lo_f": 36,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 2,
+   "note": "Gray, damp"
+  },
+  {
+   "m": 12,
+   "hi_f": 38,
+   "lo_f": 30,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas markets, snowy"
+  }
+ ],
+ "when_to_go": "June through September is the best time for lake swims, Alps day trips and hiking. May and late September offer lower prices with decent weather. December is pricey but magical with Christmas markets; January-February suit skiing.",
+ "events": [
+  {
+   "name": "Sechseläuten",
+   "month": 4,
+   "note": "Spring festival with a burning snowman; April"
+  },
+  {
+   "name": "Street Parade",
+   "month": 8,
+   "note": "Huge techno parade, usually in August"
+  },
+  {
+   "name": "Christmas Markets",
+   "month": 12,
+   "note": "Hauptbahnhof and Niederdorf, late Nov to Dec 24"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Youth Hostel Zürich",
+   "area": "Enge",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    130
+   ],
+   "known_for": "Clean, modern hostel with private rooms near the lake.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Rothaus",
+   "area": "Langstrasse",
+   "tier": "budget",
+   "style": "design",
+   "typical_usd": [
+    130,
+    200
+   ],
+   "known_for": "Small design hotel in the Langstrasse district near nightlife.",
+   "good_for": [
+    "nightlife",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Helmhaus",
+   "area": "Altstadt",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    210,
+    330
+   ],
+   "known_for": "Boutique hotel at the Limmat river in the old town.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Marktgasse",
+   "area": "Niederdorf",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    320
+   ],
+   "known_for": "Charming hotel in the heart of the Niederdorf lanes.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Park Hyatt Zürich",
+   "area": "Enge",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    600,
+    900
+   ],
+   "known_for": "Luxury hotel near the lake with a spa.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Baur au Lac",
+   "area": "Bahnhofstrasse",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    700,
+    1100
+   ],
+   "known_for": "Zurich's grandest hotel on the lake in its own park.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Widder Hotel",
+   "area": "Altstadt",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    600,
+    900
+   ],
+   "known_for": "Luxury hotel built from medieval townhouses, with a famed bar.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Swiss",
+    "United"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "Delta via Amsterdam or Paris",
+   "KLM via Amsterdam"
+  ],
+  "typical_duration_h": 9.5,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "Swiss and United run ORD-ZRH nonstops. Fares are best in winter shoulder months; summer is pricey."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Public transport is superb and parking is costly; a Swiss Travel Pass covers most excursions.",
+  "per_day_usd": {
+   "economy": 65,
+   "midsize": 80,
+   "suv": 120,
+   "minivan": 160
+  },
+  "notes": "Right-hand traffic. A motorway vignette (about 45 CHF) is required. Headlights on in tunnels and day. Parking in the center is expensive and limited.",
+  "alternatives": "Trams, S-bahn, buses; a Swiss Travel Pass covers trains, boats and many mountain railways; trains to Lucerne are 45 minutes."
+ },
+ "things_to_do": [
+  {
+   "name": "Old Town (Niederdorf) stroll",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Cobbled lanes, cafes and Grossmünster church."
+  },
+  {
+   "name": "Lake Zurich swim or boat",
+   "type": "outdoors",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Public swimming areas in summer; ZSG boats cover the lake."
+  },
+  {
+   "name": "Uetliberg hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Train from the Hauptbahnhof; great city view."
+  },
+  {
+   "name": "Swiss National Museum",
+   "type": "museum",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "History in a castle-like building by the station."
+  },
+  {
+   "name": "Kunsthaus Zurich",
+   "type": "museum",
+   "cost_usd": 23,
+   "time_h": 2,
+   "tip": "Largest Swiss art collection; closed Mondays."
+  },
+  {
+   "name": "Day trip to Lucerne and Mount Pilatus",
+   "type": "daytrip",
+   "cost_usd": 110,
+   "time_h": 9,
+   "tip": "Train to Lucerne (45 minutes); the Golden Round Trip is pricey but gorgeous."
+  },
+  {
+   "name": "Rhine Falls (Schaffhausen)",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 5,
+   "tip": "Europe's largest waterfall; take the train from Zurich."
+  },
+  {
+   "name": "Lindt Home of Chocolate",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Interactive chocolate museum in Kilchberg."
+  },
+  {
+   "name": "Zürich West and Frau Gerolds Garten",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Hip bars and street food in converted shipping containers."
+  },
+  {
+   "name": "Bahnhofstrasse window shopping",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "One of the world's most expensive shopping streets."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Zürcher Geschnetzeltes",
+   "where": "Zeughauskeller or Kronenhalle",
+   "cost_usd": 35
+  },
+  {
+   "name": "Fondue",
+   "where": "Swiss Chuchi or Hiltl (veg)",
+   "cost_usd": 35
+  },
+  {
+   "name": "Bircher muesli",
+   "where": "Café Sprüngli",
+   "cost_usd": 10
+  },
+  {
+   "name": "Luxemburgerli (macaron)",
+   "where": "Confiserie Sprüngli",
+   "cost_usd": 3
+  },
+  {
+   "name": "Currywurst/street food",
+   "where": "Frau Gerolds Garten",
+   "cost_usd": 15
+  },
+  {
+   "name": "Swiss chocolate",
+   "where": "Läderach or Sprüngli",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "Zurich's trams and S-Bahn are efficient; a 24-hour pass (zones 110) is about 9 USD. From ZRH, train to Hauptbahnhof takes 12 minutes (about 5 USD); a taxi costs 50-70 USD. Use the SBB app.",
+ "airport_transfer_usd": 6,
+ "safety": "Zurich is one of the world's safest cities; petty theft is rare. Watch for scams near the main station and be careful with bike lanes.",
+ "traveler_digest": {
+  "loved": [
+   "Super clean, efficient and safe",
+   "Scenic lake and mountains nearby",
+   "Great chocolate and fondue",
+   "Excellent trains"
+  ],
+  "complaints": [
+   "Everything is extremely expensive",
+   "Crowds on Mount Pilatus and Jungfraujoch",
+   "Weather can be wet",
+   "Shops close early on Sundays"
+  ],
+  "tips": [
+   "Use the Swiss Travel Pass for multi-day trips",
+   "Buy groceries at Coop and Migros",
+   "Tap water is excellent",
+   "Book Alpine railways ahead"
+  ],
+  "skip": [
+   "Expensive tourist fondue spots",
+   "Jungfraujoch on cloudy days"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Altstadt, Grossmünster, Lindenhof, Niederdorf dinner.",
+  "Day 2: Lake boat, Uetliberg sunset, fondue.",
+  "Day 3: Day trip to Lucerne, Mount Pilatus or Rhine Falls.",
+  "Day 4: Kunsthaus, Zürich West, Frau Gerolds Garten."
+ ]
+}

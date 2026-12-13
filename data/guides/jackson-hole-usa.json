@@ -1,0 +1,423 @@
+{
+ "slug": "jackson-hole-usa",
+ "updated": "2026-12",
+ "wiki_title": "Jackson, Wyoming",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 28,
+   "lo_f": 5,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak ski season, cold and busy"
+  },
+  {
+   "m": 2,
+   "hi_f": 33,
+   "lo_f": 7,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Powder, pricey"
+  },
+  {
+   "m": 3,
+   "hi_f": 43,
+   "lo_f": 18,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring skiing, shoulder"
+  },
+  {
+   "m": 4,
+   "hi_f": 53,
+   "lo_f": 27,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mud season, many closures"
+  },
+  {
+   "m": 5,
+   "hi_f": 64,
+   "lo_f": 34,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mud season, cheap, quiet"
+  },
+  {
+   "m": 6,
+   "hi_f": 73,
+   "lo_f": 40,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wildflowers, park roads open"
+  },
+  {
+   "m": 7,
+   "hi_f": 82,
+   "lo_f": 45,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, warm and busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 81,
+   "lo_f": 43,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, crowds"
+  },
+  {
+   "m": 9,
+   "hi_f": 71,
+   "lo_f": 35,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Fall colors, elk rut, great"
+  },
+  {
+   "m": 10,
+   "hi_f": 56,
+   "lo_f": 27,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet, snow starts, cheap"
+  },
+  {
+   "m": 11,
+   "hi_f": 39,
+   "lo_f": 17,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Between seasons, closures"
+  },
+  {
+   "m": 12,
+   "hi_f": 28,
+   "lo_f": 7,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Ski season opens, holidays"
+  }
+ ],
+ "when_to_go": "Late June through mid-September is best for hiking and wildlife; fall color and elk rut are spectacular in late September. January to March is for skiing. April, May and November are mud and closures, so skip unless you want quiet and cheap.",
+ "events": [
+  {
+   "name": "Grand Teton Music Festival",
+   "month": 7,
+   "note": "Classical concerts at Walk Festival Hall, July to August"
+  },
+  {
+   "name": "Jackson Hole Fall Arts Festival",
+   "month": 9,
+   "note": "Galleries and events in September"
+  },
+  {
+   "name": "Elk Antler Auction",
+   "month": 5,
+   "note": "Scout shed antlers sold on Town Square"
+  },
+  {
+   "name": "Jackson Hole Rodeo",
+   "month": 6,
+   "note": "Summer rodeo, Wednesday and Saturday nights"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Antler Inn",
+   "area": "Town Square",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    320
+   ],
+   "known_for": "Basic but central motel-style rooms two blocks from Town Square.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Cowboy Village Resort",
+   "area": "Jackson",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    300
+   ],
+   "known_for": "Log-style cabins near Town Square, good value for families.",
+   "good_for": [
+    "families",
+    "value"
+   ]
+  },
+  {
+   "name": "The Anvil Hotel",
+   "area": "Jackson",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    220,
+    420
+   ],
+   "known_for": "Modern remodel of a classic motel with a lively bar.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "49er Inn & Suites",
+   "area": "Jackson",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    230,
+    420
+   ],
+   "known_for": "Reliable mid-range with pool and hot tub, an easy walk to dining.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "The Wort Hotel",
+   "area": "Town Square",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    650
+   ],
+   "known_for": "Historic hotel with a famous Silver Dollar Bar, steps from the Square.",
+   "good_for": [
+    "couples",
+    "walkable",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Hotel Terra Jackson Hole",
+   "area": "Teton Village",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Eco-minded ski-in/ski-out hotel with a pool and spa.",
+   "good_for": [
+    "luxury",
+    "views",
+    "pool"
+   ]
+  },
+  {
+   "name": "Four Seasons Resort and Residences Jackson Hole",
+   "area": "Teton Village",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    600,
+    1200
+   ],
+   "known_for": "Luxury ski-in/out resort with excellent service and dining.",
+   "good_for": [
+    "luxury",
+    "families",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via Denver",
+   "Delta via Salt Lake City",
+   "American via Dallas"
+  ],
+  "typical_duration_h": 5.5,
+  "cheapest_months": [
+   4,
+   5,
+   10,
+   11
+  ],
+  "priciest_months": [
+   1,
+   2,
+   3,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "JAC has winter and summer seasonal nonstops from Chicago; fares are high. Check Idaho Falls (IDA, 90 minutes) as a cheaper alternative."
+ },
+ "car": {
+  "needed": "essential",
+  "why": "Grand Teton and Yellowstone are huge and have no public transit.",
+  "per_day_usd": {
+   "economy": 65,
+   "midsize": 80,
+   "suv": 110,
+   "minivan": 170
+  },
+  "notes": "Drive on the right; wildlife on roads (elk, bison, moose) is a hazard, especially at dusk. Winter driving needs AWD/snow tires; Teton Pass can close. Park entry $35 for Grand Teton and Yellowstone separately. Book rental cars early in summer.",
+  "alternatives": "START bus runs in town and to Teton Village; tours for Yellowstone."
+ },
+ "things_to_do": [
+  {
+   "name": "Grand Teton National Park",
+   "type": "outdoors",
+   "cost_usd": 35,
+   "time_h": 6,
+   "tip": "Scenic loop; Jenny Lake boat ride and Hidden Falls hike; arrive by 7:30 a.m. to park."
+  },
+  {
+   "name": "Oxbow Bend sunrise",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Moose and reflections of Mt. Moran; go before dawn."
+  },
+  {
+   "name": "Yellowstone day trip",
+   "type": "daytrip",
+   "cost_usd": 35,
+   "time_h": 10,
+   "tip": "Two hours north; Old Faithful and Grand Prismatic Spring need a full day or overnight."
+  },
+  {
+   "name": "Jackson Hole Mountain Resort",
+   "type": "outdoors",
+   "cost_usd": 200,
+   "time_h": 6,
+   "tip": "Skiing in winter; summer gondola and hikes."
+  },
+  {
+   "name": "Snake River float trip",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 3,
+   "tip": "Scenic raft or kayak trip with wildlife; book ahead in summer."
+  },
+  {
+   "name": "Jackson Town Square and elk antler arches",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Free stroll with shops, galleries and boardwalks."
+  },
+  {
+   "name": "National Museum of Wildlife Art",
+   "type": "museum",
+   "cost_usd": 16,
+   "time_h": 2,
+   "tip": "Excellent collection with a view over the National Elk Refuge."
+  },
+  {
+   "name": "Elk Refuge sleigh ride",
+   "type": "tour",
+   "cost_usd": 30,
+   "time_h": 1.5,
+   "tip": "Winter sleigh rides among thousands of elk."
+  },
+  {
+   "name": "Wildlife watching in Lamar Valley",
+   "type": "tour",
+   "cost_usd": 0,
+   "time_h": 6,
+   "tip": "Bison and wolves; best at dawn, further north in Yellowstone."
+  },
+  {
+   "name": "Granite Hot Springs",
+   "type": "outdoors",
+   "cost_usd": 8,
+   "time_h": 3,
+   "tip": "Natural pool in a canyon forest, about 45 minutes away; open in winter by snowmobile."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Bison burger",
+   "where": "Gun Barrel Steak and Game House or Hamburger Stand",
+   "cost_usd": 18
+  },
+  {
+   "name": "Pizza",
+   "where": "Pizzeria Caldera or Pinky G's",
+   "cost_usd": 20
+  },
+  {
+   "name": "Mexican",
+   "where": "Merry Piglets Mexican Grill",
+   "cost_usd": 18
+  },
+  {
+   "name": "Breakfast",
+   "where": "Persephone Bakery or Cowboy Coffee",
+   "cost_usd": 12
+  },
+  {
+   "name": "Steak and wild game",
+   "where": "Gun Barrel Steak and Game House",
+   "cost_usd": 50
+  }
+ ],
+ "getting_around": "From JAC, a taxi or shuttle to town costs $25-40 and takes 15 minutes. The airport is inside Grand Teton National Park. START Bus covers town; for the parks, a rental car is best.",
+ "airport_transfer_usd": 35,
+ "safety": "Wildlife is the main danger: stay 100 yards from bears and wolves and 25 yards from other animals; carry bear spray on trails. Altitude and sudden weather changes catch visitors out, so pack layers.",
+ "traveler_digest": {
+  "loved": [
+   "Dramatic Teton scenery",
+   "Wildlife and hiking",
+   "Skiing and Western town charm",
+   "Gateway to Yellowstone"
+  ],
+  "complaints": [
+   "Expensive lodging and dining",
+   "Crowds in July and August",
+   "Few shoulder-season services",
+   "Limited nonstops"
+  ],
+  "tips": [
+   "Book lodging 6-12 months ahead",
+   "Start early for parking",
+   "Carry bear spray",
+   "Plan a Yellowstone overnight"
+  ],
+  "skip": [
+   "Skip April, May and November",
+   "Do not try Yellowstone as a rushed day trip"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Town Square, National Museum of Wildlife Art, Teton sunset",
+  "Day 2: Grand Teton loop, Jenny Lake and Hidden Falls",
+  "Day 3: Snake River float or Granite Hot Springs",
+  "Day 4: Yellowstone day trip (Old Faithful, Grand Prismatic)"
+ ]
+}

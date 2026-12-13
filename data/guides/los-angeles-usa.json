@@ -1,0 +1,431 @@
+{
+ "wiki_title": "Los Angeles",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 68,
+   "lo_f": 48,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild and sunny, wetter days"
+  },
+  {
+   "m": 2,
+   "hi_f": 69,
+   "lo_f": 49,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, awards season buzz"
+  },
+  {
+   "m": 3,
+   "hi_f": 70,
+   "lo_f": 51,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, spring breakers"
+  },
+  {
+   "m": 4,
+   "hi_f": 73,
+   "lo_f": 54,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and clear, great beach weather"
+  },
+  {
+   "m": 5,
+   "hi_f": 74,
+   "lo_f": 57,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "May Gray marine layer"
+  },
+  {
+   "m": 6,
+   "hi_f": 78,
+   "lo_f": 60,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "June Gloom, mornings overcast"
+  },
+  {
+   "m": 7,
+   "hi_f": 84,
+   "lo_f": 64,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, sunny, peak summer"
+  },
+  {
+   "m": 8,
+   "hi_f": 85,
+   "lo_f": 65,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, busy, crowded beaches"
+  },
+  {
+   "m": 9,
+   "hi_f": 83,
+   "lo_f": 63,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and clear, fewer crowds"
+  },
+  {
+   "m": 10,
+   "hi_f": 79,
+   "lo_f": 58,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm days, fall color is minimal"
+  },
+  {
+   "m": 11,
+   "hi_f": 73,
+   "lo_f": 51,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, Thanksgiving crowds"
+  },
+  {
+   "m": 12,
+   "hi_f": 68,
+   "lo_f": 47,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, holidays, higher prices"
+  }
+ ],
+ "when_to_go": "September and October are the sweet spot: warm, clear and less crowded than summer. March to May is also pleasant, though May and June often bring a gray marine layer on the coast. Winter days are mild, and the rain is occasional.",
+ "events": [
+  {
+   "name": "Rose Parade and Bowl Game",
+   "month": 1,
+   "note": "Pasadena on New Year's Day; hotels fill"
+  },
+  {
+   "name": "Oscars weekend",
+   "month": 3,
+   "note": "Hotels in Hollywood price up; dates vary"
+  },
+  {
+   "name": "LA County Fair",
+   "month": 9,
+   "note": "Pomona fairgrounds, runs late summer to early fall"
+  },
+  {
+   "name": "Pride and Fourth of July events",
+   "month": 6,
+   "note": "West Hollywood Pride and big Independence Day fireworks"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Freehand Los Angeles",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Hostel-hotel hybrid in the Historic Core with a rooftop pool.",
+   "good_for": [
+    "value",
+    "nightlife",
+    "pool"
+   ]
+  },
+  {
+   "name": "Best Western Plus Hollywood Hills Hotel",
+   "area": "Hollywood",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Straightforward chain with parking near Hollywood Boulevard.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "The LINE LA",
+   "area": "Koreatown",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Design-forward hotel in Koreatown with a pool and good restaurants.",
+   "good_for": [
+    "nightlife",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Ace Hotel Downtown Los Angeles",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Restored theater building with a rooftop pool and rooftop bar.",
+   "good_for": [
+    "nightlife",
+    "views",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Erwin",
+   "area": "Venice Beach",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    230,
+    400
+   ],
+   "known_for": "Boutique hotel by the beach with a rooftop bar and Boardwalk access.",
+   "good_for": [
+    "beach",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Shutters on the Beach",
+   "area": "Santa Monica",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    700,
+    1200
+   ],
+   "known_for": "Beachfront luxury hotel on the sand with a spa and coastal views.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Casa del Mar",
+   "area": "Santa Monica",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    650,
+    1100
+   ],
+   "known_for": "Elegant beachfront hotel in a historic building with ocean views.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Delta",
+    "Spirit",
+    "Frontier"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "American",
+    "Delta",
+    "Allegiant"
+   ]
+  },
+  "common_connections": [
+   "United via Denver",
+   "American via Dallas",
+   "Delta via Salt Lake City"
+  ],
+  "typical_duration_h": 4.75,
+  "cheapest_months": [
+   1,
+   2,
+   9
+  ],
+  "priciest_months": [
+   6,
+   7,
+   12
+  ],
+  "booking_tip": "Check Burbank, Long Beach, Ontario and Orange County (SNA) as well as LAX for lower fares and shorter lines. Midweek departures are cheaper. Allow extra time for LAX traffic."
+ },
+ "car": {
+  "needed": "essential",
+  "why": "LA is spread out, and public transit is limited for most visitors.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 58,
+   "suv": 85,
+   "minivan": 115
+  },
+  "notes": "Traffic is heavy at all hours, so plan routes around rush hour. Parking can cost $20 to $50 per day at hotels. Watch for tolls on certain express lanes.",
+  "alternatives": "Rideshare, Metro (limited), and tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Santa Monica Pier and Venice Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Bike the beach path or walk the Venice Boardwalk."
+  },
+  {
+   "name": "Griffith Observatory",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free entry; arrive early or at sunset for views of the Hollywood Sign."
+  },
+  {
+   "name": "The Getty Center",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Free entry, but parking is $20 or more; reserve a timed slot."
+  },
+  {
+   "name": "Disneyland",
+   "type": "family",
+   "cost_usd": 150,
+   "time_h": 10,
+   "tip": "Book tickets ahead; weekdays are less busy."
+  },
+  {
+   "name": "Hollywood Walk of Fame and TCL Chinese Theatre",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Touristy, but a classic quick stop."
+  },
+  {
+   "name": "Universal Studios Hollywood",
+   "type": "family",
+   "cost_usd": 130,
+   "time_h": 8,
+   "tip": "Studio tour and rides; Express passes cost extra."
+  },
+  {
+   "name": "Hiking Runyon Canyon or Griffith Park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Go early; trails get crowded."
+  },
+  {
+   "name": "Tacos and Koreatown BBQ",
+   "type": "food",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Try taco trucks and Korean barbecue."
+  },
+  {
+   "name": "Malibu coast drive",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Pacific Coast Highway to El Matador Beach."
+  },
+  {
+   "name": "Arts District and Grand Central Market",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Downtown food hall and street art."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Tacos al pastor",
+   "where": "Tacos Villa Corona or street trucks",
+   "cost_usd": 3
+  },
+  {
+   "name": "Korean BBQ",
+   "where": "Park's BBQ (Koreatown)",
+   "cost_usd": 50
+  },
+  {
+   "name": "In-N-Out burger",
+   "where": "Any In-N-Out location",
+   "cost_usd": 8
+  },
+  {
+   "name": "Pastrami and eggs",
+   "where": "Langer's Delicatessen",
+   "cost_usd": 22
+  },
+  {
+   "name": "Fish tacos",
+   "where": "Santa Monica or Venice taco stands",
+   "cost_usd": 10
+  }
+ ],
+ "getting_around": "From LAX, Uber or taxi to Santa Monica takes 20 to 40 minutes and costs $35 to $60; the FlyAway bus to Union Station is $11. A rental car is almost essential for most itineraries. Metro rail covers Downtown, Hollywood and Santa Monica, but not everything.",
+ "airport_transfer_usd": 45,
+ "safety": "Tourist areas are mostly fine, but car break-ins are common, so never leave anything visible in a parked car. Be cautious in parts of Downtown and Hollywood at night and watch for pickpockets at beach boardwalks.",
+ "traveler_digest": {
+  "loved": [
+   "Beaches and outdoor activities year-round",
+   "Incredible food scene",
+   "Iconic attractions",
+   "Great weather most of the year"
+  ],
+  "complaints": [
+   "Traffic and driving distances",
+   "Expensive parking and hotels",
+   "Hollywood Blvd feels tacky",
+   "Homelessness visible in some areas"
+  ],
+  "tips": [
+   "Plan one area per day to limit driving",
+   "Book Disneyland and Griffith slots ahead",
+   "Use rideshare for nights out",
+   "Check Burbank or Long Beach airports"
+  ],
+  "skip": [
+   "Staying in Hollywood if you want a beach vacation",
+   "Driving at rush hour"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, Santa Monica Pier and sunset.",
+  "Day 2: Venice Beach, Abbot Kinney, Getty Center.",
+  "Day 3: Griffith Observatory and Hollywood sights.",
+  "Day 4: Disneyland or Universal Studios.",
+  "Day 5: Arts District brunch and Malibu drive."
+ ],
+ "slug": "los-angeles-usa",
+ "updated": "2026-12"
+}

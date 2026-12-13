@@ -1,0 +1,424 @@
+{
+ "slug": "grand-cayman",
+ "updated": "2026-12",
+ "wiki_title": "Grand Cayman",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 83,
+   "lo_f": 72,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny; Cookout; high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 83,
+   "lo_f": 72,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Driest, peak rates"
+  },
+  {
+   "m": 3,
+   "hi_f": 84,
+   "lo_f": 73,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, dry; spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 86,
+   "lo_f": 75,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, Easter bump, Batabano"
+  },
+  {
+   "m": 5,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid, rainy season starts"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet season; hurricane season starts"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 78,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, showers; summer families"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 78,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, wet; storm risk rising"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 78,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; closures"
+  },
+  {
+   "m": 11,
+   "hi_f": 86,
+   "lo_f": 75,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Drier; Pirates Week"
+  },
+  {
+   "m": 12,
+   "hi_f": 84,
+   "lo_f": 73,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak holiday; book early"
+  }
+ ],
+ "when_to_go": "December to April is dry and the busiest and most expensive stretch. May and June are wet-season shoulder months, and the Cayman Islands sit in the hurricane belt, with September and October the highest risk. Pirates Week in November is a lively local festival.",
+ "events": [
+  {
+   "name": "Cayman Cookout",
+   "month": 1,
+   "note": "Food and wine festival, usually January"
+  },
+  {
+   "name": "Batabano Carnival",
+   "month": 5,
+   "note": "Parade and street party; often late April or May"
+  },
+  {
+   "name": "Pirates Week Festival",
+   "month": 11,
+   "note": "Costumed parades and fireworks in George Town"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Seaview Hotel",
+   "area": "George Town",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    260
+   ],
+   "known_for": "Simple, older hotel near George Town and the cruise port.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Sunshine Suites Resort",
+   "area": "Seven Mile Beach",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    190,
+    310
+   ],
+   "known_for": "Value-oriented suites with kitchens a short walk from Seven Mile Beach.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Holiday Inn Resort Grand Cayman",
+   "area": "Seven Mile Beach",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    280,
+    480
+   ],
+   "known_for": "Beachfront resort with pool and kids' amenities.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Margaritaville Beach Resort",
+   "area": "Seven Mile Beach",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Beachfront resort with pools, restaurants and lively atmosphere.",
+   "good_for": [
+    "pool",
+    "beach",
+    "families"
+   ]
+  },
+  {
+   "name": "The Westin Grand Cayman Seven Mile Beach Resort & Spa",
+   "area": "Seven Mile Beach",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Large beachfront resort with spa and multiple pools.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Kimpton Seafire Resort + Spa",
+   "area": "Seven Mile Beach",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    550,
+    1000
+   ],
+   "known_for": "Design-focused luxury resort with a large pool, spa and beachfront.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "foodies"
+   ]
+  },
+  {
+   "name": "The Ritz-Carlton, Grand Cayman",
+   "area": "Seven Mile Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    650,
+    1200
+   ],
+   "known_for": "Luxury beachfront resort with spa, golf and fine dining.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "families"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American Airlines",
+    "United Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Charlotte",
+   "Delta via Atlanta",
+   "Cayman Airways via Miami",
+   "United via Houston or Newark"
+  ],
+  "typical_duration_h": 4.5,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "Nonstops from ORD are seasonal; check dates on Google Flights. IND and MDW typically connect. Cayman requires a passport; the immigration process can be slow at peak times."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Seven Mile Beach is walkable and has buses, but a car helps for East End and Rum Point.",
+  "per_day_usd": {
+   "economy": 65,
+   "midsize": 75,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Drive on the left in mostly right-hand-drive cars. A temporary driver's license costs about $20 and is issued by the rental company. Roundabouts are common; watch for chickens and iguanas.",
+  "alternatives": "Public buses along Seven Mile Beach (cheap), taxis, and tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Stingray City sandbar",
+   "type": "tour",
+   "cost_usd": 60,
+   "time_h": 3,
+   "tip": "Wade with friendly stingrays in shallow water; book a half-day boat tour."
+  },
+  {
+   "name": "Seven Mile Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Public beach with calm water and soft sand."
+  },
+  {
+   "name": "Starfish Point",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Shallow bay with starfish; don't remove them from the water."
+  },
+  {
+   "name": "Snorkel or dive the Kittiwake wreck",
+   "type": "tour",
+   "cost_usd": 75,
+   "time_h": 3,
+   "tip": "Former US Navy ship sunk as an artificial reef."
+  },
+  {
+   "name": "Bioluminescent bay at Rum Point",
+   "type": "tour",
+   "cost_usd": 80,
+   "time_h": 2,
+   "tip": "Kayak at night in glowing water; best on new moon."
+  },
+  {
+   "name": "Cayman Turtle Centre",
+   "type": "family",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Controversial but popular turtle breeding centre."
+  },
+  {
+   "name": "Crystal Caves",
+   "type": "sight",
+   "cost_usd": 30,
+   "time_h": 1.5,
+   "tip": "Guided tour through limestone caves."
+  },
+  {
+   "name": "Queen Elizabeth II Botanic Park",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Tropical gardens and the endangered blue iguana habitat."
+  },
+  {
+   "name": "Rum Point Beach Club",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Laid-back beach bar with hammocks."
+  },
+  {
+   "name": "George Town and Hell post office",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Quirky photo stop in West Bay."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Cayman-style fish with cassava",
+   "where": "Local restaurants in George Town",
+   "cost_usd": 20
+  },
+  {
+   "name": "Conch fritters and stew",
+   "where": "Beach cafes",
+   "cost_usd": 12
+  },
+  {
+   "name": "Rum cake",
+   "where": "Tortuga Rum Cake store",
+   "cost_usd": 12
+  },
+  {
+   "name": "Fresh seafood and lobster",
+   "where": "Rum Point or Seven Mile Beach restaurants",
+   "cost_usd": 40
+  },
+  {
+   "name": "Jerk chicken",
+   "where": "Local jerk stands",
+   "cost_usd": 10
+  },
+  {
+   "name": "Cayman craft beer",
+   "where": "Cayman Brewery",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "From Owen Roberts Airport, a taxi to Seven Mile Beach hotels costs about $20-30. Public buses run along the west coast for about $2.50, and taxis are metered. Rental cars add freedom but cost a lot.",
+ "airport_transfer_usd": 25,
+ "safety": "Grand Cayman is very safe, with petty theft the main concern; lock valuables out of sight in your car or room. Beware of strong sun, jellyfish and boat safety at Stingray City.",
+ "traveler_digest": {
+  "loved": [
+   "Seven Mile Beach and clear water",
+   "Stingray City is a must-do",
+   "Safe, clean and polished",
+   "Great snorkelling and diving"
+  ],
+  "complaints": [
+   "Everything is expensive",
+   "Seven Mile Beach is crowded in high season",
+   "Cruise ships crowd George Town",
+   "Beaches have limited public facilities"
+  ],
+  "tips": [
+   "Book Stingray City tours early",
+   "Rent a car for a day or two",
+   "Look for condos with kitchens to save money",
+   "Visit shoulder season for deals"
+  ],
+  "skip": [
+   "Skip cruise-port shopping",
+   "Skip high season unless you book far ahead"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Seven Mile Beach sunset",
+  "Day 2: Stingray City and Starfish Point",
+  "Day 3: Kittiwake dive or snorkel, George Town",
+  "Day 4: Rum Point and Crystal Caves",
+  "Day 5: Botanic Park, relax at the beach"
+ ]
+}

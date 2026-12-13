@@ -1,0 +1,430 @@
+{
+ "slug": "funchal-madeira",
+ "updated": "2026-12",
+ "wiki_title": "Madeira",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 66,
+   "lo_f": 56,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild and green; cheap, some rain"
+  },
+  {
+   "m": 2,
+   "hi_f": 65,
+   "lo_f": 55,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 1,
+   "note": "Carnival, quiet, cheapest"
+  },
+  {
+   "m": 3,
+   "hi_f": 67,
+   "lo_f": 56,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring blooms begin; fair prices"
+  },
+  {
+   "m": 4,
+   "hi_f": 68,
+   "lo_f": 57,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Easter and Flower Festival crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 71,
+   "lo_f": 60,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, flowers, good hiking"
+  },
+  {
+   "m": 6,
+   "hi_f": 74,
+   "lo_f": 63,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Sunny, festivals, busy trails"
+  },
+  {
+   "m": 7,
+   "hi_f": 77,
+   "lo_f": 66,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and hot; peak season"
+  },
+  {
+   "m": 8,
+   "hi_f": 79,
+   "lo_f": 68,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hottest, busiest, wine festival"
+  },
+  {
+   "m": 9,
+   "hi_f": 78,
+   "lo_f": 67,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, still busy"
+  },
+  {
+   "m": 10,
+   "hi_f": 75,
+   "lo_f": 64,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Showers return; fewer crowds"
+  },
+  {
+   "m": 11,
+   "hi_f": 71,
+   "lo_f": 60,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 1,
+   "note": "Quiet, mild, hotel deals"
+  },
+  {
+   "m": 12,
+   "hi_f": 67,
+   "lo_f": 57,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas lights; NYE fireworks peak"
+  }
+ ],
+ "when_to_go": "Madeira is mild all year, so the real choice is trade-offs: April to June and September to October give the best mix of sun, flowers and hiking weather. July and August are driest but busiest and priciest; December is festive (Christmas lights, famous New Year's Eve fireworks) but books out. Winter is cheap and green but expect cloud and rain on the mountain trails.",
+ "events": [
+  {
+   "name": "Madeira Flower Festival",
+   "month": 4,
+   "note": "Parade and flower carpets in Funchal, usually after Easter"
+  },
+  {
+   "name": "Madeira Wine Festival",
+   "month": 9,
+   "note": "Harvest celebrations around Funchal and Estreito de Câmara de Lobos"
+  },
+  {
+   "name": "New Year's Eve fireworks",
+   "month": 12,
+   "note": "Huge show over Funchal bay; book hotels many months ahead"
+  },
+  {
+   "name": "Carnival",
+   "month": 2,
+   "note": "Parade in Funchal; date moves with Easter"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel do Carmo",
+   "area": "Funchal Old Town",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Central, simple 4-star close to the Old Town and cable car, good for walking to restaurants.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Madeira Panoramico Hotel",
+   "area": "Funchal hillside",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    140
+   ],
+   "known_for": "Value hotel up the hill with pool and sea views, a short taxi or bus from the centre.",
+   "good_for": [
+    "value",
+    "views"
+   ]
+  },
+  {
+   "name": "Castanheiro Boutique Hotel",
+   "area": "Funchal centre",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    150,
+    230
+   ],
+   "known_for": "Small design hotel with rooftop pool and breakfast terrace in the centre.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Pestana Casino Park Hotel",
+   "area": "Lido",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    160,
+    260
+   ],
+   "known_for": "Oscar Niemeyer-designed hotel and casino in the Lido hotel zone with pools and sea access.",
+   "good_for": [
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "Reid's Palace",
+   "area": "Lido cliffs",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    380,
+    650
+   ],
+   "known_for": "The island's grand old hotel, famous for afternoon tea on the cliff-top terrace.",
+   "good_for": [
+    "luxury",
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Savoy Palace",
+   "area": "Lido",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    280,
+    480
+   ],
+   "known_for": "Large modern resort with multiple pools, spa and sea-view rooms along the Lido promenade.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "Casa Velha do Palheiro",
+   "area": "Palheiro Estate, above Funchal",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Quiet manor-house hotel beside botanical gardens and a golf course, 20 minutes up the hill.",
+   "good_for": [
+    "quiet",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "TAP Air Portugal via Lisbon",
+   "United via Newark or Lisbon",
+   "Delta via New York JFK then Lisbon",
+   "TAP via Porto"
+  ],
+  "typical_duration_h": 13.5,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "No nonstops from Chicago; the easy route is a transatlantic flight to Lisbon, then a 1.5-hour hop on TAP or low-cost carriers. Allow a long layover buffer because Funchal's airport sometimes diverts or delays in wind."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "The best levadas, viewpoints and the north coast are hard to reach without a car, though Funchal itself is fine on foot and by taxi.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 48,
+   "suv": 75,
+   "minivan": 95
+  },
+  "notes": "Drive on the right. Roads are steep and winding with many tunnels, and rental cars are mostly manual, so book an automatic early and pick a car with some power. A US license is generally accepted for tourists; check with your rental company about an International Driving Permit. Parking in central Funchal is tight.",
+  "alternatives": "Taxis and Bolt/Uber-style apps in Funchal, local Horários do Funchal buses, and guided hiking tours that pick you up from your hotel."
+ },
+ "things_to_do": [
+  {
+   "name": "Levada do Caldeirão Verde hike",
+   "type": "outdoors",
+   "cost_usd": 4,
+   "time_h": 5.5,
+   "tip": "Easy-ish water-channel walk through laurel forest with tunnels; bring a headlamp and rain jacket. Many popular trails charge a small fee, so check the official site."
+  },
+  {
+   "name": "Pico do Arieiro to Pico Ruivo",
+   "type": "outdoors",
+   "cost_usd": 4,
+   "time_h": 6,
+   "tip": "Island's classic ridge hike; start early for views above the clouds. Sections are sometimes closed after rockfall or fire, so check status first."
+  },
+  {
+   "name": "Cable car and Monte Palace Tropical Garden",
+   "type": "sight",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "Take the cable car up to Monte, visit the gardens, then walk or toboggan down."
+  },
+  {
+   "name": "Monte wicker toboggan ride",
+   "type": "family",
+   "cost_usd": 25,
+   "time_h": 0.5,
+   "tip": "Short and touristy but fun; the price is per pair and drivers expect a tip."
+  },
+  {
+   "name": "Mercado dos Lavradores",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Farmers' market with tropical fruit, flowers and the fish hall; go in the morning."
+  },
+  {
+   "name": "Funchal Old Town and painted doors on Rua de Santa Maria",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Wander by day, return for dinner; the painted doors are a free open-air gallery."
+  },
+  {
+   "name": "Blandy's Wine Lodge tour",
+   "type": "tour",
+   "cost_usd": 17,
+   "time_h": 1.5,
+   "tip": "Tasting of Madeira wine styles in the old lodge in central Funchal."
+  },
+  {
+   "name": "Cabo Girão skywalk",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1,
+   "tip": "Glass-floored platform on one of Europe's highest sea cliffs; combine with a west-coast drive."
+  },
+  {
+   "name": "Porto Moniz natural lava pools",
+   "type": "beach",
+   "cost_usd": 5,
+   "time_h": 3,
+   "tip": "Swimming pools carved in volcanic rock on the northwest tip; busiest midday in summer."
+  },
+  {
+   "name": "Whale and dolphin watching boat",
+   "type": "tour",
+   "cost_usd": 50,
+   "time_h": 3,
+   "tip": "Sightings are year-round for dolphins; ask operators about eco-certified boats."
+  },
+  {
+   "name": "Ponta de São Lourenço walk",
+   "type": "outdoors",
+   "cost_usd": 4,
+   "time_h": 3,
+   "tip": "Treeless eastern headland with dramatic cliffs; little shade so go early."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Espetada (beef on a bay-laurel skewer)",
+   "where": "Traditional restaurants in Câmara de Lobos or Camacha",
+   "cost_usd": 20
+  },
+  {
+   "name": "Bolo do caco with garlic butter",
+   "where": "Any café or market stall",
+   "cost_usd": 4
+  },
+  {
+   "name": "Black scabbardfish with fried banana",
+   "where": "Zona Velha restaurants",
+   "cost_usd": 22
+  },
+  {
+   "name": "Poncha (sugar cane rum, honey, lemon)",
+   "where": "Bars in Funchal's Old Town or Câmara de Lobos",
+   "cost_usd": 4
+  },
+  {
+   "name": "Fresh tropical fruit and maracuja",
+   "where": "Mercado dos Lavradores",
+   "cost_usd": 5
+  },
+  {
+   "name": "Madeira honey cake (bolo de mel)",
+   "where": "Bakeries; keeps well to take home",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "From Funchal airport, a taxi to the centre is roughly 25 minutes and a fixed fare of about $35; the airport bus is cheaper but slower. In Funchal you can walk the Old Town and use buses or taxis for the Lido zone. For the rest of the island a rental car or guided tours are the most practical.",
+ "airport_transfer_usd": 35,
+ "safety": "Madeira is very safe with little violent crime; take normal care of valuables in rental cars at trailheads. The real hazards are cliff edges, slippery levada paths and fast-changing mountain weather, so stay on marked trails and check forecasts.",
+ "traveler_digest": {
+  "loved": [
+   "Dramatic hikes with a well-organised levada network",
+   "Mild weather any month and lush gardens",
+   "Great value food and wine compared with mainland Europe",
+   "Friendly, safe, easy to get around by car"
+  ],
+  "complaints": [
+   "Steep, narrow roads and tunnels stress some drivers",
+   "Popular trails and viewpoints get crowded and some now need fees or booking",
+   "Few sandy beaches; mostly pebble and lava rock",
+   "Fog and cloud on peaks can ruin views"
+  ],
+  "tips": [
+   "Start mountain hikes early, before cloud builds up",
+   "Base in Funchal for restaurants, or split the stay with the quieter west or north coast",
+   "Book an automatic car early",
+   "Pack layers; temperatures change fast with altitude"
+  ],
+  "skip": [
+   "Do not expect classic white-sand beach days (Porto Santo is better for that)",
+   "Skip long drives on the same day as a major hike if you are not used to the roads"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, walk Funchal Old Town, Mercado dos Lavradores, espetada dinner",
+  "Day 2: Cable car to Monte, gardens, toboggan down, Blandy's Wine Lodge",
+  "Day 3: Levada hike (Caldeirão Verde) with a rental car or tour, lunch in Santana",
+  "Day 4: West coast: Cabo Girão skywalk, Porto Moniz pools, sunset in Calheta",
+  "Day 5: Pico do Arieiro sunrise, easy morning, poncha and farewell dinner"
+ ]
+}

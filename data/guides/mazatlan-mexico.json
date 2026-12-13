@@ -1,0 +1,413 @@
+{
+ "slug": "mazatlan-mexico",
+ "updated": "2026-12",
+ "wiki_title": "Mazatlán",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 75,
+   "lo_f": 58,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, dry, winter visitors"
+  },
+  {
+   "m": 2,
+   "hi_f": 76,
+   "lo_f": 58,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Carnaval, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 77,
+   "lo_f": 59,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 80,
+   "lo_f": 62,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, Semana Santa"
+  },
+  {
+   "m": 5,
+   "hi_f": 83,
+   "lo_f": 67,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, dry"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 74,
+   "rain_days": 3,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, humid"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, rainy season"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, rainy, cheap"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane risk"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 73,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, quieter"
+  },
+  {
+   "m": 11,
+   "hi_f": 82,
+   "lo_f": 66,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, comfortable"
+  },
+  {
+   "m": 12,
+   "hi_f": 77,
+   "lo_f": 60,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, holiday peak"
+  }
+ ],
+ "when_to_go": "November to April is dry and comfortable with the winter snowbird crowd. February brings Carnaval, one of Mexico's biggest. June to October is hot, humid and rainy, with hurricane risk.",
+ "events": [
+  {
+   "name": "Carnaval de Mazatlán",
+   "month": 2,
+   "note": "Pre-Lent parades and fireworks; book early"
+  },
+  {
+   "name": "Semana Santa",
+   "month": 4,
+   "note": "Mexican holiday week; beaches busy"
+  },
+  {
+   "name": "Day of the Dead",
+   "month": 11,
+   "note": "Altars in Centro Histórico"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Belmar",
+   "area": "Centro Histórico",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    50,
+    90
+   ],
+   "known_for": "Old-school hotel near the malecón.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel La Siesta",
+   "area": "Olas Altas",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    60,
+    100
+   ],
+   "known_for": "Classic hotel on Olas Altas with sea views.",
+   "good_for": [
+    "value",
+    "walkable",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Playa Mazatlán",
+   "area": "Zona Dorada",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Beachfront resort in the Golden Zone.",
+   "good_for": [
+    "beach",
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "Pueblo Bonito Mazatlán",
+   "area": "Zona Dorada",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    140,
+    260
+   ],
+   "known_for": "Large beach resort with pools.",
+   "good_for": [
+    "beach",
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "El Cid Granada Hotel & Country Club",
+   "area": "Zona Dorada",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    150,
+    280
+   ],
+   "known_for": "All-inclusive options and golf.",
+   "good_for": [
+    "value",
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "Casa Lucila Hotel Boutique",
+   "area": "Centro Histórico",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    160,
+    280
+   ],
+   "known_for": "Boutique hotel in a restored historic mansion.",
+   "good_for": [
+    "couples",
+    "walkable",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Pueblo Bonito Emerald Bay",
+   "area": "North of Zona Dorada",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    300,
+    600
+   ],
+   "known_for": "Large all-inclusive resort on a beach.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta or LAX",
+   "American via Dallas",
+   "United via Houston",
+   "Volaris via Guadalajara or Mexico City"
+  ],
+  "typical_duration_h": 6.0,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "I could not confirm a nonstop from Chicago; service is limited and has changed. Connect via Dallas, Houston or Mexico City, and check Volaris deals."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Zona Dorada and Centro are connected by cheap pulmonías and Ubers; a car helps for El Quelite or Concordia.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 65,
+   "minivan": 85
+  },
+  "notes": "Mandatory liability insurance; parking in Centro is limited. Mexico 15D toll road connects north.",
+  "alternatives": "Pulmonías (open-air taxis), Uber, buses, ferry to Stone Island."
+ },
+ "things_to_do": [
+  {
+   "name": "Malecón",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Long boardwalk, cliff divers and sunset."
+  },
+  {
+   "name": "Centro Histórico and Plazuela Machado",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Colonial streets and Teatro Ángela Peralta."
+  },
+  {
+   "name": "Cerro del Vigía",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Hilltop views of the old town."
+  },
+  {
+   "name": "El Faro lighthouse climb",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "One of the highest natural lighthouses."
+  },
+  {
+   "name": "Stone Island",
+   "type": "beach",
+   "cost_usd": 3,
+   "time_h": 4,
+   "tip": "Quick ferry to beach and seafood."
+  },
+  {
+   "name": "Mazatlán Aquarium",
+   "type": "family",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Sea lion and shark exhibits."
+  },
+  {
+   "name": "El Quelite day trip",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 5,
+   "tip": "Pretty village with traditional food."
+  },
+  {
+   "name": "Concordia and Copala",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 6,
+   "tip": "Colonial mountain villages."
+  },
+  {
+   "name": "Whale watching",
+   "type": "tour",
+   "cost_usd": 75,
+   "time_h": 3,
+   "tip": "Winter season."
+  },
+  {
+   "name": "Cliff divers at Olas Altas",
+   "type": "show",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Free tips-based show."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Pescado zarandeado",
+   "where": "Beachfront palapas",
+   "cost_usd": 14
+  },
+  {
+   "name": "Shrimp aguachile",
+   "where": "Local seafood restaurants",
+   "cost_usd": 12
+  },
+  {
+   "name": "Pulmonía rides",
+   "where": "Street",
+   "cost_usd": 5
+  },
+  {
+   "name": "Shrimp tacos",
+   "where": "El Shrimp Bucket or street stands",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "From Mazatlán airport, a taxi to Zona Dorada is about US$25-30 and Centro about US$35-40. In town, pulmonías, Ubers and buses are cheap.",
+ "airport_transfer_usd": 30,
+ "safety": "Mazatlán's tourist zones are popular and generally safe; stay on tourist areas at night and use official taxis. Check travel advisories for Sinaloa; avoid travel by road outside main routes at night.",
+ "traveler_digest": {
+  "loved": [
+   "Authentic Mexican beach city",
+   "Cheap seafood",
+   "Historic center",
+   "Malecón sunsets"
+  ],
+  "complaints": [
+   "Limited nonstop flights",
+   "Hot and humid summers",
+   "Security advisories",
+   "Not a classic beach resort"
+  ],
+  "tips": [
+   "Stay in Centro or Zona Dorada",
+   "Try aguachile",
+   "Take the Stone Island ferry",
+   "Use Uber at night"
+  ],
+  "skip": [
+   "Sinaloa interior driving",
+   "Summer heat"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, malecón sunset.",
+  "Day 2: Centro Histórico.",
+  "Day 3: Stone Island.",
+  "Day 4: El Quelite or Concordia.",
+  "Day 5: Aquarium and final seafood meal."
+ ]
+}

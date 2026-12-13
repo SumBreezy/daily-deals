@@ -1,0 +1,393 @@
+{
+ "slug": "venice-italy",
+ "wiki_title": "Venice",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 46,
+   "lo_f": 34,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, misty, quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 50,
+   "lo_f": 36,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Carnevale, cold"
+  },
+  {
+   "m": 3,
+   "hi_f": 57,
+   "lo_f": 41,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, early spring"
+  },
+  {
+   "m": 4,
+   "hi_f": 64,
+   "lo_f": 48,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring, Easter peak"
+  },
+  {
+   "m": 5,
+   "hi_f": 72,
+   "lo_f": 55,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, very busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 79,
+   "lo_f": 62,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy, Biennale"
+  },
+  {
+   "m": 7,
+   "hi_f": 83,
+   "lo_f": 65,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and humid, packed"
+  },
+  {
+   "m": 8,
+   "hi_f": 82,
+   "lo_f": 64,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak heat and crowds"
+  },
+  {
+   "m": 9,
+   "hi_f": 76,
+   "lo_f": 59,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Film Festival, still warm"
+  },
+  {
+   "m": 10,
+   "hi_f": 66,
+   "lo_f": 51,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Misty, acqua alta risk starts"
+  },
+  {
+   "m": 11,
+   "hi_f": 55,
+   "lo_f": 43,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Acqua alta season"
+  },
+  {
+   "m": 12,
+   "hi_f": 47,
+   "lo_f": 36,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, festive, quiet"
+  }
+ ],
+ "when_to_go": "April-May and late September-October are best but busy. Winter is cold and misty with occasional flooding (acqua alta); Carnival in February is atmospheric. July-August is hot, humid and crowded.",
+ "events": [
+  {
+   "name": "Carnevale di Venezia",
+   "month": 2,
+   "note": "Masks and parties; book early"
+  },
+  {
+   "name": "Venice Biennale (even years)",
+   "month": 6,
+   "note": "Art exhibition runs spring to fall"
+  },
+  {
+   "name": "Festa del Redentore",
+   "month": 7,
+   "note": "Fireworks and boats, third weekend of July"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Generator Venice",
+   "area": "Giudecca",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    200
+   ],
+   "known_for": "Design hostel with private rooms on Giudecca island, a short boat from San Marco.",
+   "good_for": [
+    "value",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Bernardi Semenzato",
+   "area": "Cannaregio",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Family-run hotel in Cannaregio near the Rialto.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Santa Chiara",
+   "area": "Santa Croce",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Canal-side hotel near Piazzale Roma, convenient to arrivals.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel Flora",
+   "area": "San Marco",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    380
+   ],
+   "known_for": "Charming hotel with a garden courtyard near Piazza San Marco.",
+   "good_for": [
+    "couples",
+    "quiet",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Gritti Palace",
+   "area": "San Marco",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    900,
+    1800
+   ],
+   "known_for": "Grand Canal palace hotel with luxury and history.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Danieli",
+   "area": "Riva degli Schiavoni",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    600,
+    1200
+   ],
+   "known_for": "Historic palace hotel near San Marco with lagoon views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt/Munich",
+   "Air France/KLM via Paris/Amsterdam",
+   "United via Newark",
+   "Delta via Atlanta/JFK"
+  ],
+  "typical_duration_h": 12,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   5,
+   6,
+   9
+  ],
+  "booking_tip": "I could not confirm a year-round nonstop from Chicago. Consider flying nonstop to Rome or Milan and taking a fast train, or a short flight, to Venice."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Venice is car-free; vehicles park at Piazzale Roma or Tronchetto.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. A car is only needed for Dolomites or Veneto countryside; park outside Venice and use trains/vaporetti. Parking garages are pricey.",
+  "alternatives": "Vaporetto, water taxis, trains to Padua, Verona and Treviso."
+ },
+ "things_to_do": [
+  {
+   "name": "St. Mark's Basilica and Campanile",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Book skip-the-line; dress code applies."
+  },
+  {
+   "name": "Doge's Palace",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 2.5,
+   "tip": "Combined ticket with Museo Correr; book online."
+  },
+  {
+   "name": "Vaporetto down the Grand Canal",
+   "type": "sight",
+   "cost_usd": 9,
+   "time_h": 1,
+   "tip": "Line 1 is slow and scenic; take it in the evening."
+  },
+  {
+   "name": "Murano and Burano islands",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Glassblowing demos and colorful houses."
+  },
+  {
+   "name": "Cicchetti bar crawl in Cannaregio",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 2.5,
+   "tip": "Order small bites and an ombra of wine."
+  },
+  {
+   "name": "Rialto Market and bridge",
+   "type": "food",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "Go early for fish market."
+  },
+  {
+   "name": "Dorsoduro and Accademia Gallery",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Peggy Guggenheim Collection nearby."
+  },
+  {
+   "name": "Gondola ride",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 0.5,
+   "tip": "Fixed daytime fee is about 90 EUR for 30 minutes; traghetto crossing is cheap."
+  },
+  {
+   "name": "Lido beach day",
+   "type": "beach",
+   "cost_usd": 8,
+   "time_h": 4,
+   "tip": "Vaporetto to the Lido; a quiet beach day."
+  },
+  {
+   "name": "Scuola Grande di San Rocco",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 1,
+   "tip": "Tintoretto masterpieces."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Cicchetti and spritz",
+   "where": "Bacari in Cannaregio and Rialto",
+   "cost_usd": 15
+  },
+  {
+   "name": "Sarde in saor",
+   "where": "Bacari",
+   "cost_usd": 8
+  },
+  {
+   "name": "Risotto al nero di seppia",
+   "where": "Osterie",
+   "cost_usd": 22
+  },
+  {
+   "name": "Fritto misto",
+   "where": "Osterie",
+   "cost_usd": 20
+  },
+  {
+   "name": "Tiramisu",
+   "where": "Pasticcerie",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "Walking and vaporetto are the main options; buy a multi-day ACTV pass as single rides are about 9.50 EUR. From Marco Polo airport the Alilaguna boat is about 15 EUR (60-90 min) and the ATVO bus to Piazzale Roma is about 10 EUR; water taxis cost about 120 EUR.",
+ "airport_transfer_usd": 15,
+ "safety": "Venice is very safe, with pickpockets on crowded vaporetti and at Rialto. Beware restaurants with overpriced coperto and unlicensed gondola prices.",
+ "traveler_digest": {
+  "loved": [
+   "Unique, car-free canals and islands",
+   "Beautiful at dawn and evening",
+   "Cicchetti culture"
+  ],
+  "complaints": [
+   "Overcrowded with day-trippers",
+   "Expensive food near San Marco",
+   "Getting lost with luggage"
+  ],
+  "tips": [
+   "Stay overnight",
+   "Wander Cannaregio and Dorsoduro",
+   "Buy a vaporetto pass"
+  ],
+  "skip": [
+   "Skip restaurants near San Marco and Rialto with touts",
+   "Avoid mid-summer"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: San Marco, Doge's Palace, Rialto",
+  "Day 2: Murano and Burano",
+  "Day 3: Dorsoduro, Accademia, Cannaregio cicchetti",
+  "Day 4: Lido or Padua day trip"
+ ],
+ "updated": "2026-12"
+}

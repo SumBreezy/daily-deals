@@ -1,0 +1,426 @@
+{
+ "slug": "sapporo-japan",
+ "updated": "2026-12",
+ "wiki_title": "Sapporo",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 27,
+   "lo_f": 14,
+   "rain_days": 22,
+   "crowds": 3,
+   "price": 3,
+   "note": "Snowy; Niseko powder, high prices"
+  },
+  {
+   "m": 2,
+   "hi_f": 28,
+   "lo_f": 14,
+   "rain_days": 19,
+   "crowds": 3,
+   "price": 3,
+   "note": "Snow Festival, peak ski, pricey"
+  },
+  {
+   "m": 3,
+   "hi_f": 36,
+   "lo_f": 22,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring skiing, melting snow"
+  },
+  {
+   "m": 4,
+   "hi_f": 48,
+   "lo_f": 33,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Slushy shoulder season"
+  },
+  {
+   "m": 5,
+   "hi_f": 60,
+   "lo_f": 43,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cherry blossoms in early May"
+  },
+  {
+   "m": 6,
+   "hi_f": 68,
+   "lo_f": 52,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant; lavender not yet"
+  },
+  {
+   "m": 7,
+   "hi_f": 75,
+   "lo_f": 60,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Lavender at Furano; cool escape"
+  },
+  {
+   "m": 8,
+   "hi_f": 78,
+   "lo_f": 62,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool-ish summer, peak travel"
+  },
+  {
+   "m": 9,
+   "hi_f": 69,
+   "lo_f": 52,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fall colour begins late Sept"
+  },
+  {
+   "m": 10,
+   "hi_f": 57,
+   "lo_f": 40,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Autumn colours, quiet"
+  },
+  {
+   "m": 11,
+   "hi_f": 41,
+   "lo_f": 29,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Early snow, quiet and cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 30,
+   "lo_f": 19,
+   "rain_days": 22,
+   "crowds": 3,
+   "price": 3,
+   "note": "Snow, Christmas market, ski rise"
+  }
+ ],
+ "when_to_go": "For skiing, go January to February; the Sapporo Snow Festival is in early February but books out. For summer, July and August are cool compared with Honshu, with lavender in Furano. May and October are quiet and nice.",
+ "events": [
+  {
+   "name": "Sapporo Snow Festival",
+   "month": 2,
+   "note": "Giant snow sculptures at Odori Park; early February"
+  },
+  {
+   "name": "YOSAKOI Soran Festival",
+   "month": 6,
+   "note": "Dance festival in early June"
+  },
+  {
+   "name": "Furano lavender season",
+   "month": 7,
+   "note": "Peak purple fields in mid-July"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Mystays Sapporo Station",
+   "area": "Sapporo Station",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Convenient, clean business hotel near the rail station.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Toyoko Inn Sapporo-eki Kita-guchi",
+   "area": "Sapporo Station",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    100
+   ],
+   "known_for": "Chain business hotel with free breakfast near the north exit.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Mercure Sapporo",
+   "area": "Susukino",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Modern hotel in the nightlife district near ramen alley.",
+   "good_for": [
+    "nightlife",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Sapporo Excel Hotel Tokyu",
+   "area": "Odori area",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Comfortable hotel close to Odori Park and Susukino.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "JR Tower Hotel Nikko Sapporo",
+   "area": "Sapporo Station",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    360
+   ],
+   "known_for": "High-floor rooms above the station with views across the city.",
+   "good_for": [
+    "views",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Sapporo Grand Hotel",
+   "area": "Odori",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Long-established grand hotel near Odori Park.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hilton Niseko Village",
+   "area": "Niseko",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    800
+   ],
+   "known_for": "Ski-in ski-out resort at Niseko Village.",
+   "good_for": [
+    "luxury",
+    "families"
+   ]
+  },
+  {
+   "name": "Park Hyatt Niseko Hanazono",
+   "area": "Niseko",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    500,
+    1100
+   ],
+   "known_for": "Luxury ski resort at Hanazono with ski access.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via Tokyo",
+   "ANA or JAL via Tokyo Haneda",
+   "Delta via Tokyo or Seoul"
+  ],
+  "typical_duration_h": 18,
+  "cheapest_months": [
+   1,
+   2,
+   5,
+   6,
+   11
+  ],
+  "priciest_months": [
+   2,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "No nonstop from Chicago; connect through Tokyo (Haneda or Narita) and then a 1.5 hour domestic flight to New Chitose. Ski season fares from the US are higher."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Sapporo city is easy by subway; a car helps for Furano, Biei, Otaru and Niseko, but winter driving is demanding.",
+  "per_day_usd": {
+   "economy": 70,
+   "midsize": 90,
+   "suv": 125,
+   "minivan": 160
+  },
+  "notes": "Drive on the left; International Driving Permit required. In winter, rent a car with snow tires and be prepared for heavy snow. Highways have tolls.",
+  "alternatives": "JR Hokkaido trains to Otaru, Hakodate and Furano, plus airport and Niseko shuttle buses (about $30-45)."
+ },
+ "things_to_do": [
+  {
+   "name": "Sapporo Snow Festival",
+   "type": "show",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Early February in Odori Park; dress for -5 C."
+  },
+  {
+   "name": "Otaru canal day trip",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "40 minutes by train; sushi and glass shops."
+  },
+  {
+   "name": "Niseko skiing",
+   "type": "outdoors",
+   "cost_usd": 70,
+   "time_h": 8,
+   "tip": "Powder is world famous; day lift tickets run about $60-90."
+  },
+  {
+   "name": "Sapporo Beer Museum",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Free entry; tasting set about $8."
+  },
+  {
+   "name": "Odori Park and TV Tower",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 1.5,
+   "tip": "Evening view from the tower; Christmas market in December."
+  },
+  {
+   "name": "Moerenuma Park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Isamu Noguchi-designed park."
+  },
+  {
+   "name": "Nijo Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Fresh crab, uni and ikura rice bowls."
+  },
+  {
+   "name": "Furano and Biei flower fields",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 10,
+   "tip": "Summer day or overnight trip; best by car."
+  },
+  {
+   "name": "Jozankei Onsen",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Hot spring village 1 hour from the city."
+  },
+  {
+   "name": "Mount Moiwa ropeway",
+   "type": "sight",
+   "cost_usd": 18,
+   "time_h": 2,
+   "tip": "Nighttime city view."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Miso ramen",
+   "where": "Ramen Alley (Ganso Ramen Yokocho) in Susukino",
+   "cost_usd": 10
+  },
+  {
+   "name": "Jingisukan (grilled lamb)",
+   "where": "Daruma or Sapporo Beer Garden",
+   "cost_usd": 25
+  },
+  {
+   "name": "Soup curry",
+   "where": "Suage+ or Garaku",
+   "cost_usd": 12
+  },
+  {
+   "name": "Kaisen-don seafood bowl",
+   "where": "Nijo Market stalls",
+   "cost_usd": 22
+  },
+  {
+   "name": "Sapporo Classic beer",
+   "where": "Sapporo Beer Garden",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "From New Chitose Airport, the JR Rapid Airport train takes about 40 minutes to Sapporo Station for roughly $9. A taxi is about $150, so skip it. The Sapporo subway has three lines and covers the city; consider a Kitaca or Suica IC card.",
+ "airport_transfer_usd": 10,
+ "safety": "Very safe. Winter risks are slippery sidewalks and heavy snow; wear boots with traction. Brown bears live in the countryside, so follow trail advice if hiking.",
+ "traveler_digest": {
+  "loved": [
+   "Powder snow and Niseko",
+   "Seafood and ramen",
+   "Cooler summers than the rest of Japan",
+   "Compact, easy-to-navigate city"
+  ],
+  "complaints": [
+   "Long travel time from the US",
+   "Peak ski prices in Niseko",
+   "Icy sidewalks",
+   "Less English outside tourist areas"
+  ],
+  "tips": [
+   "Book Snow Festival hotels months ahead",
+   "Pack real winter boots and layers",
+   "Use JR Hokkaido Rail Pass for multi-city",
+   "Try soup curry and miso ramen"
+  ],
+  "skip": [
+   "Sapporo in mid-March slush",
+   "Staying in Niseko unless skiing"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Odori Park, TV Tower, Sapporo Beer Museum, ramen alley.",
+  "Day 2: Otaru canal day trip with sushi.",
+  "Day 3: Niseko ski day or Jozankei Onsen.",
+  "Day 4: Nijo Market breakfast, Moerenuma Park."
+ ]
+}

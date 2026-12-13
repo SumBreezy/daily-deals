@@ -1,0 +1,419 @@
+{
+ "slug": "kona-hawaii",
+ "updated": "2026-12",
+ "wiki_title": "Hawaii (island)",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 80,
+   "lo_f": 66,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Whales, holiday crowds linger"
+  },
+  {
+   "m": 2,
+   "hi_f": 80,
+   "lo_f": 66,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, peak season"
+  },
+  {
+   "m": 3,
+   "hi_f": 80,
+   "lo_f": 67,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 81,
+   "lo_f": 68,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Shoulder, good value"
+  },
+  {
+   "m": 5,
+   "hi_f": 82,
+   "lo_f": 69,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, dry"
+  },
+  {
+   "m": 6,
+   "hi_f": 84,
+   "lo_f": 71,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, dry, good snorkel"
+  },
+  {
+   "m": 7,
+   "hi_f": 85,
+   "lo_f": 72,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 72,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 86,
+   "lo_f": 72,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Calm seas, quieter"
+  },
+  {
+   "m": 10,
+   "hi_f": 85,
+   "lo_f": 71,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, Ironman crowds in Oct"
+  },
+  {
+   "m": 11,
+   "hi_f": 83,
+   "lo_f": 70,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wetter, quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 81,
+   "lo_f": 68,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak"
+  }
+ ],
+ "when_to_go": "April to May and September to November are the best balance of weather and crowds. Kona's west side is dry and sunny year-round while Hilo is very rainy. Mauna Kea and Volcanoes National Park are cool at night. October brings the Ironman crowds.",
+ "events": [
+  {
+   "name": "Ironman World Championship",
+   "month": 10,
+   "note": "Kona hosts the triathlon; hotels fill up"
+  },
+  {
+   "name": "Kona Coffee Cultural Festival",
+   "month": 11,
+   "note": "Ten days of coffee and culture"
+  },
+  {
+   "name": "Merrie Monarch Festival",
+   "month": 4,
+   "note": "Hula competition in Hilo; book far ahead"
+  },
+  {
+   "name": "Kona Brewers Festival",
+   "month": 3,
+   "note": "Beer festival on the Kona coast"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Kona Seaside Hotel",
+   "area": "Kailua-Kona",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Simple downtown Kona hotel across from the sea.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Royal Kona Resort",
+   "area": "Kailua-Kona",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Older oceanfront resort with a pool; great sunsets.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Courtyard by Marriott King Kamehameha's Kona Beach Hotel",
+   "area": "Kailua-Kona",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Central historic site hotel on Kailua Pier; walkable.",
+   "good_for": [
+    "walkable",
+    "families"
+   ]
+  },
+  {
+   "name": "Outrigger Kona Resort and Spa at Keauhou Bay",
+   "area": "Keauhou",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Keauhou Bay resort near snorkeling and manta dives.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hilton Waikoloa Village",
+   "area": "Waikoloa",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    650
+   ],
+   "known_for": "Huge resort with lagoons, dolphins, canals and a tram.",
+   "good_for": [
+    "families",
+    "pool",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Four Seasons Resort Hualalai",
+   "area": "Hualalai",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    1000,
+    1800
+   ],
+   "known_for": "Ultra-luxury resort with oceanfront pools.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Mauna Kea Beach Hotel",
+   "area": "Kohala Coast",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    650,
+    1100
+   ],
+   "known_for": "Classic beach hotel with a renowned golf course.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via San Francisco or Denver",
+   "Alaska or Delta via Seattle",
+   "American via Phoenix"
+  ],
+  "typical_duration_h": 12.0,
+  "cheapest_months": [
+   4,
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   6,
+   7,
+   12
+  ],
+  "booking_tip": "I could not confirm nonstop flights from Chicago to KOA; most itineraries connect on the West Coast. Consider flying into Hilo (ITO) if visiting Volcanoes first."
+ },
+ "car": {
+  "needed": "essential",
+  "why": "The Big Island is huge, and the major sights are far apart.",
+  "per_day_usd": {
+   "economy": 65,
+   "midsize": 80,
+   "suv": 110,
+   "minivan": 160
+  },
+  "notes": "Drive on the right; roads are generally good but dark at night. Rental cars at Kona sell out; consider 4WD only for Mauna Kea summit. Fuel up before long drives.",
+  "alternatives": "Few buses; tours for manta rays and Mauna Kea."
+ },
+ "things_to_do": [
+  {
+   "name": "Hawaii Volcanoes National Park",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 6,
+   "tip": "See Kilauea summit and lava viewing when active; check current conditions."
+  },
+  {
+   "name": "Manta ray night snorkel",
+   "type": "tour",
+   "cost_usd": 110,
+   "time_h": 2,
+   "tip": "Evening snorkel or dive with manta rays off Kona."
+  },
+  {
+   "name": "Mauna Kea stargazing",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 4,
+   "tip": "Summit access is limited; visitor center stargazing is good."
+  },
+  {
+   "name": "Kona coffee farm tour",
+   "type": "tour",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free tastings at farms like Greenwell or Hula Daddy."
+  },
+  {
+   "name": "Pu'uhonua o Honaunau National Historical Park",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Ancient place of refuge with coral snorkeling nearby."
+  },
+  {
+   "name": "Hapuna Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "One of the best beaches in Hawaii; arrive early for parking."
+  },
+  {
+   "name": "Waipio Valley overlook",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Dramatic cliffs; the road down is restricted."
+  },
+  {
+   "name": "Captain Cook snorkel at Kealakekua Bay",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 4,
+   "tip": "Best by kayak or boat; permits required for kayaks."
+  },
+  {
+   "name": "Hilo farmers market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Wednesday and Saturday market with local produce."
+  },
+  {
+   "name": "Rainbow Falls",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Easy waterfall stop in Hilo."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Kona coffee",
+   "where": "Greenwell Farms or Ueshima Coffee",
+   "cost_usd": 5
+  },
+  {
+   "name": "Fresh poke",
+   "where": "Umekes Fish Market or Da Poke Shack",
+   "cost_usd": 14
+  },
+  {
+   "name": "Loco moco",
+   "where": "Café 100 in Hilo",
+   "cost_usd": 10
+  },
+  {
+   "name": "Fish tacos",
+   "where": "Kona Brewing Company pub",
+   "cost_usd": 18
+  },
+  {
+   "name": "Plate lunch",
+   "where": "Island Lava Java or local diners",
+   "cost_usd": 14
+  }
+ ],
+ "getting_around": "From KOA, rental cars are the norm; a rideshare to Kailua-Kona costs $20-30. Hotels at Waikoloa add more. There is minimal public transit.",
+ "airport_transfer_usd": 30,
+ "safety": "Volcanic hazards include vog and sulfur; check park alerts and avoid closed areas. Ocean currents and sea urchins affect snorkelers; also leave nothing visible in cars.",
+ "traveler_digest": {
+  "loved": [
+   "Volcanoes and unique landscapes",
+   "Manta ray night snorkel",
+   "Kona coffee",
+   "Excellent snorkeling"
+  ],
+  "complaints": [
+   "Long driving distances",
+   "Vog affects some days",
+   "High prices",
+   "Few nonstops"
+  ],
+  "tips": [
+   "Allow 2-3 days for volcano and Hilo",
+   "Book manta tours ahead",
+   "Get early start for Hapuna",
+   "Pack layers for volcano and Mauna Kea"
+  ],
+  "skip": [
+   "Skip Waipio Valley's closed road",
+   "Do not touch lava rock or sea turtles"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Kailua-Kona town, snorkel at Kahaluu Beach",
+  "Day 2: Coffee farm, Pu'uhonua o Honaunau",
+  "Day 3: Hapuna Beach, manta night snorkel",
+  "Day 4: Drive to Hawaii Volcanoes National Park, Hilo",
+  "Day 5: Rainbow Falls, Hilo farmers market"
+ ]
+}

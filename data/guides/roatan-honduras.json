@@ -1,0 +1,417 @@
+{
+ "wiki_title": "Roatán",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 83,
+   "lo_f": 74,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Showery but warm, low season ends"
+  },
+  {
+   "m": 2,
+   "hi_f": 84,
+   "lo_f": 74,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Drier, calm seas, busier"
+  },
+  {
+   "m": 3,
+   "hi_f": 86,
+   "lo_f": 75,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and sunny, spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, hot, peak dive season"
+  },
+  {
+   "m": 5,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, occasional showers"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 79,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, short storms; good value"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Summer holidays, busy beaches"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and humid, storm watch"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 78,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane season, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainiest period starts, quiet"
+  },
+  {
+   "m": 11,
+   "hi_f": 85,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak rains, rough seas at times"
+  },
+  {
+   "m": 12,
+   "hi_f": 83,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 3,
+   "note": "Rainy but holiday visitors arrive"
+  }
+ ],
+ "when_to_go": "February to August is the best window: the driest weather and calm seas for diving and snorkeling. The island's rainy season runs roughly October to January, which is opposite to much of the Caribbean, so it can be wet and squally then. Hurricane risk is highest September to October, though Roatán sits on the southern edge of the main track.",
+ "events": [
+  {
+   "name": "La Ceiba Carnival (mainland)",
+   "month": 5,
+   "note": "Big mainland festival in May; some visitors combine it with Roatán"
+  },
+  {
+   "name": "Semana Santa",
+   "month": 3,
+   "note": "Holy Week is a major local holiday; beaches and hotels fill (Mar or Apr)"
+  },
+  {
+   "name": "Garifuna Settlement Day",
+   "month": 4,
+   "note": "April 12 in Punta Gorda; drumming, food and dance"
+  },
+  {
+   "name": "Christmas/New Year beach season",
+   "month": 12,
+   "note": "Cruise ship and winter visitors; book ahead"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Posada Arco Iris",
+   "area": "West End",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    60,
+    100
+   ],
+   "known_for": "Simple, long-running West End guesthouse a short walk from dive shops and restaurants.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Posada Las Orquídeas",
+   "area": "West End",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    55,
+    95
+   ],
+   "known_for": "Quiet, budget-friendly rooms near the shops and beach in West End.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Seagrape Plantation Resort",
+   "area": "Sandy Bay",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Dive-focused resort on a coral reef edge with a pool and restaurant.",
+   "good_for": [
+    "pool",
+    "couples"
+   ]
+  },
+  {
+   "name": "Mayan Princess Beach & Dive Resort",
+   "area": "West Bay",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    150,
+    250
+   ],
+   "known_for": "Beachfront condos and rooms on West Bay with a pool, dive shop and restaurant.",
+   "good_for": [
+    "beach",
+    "families"
+   ]
+  },
+  {
+   "name": "Barefoot Cay",
+   "area": "Sandy Bay area",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    170,
+    300
+   ],
+   "known_for": "Quiet resort with an over-water style layout, snorkeling off the dock and a spa.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Infinity Bay Spa & Beach Resort",
+   "area": "West Bay",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    280,
+    450
+   ],
+   "known_for": "Large beachfront resort on West Bay Beach with pools, a spa and multiple restaurants.",
+   "good_for": [
+    "beach",
+    "pool",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Anthony's Key Resort",
+   "area": "Sandy Bay",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    280,
+    450
+   ],
+   "known_for": "Island-based resort and dive operation with a dolphin program and over-water style cabanas.",
+   "good_for": [
+    "families",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "United via Houston (IAH)",
+   "Delta via Atlanta",
+   "Southwest via Houston"
+  ],
+  "typical_duration_h": 7.0,
+  "cheapest_months": [
+   9,
+   10,
+   11
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "I could not confirm a Chicago nonstop (some seasonal routes may exist), so plan on one connection. Houston, Miami and Atlanta are the usual gateways. Roatán is an island, so flights are the only real way in other than a ferry from La Ceiba."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "West Bay and West End are close and taxis are cheap, but a car helps for exploring the island's east end.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 65,
+   "suv": 85,
+   "minivan": 120
+  },
+  "notes": "Drive on the right; US license accepted. The main road is paved but potholed and unlit at night; roads on the east end can be rough. Insurance is required.",
+  "alternatives": "Water taxis, taxis (agree the fare first), colectivos along the main road, and organized snorkel or dive tours with pickup."
+ },
+ "things_to_do": [
+  {
+   "name": "West Bay Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "The island's best white-sand beach; go early to avoid cruise day crowds."
+  },
+  {
+   "name": "PADI Open Water course",
+   "type": "tour",
+   "cost_usd": 400,
+   "time_h": 24,
+   "tip": "Roatán is known for some of the cheapest dive certification in the Caribbean; book several days."
+  },
+  {
+   "name": "Snorkel at Half Moon Bay",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Right off the shore near West End; calm and easy for beginners."
+  },
+  {
+   "name": "Mesoamerican Barrier Reef dive",
+   "type": "tour",
+   "cost_usd": 80,
+   "time_h": 4,
+   "tip": "Two-tank dives start around $80 to $110 per diver."
+  },
+  {
+   "name": "Sloth and monkey sanctuary",
+   "type": "family",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Daniel Johnson's Monkey and Sloth Hangout is the popular stop; bring bug spray."
+  },
+  {
+   "name": "Gumbalimba Park",
+   "type": "family",
+   "cost_usd": 45,
+   "time_h": 3,
+   "tip": "Zipline, wildlife and a beach; cruise ship favorite."
+  },
+  {
+   "name": "Ferry to Utila",
+   "type": "daytrip",
+   "cost_usd": 45,
+   "time_h": 6,
+   "tip": "About an hour by fast ferry from Coxen Hole when it operates; check schedule."
+  },
+  {
+   "name": "Sunset at West End",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Bars and restaurants along the water; try the music nights."
+  },
+  {
+   "name": "Cayos Cochinos or Cayman snorkel trips",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 6,
+   "tip": "Boat trips to quieter reef spots; confirm reputable operators."
+  },
+  {
+   "name": "Roatán Marine Park Visitor Center",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Learn about reef and lionfish control; supports conservation."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Baleadas",
+   "where": "Street stands and small cafés",
+   "cost_usd": 3
+  },
+  {
+   "name": "Fresh fish plate with plantains",
+   "where": "Beachside restaurants in West End",
+   "cost_usd": 14
+  },
+  {
+   "name": "Conch soup",
+   "where": "Local spots in Sandy Bay",
+   "cost_usd": 10
+  },
+  {
+   "name": "Lobster dinner",
+   "where": "West End or West Bay restaurants",
+   "cost_usd": 30
+  },
+  {
+   "name": "Pina colada or Salva Vida beer",
+   "where": "Beach bars",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "From RTB airport, taxis to West Bay run about 25 to 40 minutes and $25 to $40, and to West End a bit less. Taxis are the main transport; agree the fare before you go and ask your hotel for a trusted driver. Colectivos on the main road cost a couple of dollars but are limited after dark.",
+ "airport_transfer_usd": 30,
+ "safety": "Roatán's tourist zones are generally okay, but mainland Honduras has serious crime and advisories, so check current State Department guidance. Use hotel-arranged taxis at night, do not walk the main road after dark, and leave valuables locked up.",
+ "traveler_digest": {
+  "loved": [
+   "Cheap, high-quality diving and snorkeling",
+   "West Bay Beach is gorgeous",
+   "English widely spoken in tourist areas",
+   "Easy to combine beach with wildlife"
+  ],
+  "complaints": [
+   "Taxis and tours cost more than expected",
+   "Cruise ship days make West Bay crowded",
+   "Rain and rough seas in the wet season",
+   "Road conditions and limited public transport"
+  ],
+  "tips": [
+   "Book dive shops in advance if certifying",
+   "Pay in USD or lempiras; carry small bills",
+   "Use reef-safe sunscreen",
+   "Plan arrival and departure days around ferry schedules"
+  ],
+  "skip": [
+   "Staying out late on the main road",
+   "Visiting mainly in November if you want dry weather"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, check in at West Bay, sunset on the beach.",
+  "Day 2: Snorkel Half Moon Bay then West End dinner.",
+  "Day 3: Two-tank dive or reef snorkel tour.",
+  "Day 4: Sloth and monkey sanctuary, then island drive and seafood lunch.",
+  "Day 5: Beach morning, ferry or flight out."
+ ],
+ "slug": "roatan-honduras",
+ "updated": "2026-12"
+}

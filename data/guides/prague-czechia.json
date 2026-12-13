@@ -1,0 +1,427 @@
+{
+ "slug": "prague-czechia",
+ "updated": "2026-12",
+ "wiki_title": "Prague",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 36,
+   "lo_f": 27,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold and gray, cheapest month"
+  },
+  {
+   "m": 2,
+   "hi_f": 39,
+   "lo_f": 28,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet, good museum weather"
+  },
+  {
+   "m": 3,
+   "hi_f": 48,
+   "lo_f": 33,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Chilly, Easter crowds late month"
+  },
+  {
+   "m": 4,
+   "hi_f": 58,
+   "lo_f": 40,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring blooms, rising crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 67,
+   "lo_f": 48,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and busy, great light"
+  },
+  {
+   "m": 6,
+   "hi_f": 73,
+   "lo_f": 54,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot-ish, peak tourist crowds"
+  },
+  {
+   "m": 7,
+   "hi_f": 77,
+   "lo_f": 58,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak heat and crowds"
+  },
+  {
+   "m": 8,
+   "hi_f": 76,
+   "lo_f": 57,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, packed Old Town"
+  },
+  {
+   "m": 9,
+   "hi_f": 67,
+   "lo_f": 50,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, golden light, still busy"
+  },
+  {
+   "m": 10,
+   "hi_f": 56,
+   "lo_f": 42,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, fall color, fewer people"
+  },
+  {
+   "m": 11,
+   "hi_f": 44,
+   "lo_f": 35,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Damp and cold, markets start"
+  },
+  {
+   "m": 12,
+   "hi_f": 37,
+   "lo_f": 29,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas markets, pricey weekends"
+  }
+ ],
+ "when_to_go": "Late April to early June and September to mid-October give the best mix of mild weather and manageable crowds. December is magical for Christmas markets but hotel prices jump and the Old Town is packed. July and August are hot and crowded; the Charles Bridge is hard to enjoy after 9am.",
+ "events": [
+  {
+   "name": "Easter Markets",
+   "month": 4,
+   "note": "Old Town Square stalls, painted eggs, cheaper than Christmas crowds"
+  },
+  {
+   "name": "Prague Spring Festival",
+   "month": 5,
+   "note": "Classical music festival, mid-May to early June; book concerts early"
+  },
+  {
+   "name": "Christmas Markets",
+   "month": 12,
+   "note": "Old Town and Wenceslas Square, late Nov to Jan 1; hotels spike"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Czech Inn",
+   "area": "Vinohrady",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    45,
+    95
+   ],
+   "known_for": "Design hostel with private rooms on a quiet street near Namesti Miru.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Mosaic House",
+   "area": "New Town",
+   "tier": "budget",
+   "style": "design",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Eco-minded design hotel with a courtyard bar, a short walk from Wenceslas Square.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Pod Vezi",
+   "area": "Mala Strana",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Small hotel on a quiet Mala Strana street, steps from the Charles Bridge.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hotel Clementin Old Town",
+   "area": "Old Town",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    120,
+    210
+   ],
+   "known_for": "Modern rooms next to the Klementinum library in the heart of the Old Town.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Kings Court",
+   "area": "Old Town",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Polished four-star by the Municipal House with a good breakfast.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Augustine, a Luxury Collection Hotel",
+   "area": "Mala Strana",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    320,
+    520
+   ],
+   "known_for": "Former monastery below the castle with a monk-brewed-beer bar and quiet garden.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Four Seasons Hotel Prague",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    400,
+    650
+   ],
+   "known_for": "Riverside luxury with Charles Bridge and castle views from many rooms.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via Newark or Frankfurt",
+   "Lufthansa via Frankfurt or Munich",
+   "Delta via Amsterdam or Paris",
+   "Air France / KLM via Paris or Amsterdam"
+  ],
+  "typical_duration_h": 11.5,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "No nonstop from Chicago that I could confirm for 2026-27, so check Google Flights for any seasonal service. Fares from Chicago are often cheaper to Frankfurt, Munich or Vienna plus a cheap hop or train."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Prague is compact and the metro/tram network is excellent; parking in the center is a headache.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 70,
+   "minivan": 95
+  },
+  "notes": "Right-hand traffic. A highway vignette is needed for motorways (buy a digital one online). US licenses are generally accepted, but an IDP is recommended. Rent for day trips only and watch for fines on blue-zone parking.",
+  "alternatives": "Metro, trams, Bolt/Uber, and trains or buses to Kutna Hora, Cesky Krumlov (Student Agency/FlixBus) are easy."
+ },
+ "things_to_do": [
+  {
+   "name": "Prague Castle and St. Vitus Cathedral",
+   "type": "sight",
+   "cost_usd": 16,
+   "time_h": 3,
+   "tip": "Go at opening (9am) and buy the Circuit B ticket online; security lines build fast."
+  },
+  {
+   "name": "Charles Bridge at dawn",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Before 7am it is nearly empty; by 10am it is a shoulder-to-shoulder crowd."
+  },
+  {
+   "name": "Old Town Square and Astronomical Clock",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "The hourly show is brief; arrive 5 minutes early and then walk on. Tower access is extra."
+  },
+  {
+   "name": "Jewish Quarter (Josefov) museums",
+   "type": "museum",
+   "cost_usd": 22,
+   "time_h": 2.5,
+   "tip": "Combined ticket covers synagogues and the cemetery; closed on Saturdays."
+  },
+  {
+   "name": "Czech beer hall tasting (U Fleku or Lokal)",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Lokal is a local favorite for unfiltered Pilsner; U Fleku is touristy but historic."
+  },
+  {
+   "name": "Vysehrad fortress and cemetery",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Quiet view over the Vltava, far fewer crowds than the castle."
+  },
+  {
+   "name": "Petrin Hill funicular and lookout tower",
+   "type": "outdoors",
+   "cost_usd": 6,
+   "time_h": 2,
+   "tip": "Take the funicular up and stroll down through the orchards to Mala Strana."
+  },
+  {
+   "name": "Day trip to Cesky Krumlov",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 10,
+   "tip": "Long day by bus (3 hours each way); better as an overnight stay."
+  },
+  {
+   "name": "Day trip to Kutna Hora (Sedlec Ossuary)",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 6,
+   "tip": "Train from Hlavni nadrazi about 1 hour; combine the bone church with St. Barbara's Cathedral."
+  },
+  {
+   "name": "Evening river cruise on the Vltava",
+   "type": "tour",
+   "cost_usd": 20,
+   "time_h": 1,
+   "tip": "One-hour cruises leave from Cechuv Bridge and are fine for the views; skip the buffet versions."
+  },
+  {
+   "name": "Black light theatre or classical concert",
+   "type": "show",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Concerts at the Municipal House or Rudolfinum are the real deal; avoid street flyer sellers."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Trdelnik vs. real Czech sweets",
+   "where": "Skip the tourist trdelnik; try a chimney cake from Good Food Coffee, or kolache at a bakery",
+   "cost_usd": 4
+  },
+  {
+   "name": "Svickova na smetane",
+   "where": "Lokal or any traditional hospoda; beef in cream sauce with dumplings",
+   "cost_usd": 10
+  },
+  {
+   "name": "Pork knee (koleno)",
+   "where": "U Medvidku or Mlejnice",
+   "cost_usd": 15
+  },
+  {
+   "name": "Pilsner Urquell (0.5L)",
+   "where": "Any hospoda away from Old Town Square, typically $2-3",
+   "cost_usd": 3
+  },
+  {
+   "name": "Smazeny syr (fried cheese) with tartar sauce",
+   "where": "Pubs and street stalls near Wenceslas Square",
+   "cost_usd": 7
+  },
+  {
+   "name": "Trdelnik-free coffee and cake",
+   "where": "Cafe Savoy in Mala Strana",
+   "cost_usd": 9
+  }
+ ],
+ "getting_around": "Metro lines A, B, C plus trams cover everything; a 24-hour pass is about 5 USD and a 72-hour pass about 14 USD. From PRG, take bus 119 to Nadrazi Veleslavin then metro A, or Airport Express to Hlavni nadrazi (about 2-3 USD); a taxi or Bolt is about 20-25 USD. Buy tickets in the PID Litacka app or at machines and validate paper tickets.",
+ "airport_transfer_usd": 22,
+ "safety": "Pickpockets work trams 22 and 9, the Charles Bridge and Wenceslas Square; keep phones and wallets zipped. Watch for unlicensed taxis at the station and overcharging exchange booths; use ATMs from real banks and always pay in koruna.",
+ "traveler_digest": {
+  "loved": [
+   "Cheap beer and good food for the price",
+   "The Old Town and Mala Strana feel like a movie set",
+   "Walkable center with great public transport",
+   "Easy day trips by train"
+  ],
+  "complaints": [
+   "Old Town Square and Charles Bridge are overcrowded in summer",
+   "Touristy restaurants near the square overcharge",
+   "Stag-party crowds on weekends in the Old Town",
+   "Taxi and exchange-booth scams"
+  ],
+  "tips": [
+   "Stay near but not on the Old Town Square for quieter nights",
+   "Do castle and Charles Bridge early or late",
+   "Use Bolt instead of street taxis",
+   "Book Cesky Krumlov as an overnight"
+  ],
+  "skip": [
+   "Cheap exchange booths",
+   "Trdelnik stands",
+   "Paying for the Astronomical Clock tower on a hurried first day",
+   "Pub crawls aimed at tourists"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Old Town Square, Josefov, Municipal House, beer dinner at a local hospoda.",
+  "Day 2: Early Charles Bridge, Mala Strana, Prague Castle and St. Vitus, Petrin Hill sunset.",
+  "Day 3: Vysehrad in the morning, Vinohrady cafes, evening concert or river cruise.",
+  "Day 4: Day trip to Kutna Hora by train, back for a last pilsner."
+ ]
+}

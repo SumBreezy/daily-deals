@@ -1,4 +1,5 @@
-/* Daily Deals — plain JS, no build step. */
+/* Daily Deals — core: data, routing, deals feed, explore, saved, more. Plain JS, no build step.
+   guide.js (destination guides + deep links) and trip.js (planner + trip builder) plug into window.DD. */
 (() => {
   'use strict';
 
@@ -17,7 +18,10 @@
   const num = (v) => (typeof v === 'number' && isFinite(v) ? v : null);
   const money = (v) => (num(v) == null ? '—' : '$' + Math.round(v).toLocaleString('en-US'));
   const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+  const arr = (v) => (Array.isArray(v) ? v : []);
+  const str = (v) => (typeof v === 'string' ? v : '');
   const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const MONTHS_LONG = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   const TYPE_LABEL = { flight: 'Flight', package: 'Package', hotel: 'Hotel', cruise: 'Cruise', error_fare: 'Error fare', points: 'Points', other: 'Deal' };
   const REGIONS = ['USA', 'Hawaii', 'Canada', 'Mexico & Central America', 'Caribbean', 'South America', 'Europe', 'Asia', 'Middle East & Africa', 'Oceania'];
   const isFixture = new URLSearchParams(location.search).get('fixture') === '1';
@@ -31,6 +35,7 @@
   };
   const settings = Object.assign({}, DEFAULTS, store.get('settings', {}));
   if (!Array.isArray(settings.airports)) settings.airports = DEFAULTS.airports.slice();
+  settings.airports = settings.airports.filter((a) => /^[A-Z]{3}$/.test(a));
   settings.travelers = clamp(+settings.travelers || 2, 1, 6);
   settings.nights = clamp(+settings.nights || 5, 1, 21);
   if (!['budget', 'mid', 'upscale'].includes(settings.tier)) settings.tier = 'mid';
@@ -52,21 +57,30 @@
   const state = {
     data: null, // deals.json
     dests: {},
+    planner: {}, // planner.json dests (may be empty)
+    fares: {}, // fares.json fares (may be empty)
     historyIndex: [],
-    tab: 'today',
+    tab: 'deals',
     filters: { home: true, new: false, error: false, cap: 0, types: new Set(), region: '' },
     q: '',
     sort: 'score',
     list: [],
     rendered: 0,
     detail: null, // {deal, nights, travelers, tier}
+    explore: { q: '', sort: 'region' },
   };
   const CHUNK = 24;
 
+  // Shared namespace for guide.js and trip.js.
+  const DD = window.DD = {
+    $, $$, esc, safeUrl, num, money, clamp, arr, str, MONTHS, MONTHS_LONG, REGIONS, TYPE_LABEL, isFixture, bust,
+    store, settings, saveSettings, state, toast, getJSON, parseWindow,
+  };
+
   // ---------- Data loading ----------
-  async function getJSON(path) {
+  async function getJSON(path, opts = {}) {
     try {
-      const r = await fetch(path + bust, { cache: 'no-cache' });
+      const r = await fetch(path + (opts.noBust ? '' : bust), { cache: opts.noBust ? 'default' : 'no-cache' });
       if (!r.ok) return null;
       const text = await r.text();
       if (!text.trim()) return null;
@@ -77,7 +91,7 @@
     const d = raw && typeof raw === 'object' ? raw : {};
     const deals = Array.isArray(d.deals) ? d.deals.filter((x) => x && typeof x === 'object' && x.id) : [];
     deals.forEach((x) => {
-      x.origin_iata = Array.isArray(x.origin_iata) ? x.origin_iata : [];
+      x.origin_iata = Array.isArray(x.origin_iata) ? x.origin_iata.filter((o) => typeof o === 'string') : [];
       x.tags = Array.isArray(x.tags) ? x.tags.filter((t) => typeof t === 'string') : [];
       x.links = x.links && typeof x.links === 'object' ? x.links : {};
     });
@@ -89,26 +103,36 @@
       deals,
     };
   }
+  const isObj = (v) => v && typeof v === 'object' && !Array.isArray(v);
   async function load() {
     renderSkeleton();
     const base = isFixture ? 'tests/fixture_' : 'data/';
-    const [deals, dests, hist] = await Promise.all([
+    const [deals, dests, hist, planner, fares] = await Promise.all([
       getJSON(base + 'deals.json'),
       getJSON(base + 'destinations.json'),
       isFixture ? Promise.resolve(null) : getJSON('data/history/index.json'),
+      getJSON(base + 'planner.json'),
+      isFixture ? Promise.resolve(null) : getJSON('data/fares.json'),
     ]);
     state.data = normalizeDeals(deals);
     state.loadFailed = !deals;
-    state.dests = dests && typeof dests === 'object' && !Array.isArray(dests) ? dests : {};
+    state.dests = isObj(dests) ? dests : {};
+    state.planner = isObj(planner) && isObj(planner.dests) ? planner.dests : {};
+    state.plannerLoaded = isObj(planner) && isObj(planner.dests);
+    state.fares = isObj(fares) && isObj(fares.fares) ? fares.fares : {};
     state.historyIndex = Array.isArray(hist) ? hist.filter((s) => /^\d{4}-\d{2}-\d{2}$/.test(s)) : [];
     if (isFixture && state.data.date) state.historyIndex = [state.data.date];
     // Refresh saved snapshots with today's version when the deal is still live.
     const byId = new Map(state.data.deals.map((d) => [d.id, d]));
     Object.keys(saved).forEach((id) => { if (byId.has(id)) saved[id].deal = byId.get(id); });
     store.set('saved', saved);
+    state.ready = true;
     renderAll();
-    openFromHash();
+    DD.onReady?.forEach((f) => f());
+    setTab(state.tab, false);
+    sync();
   }
+  DD.onReady = [];
 
   // ---------- Domain helpers ----------
   const destOf = (deal) => (deal && deal.dest_slug && state.dests[deal.dest_slug]) || null;
@@ -135,6 +159,14 @@
     if (h < 48) return h + (h === 1 ? ' hour ago' : ' hours ago');
     return Math.round(h / 24) + ' days ago';
   }
+  // Lowest typical nightly rate we know for a destination (planner.json, else destinations.json budget tier).
+  function hotelFrom(slug) {
+    const p = state.planner[slug];
+    const vals = p && isObj(p.hmin) ? Object.values(p.hmin).map(num).filter((v) => v != null) : [];
+    if (vals.length) return Math.min(...vals);
+    return num(state.dests[slug]?.hotel_per_night_usd?.budget);
+  }
+  Object.assign(DD, { destOf, isHome, flagOf, placeName, isErr, priceUnit, hotelFrom, normalizeDeals, isObj });
 
   // Cost model. Per-person costs scale with travelers; hotel rooms = ceil(travelers / 2).
   function computeCost(deal, nights, travelers, tier) {
@@ -180,43 +212,129 @@
     const re = /\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b/gi;
     let m;
     while ((m = re.exec(s))) found.push(MONTHS.findIndex((x) => x.toLowerCase() === m[1].toLowerCase()) + 1);
-    if (!found.length) return [];
+    if (!found.length) {
+      if (/winter/i.test(s)) return [12, 1, 2];
+      if (/spring/i.test(s)) return [3, 4, 5];
+      if (/summer/i.test(s)) return [6, 7, 8];
+      if (/autumn|fall\b/i.test(s)) return [9, 10, 11];
+      return [];
+    }
     if (found.length === 1) return found;
-    const a = found[0], b = found[found.length - 1];
-    const out = [];
-    for (let i = 0, k = a; i < 12; i++, k = (k % 12) + 1) { out.push(k); if (k === b) break; }
-    return out;
-  }
-
-  // ---------- Filtering ----------
-  function filtered() {
-    const f = state.filters;
-    const q = state.q.trim().toLowerCase();
-    let list = state.data.deals.filter((d) => {
-      if (f.home && !isHome(d)) return false;
-      if (f.new && !d.is_new) return false;
-      if (f.error && !isErr(d)) return false;
-      if (f.cap && !(num(d.price_usd) != null && d.price_usd < f.cap)) return false;
-      if (f.types.size) {
-        const t = d.type === 'error_fare' ? 'flight' : d.type;
-        if (!f.types.has(t)) return false;
-      }
-      if (f.region && d.region !== f.region) return false;
-      if (q) {
-        const dest = destOf(d);
-        const hay = [d.dest_city, d.dest_country, d.dest_iata, d.title, d.region, dest?.city, dest?.country, ...(dest?.aliases || [])].join(' ').toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
-      return true;
+    // "Jan–Mar" is a range; "Jan 11 or Feb 23" / "Jan, Oct–Dec" are lists with ranges.
+    const out = new Set();
+    const parts = s.split(/,|;|\bor\b|\band\b/i);
+    parts.forEach((p) => {
+      const ms = [];
+      let mm;
+      const r2 = /\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b/gi;
+      while ((mm = r2.exec(p))) ms.push(MONTHS.findIndex((x) => x.toLowerCase() === mm[1].toLowerCase()) + 1);
+      if (!ms.length) return;
+      if (ms.length === 1) { out.add(ms[0]); return; }
+      const a = ms[0], b = ms[ms.length - 1];
+      for (let i = 0, k = a; i < 12; i++, k = (k % 12) + 1) { out.add(k); if (k === b) break; }
     });
-    const by = {
-      score: (a, b) => (num(b.score) ?? 0) - (num(a.score) ?? 0),
-      price: (a, b) => (num(a.price_usd) ?? 1e9) - (num(b.price_usd) ?? 1e9),
-      savings: (a, b) => (num(b.savings_pct) ?? -1) - (num(a.savings_pct) ?? -1) || (num(b.score) ?? 0) - (num(a.score) ?? 0),
-      newest: (a, b) => (Date.parse(b.published || b.first_seen) || 0) - (Date.parse(a.published || a.first_seen) || 0),
-    }[state.sort];
-    return list.sort(by);
+    return [...out];
   }
+  // Exact dates from a travel window like "Feb 15, 2027" or "May 2–6, 2027". Returns {dep, ret} or null.
+  function windowDates(s, nights) {
+    if (typeof s !== 'string') return null;
+    const m = s.match(/^\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})(?:\s*[–-]\s*(\d{1,2}))?,?\s*(20\d\d)?\s*$/i);
+    if (!m) return null;
+    const mo = MONTHS.findIndex((x) => x.toLowerCase() === m[1].toLowerCase());
+    const now = new Date();
+    let yr = m[4] ? +m[4] : now.getFullYear();
+    let dep = new Date(yr, mo, +m[2], 12);
+    if (!m[4] && dep < now) dep = new Date(yr + 1, mo, +m[2], 12);
+    if (dep < new Date(now.getFullYear(), now.getMonth(), now.getDate())) return null;
+    let ret;
+    if (m[3] && +m[3] > +m[2]) ret = new Date(dep.getFullYear(), mo, +m[3], 12);
+    else ret = new Date(dep.getTime() + (nights || settings.nights) * 864e5);
+    return { dep: ymd(dep), ret: ymd(ret) };
+  }
+  const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const parseYmd = (s) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? new Date(+m[1], +m[2] - 1, +m[3], 12) : null; };
+  const shortDate = (s) => { const d = parseYmd(s); return d ? d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : ''; };
+  Object.assign(DD, { windowDates, ymd, parseYmd, shortDate, computeCost });
+
+  // ---------- Router ----------
+  // history.state = {stack: [{k, id}], tab, depth}. Overlays: deal, guide, trip.
+  const overlays = {};
+  DD.registerOverlay = (kind, def) => { overlays[kind] = Object.assign({ key: null }, def); };
+  DD.setOverlayKey = (kind, key) => { if (overlays[kind]) overlays[kind].key = key; };
+  const TABS = ['deals', 'plan', 'explore', 'saved', 'more', 'history', 'sources'];
+  function stackFromHash() {
+    const m = location.hash.match(/^#(deal|guide|trip)=(.+)$/);
+    if (!m) return [];
+    try { return [{ k: m[1], id: decodeURIComponent(m[2]) }]; } catch { return []; }
+  }
+  function tabFromHash() {
+    const m = location.hash.match(/^#([a-z]+)$/);
+    return m && TABS.includes(m[1]) ? m[1] : null;
+  }
+  const curStack = () => (history.state && Array.isArray(history.state.stack) ? history.state.stack : stackFromHash());
+  function hashFor(stack, tab) {
+    const t = stack[stack.length - 1];
+    if (t) return '#' + t.k + '=' + encodeURIComponent(t.id);
+    return tab && tab !== 'deals' ? '#' + tab : location.pathname + location.search;
+  }
+  DD.push = (k, id) => {
+    const s = curStack().concat({ k, id: String(id) });
+    const depth = (history.state?.depth || 0) + 1;
+    history.pushState({ stack: s, tab: state.tab, depth }, '', hashFor(s, state.tab));
+    sync();
+  };
+  DD.closeTop = () => {
+    const st = history.state;
+    if (st && st.depth > 0) { history.back(); return; }
+    const s = curStack().slice(0, -1);
+    history.replaceState({ stack: s, tab: state.tab, depth: 0 }, '', hashFor(s, state.tab));
+    sync();
+  };
+  // The entry directly below the top, used to avoid stacking guide→trip→guide forever.
+  DD.below = () => { const s = curStack(); return s[s.length - 2] || null; };
+  DD.topEntry = () => { const s = curStack(); return s[s.length - 1] || null; };
+  let lastTop = null;
+  let lastFocus = null;
+  function sync() {
+    if (!state.ready) return;
+    const stack = curStack();
+    let topOv = null;
+    Object.entries(overlays).forEach(([kind, ov]) => {
+      let idx = -1;
+      stack.forEach((e, i) => { if (e.k === kind) idx = i; });
+      if (idx < 0) {
+        if (!ov.el.hidden) { ov.el.hidden = true; ov.onHide?.(); }
+        ov.key = null;
+        return;
+      }
+      const e = stack[idx];
+      ov.el.style.zIndex = String(40 + idx);
+      if (ov.key !== e.id) {
+        ov.key = e.id;
+        ov.show(e.id);
+        ov.el.scrollTop = 0;
+      }
+      ov.el.hidden = false;
+      if (idx === stack.length - 1) topOv = ov;
+    });
+    document.body.classList.toggle('locked', !!stack.length || !$('#settings').hidden);
+    if (topOv !== lastTop) {
+      if (topOv) {
+        if (!lastTop) lastFocus = document.activeElement;
+        $('[data-close]', topOv.el)?.focus({ preventScroll: true });
+      } else lastFocus?.focus?.({ preventScroll: true });
+      lastTop = topOv;
+    }
+    if (!stack.length) {
+      if (state.tab === 'saved') renderSaved();
+    }
+  }
+  DD.sync = sync;
+  window.addEventListener('popstate', () => {
+    const t = history.state?.tab || tabFromHash();
+    if (t && t !== state.tab && !curStack().length) setTab(t, false);
+    sync();
+  });
 
   // ---------- Rendering: header + hero ----------
   function renderHeader() {
@@ -320,6 +438,12 @@
     const est = cost.complete
       ? `<span class="est">≈ <b>${esc(money(cost.total))}</b> for ${settings.travelers}, ${settings.nights} nights</span>`
       : `<span class="est">${d.travel_window ? esc(d.travel_window) : esc(TYPE_LABEL[d.type] || '')}</span>`;
+    let hotelLine = '';
+    if (d.type === 'hotel' && d.hotel_name) hotelLine = `<p class="card-hotel">🛏 ${esc(d.hotel_name)}</p>`;
+    else if (d.dest_slug && d.type !== 'cruise' && d.type !== 'hotel') {
+      const hf = hotelFrom(d.dest_slug);
+      if (hf != null) hotelLine = `<p class="card-hotel">🛏 Hotels from <b>${esc(money(hf))}</b>/night, typical</p>`;
+    }
     return `
       <button class="card${isErr(d) ? ' is-error' : ''}${opts.gone ? ' saved-gone' : ''}" data-id="${esc(d.id)}"${opts.snap ? ' data-snap="1"' : ''}>
         <div class="card-head">
@@ -337,9 +461,11 @@
           ${tags.map((t) => `<span class="tag">${esc(t)}</span>`).join('')}
           ${opts.gone ? '<span class="gone-note">No longer on today\'s list</span>' : ''}
         </div>
+        ${hotelLine}
         <div class="card-foot">${est}<span class="src">${saved[d.id] ? '❤️ ' : ''}${esc(d.source || '')}</span></div>
       </button>`;
   }
+  DD.cardHTML = cardHTML;
 
   function refreshList() {
     renderHero();
@@ -359,6 +485,34 @@
     }
     renderMore();
   }
+  function filtered() {
+    const f = state.filters;
+    const q = state.q.trim().toLowerCase();
+    const list = state.data.deals.filter((d) => {
+      if (f.home && !isHome(d)) return false;
+      if (f.new && !d.is_new) return false;
+      if (f.error && !isErr(d)) return false;
+      if (f.cap && !(num(d.price_usd) != null && d.price_usd < f.cap)) return false;
+      if (f.types.size) {
+        const t = d.type === 'error_fare' ? 'flight' : d.type;
+        if (!f.types.has(t)) return false;
+      }
+      if (f.region && d.region !== f.region) return false;
+      if (q) {
+        const dest = destOf(d);
+        const hay = [d.dest_city, d.dest_country, d.dest_iata, d.title, d.region, dest?.city, dest?.country, ...(dest?.aliases || [])].join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+    const by = {
+      score: (a, b) => (num(b.score) ?? 0) - (num(a.score) ?? 0),
+      price: (a, b) => (num(a.price_usd) ?? 1e9) - (num(b.price_usd) ?? 1e9),
+      savings: (a, b) => (num(b.savings_pct) ?? -1) - (num(a.savings_pct) ?? -1) || (num(b.score) ?? 0) - (num(a.score) ?? 0),
+      newest: (a, b) => (Date.parse(b.published || b.first_seen) || 0) - (Date.parse(a.published || a.first_seen) || 0),
+    }[state.sort];
+    return list.sort(by);
+  }
   function renderMore() {
     if (state.rendered >= state.list.length) return;
     const slice = state.list.slice(state.rendered, state.rendered + CHUNK);
@@ -366,7 +520,7 @@
     state.rendered += slice.length;
   }
   const io = new IntersectionObserver((entries) => {
-    if (entries.some((e) => e.isIntersecting) && state.tab === 'today') renderMore();
+    if (entries.some((e) => e.isIntersecting) && state.tab === 'deals') renderMore();
   }, { rootMargin: '900px 0px' });
   io.observe($('#sentinel'));
 
@@ -389,52 +543,125 @@
   });
   $('#sort').addEventListener('change', (e) => { state.sort = e.target.value; refreshList(); });
 
-  // ---------- Explore ----------
+  // ---------- Explore (all destinations; opens guides) ----------
+  function destSearchHay(slug) {
+    const d = state.dests[slug] || {};
+    return [d.city, d.country, d.region, ...(arr(d.aliases)), ...(arr(d.iata))].join(' ').toLowerCase();
+  }
+  DD.destSearchHay = destSearchHay;
+  function dealsTo(slug) {
+    return state.data.deals.filter((d) => d.dest_slug === slug && num(d.price_usd) != null && isHome(d));
+  }
+  DD.dealsTo = dealsTo;
+  let exploreRows = [];
+  let exploreShown = 0;
   function renderExplore() {
-    const groups = new Map();
-    state.data.deals.forEach((d) => {
-      if (state.filters.home && !isHome(d)) return;
-      if (num(d.price_usd) == null) return;
-      const region = d.region || destOf(d)?.region || 'Elsewhere';
-      const key = d.dest_slug || (d.dest_city || '') + '|' + (d.dest_country || '');
-      if (!key.replace('|', '')) return;
-      if (!groups.has(region)) groups.set(region, new Map());
-      const g = groups.get(region);
-      const cur = g.get(key);
-      const rank = (x) => (/^(flight|error_fare|package)$/.test(x.type) ? 0 : 1);
-      if (!cur || rank(d) < rank(cur.best) || (rank(d) === rank(cur.best) && d.price_usd < cur.best.price_usd)) g.set(key, { best: d, count: (cur?.count || 0) + 1 });
-      else cur.count++;
+    const ex = state.explore;
+    const q = ex.q.trim().toLowerCase();
+    const model = DD.model;
+    const nowM = new Date().getMonth() + 1;
+    let slugs = Object.keys(state.dests).filter((s) => !q || destSearchHay(s).includes(q));
+    $$('#exploreSort [data-v]').forEach((b) => b.setAttribute('aria-checked', b.dataset.v === ex.sort));
+    $('#exploreSort [data-v="month"]').textContent = 'Best in ' + MONTHS[nowM - 1];
+    const search = model ? model.defaultSearch({ travelers: 2, nights: 5 }) : null;
+    let rows = slugs.map((slug) => {
+      const d = state.dests[slug];
+      const deals = dealsTo(slug);
+      const cheapestDeal = deals.filter((x) => /^(flight|error_fare)$/.test(x.type)).sort((a, b) => a.price_usd - b.price_usd)[0];
+      const row = { slug, d, cheapestDeal };
+      if (ex.sort === 'month' && model) row.season = model.season(slug, nowM);
+      if (ex.sort === 'cheap' && model) row.est = model.estimate(slug, search);
+      return row;
     });
-    const order = [...REGIONS, 'Elsewhere'];
-    const regions = [...groups.keys()].sort((a, b) => order.indexOf(a) - order.indexOf(b));
-    if (!regions.length) {
-      $('#explore').innerHTML = '<div class="empty"><h3>Nowhere to show</h3><p>No priced deals today. Check back tomorrow.</p></div>';
+    let html = '';
+    exploreRows = [];
+    if (ex.sort === 'region') {
+      const order = [...REGIONS];
+      const groups = new Map();
+      rows.forEach((r) => {
+        const reg = order.includes(r.d.region) ? r.d.region : 'Elsewhere';
+        if (!groups.has(reg)) groups.set(reg, []);
+        groups.get(reg).push(r);
+      });
+      const regs = [...groups.keys()].sort((a, b) => order.indexOf(a) - order.indexOf(b));
+      html = regs.map((reg) => {
+        const rs = groups.get(reg).sort((a, b) => str(a.d.city).localeCompare(str(b.d.city)));
+        return `<section class="region"><div class="region-head"><h3>${esc(reg)}</h3><span>${rs.length} place${rs.length === 1 ? '' : 's'}</span></div>${rs.map(exploreRowHTML).join('')}</section>`;
+      }).join('');
+      $('#explore').innerHTML = rows.length ? html : emptyExplore();
+      $('#exploreLine').textContent = q ? `${rows.length} place${rows.length === 1 ? '' : 's'} match “${ex.q.trim()}”.` : `${rows.length} destinations. Tap one for the full guide.`;
       return;
     }
-    const unitLabel = (d) => (d.type === 'hotel' ? 'Hotel, per night' : d.type === 'cruise' ? 'Cruise, per person' : d.type === 'package' ? 'Package, per person' : 'Round-trip');
-    $('#explore').innerHTML = `<p class="src-summary">${state.filters.home ? 'Leaving from ' + esc(settings.airports.join(', ')) + '. Change this with the “From my airports” filter on Today.' : 'All origins.'}</p>` + regions.map((r) => {
-      const rk = (x) => (/^(flight|error_fare|package)$/.test(x.type) ? 0 : 1);
-      const rows = [...groups.get(r).values()].sort((a, b) => rk(a.best) - rk(b.best) || a.best.price_usd - b.best.price_usd);
-      return `<section class="region"><div class="region-head"><h3>${esc(r)}</h3><span>${rows.length} place${rows.length === 1 ? '' : 's'}</span></div>
-        ${rows.map(({ best: d, count }) => `
-          <button class="dest-row" data-id="${esc(d.id)}">
-            <span class="flag" aria-hidden="true">${esc(flagOf(d))}</span>
-            <span class="nm">${esc(placeName(d))}<small>${esc(d.dest_country || '')}${count > 1 ? `, ${count} deals` : ''}</small></span>
-            <span class="pr">${esc(money(d.price_usd))}<small class="${num(d.savings_pct) ? 'good' : ''}">${num(d.savings_pct) ? esc(d.savings_pct + '% below typical') : esc(unitLabel(d))}</small></span>
-          </button>`).join('')}</section>`;
-    }).join('');
+    if (ex.sort === 'month') {
+      rows = rows.filter((r) => r.season && r.season.verdict === 'great').sort((a, b) => b.season.score - a.season.score);
+      $('#exploreLine').textContent = `${rows.length} places at their best in ${MONTHS_LONG[nowM - 1]}, best weather first.`;
+    } else {
+      rows = rows.filter((r) => r.est && num(r.est.total) != null).sort((a, b) => a.est.total - b.est.total);
+      $('#exploreLine').textContent = search ? `All-in for 2, 5 nights, ${settings.tier} tier, leaving ${shortDate(search.depart)}. Typical estimates.` : '';
+    }
+    exploreRows = rows;
+    exploreShown = 0;
+    $('#explore').innerHTML = rows.length ? '<div class="dest-list" id="exploreList"></div><div id="exploreMore"></div>' : emptyExplore();
+    moreExplore();
   }
+  function moreExplore() {
+    const list = $('#exploreList');
+    if (!list || exploreShown >= exploreRows.length) return;
+    const slice = exploreRows.slice(exploreShown, exploreShown + 40);
+    list.insertAdjacentHTML('beforeend', slice.map(exploreRowHTML).join(''));
+    exploreShown += slice.length;
+    $('#exploreMore').innerHTML = exploreShown < exploreRows.length ? `<button class="more-btn" id="exploreMoreBtn">Show ${Math.min(40, exploreRows.length - exploreShown)} more</button>` : '';
+  }
+  const emptyExplore = () => '<div class="empty"><h3>No places match</h3><p>Try a city, country or region, like “Italy” or “beach”.</p></div>';
+  function exploreRowHTML(r) {
+    const d = r.d;
+    let right = '';
+    if (r.est) right = `<span class="pr">${esc(money(r.est.total))}<small>for 2, typical</small></span>`;
+    else if (r.season) right = `<span class="pr"><span class="season s-${esc(r.season.verdict)}">${esc(r.season.label)}</span><small>${esc(r.season.why)}</small></span>`;
+    else if (r.cheapestDeal) right = `<span class="pr">${esc(money(r.cheapestDeal.price_usd))}<small class="good">deal today</small></span>`;
+    else right = `<span class="pr pr-quiet">${num(d.typical_rt_from_chicago_usd) ? esc(money(d.typical_rt_from_chicago_usd)) : ''}<small>typical fare</small></span>`;
+    return `<button class="dest-row" data-guide="${esc(r.slug)}">
+      <span class="flag" aria-hidden="true">${esc(d.emoji || '📍')}</span>
+      <span class="nm">${esc(d.city)}<small>${esc(d.country || '')}${r.cheapestDeal && (r.est || r.season) ? ', deal from ' + esc(money(r.cheapestDeal.price_usd)) : ''}</small></span>
+      ${right}
+    </button>`;
+  }
+  let exT;
+  $('#exploreSearch').addEventListener('input', (e) => {
+    clearTimeout(exT);
+    exT = setTimeout(() => { state.explore.q = e.target.value; renderExplore(); }, 140);
+  });
+  $('#exploreSort').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-v]');
+    if (!b) return;
+    state.explore.sort = b.dataset.v;
+    renderExplore();
+  });
+  document.addEventListener('click', (e) => {
+    if (e.target.closest('#exploreMoreBtn')) moreExplore();
+  });
 
-  // ---------- Saved ----------
+  // ---------- Saved (trips + deals) ----------
+  DD.savedTrips = () => { const t = store.get('trips', {}); return isObj(t) ? t : {}; };
+  function updateSavedBadge() {
+    const n = Object.keys(saved).length + Object.keys(DD.savedTrips()).length;
+    $('#savedCount').hidden = !n;
+    $('#savedCount').textContent = n;
+  }
+  DD.updateSavedBadge = updateSavedBadge;
   function renderSaved() {
     const ids = Object.keys(saved).sort((a, b) => (saved[b].savedAt || 0) - (saved[a].savedAt || 0));
     const live = new Set(state.data.deals.map((d) => d.id));
-    $('#savedCount').hidden = !ids.length;
-    $('#savedCount').textContent = ids.length;
+    const trips = Object.values(DD.savedTrips()).filter(isObj).sort((a, b) => (b.savedAt || 0) - (a.savedAt || 0));
+    updateSavedBadge();
+    $('#savedTrips').innerHTML = trips.length
+      ? trips.map((t) => DD.tripCardHTML ? DD.tripCardHTML(t) : '').join('')
+      : '<div class="empty empty-sm"><h3>No trips yet</h3><p>Build a trip in Plan and tap Save trip. It lands here with every choice you made.</p><button class="pill-btn" data-goto="plan">Plan a trip</button></div>';
     $('#savedList').innerHTML = ids.length
       ? ids.map((id) => { const d = normalizeDeals({ deals: [saved[id].deal] }).deals[0]; return d ? cardHTML(d, { gone: !live.has(id), snap: true }) : ''; }).join('')
-      : '<div class="empty"><h3>Nothing saved yet</h3><p>Open any deal and tap Save ❤️ to keep it here.</p></div>';
+      : '<div class="empty empty-sm"><h3>No deals saved</h3><p>Open any deal and tap Save ❤️ to keep it here.</p></div>';
   }
+  DD.renderSaved = renderSaved;
 
   // ---------- History ----------
   const historyCache = {};
@@ -490,48 +717,30 @@
       </tbody></table>`;
   }
 
-  // ---------- Detail sheet ----------
-  function findDeal(id, preferSnap) {
-    if (preferSnap && saved[id]) return normalizeDeals({ deals: [saved[id].deal] }).deals[0];
+  // ---------- More ----------
+  function renderMoreTab() {
+    const nGuides = Object.keys(state.planner).length;
+    const nD = Object.keys(state.dests).length;
+    $('#moreInfo').innerHTML = `
+      <p><b>How prices work.</b> Deal prices are what the source listed this morning. Trip totals in Plan and the guides are typical estimates built from each destination's usual hotel, food and fare costs for the month you pick. Every estimate has a button that opens the live price for your dates.</p>
+      <p>${nD} destinations${state.plannerLoaded ? `, ${nGuides} with full guides` : ''}. Deals refresh every morning around 4am Central.</p>`;
+  }
+
+  // ---------- Deal detail ----------
+  function findDeal(id) {
     return state.data.deals.find((d) => d.id === id) || state.historyDeals?.get(id) || (saved[id] && normalizeDeals({ deals: [saved[id].deal] }).deals[0]) || null;
   }
-  let lastFocus = null;
-  function openDetail(deal, push = true) {
-    lastFocus = document.activeElement;
-    state.detail = { deal, nights: settings.nights, travelers: settings.travelers, tier: settings.tier };
-    renderDetail();
-    const sheet = $('#detail');
-    sheet.hidden = false;
-    sheet.scrollTop = 0;
-    document.body.classList.add('locked');
-    if (push) history.pushState({ deal: deal.id }, '', '#deal=' + encodeURIComponent(deal.id));
-    $('[data-close]', sheet).focus({ preventScroll: true });
-  }
-  function closeDetail(fromPop) {
-    const sheet = $('#detail');
-    if (sheet.hidden) return;
-    sheet.hidden = true;
-    state.detail = null;
-    if ($('#settings').hidden) document.body.classList.remove('locked');
-    if (!fromPop && location.hash.startsWith('#deal=')) history.back();
-    lastFocus?.focus?.({ preventScroll: true });
-    if (state.tab === 'saved') renderSaved();
-  }
-  function openFromHash() {
-    const m = location.hash.match(/^#deal=(.+)$/);
-    if (!m) { closeDetail(true); return; }
-    const d = findDeal(decodeURIComponent(m[1]));
-    if (d) openDetail(d, false);
-  }
-  window.addEventListener('popstate', openFromHash);
+  DD.findDeal = findDeal;
 
-  function stepperHTML(key, val, min, max, label) {
+  function stepperHTML(key, val, min, max, label, fmt) {
     return `<div class="stepper" role="group" aria-label="${esc(label)}">
-      <button type="button" data-step="${key}" data-d="-1" aria-label="Fewer ${esc(label.toLowerCase())}" ${val <= min ? 'disabled' : ''}>−</button>
-      <output aria-live="polite">${val}</output>
+      <button type="button" data-step="${key}" data-d="-1" aria-label="Less ${esc(label.toLowerCase())}" ${val <= min ? 'disabled' : ''}>−</button>
+      <output aria-live="polite">${esc(fmt ? fmt(val) : val)}</output>
       <button type="button" data-step="${key}" data-d="1" aria-label="More ${esc(label.toLowerCase())}" ${val >= max ? 'disabled' : ''}>+</button></div>`;
   }
   const segHTML = (name, val, opts) => opts.map(([v, l]) => `<button type="button" role="radio" data-seg="${name}" data-v="${v}" aria-checked="${v === val}">${esc(l)}</button>`).join('');
+  DD.stepperHTML = stepperHTML;
+  DD.segHTML = segHTML;
 
   function plannerHTML() {
     const { deal, nights, travelers, tier } = state.detail;
@@ -550,8 +759,18 @@
       <p class="cost-note">${c.allInclusive ? 'All-inclusive: food left out. ' : ''}${deal.type === 'cruise' ? 'Cruise fare only; port taxes, gratuities and getting to the port are extra. ' : ''}Two travelers share a room${c.rooms > 1 ? `, so ${c.rooms} rooms here` : ''}. Daily costs are typical for the ${esc(tier)} tier${destOf(deal) ? '' : '; this destination isn\'t in the guide yet, so only the fare is counted'}.</p>`;
   }
 
-  function renderDetail() {
-    const { deal: d, nights, travelers, tier } = state.detail;
+  const linkBtn = (u, label, sub) => `<a class="lbtn" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span>${esc(label)}</span>${sub ? `<small>${esc(sub)}</small>` : ''}</a>`;
+  DD.linkBtn = linkBtn;
+
+  function renderDetail(id) {
+    const d = findDeal(id);
+    if (!d) {
+      state.detail = null;
+      $('#detailBody').innerHTML = '<div class="empty" style="margin-top:30px"><h3>Deal not found</h3><p>It may have dropped off the list. Check Saved or History.</p></div>';
+      return;
+    }
+    state.detail = { deal: d, nights: num(d.nights) || settings.nights, travelers: settings.travelers, tier: settings.tier };
+    const { nights, travelers, tier } = state.detail;
     const dest = destOf(d);
     const L = d.links || {};
     const src = safeUrl(d.url);
@@ -569,8 +788,9 @@
       ['First seen', d.first_seen ? new Date(d.first_seen + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : null],
     ].filter(([, v]) => v);
 
-    const linkDefs = [['google_flights', 'Google Flights'], ['kayak', 'Kayak'], ['skyscanner', 'Skyscanner'], ['booking', 'Booking'], ['airbnb', 'Airbnb'], ['hotels', 'Hotels.com'], ['tripadvisor', 'Tripadvisor'], ['maps', 'Maps']]
-      .map(([k, l]) => [safeUrl(L[k]), l]).filter(([u]) => u);
+    const flightLinks = [['google_flights', 'Google Flights'], ['kayak', 'Kayak'], ['skyscanner', 'Skyscanner']].map(([k, l]) => [safeUrl(L[k]), l]).filter(([u]) => u);
+    const stayLinks = [['booking', 'Booking.com'], ['hotels', 'Hotels.com'], ['airbnb', 'Airbnb'], ['tripadvisor', 'Tripadvisor'], ['maps', 'Google Maps']].map(([k, l]) => [safeUrl(L[k]), l]).filter(([u]) => u);
+    const canPlan = !!(d.dest_slug && dest && d.type !== 'cruise' && d.type !== 'points');
 
     $('#saveBtn').setAttribute('aria-pressed', !!saved[d.id]);
     $('#saveBtn').textContent = saved[d.id] ? 'Saved ❤️' : 'Save ❤️';
@@ -595,6 +815,10 @@
       ${src ? `<a class="primary-cta" href="${esc(src)}" target="_blank" rel="noopener noreferrer">See deal at ${esc(d.source || 'source')}</a>
         <p class="cta-note">Fares like this can vanish within hours. Check dates on Google Flights before booking.</p>`
         : '<p class="cta-note">The source link for this deal wasn\'t a safe web address, so it\'s hidden.</p>'}
+      ${canPlan || dest ? `<div class="twin-cta">
+        ${canPlan ? `<button class="cta-2 cta-sun" data-plan-deal="${esc(d.id)}">Plan this trip<small>Flights, hotels, car, all-in total</small></button>` : ''}
+        ${dest ? `<button class="cta-2" data-guide="${esc(d.dest_slug)}">Full guide<small>When to go, things to do, reviews</small></button>` : ''}
+      </div>` : ''}
 
       <section class="d-section" aria-labelledby="planH">
         <h3 id="planH">What the trip costs</h3>
@@ -608,7 +832,10 @@
         </div>
       </section>
 
-      ${linkDefs.length ? `<section class="d-section" aria-labelledby="lnkH"><h3 id="lnkH">Compare and book</h3><div class="link-grid">${linkDefs.map(([u, l]) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(l)}</a>`).join('')}</div></section>` : ''}
+      ${flightLinks.length ? `<section class="d-section" aria-labelledby="lnkH"><h3 id="lnkH">Check the fare</h3><div class="lbtn-list">${flightLinks.map(([u, l]) => linkBtn(u, l, 'Live prices for these dates')).join('')}</div></section>` : ''}
+
+      ${d.dest_slug && dest && d.type !== 'cruise' ? `<section class="d-section" aria-labelledby="stayH2"><h3 id="stayH2">Where to stay</h3><div id="dealStay"><div class="skeleton short"></div></div></section>`
+        : stayLinks.length ? `<section class="d-section" aria-labelledby="stayH2"><h3 id="stayH2">Where to stay</h3><div class="lbtn-list">${stayLinks.map(([u, l]) => linkBtn(u, l)).join('')}</div></section>` : ''}
 
       ${dest ? `
       <section class="d-section" aria-labelledby="whyH">
@@ -619,7 +846,7 @@
         <h3 id="whenH">When to go</h3>
         <div class="months">${MONTHS.map((m, i) => {
           const k = i + 1;
-          const cls = [(dest.best_months || []).includes(k) && 'best', (dest.avoid_months || []).includes(k) && 'avoid', win.includes(k) && 'window', k === nowM && 'now'].filter(Boolean).join(' ');
+          const cls = [arr(dest.best_months).includes(k) && 'best', arr(dest.avoid_months).includes(k) && 'avoid', win.includes(k) && 'window', k === nowM && 'now'].filter(Boolean).join(' ');
           return `<div class="${cls}" title="${m}"><i></i>${m[0]}</div>`;
         }).join('')}</div>
         <div class="legend"><span style="--k:var(--sea)">Best months</span><span style="--k:var(--flare-soft)">Skip</span>${win.length ? '<span style="--k:var(--sun)">This deal\'s window</span>' : ''}<span style="--k:var(--ink)">This month (dot)</span></div>
@@ -631,15 +858,17 @@
             .filter(([, v]) => v).map(([k, v, w]) => `<div class="${w || ''}"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}
         </dl>
       </section>
-      ${Array.isArray(dest.top_things) && dest.top_things.length ? `<section class="d-section" aria-labelledby="doH"><h3 id="doH">Don't miss</h3><ul class="things">${dest.top_things.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
-      ${Array.isArray(dest.where_to_stay) && dest.where_to_stay.length ? `<section class="d-section" aria-labelledby="stayH"><h3 id="stayH">Where to stay</h3><div class="stay">${dest.where_to_stay.map((w) => `<div><b>${esc(w && w.area)}</b><span>${esc(w && w.why)}</span></div>`).join('')}</div></section>` : ''}
-      ${Array.isArray(dest.tips) && dest.tips.length ? `<section class="d-section" aria-labelledby="tipH"><h3 id="tipH">Tips</h3><ul class="tips">${dest.tips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
+      ${arr(dest.top_things).length ? `<section class="d-section" aria-labelledby="doH"><h3 id="doH">Don't miss</h3><ul class="things">${dest.top_things.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
+      ${arr(dest.tips).length ? `<section class="d-section" aria-labelledby="tipH"><h3 id="tipH">Tips</h3><ul class="tips">${dest.tips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>` : ''}
       ` : ''}
-      <p class="fine">Prices are what ${esc(d.source || 'the source')} listed when we found it and may have changed. Trip totals are estimates.</p>`;
+      <p class="fine">Prices are what ${esc(d.source || 'the source')} listed when we found it and may have changed. Trip totals and hotel prices are typical estimates.</p>`;
+    if ($('#dealStay')) DD.renderDealStay?.(d, $('#dealStay'));
   }
 
+  DD.registerOverlay('deal', { el: $('#detail'), show: renderDetail, onHide: () => { state.detail = null; if (state.tab === 'saved') renderSaved(); } });
+
   $('#detail').addEventListener('click', (e) => {
-    if (e.target.closest('[data-close]')) return closeDetail();
+    if (e.target.closest('[data-close]')) return DD.closeTop();
     const st = e.target.closest('[data-step]');
     if (st && state.detail) {
       const key = st.dataset.step;
@@ -668,21 +897,24 @@
     store.set('saved', saved);
     $('#saveBtn').setAttribute('aria-pressed', !!saved[d.id]);
     $('#saveBtn').textContent = saved[d.id] ? 'Saved ❤️' : 'Save ❤️';
-    $('#savedCount').hidden = !Object.keys(saved).length;
-    $('#savedCount').textContent = Object.keys(saved).length;
+    updateSavedBadge();
   });
 
-  $('#shareBtn').addEventListener('click', async () => {
+  async function shareText(title, text, url) {
+    if (navigator.share) {
+      try { await navigator.share({ title, text, url }); return; }
+      catch (err) { if (err && err.name === 'AbortError') return; }
+    }
+    try { await navigator.clipboard.writeText(text + (url ? '\n' + url : '')); toast('Copied to clipboard'); }
+    catch { prompt('Copy this', text + (url ? '\n' + url : '')); }
+  }
+  DD.shareText = shareText;
+  $('#shareBtn').addEventListener('click', () => {
     const d = state.detail?.deal;
     if (!d) return;
     const link = safeUrl(d.url) || location.href;
     const text = `${placeName(d)}${num(d.price_usd) != null ? ' for ' + money(d.price_usd) : ''}${d.travel_window ? ' (' + d.travel_window + ')' : ''}: ${d.title}`;
-    if (navigator.share) {
-      try { await navigator.share({ title: 'Daily Deals: ' + placeName(d), text, url: link }); return; }
-      catch (err) { if (err && err.name === 'AbortError') return; }
-    }
-    try { await navigator.clipboard.writeText(text + '\n' + link); toast('Link copied'); }
-    catch { prompt('Copy this link', link); }
+    shareText('Daily Deals: ' + placeName(d), text, link);
   });
 
   let toastT;
@@ -694,12 +926,25 @@
     toastT = setTimeout(() => (t.hidden = true), 1800);
   }
 
-  // Open a deal from any list.
+  // Global openers: deals, guides, tab jumps.
   document.addEventListener('click', (e) => {
-    const c = e.target.closest('.card[data-id], .ticket[data-id], .dest-row[data-id]');
-    if (!c) return;
-    const d = findDeal(c.dataset.id, !!c.dataset.snap);
-    if (d) openDetail(d);
+    const c = e.target.closest('.card[data-id], .ticket[data-id]');
+    if (c) { DD.push('deal', c.dataset.id); return; }
+    const g = e.target.closest('[data-guide]');
+    if (g) {
+      const below = DD.below();
+      const top = DD.topEntry();
+      if (top && top.k === 'trip' && below && below.k === 'guide' && below.id === g.dataset.guide) { DD.closeTop(); return; }
+      DD.push('guide', g.dataset.guide);
+      return;
+    }
+    const go = e.target.closest('[data-goto]');
+    if (go) { setTab(go.dataset.goto); return; }
+    const pd = e.target.closest('[data-plan-deal]');
+    if (pd) {
+      const d = findDeal(pd.dataset.planDeal);
+      if (d && d.dest_slug) DD.push('trip', d.dest_slug + '|d=' + d.id);
+    }
   });
 
   // ---------- Settings sheet ----------
@@ -714,8 +959,9 @@
     $('#tierSeg').innerHTML = segHTML('stier', settings.tier, [['budget', 'Budget'], ['mid', 'Mid'], ['upscale', 'Upscale']]);
     $('#themeSeg').innerHTML = segHTML('theme', settings.theme, [['auto', 'Auto'], ['light', 'Light'], ['dark', 'Dark']]);
   }
+  let settingsFocus = null;
   function openSettings() {
-    lastFocus = document.activeElement;
+    settingsFocus = document.activeElement;
     renderSettings();
     $('#scrim').hidden = false;
     $('#settings').hidden = false;
@@ -726,15 +972,17 @@
     if ($('#settings').hidden) return;
     $('#scrim').hidden = true;
     $('#settings').hidden = true;
-    if ($('#detail').hidden) document.body.classList.remove('locked');
-    lastFocus?.focus?.({ preventScroll: true });
+    if (!curStack().length) document.body.classList.remove('locked');
+    settingsFocus?.focus?.({ preventScroll: true });
   }
   function settingsChanged() {
     saveSettings();
     renderSettings();
     refreshList();
     if (state.tab === 'explore') renderExplore();
+    DD.onSettings?.();
   }
+  DD.openSettings = openSettings;
   $('#openSettings').addEventListener('click', openSettings);
   $('#scrim').addEventListener('click', closeSettings);
   $('#settings').addEventListener('click', (e) => {
@@ -764,25 +1012,35 @@
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
     if (!$('#settings').hidden) closeSettings();
-    else if (!$('#detail').hidden) closeDetail();
+    else if (curStack().length) DD.closeTop();
   });
-  // Simple focus trap for open dialogs.
+  // Simple focus trap for the topmost open dialog.
   document.addEventListener('focusin', (e) => {
-    const open = !$('#settings').hidden ? $('#settings') : !$('#detail').hidden ? $('#detail') : null;
+    const open = !$('#settings').hidden ? $('#settings') : lastTop ? lastTop.el : null;
     if (open && !open.contains(e.target)) $('button, a', open)?.focus();
   });
 
   // ---------- Tabs ----------
-  function setTab(tab) {
+  const NAV_OF = { history: 'more', sources: 'more' };
+  function setTab(tab, write = true) {
+    if (!TABS.includes(tab)) tab = 'deals';
     state.tab = tab;
-    $$('.tabbar button').forEach((b) => (b.dataset.tab === tab ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')));
+    const navTab = NAV_OF[tab] || tab;
+    $$('.tabbar button').forEach((b) => (b.dataset.tab === navTab ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')));
     $$('.view').forEach((v) => (v.hidden = v.id !== 'view-' + tab));
+    $('#mastMeta').hidden = tab !== 'deals';
+    document.body.dataset.tab = tab;
+    if (write && !curStack().length) history.replaceState({ stack: [], tab, depth: history.state?.depth || 0 }, '', hashFor([], tab));
+    if (!state.ready) return;
     if (tab === 'explore') renderExplore();
     if (tab === 'saved') renderSaved();
     if (tab === 'history') { renderHistoryPicker(); loadHistory(); }
     if (tab === 'sources') renderSources();
+    if (tab === 'more') renderMoreTab();
+    if (tab === 'plan') DD.renderPlan?.();
     window.scrollTo({ top: 0 });
   }
+  DD.setTab = setTab;
   $('.tabbar').addEventListener('click', (e) => {
     const b = e.target.closest('[data-tab]');
     if (b) setTab(b.dataset.tab);
@@ -800,10 +1058,13 @@
     $('#chips').hidden = none;
     renderChips();
     refreshList();
-    renderSaved();
+    updateSavedBadge();
   }
   // Keep "updated X hours ago" fresh if the tab stays open.
   setInterval(() => state.data && renderHeader(), 60000);
-  window.__dd = { state, settings, computeCost, parseWindow, setTab, openSettings };
-  load();
+  state.tab = history.state?.tab || tabFromHash() || 'deals';
+  setTab(state.tab, false);
+  DD.debug = { computeCost, parseWindow, windowDates };
+  // guide.js and trip.js load right after this file; start once they have registered.
+  window.addEventListener('DOMContentLoaded', load);
 })();

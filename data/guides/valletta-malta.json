@@ -1,0 +1,401 @@
+{
+ "slug": "valletta-malta",
+ "updated": "2026-12",
+ "wiki_title": "Valletta",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 60,
+   "lo_f": 52,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, rainy, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 60,
+   "lo_f": 51,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, wet, low season"
+  },
+  {
+   "m": 3,
+   "hi_f": 63,
+   "lo_f": 53,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Spring begins, wildflowers"
+  },
+  {
+   "m": 4,
+   "hi_f": 68,
+   "lo_f": 57,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, Easter, fewer crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 76,
+   "lo_f": 63,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 2,
+   "note": "Hot-ish, ideal"
+  },
+  {
+   "m": 6,
+   "hi_f": 83,
+   "lo_f": 69,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, dry, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 74,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, very busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 75,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hottest, packed"
+  },
+  {
+   "m": 9,
+   "hi_f": 84,
+   "lo_f": 71,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, good value"
+  },
+  {
+   "m": 10,
+   "hi_f": 77,
+   "lo_f": 66,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, quieter"
+  },
+  {
+   "m": 11,
+   "hi_f": 68,
+   "lo_f": 60,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 1,
+   "note": "Mild, some rain"
+  },
+  {
+   "m": 12,
+   "hi_f": 62,
+   "lo_f": 55,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, festive lights"
+  }
+ ],
+ "when_to_go": "May-June and September-October are best: warm, dry and not packed. July-August is very hot and crowded. Winter is mild and cheap but rainy and some tours reduce.",
+ "events": [
+  {
+   "name": "Carnival",
+   "month": 2,
+   "note": "Valletta and Nadur, Feb, colorful parades"
+  },
+  {
+   "name": "Valletta Baroque Festival",
+   "month": 1,
+   "note": "Concerts in palaces and theaters, mid-late January"
+  },
+  {
+   "name": "Malta International Fireworks Festival",
+   "month": 4,
+   "note": "April, harbor displays"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Osborne Hotel",
+   "area": "Valletta",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Budget-friendly hotel on the main street of Valletta.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Dolmen Resort Hotel",
+   "area": "Qawra",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    60,
+    130
+   ],
+   "known_for": "Big resort with pools and sea views.",
+   "good_for": [
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "Hotel Juliani",
+   "area": "St Julian's",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    130,
+    240
+   ],
+   "known_for": "Boutique hotel near Spinola Bay with a rooftop bar.",
+   "good_for": [
+    "nightlife",
+    "couples"
+   ]
+  },
+  {
+   "name": "Cavalieri Art Hotel",
+   "area": "St Julian's",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    110,
+    220
+   ],
+   "known_for": "Design hotel with rooftop pool in Spinola Bay.",
+   "good_for": [
+    "pool",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "The Phoenicia Malta",
+   "area": "Floriana",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Grand hotel at the gates of Valletta with a garden and pool.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hard Rock Hotel Malta",
+   "area": "St Julian's",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    400
+   ],
+   "known_for": "Large hotel with sea views and pools.",
+   "good_for": [
+    "nightlife",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "Swiss via Zurich",
+   "Turkish via Istanbul",
+   "ITA Airways via Rome"
+  ],
+  "typical_duration_h": 15,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstop from Chicago to Malta. Connect via Frankfurt, Munich, Rome or Istanbul; total journey is typically 14-17 hours."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Buses reach most places and are cheap, but a car gives freedom for Gozo and the north.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 50,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Drive on the left (British legacy). Narrow roads and heavy traffic around Sliema and St. Julian's. International license or US license accepted; check insurance. Parking can be difficult in towns.",
+  "alternatives": "Buses (Tallinja), Bolt taxis, ferries to Gozo and Comino, and hop-on-hop-off tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Valletta and St. John's Co-Cathedral",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 2.5,
+   "tip": "Caravaggio's Beheading of St. John; book online."
+  },
+  {
+   "name": "Mdina (the Silent City)",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Walk the narrow lanes and see the views; pair with Rabat."
+  },
+  {
+   "name": "Blue Lagoon, Comino",
+   "type": "beach",
+   "cost_usd": 25,
+   "time_h": 4,
+   "tip": "Go early or in shoulder season; boat from Cirkewwa."
+  },
+  {
+   "name": "Gozo day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 9,
+   "tip": "Ferry about 25 minutes; visit Victoria, Ġgantija temples."
+  },
+  {
+   "name": "Ħal Saflieni Hypogeum",
+   "type": "museum",
+   "cost_usd": 40,
+   "time_h": 1,
+   "tip": "Underground neolithic site; book months ahead."
+  },
+  {
+   "name": "Three Cities by ferry",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 3,
+   "tip": "Birgu, Senglea and Cospicua; take the harbor ferry."
+  },
+  {
+   "name": "Marsaxlokk fishing village",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Sunday fish market and fresh seafood."
+  },
+  {
+   "name": "Popeye Village",
+   "type": "family",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Film set turned attraction."
+  },
+  {
+   "name": "Blue Grotto boat trip",
+   "type": "tour",
+   "cost_usd": 10,
+   "time_h": 1,
+   "tip": "Short boat to sea caves."
+  },
+  {
+   "name": "Upper Barrakka Gardens salute",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Noon cannon salute with harbor views."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Pastizzi",
+   "where": "Crystal Palace (Rabat) or Is-Serkin",
+   "cost_usd": 1
+  },
+  {
+   "name": "Rabbit stew (stuffat tal-fenek)",
+   "where": "Ta' Kris or Rabat",
+   "cost_usd": 18
+  },
+  {
+   "name": "Fresh fish",
+   "where": "Marsaxlokk restaurants",
+   "cost_usd": 25
+  },
+  {
+   "name": "Ftira sandwich",
+   "where": "Ta' Kolina or Gozo bakeries",
+   "cost_usd": 6
+  },
+  {
+   "name": "Kinnie soda and Cisk beer",
+   "where": "Any local bar",
+   "cost_usd": 3
+  },
+  {
+   "name": "Gelato",
+   "where": "Caffe Cordina (Valletta)",
+   "cost_usd": 3
+  }
+ ],
+ "getting_around": "Malta's buses are cheap (about 2.50 USD per ride, tourist passes available). From MLA, take a taxi or Bolt to Valletta (about 20-25 USD) or bus X4 (about 2.50 USD). Valletta is walkable; ferries link to Sliema and the Three Cities.",
+ "airport_transfer_usd": 25,
+ "safety": "Malta is generally safe; watch pickpockets in crowded tourist areas and on buses. Summer heat and sunburn are the main hazards.",
+ "traveler_digest": {
+  "loved": [
+   "Rich history and beautiful harbor",
+   "English widely spoken",
+   "Warm weather and swimming",
+   "Cheaper than much of Europe"
+  ],
+  "complaints": [
+   "Traffic and noisy construction",
+   "Crowded beaches in summer",
+   "Public transport can be slow",
+   "Overdevelopment in some areas"
+  ],
+  "tips": [
+   "Book Hypogeum and Gozo ferries early",
+   "Use Bolt over taxis",
+   "Rent a car for Gozo",
+   "Visit in shoulder season"
+  ],
+  "skip": [
+   "Overpriced harbor cruise bars",
+   "Hotels in heavy nightlife zones"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Valletta: St. John's, Upper Barrakka, Grand Master's Palace, harbor dinner.",
+  "Day 2: Mdina and Rabat, Dingli Cliffs, Marsaxlokk.",
+  "Day 3: Gozo day trip, Ġgantija, Dwejra Bay.",
+  "Day 4: Blue Lagoon, Three Cities ferry."
+ ]
+}

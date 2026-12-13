@@ -10,9 +10,9 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Deals">
 <meta name="robots" content="noindex">
-<meta name="description" content="Today's best travel deals from Chicago and Indianapolis.">
+<meta name="description" content="Daily travel deals from Chicago and Indianapolis, plus a trip planner and destination guides.">
 <title>Daily Deals</title>
-<meta name="claude:search" content="A phone-first daily travel deal feed: flights, vacation packages, hotels and cruises, filtered by home airport. Tap a deal for a live trip cost breakdown, destination guide, best months and booking links. Like a fare-alert app crossed with a travel magazine.">
+<meta name="claude:search" content="A phone-first, all-in-one travel companion for a couple flying from Chicago and Indianapolis: a daily feed of flight, hotel, package and cruise deals; a trip planner that ranks every destination by all-in cost for your dates, travelers and budget; and a trip builder with flight, hotel and rental-car options feeding a live total. Each of 211 destinations has a guide with when-to-go charts, real hotels, things to do, traveler forum summaries and one-tap booking links.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to deals</a>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="masthead" id="top">
   <div class="mast-row">
@@ -38,8 +38,8 @@
 </header>
 
 <main id="main" tabindex="-1">
-  <!-- TODAY -->
-  <section class="view" id="view-today" aria-label="Today's deals">
+  <!-- DEALS -->
+  <section class="view" id="view-deals" aria-label="Today's deals">
     <div id="hero"></div>
     <div class="tools">
       <label class="search">
@@ -63,28 +63,68 @@
     <div id="sentinel" aria-hidden="true"></div>
   </section>
 
-  <!-- EXPLORE -->
-  <section class="view" id="view-explore" hidden aria-label="Explore by region">
+  <!-- PLAN -->
+  <section class="view" id="view-plan" hidden aria-labelledby="planTitle">
     <div class="view-head">
-      <h2>Explore</h2>
-      <p>The cheapest deal to each place, grouped by part of the world.</p>
+      <h2 id="planTitle">Plan a trip</h2>
+      <p>Pick dates, a place or anywhere, and a budget. You get the all-in cost for flights, hotel, car and spending.</p>
     </div>
+    <div id="planRoot"></div>
+    <div id="planResults" aria-live="polite"></div>
+  </section>
+
+  <!-- EXPLORE -->
+  <section class="view" id="view-explore" hidden aria-labelledby="exploreTitle">
+    <div class="view-head">
+      <h2 id="exploreTitle">Explore</h2>
+      <p>Every destination, with a full guide: when to go, hotels, things to do and what travelers say.</p>
+    </div>
+    <div class="tools">
+      <label class="search">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span class="sr">Search destinations</span>
+        <input type="search" id="exploreSearch" placeholder="City, country or region" autocomplete="off" enterkeyhint="search">
+      </label>
+    </div>
+    <div class="seg seg-wide" id="exploreSort" role="radiogroup" aria-label="Sort destinations">
+      <button type="button" role="radio" data-v="region" aria-checked="true">By region</button>
+      <button type="button" role="radio" data-v="month" aria-checked="false">Best this month</button>
+      <button type="button" role="radio" data-v="cheap" aria-checked="false">Cheapest trip</button>
+    </div>
+    <p class="result-line" id="exploreLine" aria-live="polite"></p>
     <div id="explore"></div>
   </section>
 
   <!-- SAVED -->
-  <section class="view" id="view-saved" hidden aria-label="Saved deals">
+  <section class="view" id="view-saved" hidden aria-labelledby="savedTitle">
     <div class="view-head">
-      <h2>Saved</h2>
-      <p>Deals you've hearted. They stay here even after they drop off the daily list.</p>
+      <h2 id="savedTitle">Saved</h2>
+      <p>Trips you built and deals you hearted. Deals stay here even after they drop off the daily list.</p>
     </div>
+    <h3 class="sub-head">Trips</h3>
+    <div class="trip-list" id="savedTrips"></div>
+    <h3 class="sub-head">Deals</h3>
     <div class="deal-list" id="savedList"></div>
   </section>
 
-  <!-- HISTORY -->
-  <section class="view" id="view-history" hidden aria-label="Past days">
+  <!-- MORE -->
+  <section class="view" id="view-more" hidden aria-labelledby="moreTitle">
     <div class="view-head">
-      <h2>History</h2>
+      <h2 id="moreTitle">More</h2>
+    </div>
+    <div class="menu">
+      <button data-goto="history"><span>History<small>Earlier mornings' deal lists, 30 days back</small></span></button>
+      <button data-goto="sources"><span>Sources<small>Which deal feeds worked on this morning's run</small></span></button>
+      <button id="moreSettings"><span>Trip settings<small>Home airports, travelers, nights, hotel tier, appearance</small></span></button>
+    </div>
+    <div class="more-info" id="moreInfo"></div>
+  </section>
+
+  <!-- HISTORY -->
+  <section class="view" id="view-history" hidden aria-labelledby="historyTitle">
+    <button class="back-link" data-goto="more">More</button>
+    <div class="view-head">
+      <h2 id="historyTitle">History</h2>
       <p>Look back at what was on the board on an earlier morning.</p>
     </div>
     <label class="field">
@@ -96,9 +136,10 @@
   </section>
 
   <!-- SOURCES -->
-  <section class="view" id="view-sources" hidden aria-label="Sources">
+  <section class="view" id="view-sources" hidden aria-labelledby="sourcesTitle">
+    <button class="back-link" data-goto="more">More</button>
     <div class="view-head">
-      <h2>Sources</h2>
+      <h2 id="sourcesTitle">Sources</h2>
       <p>Which deal feeds came through on this morning's run.</p>
     </div>
     <div id="sources"></div>
@@ -106,17 +147,17 @@
 </main>
 
 <nav class="tabbar" aria-label="Sections">
-  <button data-tab="today" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 13.5l17-7-5 14-3.2-5.6z M12.3 14.9L20.5 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Today</span></button>
+  <button data-tab="deals" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 13.5l17-7-5 14-3.2-5.6z M12.3 14.9L20.5 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Deals</span></button>
+  <button data-tab="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M9 15l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plan</span></button>
   <button data-tab="explore"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 12h17M12 3.5c3 3 3 14 0 17M12 3.5c-3 3-3 14 0 17" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Explore</span></button>
   <button data-tab="saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0112 7.4 4.3 4.3 0 0119.5 10c0 5.4-7.5 10-7.5 10z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Saved</span><b class="badge" id="savedCount" hidden></b></button>
-  <button data-tab="history"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>History</span></button>
-  <button data-tab="sources"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18.5a1.5 1.5 0 100 .01M5 11a8 8 0 018 8M5 5a14 14 0 0114 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Sources</span></button>
+  <button data-tab="more"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="1.7" fill="currentColor"/><circle cx="12" cy="12" r="1.7" fill="currentColor"/><circle cx="18" cy="12" r="1.7" fill="currentColor"/></svg><span>More</span></button>
 </nav>
 
 <!-- Deal detail -->
 <div class="sheet sheet-full" id="detail" role="dialog" aria-modal="true" aria-labelledby="detailTitle" hidden>
   <div class="sheet-bar">
-    <button class="icon-btn" data-close aria-label="Close deal">
+    <button class="icon-btn" data-close aria-label="Back">
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </button>
     <div class="sheet-bar-actions">
@@ -125,6 +166,34 @@
     </div>
   </div>
   <div class="sheet-body" id="detailBody"></div>
+</div>
+
+<!-- Destination guide -->
+<div class="sheet sheet-full" id="guide" role="dialog" aria-modal="true" aria-labelledby="guideTitle" hidden>
+  <div class="sheet-bar sheet-bar-float">
+    <button class="icon-btn" data-close aria-label="Back">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="sheet-bar-actions">
+      <button class="pill-btn" id="guidePlanTop">Plan a trip</button>
+    </div>
+  </div>
+  <div id="guideBody"></div>
+</div>
+
+<!-- Trip builder -->
+<div class="sheet sheet-full" id="trip" role="dialog" aria-modal="true" aria-labelledby="tripTitle" hidden>
+  <div class="sheet-bar">
+    <button class="icon-btn" data-close aria-label="Back">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="sheet-bar-actions">
+      <button class="pill-btn" id="tripShare">Share</button>
+      <button class="pill-btn save-btn" id="tripSave" aria-pressed="false">Save trip</button>
+    </div>
+  </div>
+  <div class="sheet-body" id="tripBody"></div>
+  <div class="totalbar" id="totalbar"></div>
 </div>
 
 <!-- Settings -->
@@ -136,7 +205,7 @@
     <button class="pill-btn" data-close>Done</button>
   </div>
   <div class="setting">
-    <div class="setting-label"><span>Home airports</span><small>Deals leaving from these count as “from my airports”.</small></div>
+    <div class="setting-label"><span>Home airports</span><small>Deals leaving from these count as “from my airports”, and Plan searches from them.</small></div>
     <div class="airports" id="airportChips"></div>
     <form class="airport-add" id="airportForm">
       <label class="sr" for="airportInput">Add airport code</label>
@@ -166,5 +235,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
 <script src="app.js"></script>
+<script src="guide.js"></script>
+<script src="trip.js"></script>
 </body>
 </html>

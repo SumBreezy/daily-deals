@@ -1,0 +1,430 @@
+{
+ "wiki_title": "Brussels",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 43,
+   "lo_f": 34,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 46,
+   "lo_f": 34,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, gray"
+  },
+  {
+   "m": 3,
+   "hi_f": 52,
+   "lo_f": 37,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, early spring"
+  },
+  {
+   "m": 4,
+   "hi_f": 58,
+   "lo_f": 40,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, Easter, tulips"
+  },
+  {
+   "m": 5,
+   "hi_f": 65,
+   "lo_f": 46,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm and bright"
+  },
+  {
+   "m": 6,
+   "hi_f": 69,
+   "lo_f": 50,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm, long days"
+  },
+  {
+   "m": 7,
+   "hi_f": 73,
+   "lo_f": 54,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm, quieter weekends"
+  },
+  {
+   "m": 8,
+   "hi_f": 73,
+   "lo_f": 54,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm, locals on holiday"
+  },
+  {
+   "m": 9,
+   "hi_f": 67,
+   "lo_f": 50,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, back to life"
+  },
+  {
+   "m": 10,
+   "hi_f": 58,
+   "lo_f": 45,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, fall colors"
+  },
+  {
+   "m": 11,
+   "hi_f": 49,
+   "lo_f": 39,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 1,
+   "note": "Gray, cheap, Christmas soon"
+  },
+  {
+   "m": 12,
+   "hi_f": 44,
+   "lo_f": 35,
+   "rain_days": 18,
+   "crowds": 3,
+   "price": 2,
+   "note": "Christmas market, festive"
+  }
+ ],
+ "when_to_go": "May-June and September are the best: mild and bright with open terraces. Winter is cold and gray but the Christmas market and Winter Wonders are charming, and prices are low. July-August are quieter in the city since locals leave, but day trips to Bruges are crowded.",
+ "events": [
+  {
+   "name": "Brussels Flower Carpet",
+   "month": 8,
+   "note": "Biennial (even years) carpet of begonias on Grand-Place"
+  },
+  {
+   "name": "Ommegang",
+   "month": 7,
+   "note": "Medieval pageant on the Grand-Place, early July"
+  },
+  {
+   "name": "Winter Wonders",
+   "month": 12,
+   "note": "Christmas market and light show"
+  },
+  {
+   "name": "Brussels Jazz Weekend",
+   "month": 5,
+   "note": "Free concerts around the city"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Jacques Brel Youth Hostel",
+   "area": "City center",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    30,
+    110
+   ],
+   "known_for": "Reliable hostel near Botanique and the center with private rooms.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "ibis Brussels Off Grand Place",
+   "area": "Grand-Place area",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Chain hotel a short walk from Grand-Place and the central station.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Motel One Brussels",
+   "area": "City center",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Modern, compact rooms and a good bar near Grand-Place.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Floris Arlequin Grand Place",
+   "area": "Grand-Place area",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    130,
+    240
+   ],
+   "known_for": "Small hotel on a lively restaurant street near the Grand-Place.",
+   "good_for": [
+    "walkable",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Hotel Amigo",
+   "area": "Grand-Place area",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Rocco Forte hotel behind the Grand-Place, with Flemish-influenced decor.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Metropole",
+   "area": "Place de Brouckere",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    230,
+    420
+   ],
+   "known_for": "Belle Epoque grand hotel with a famous cafe on a central square.",
+   "good_for": [
+    "luxury",
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Sofitel Brussels Le Louise",
+   "area": "Avenue Louise",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    230,
+    430
+   ],
+   "known_for": "French-style luxury hotel in the Louise shopping district.",
+   "good_for": [
+    "luxury",
+    "business"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Amsterdam or Paris",
+   "Lufthansa via Frankfurt",
+   "Air France via Paris",
+   "KLM via Amsterdam"
+  ],
+  "typical_duration_h": 9,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "United flies Chicago-Brussels nonstop (it may be seasonal, so confirm for your dates). Brussels Airport (BRU) is close to the center; Charleroi (CRL) is a budget-airline airport about an hour away and only worth it if the fare saving is large."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Brussels and the Flemish cities are well connected by trains; a car is a hassle.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 65,
+   "suv": 100,
+   "minivan": 135
+  },
+  "notes": "Belgium drives on the right; low-emission zones apply in Brussels and Antwerp, and parking in the center is scarce. Tolls are minimal.",
+  "alternatives": "Metro, trams, buses; SNCB/NMBS trains to Bruges, Ghent and Antwerp (all around 30 to 60 minutes)."
+ },
+ "things_to_do": [
+  {
+   "name": "Grand-Place",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Go at night when it's lit; mornings for photos."
+  },
+  {
+   "name": "Bruges day trip",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 8,
+   "tip": "Trains twice an hour; stay a night if you can."
+  },
+  {
+   "name": "Ghent day trip",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 6,
+   "tip": "Quieter than Bruges with canals and a great food scene."
+  },
+  {
+   "name": "Atomium",
+   "type": "sight",
+   "cost_usd": 18,
+   "time_h": 1.5,
+   "tip": "Panoramic views; avoid crowds with an online ticket."
+  },
+  {
+   "name": "Musical Instruments Museum (MIM)",
+   "type": "museum",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Rooftop cafe with good city views."
+  },
+  {
+   "name": "Magritte Museum",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Fans of surrealism will love it."
+  },
+  {
+   "name": "Belgian chocolate tasting",
+   "type": "food",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Visit Pierre Marcolini, Neuhaus and Mary near Sablon."
+  },
+  {
+   "name": "Belgian beer tasting",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Try Cantillon brewery or Delirium Cafe."
+  },
+  {
+   "name": "Manneken Pis and Jeanneke Pis",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.25,
+   "tip": "Quick sights; smaller than you expect."
+  },
+  {
+   "name": "Cinquantenaire Park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Park with a triumphal arch and museums."
+  },
+  {
+   "name": "Waterloo battlefield",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Short bus or train from the city."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Frites with mayonnaise",
+   "where": "Maison Antoine or Fritland",
+   "cost_usd": 5
+  },
+  {
+   "name": "Moules-frites",
+   "where": "Chez Leon or Aux Armes de Bruxelles",
+   "cost_usd": 24
+  },
+  {
+   "name": "Liege or Brussels waffles",
+   "where": "Maison Dandoy or Mokafe",
+   "cost_usd": 5
+  },
+  {
+   "name": "Chocolate pralines",
+   "where": "Pierre Marcolini, Mary or Neuhaus",
+   "cost_usd": 10
+  },
+  {
+   "name": "Carbonnade flamande",
+   "where": "Nüetnigenough",
+   "cost_usd": 20
+  },
+  {
+   "name": "Belgian beer",
+   "where": "Cafe Moeder Lambic or A la Mort Subite",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "Brussels' core is walkable, with trams and metro for longer hops (about 2.60 euro single). The airport train to Brussels Central takes about 20 minutes and costs about 11 euro; taxis are about 50 euro. Trains to Bruges, Ghent and Antwerp are fast and frequent.",
+ "airport_transfer_usd": 14,
+ "safety": "Brussels is generally safe, but pickpockets are active around Grand-Place, the Gare du Midi and the metro. The area near Gare du Nord and Gare du Midi can feel rough at night, so use caution there.",
+ "traveler_digest": {
+  "loved": [
+   "Beer, chocolate and waffles",
+   "Grand-Place at night",
+   "Easy day trips to Bruges and Ghent",
+   "Art Nouveau and comic-strip murals"
+  ],
+  "complaints": [
+   "Gritty areas around the stations",
+   "Grand-Place is touristy",
+   "Rain and gray weather",
+   "Some trains can be delayed or strike-affected"
+  ],
+  "tips": [
+   "Base here and day-trip to Bruges and Ghent",
+   "Eat outside the Rue des Bouchers tourist strip",
+   "Book Atomium online",
+   "Try beer in local cafes"
+  ],
+  "skip": [
+   "Rue des Bouchers restaurants",
+   "Overpaying for chocolate near the Grand-Place"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Grand-Place, Sablon chocolate, Magritte Museum, dinner in the Marolles.",
+  "Day 2: Bruges day trip: canals, belfry and beer.",
+  "Day 3: Ghent day trip or Atomium and Cinquantenaire.",
+  "Day 4: Beer tasting at Cantillon and fries before heading home."
+ ],
+ "slug": "brussels-belgium",
+ "updated": "2026-12",
+ "threads": []
+}

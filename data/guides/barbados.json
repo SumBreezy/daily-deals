@@ -1,0 +1,426 @@
+{
+ "slug": "barbados",
+ "updated": "2026-12",
+ "wiki_title": "Barbados",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 85,
+   "lo_f": 74,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny; high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 85,
+   "lo_f": 74,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holetown Festival; peak rates"
+  },
+  {
+   "m": 3,
+   "hi_f": 86,
+   "lo_f": 74,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry; spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 87,
+   "lo_f": 75,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Easter and Oistins Fish Festival"
+  },
+  {
+   "m": 5,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, wetter; shoulder deals"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy season starts; cheaper"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wet; Crop Over begins"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "Crop Over climax; hot, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak rain and storms; cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy; food festival"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wet; fewer visitors"
+  },
+  {
+   "m": 12,
+   "hi_f": 85,
+   "lo_f": 75,
+   "rain_days": 15,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak; book early"
+  }
+ ],
+ "when_to_go": "December to April is the dry season with the best weather and highest prices. Barbados is on the southern edge of the hurricane belt, so storms are rarer than elsewhere but the wet season (June to November) is humid and rainy. Crop Over in July and early August is a cultural highlight with big crowds.",
+ "events": [
+  {
+   "name": "Holetown Festival",
+   "month": 2,
+   "note": "Week of music and crafts marking the island's English settlement"
+  },
+  {
+   "name": "Oistins Fish Festival",
+   "month": 4,
+   "note": "Easter weekend fish fry and boat races"
+  },
+  {
+   "name": "Crop Over",
+   "month": 8,
+   "note": "Month-long carnival ending with Grand Kadooment on the first Monday of August"
+  },
+  {
+   "name": "Barbados Food and Rum Festival",
+   "month": 10,
+   "note": "Island-wide food and rum events"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Dover Beach Hotel",
+   "area": "St. Lawrence Gap",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    230
+   ],
+   "known_for": "Simple beachfront hotel on the lively south coast, near restaurants and nightlife.",
+   "good_for": [
+    "value",
+    "nightlife",
+    "beach"
+   ]
+  },
+  {
+   "name": "Coconut Court Beach Hotel",
+   "area": "Hastings",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    240
+   ],
+   "known_for": "Casual beachfront hotel just outside Bridgetown with a pool.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Accra Beach Hotel & Spa",
+   "area": "Rockley",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Beachfront hotel on the south coast with pool and spa.",
+   "good_for": [
+    "beach",
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "Turtle Beach by Elegant Hotels",
+   "area": "Dover",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    320,
+    540
+   ],
+   "known_for": "All-suite, all-inclusive resort on Dover Beach with a pool and watersports.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Coral Reef Club",
+   "area": "Holetown",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    600,
+    1100
+   ],
+   "known_for": "Classic, elegant west-coast hotel with gardens and a private beach.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "The Crane Resort",
+   "area": "Crane Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Cliff-top resort above Crane Beach with suites and a pool.",
+   "good_for": [
+    "views",
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Sandy Lane",
+   "area": "Holetown",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    1000,
+    2500
+   ],
+   "known_for": "Barbados's most famous luxury resort with golf and spa.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Charlotte",
+   "Delta via Atlanta",
+   "JetBlue via New York",
+   "United via Newark"
+  ],
+  "typical_duration_h": 8.5,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "No nonstops from Chicago; typical routes connect via Miami, Atlanta or New York. If a seasonal nonstop appears, it may be cheaper; verify on Google Flights. Departure tax is included in the fare."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Buses are cheap and frequent, but a car helps explore the east coast and interior; driving is on the left.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 75,
+   "suv": 95,
+   "minivan": 125
+  },
+  "notes": "Drive on the left. A local driving permit is required (about $5 from the rental company). Roads are narrow with potholes and roundabouts. Barbadians drive fast, and parking near beaches is tight.",
+  "alternatives": "ZR minibuses and public buses (cheap), taxis, and tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Harrison's Cave",
+   "type": "sight",
+   "cost_usd": 30,
+   "time_h": 1.5,
+   "tip": "Tram tour through a crystalline limestone cave."
+  },
+  {
+   "name": "Swim with turtles off Carlisle Bay",
+   "type": "tour",
+   "cost_usd": 75,
+   "time_h": 3,
+   "tip": "Catamaran trips with snorkelling over wrecks and turtles."
+  },
+  {
+   "name": "Oistins Friday fish fry",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Lively weekly fish fry with local food and music."
+  },
+  {
+   "name": "Bathsheba coast and Soup Bowl",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Wild Atlantic coast popular with surfers."
+  },
+  {
+   "name": "Mount Gay Rum Distillery tour",
+   "type": "tour",
+   "cost_usd": 20,
+   "time_h": 1.5,
+   "tip": "Historic rum distillery with tastings."
+  },
+  {
+   "name": "Crane Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Pink sand beach with big waves; swim with care."
+  },
+  {
+   "name": "Andromeda Botanic Gardens",
+   "type": "sight",
+   "cost_usd": 12,
+   "time_h": 1.5,
+   "tip": "Tropical gardens on the east coast."
+  },
+  {
+   "name": "Bridgetown and Garrison UNESCO site",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Historic district with Garrison savannah and George Washington House."
+  },
+  {
+   "name": "Gun Hill Signal Station",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 1,
+   "tip": "Views and a historic signal station."
+  },
+  {
+   "name": "Surf lesson at Freights Bay or Soup Bowl",
+   "type": "outdoors",
+   "cost_usd": 65,
+   "time_h": 2,
+   "tip": "Surf instruction for beginners at Freights Bay."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Cou-cou and flying fish",
+   "where": "Local restaurants like The Cove or Cuz's Fish Shack",
+   "cost_usd": 20
+  },
+  {
+   "name": "Fish cutters (sandwich)",
+   "where": "Cuz's Fish Shack in Carlisle Bay",
+   "cost_usd": 8
+  },
+  {
+   "name": "Macaroni pie and rice and peas",
+   "where": "Local diners",
+   "cost_usd": 10
+  },
+  {
+   "name": "Rum punch and Banks beer",
+   "where": "Rum shops",
+   "cost_usd": 5
+  },
+  {
+   "name": "Barbadian pepperpot",
+   "where": "Local restaurants",
+   "cost_usd": 15
+  },
+  {
+   "name": "Fine dining",
+   "where": "Holetown restaurants",
+   "cost_usd": 90
+  }
+ ],
+ "getting_around": "From Grantley Adams International, a taxi to the south coast costs about $20-30 and to the west coast about $35-50 (fixed rates). Public blue buses and yellow minibuses ZR are cheap, around $2, and reach most areas. A rental car is useful for the east and interior.",
+ "airport_transfer_usd": 30,
+ "safety": "Barbados is generally safe, but petty theft occurs, so lock your car and don't leave valuables on beaches. Beware of strong currents on the Atlantic east coast and avoid swimming there.",
+ "traveler_digest": {
+  "loved": [
+   "Friendly locals and rich culture",
+   "West coast calm beaches and south coast value",
+   "Oistins Friday fish fry",
+   "Variety: surf, history and rum"
+  ],
+  "complaints": [
+   "High prices for hotels and meals",
+   "Wet and humid summers",
+   "Public transport can be crowded and hot",
+   "Seaweed on east and south beaches in some seasons"
+  ],
+  "tips": [
+   "Stay on the south coast for value and nightlife, west for calm beaches",
+   "Use buses for cheap local travel",
+   "Book Oistins and turtle trips ahead",
+   "Visit shoulder season for deals"
+  ],
+  "skip": [
+   "Skip swimming at Bathsheba",
+   "Skip high-priced resorts if you only plan day tours"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, south coast beach and dinner in St. Lawrence Gap",
+  "Day 2: Bridgetown and Garrison, Carlisle Bay turtle snorkel",
+  "Day 3: Harrison's Cave, Gun Hill, Mount Gay rum tour",
+  "Day 4: Bathsheba and Crane Beach, Oistins Friday fish fry",
+  "Day 5: West coast beach day in Holetown"
+ ]
+}

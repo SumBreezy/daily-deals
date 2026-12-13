@@ -1,0 +1,414 @@
+{
+ "wiki_title": "Bogotá",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 67,
+   "lo_f": 48,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 2,
+   "note": "Dry and sunny, busy"
+  },
+  {
+   "m": 2,
+   "hi_f": 67,
+   "lo_f": 49,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Driest season"
+  },
+  {
+   "m": 3,
+   "hi_f": 67,
+   "lo_f": 50,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Showers start"
+  },
+  {
+   "m": 4,
+   "hi_f": 66,
+   "lo_f": 51,
+   "rain_days": 17,
+   "crowds": 3,
+   "price": 2,
+   "note": "Wet; Semana Santa busy"
+  },
+  {
+   "m": 5,
+   "hi_f": 66,
+   "lo_f": 51,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, quiet"
+  },
+  {
+   "m": 6,
+   "hi_f": 65,
+   "lo_f": 50,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild and cloudy"
+  },
+  {
+   "m": 7,
+   "hi_f": 64,
+   "lo_f": 49,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Drier, local holidays"
+  },
+  {
+   "m": 8,
+   "hi_f": 65,
+   "lo_f": 49,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Breezy, kite season"
+  },
+  {
+   "m": 9,
+   "hi_f": 66,
+   "lo_f": 49,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, cheaper"
+  },
+  {
+   "m": 10,
+   "hi_f": 66,
+   "lo_f": 50,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wettest month"
+  },
+  {
+   "m": 11,
+   "hi_f": 66,
+   "lo_f": 50,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 66,
+   "lo_f": 49,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry again, holiday rush"
+  }
+ ],
+ "when_to_go": "December to March and July to August are the driest windows. Bogotá is cool and cloudy year-round at 8,660 ft, so pack layers and a rain jacket in any month. October and November are wettest; you can still go, and prices are lower.",
+ "events": [
+  {
+   "name": "Rock al Parque",
+   "month": 10,
+   "note": "Free big outdoor rock festival; dates move"
+  },
+  {
+   "name": "Festival Iberoamericano de Teatro",
+   "month": 3,
+   "note": "Every two years; huge street theater program"
+  },
+  {
+   "name": "Semana Santa",
+   "month": 4,
+   "note": "Quiet city, crowds leave; some closures"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "ibis Bogotá Museo",
+   "area": "Centro Internacional",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    45,
+    70
+   ],
+   "known_for": "Basic chain hotel by the Museo Nacional with easy transit.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel Casa Deco",
+   "area": "Chapinero Alto",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    60,
+    95
+   ],
+   "known_for": "Converted house in a lively neighborhood with easy access to restaurants.",
+   "good_for": [
+    "value",
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Click Clack Hotel Bogotá",
+   "area": "Chapinero",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    110,
+    170
+   ],
+   "known_for": "Trendy design hotel with a famed rooftop bar and busy social scene.",
+   "good_for": [
+    "nightlife",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Hilton Bogotá",
+   "area": "Zona Rosa / Chicó",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    160
+   ],
+   "known_for": "Dependable big-brand stay in a safe, restaurant-filled northern district.",
+   "good_for": [
+    "business",
+    "families"
+   ]
+  },
+  {
+   "name": "Hotel de la Ópera",
+   "area": "La Candelaria",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    150,
+    230
+   ],
+   "known_for": "Colonial-era buildings combined with a modern tower beside Teatro Colón.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Four Seasons Casa Medina",
+   "area": "Zona Rosa / Chicó",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    220,
+    350
+   ],
+   "known_for": "Restored 1946 mansion with luxurious rooms and good service.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "JW Marriott Bogotá",
+   "area": "Zona T / Chicó",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    280
+   ],
+   "known_for": "Polished high-rise next to shopping and some of the city's best restaurants.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "United via Houston",
+   "Avianca via a US hub",
+   "Delta via Atlanta"
+  ],
+  "typical_duration_h": 9,
+  "cheapest_months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   7
+  ],
+  "booking_tip": "No nonstop I could confirm from Chicago or Indianapolis; book connections via Miami, Houston or Atlanta. Colombia flights spike over Christmas and New Year. Midweek departures save $100+."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Traffic is heavy and taxis and ride-hailing are cheap; day trips are easily done via tours.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 48,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Drive on the right. Traffic is slow and pico y placa restricts cars by plate number on set days. Parking costs extra and theft from cars is common.",
+  "alternatives": "Uber/DiDi/inDrive and yellow cabs via apps, TransMilenio buses, the Monserrate cable car and tours for Zipaquirá."
+ },
+ "things_to_do": [
+  {
+   "name": "Monserrate",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 2.5,
+   "tip": "Funicular or cable car; go on a clear morning and avoid Sundays when it is busy."
+  },
+  {
+   "name": "Museo del Oro",
+   "type": "museum",
+   "cost_usd": 1,
+   "time_h": 2,
+   "tip": "Pre-Columbian gold collection, extremely cheap; closed Mondays."
+  },
+  {
+   "name": "La Candelaria walk and Plaza de Bolívar",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Street art and colonial blocks; stick to daytime and main streets."
+  },
+  {
+   "name": "Botero Museum",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Free; Botero's paintings and a small art collection in one stop."
+  },
+  {
+   "name": "Zipaquirá Salt Cathedral",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 5,
+   "tip": "Underground cathedral in a salt mine about 1 hour north; go with a tour or Tren de la Sabana."
+  },
+  {
+   "name": "Graffiti tour",
+   "type": "tour",
+   "cost_usd": 20,
+   "time_h": 2.5,
+   "tip": "Walking tour with local artists, often by donation; good history intro."
+  },
+  {
+   "name": "Usaquén Sunday market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "Crafts, street food and cafes; stay for lunch."
+  },
+  {
+   "name": "Andrés Carne de Res (Chía)",
+   "type": "nightlife",
+   "cost_usd": 35,
+   "time_h": 4,
+   "tip": "Huge theatrical restaurant-party; reserve and use a ride-hail."
+  },
+  {
+   "name": "Ciclovía",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Main roads closed to cars Sundays and holidays; rent a bike."
+  },
+  {
+   "name": "Parque Simón Bolívar and Jardín Botánico",
+   "type": "outdoors",
+   "cost_usd": 3,
+   "time_h": 2,
+   "tip": "Big green spaces for a slow afternoon."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Ajiaco santafereño",
+   "where": "La Puerta Falsa or Restaurante Ajiaco y Mondongo",
+   "cost_usd": 8
+  },
+  {
+   "name": "Tamales and chocolate santafereño",
+   "where": "La Puerta Falsa, La Candelaria",
+   "cost_usd": 6
+  },
+  {
+   "name": "Bandeja paisa or modern Colombian tasting",
+   "where": "Leo Cocina y Cava or Abasto",
+   "cost_usd": 22
+  },
+  {
+   "name": "Fresh fruit at Paloquemao market",
+   "where": "Plaza de Mercado Paloquemao",
+   "cost_usd": 5
+  },
+  {
+   "name": "Coffee flight",
+   "where": "Azahar or Amor Perfecto cafes",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "Ride-hailing apps (Uber, DiDi, inDrive) and taxis via app are the easiest and cost a few dollars per ride; avoid hailing on the street at night. TransMilenio buses are cheap but crowded. Taxi from El Dorado to the center is about $8-15 depending on your destination and traffic.",
+ "airport_transfer_usd": 12,
+ "safety": "Stay in Chapinero, Zona G, Usaquén, Chicó and Candelaria in daylight, and use ride-hailing at night. Common problems are phone snatching, 'express kidnapping' by unmarked taxis and drink spiking; do not leave drinks unattended and do not flash phones.",
+ "traveler_digest": {
+  "loved": [
+   "Great coffee, food and museums for the price",
+   "Friendly locals and a dynamic art and street art scene",
+   "Cheap and fast ride-hailing; Ciclovía on Sundays"
+  ],
+  "complaints": [
+   "Traffic jams make short trips slow",
+   "Cool, grey weather can surprise people expecting tropical Colombia",
+   "Altitude headaches the first day or two",
+   "Some neighborhoods feel rough after dark"
+  ],
+  "tips": [
+   "Use apps instead of hailing taxis",
+   "Do Monserrate early and take it easy at altitude",
+   "Pack a rain shell any month"
+  ],
+  "skip": [
+   "Wandering far from the main tourist districts at night",
+   "Booking too many days; 3-4 is plenty"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive, rest at altitude, dinner in Zona G or Usaquén.",
+  "Day 2: Monserrate early, Museo del Oro, La Candelaria and Botero Museum.",
+  "Day 3: Day trip to Zipaquirá Salt Cathedral and Guatavita or return for the evening.",
+  "Day 4: Graffiti tour, Paloquemao market, coffee tasting and dinner in Chapinero.",
+  "Day 5: Sunday: Ciclovía and Usaquén market, then depart."
+ ],
+ "slug": "bogota-colombia",
+ "updated": "2026-12",
+ "threads": []
+}

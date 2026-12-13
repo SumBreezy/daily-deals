@@ -1,0 +1,414 @@
+{
+ "slug": "martinique",
+ "updated": "2026-12",
+ "wiki_title": "Martinique",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 84,
+   "lo_f": 73,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry season, busy"
+  },
+  {
+   "m": 2,
+   "hi_f": 84,
+   "lo_f": 73,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Carnival, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 85,
+   "lo_f": 73,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and breezy"
+  },
+  {
+   "m": 4,
+   "hi_f": 86,
+   "lo_f": 74,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easter break"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 75,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Showers begin"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, quiet, cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "French school holidays"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "French holidays, humid"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane peak"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane peak, cheapest"
+  },
+  {
+   "m": 11,
+   "hi_f": 86,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rain easing"
+  },
+  {
+   "m": 12,
+   "hi_f": 85,
+   "lo_f": 74,
+   "rain_days": 16,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak"
+  }
+ ],
+ "when_to_go": "December to April is dry and busiest; Carnival in February is a highlight. July and August see French vacationers and warm seas. September to October is hurricane peak and quiet.",
+ "events": [
+  {
+   "name": "Carnaval de Martinique",
+   "month": 2,
+   "note": "Sunday to Ash Wednesday; parades, vidés, costumes"
+  },
+  {
+   "name": "Tour de Martinique des Yoles Rondes",
+   "month": 8,
+   "note": "Traditional sailing boats race around the island"
+  },
+  {
+   "name": "Fête du Rhum",
+   "month": 12,
+   "note": "Local rum events; check dates"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hôtel Squash",
+   "area": "Fort-de-France",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Simple hotel in the capital's Bellevue area, handy for city sights.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hôtel La Pagerie",
+   "area": "Trois-Îlets",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    170
+   ],
+   "known_for": "Pool hotel close to marina and ferry to Fort-de-France.",
+   "good_for": [
+    "value",
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "Karibea Sainte-Luce Hotel",
+   "area": "Sainte-Luce",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Beachside hotel in the south with sea views and a pool.",
+   "good_for": [
+    "beach",
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hôtel Bakoua Martinique MGallery",
+   "area": "Pointe du Bout",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Hillside beach resort facing Fort-de-France bay.",
+   "good_for": [
+    "views",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Habitation Lagrange",
+   "area": "Le Marigot",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Restored plantation house in the north Atlantic side.",
+   "good_for": [
+    "quiet",
+    "foodies",
+    "couples"
+   ]
+  },
+  {
+   "name": "Cap Est Lagoon Resort & Spa",
+   "area": "Le François",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Bungalow-style luxury resort on the east coast with a spa.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Club Med Buccaneer's Creek",
+   "area": "Sainte-Anne",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Club Med all-inclusive on a beach in the far south.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "Air France via Paris (long)",
+   "Air Canada via Montreal",
+   "Delta via Atlanta"
+  ],
+  "typical_duration_h": 10.5,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   7
+  ],
+  "booking_tip": "No Chicago nonstops that I could confirm. Most connect via Miami or Montreal; pricing often spikes around French school holidays."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Beaches, rum distilleries and the rainforest are spread out and public transport is limited.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 75,
+   "minivan": 95
+  },
+  "notes": "Drive on the right; French road rules. US license is accepted for short stays but check with the agency. Roads are narrow and winding; Fort-de-France traffic is heavy. Manual transmission is common, request automatic early.",
+  "alternatives": "Ferries from Fort-de-France to Trois-Îlets, collective taxis (TCSP) and taxis."
+ },
+ "things_to_do": [
+  {
+   "name": "Mount Pelée",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Active volcano; hike early, clouds roll in."
+  },
+  {
+   "name": "Saint-Pierre and the volcano museum",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 2,
+   "tip": "Town destroyed in 1902; ruins and museum."
+  },
+  {
+   "name": "Habitation Clément",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Rhum agricole distillery and gardens."
+  },
+  {
+   "name": "Anses d'Arlet",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Calm bays with good snorkeling and a village feel."
+  },
+  {
+   "name": "Jardin de Balata",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Tropical botanical garden with a canopy walkway."
+  },
+  {
+   "name": "Gorges de la Falaise",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Canyon river walk to a waterfall."
+  },
+  {
+   "name": "Les Salines beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Famous white-sand beach in the south; busy on weekends."
+  },
+  {
+   "name": "Fort-de-France market and cathedral",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Covered market, Schoelcher Library."
+  },
+  {
+   "name": "Diamond Rock catamaran",
+   "type": "tour",
+   "cost_usd": 85,
+   "time_h": 4,
+   "tip": "Sailing past the rock with snorkeling stops."
+  },
+  {
+   "name": "Trace des Jésuites",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Rainforest road with viewpoints."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Accras de morue",
+   "where": "Roadside stands and restaurants",
+   "cost_usd": 6
+  },
+  {
+   "name": "Colombo de poulet",
+   "where": "Local Creole restaurants",
+   "cost_usd": 16
+  },
+  {
+   "name": "Rhum agricole",
+   "where": "Distilleries like Clément",
+   "cost_usd": 8
+  },
+  {
+   "name": "Poisson grillé",
+   "where": "Beach restaurants in Les Anses d'Arlet",
+   "cost_usd": 22
+  }
+ ],
+ "getting_around": "From Aimé Césaire airport, a taxi to Fort-de-France is about US$40-50 and to Trois-Îlets about US$55; a rental car is the usual choice. Ferries cross the bay from Fort-de-France to Trois-Îlets and Anse Mitan for a few euros.",
+ "airport_transfer_usd": 45,
+ "safety": "Martinique is part of France with generally safe tourist areas, though car break-ins at beaches occur. Strong currents at Atlantic beaches; ignore touts and pay taxis metered or pre-agreed fare.",
+ "traveler_digest": {
+  "loved": [
+   "French food and pastries in the Caribbean",
+   "Green, mountainous scenery",
+   "Rum distilleries",
+   "Less touristy than other islands"
+  ],
+  "complaints": [
+   "Limited English spoken",
+   "Strikes and traffic jams",
+   "Expensive compared with other islands",
+   "Roads are winding"
+  ],
+  "tips": [
+   "Learn basic French",
+   "Pre-book an automatic car",
+   "Check opening hours; many places close at midday",
+   "Euro is used, not US dollars"
+  ],
+  "skip": [
+   "Most of Fort-de-France at night",
+   "Peak hurricane season"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, pick up car, Trois-Îlets.",
+  "Day 2: Anses d'Arlet beaches and lunch.",
+  "Day 3: Saint-Pierre, Mount Pelée, Balata.",
+  "Day 4: Habitation Clément and Atlantic coast.",
+  "Day 5: Les Salines and Sainte-Anne."
+ ]
+}

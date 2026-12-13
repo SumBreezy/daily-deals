@@ -1,0 +1,467 @@
+{
+ "slug": "seattle-usa",
+ "updated": "2026-12",
+ "wiki_title": "Seattle",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 48,
+   "lo_f": 38,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Gray, wet and cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 51,
+   "lo_f": 38,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, mild"
+  },
+  {
+   "m": 3,
+   "hi_f": 55,
+   "lo_f": 40,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool and showery"
+  },
+  {
+   "m": 4,
+   "hi_f": 60,
+   "lo_f": 43,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring blooms, tulips nearby"
+  },
+  {
+   "m": 5,
+   "hi_f": 67,
+   "lo_f": 48,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, getting sunny"
+  },
+  {
+   "m": 6,
+   "hi_f": 72,
+   "lo_f": 53,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, long days, cruises start"
+  },
+  {
+   "m": 7,
+   "hi_f": 79,
+   "lo_f": 57,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, dry, peak season"
+  },
+  {
+   "m": 8,
+   "hi_f": 79,
+   "lo_f": 57,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, dry, busiest"
+  },
+  {
+   "m": 9,
+   "hi_f": 73,
+   "lo_f": 52,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Beautiful, crowds thin"
+  },
+  {
+   "m": 10,
+   "hi_f": 62,
+   "lo_f": 47,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rain returns, cheaper"
+  },
+  {
+   "m": 11,
+   "hi_f": 53,
+   "lo_f": 42,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark, rainy"
+  },
+  {
+   "m": 12,
+   "hi_f": 48,
+   "lo_f": 38,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "Gray, holiday lights"
+  }
+ ],
+ "when_to_go": "July through September is the sweet spot: dry, bright and warm, with long daylight. June can be cool, and spring has flowers but showers. Winter is dark and wet but cheap; cruise season (May-Sept) raises prices.",
+ "events": [
+  {
+   "name": "Seafair",
+   "month": 7,
+   "note": "Summer festival with Blue Angels; hotels fill"
+  },
+  {
+   "name": "Seattle Pride",
+   "month": 6,
+   "note": "Big parade in late June"
+  },
+  {
+   "name": "Bumbershoot",
+   "month": 9,
+   "note": "Music festival at Seattle Center, Labor Day weekend"
+  },
+  {
+   "name": "Skagit Valley Tulip Festival",
+   "month": 4,
+   "note": "Fields an hour north in April"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Fairmont Olympic Hotel",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    520
+   ],
+   "known_for": "Historic 1924 hotel with luxury service.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Four Seasons Hotel Seattle",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    400,
+    650
+   ],
+   "known_for": "Luxury hotel near the waterfront with a pool.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Thompson Seattle",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Stylish hotel close to Pike Place with rooftop views.",
+   "good_for": [
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Andra",
+   "area": "Belltown",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Scandinavian-style boutique hotel near the Space Needle and Pike Place.",
+   "good_for": [
+    "couples",
+    "foodies"
+   ]
+  },
+  {
+   "name": "The State Hotel",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Boutique hotel near the Seattle Art Museum.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Ace Hotel Seattle",
+   "area": "Belltown",
+   "tier": "budget",
+   "style": "design",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Design hotel with shared-bath rooms and a chic vibe.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Green Tortoise Hostel",
+   "area": "Pike Place",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    150
+   ],
+   "known_for": "Social hostel steps from Pike Place Market.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hyatt Regency Seattle",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Big, reliable hotel near the convention center.",
+   "good_for": [
+    "business",
+    "value"
+   ]
+  },
+  {
+   "name": "Kimpton Hotel Monaco Seattle",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Stylish and pet-friendly hotel near the waterfront.",
+   "good_for": [
+    "couples",
+    "foodies"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Alaska",
+    "Delta"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "Alaska",
+    "Delta"
+   ]
+  },
+  "common_connections": [
+   "Delta via Minneapolis",
+   "Alaska via Portland",
+   "United via Denver"
+  ],
+  "typical_duration_h": 5.0,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   10,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "booking_tip": "Fares spike in summer; Alaska and Delta are strong. IND nonstop options vary seasonally; I'm not certain."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Downtown, Capitol Hill and Belltown are walkable, but Mount Rainier and the Olympic Peninsula need a car.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 125
+  },
+  "notes": "Parking downtown costs $30-50 a night. Traffic on I-5 is heavy. Mount Rainier's Paradise road may close in winter; carry chains.",
+  "alternatives": "Link light rail, buses, monorail, water taxis and ferries, rideshare."
+ },
+ "things_to_do": [
+  {
+   "name": "Pike Place Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Go early; watch fish throwing and visit the original Starbucks."
+  },
+  {
+   "name": "Space Needle",
+   "type": "sight",
+   "cost_usd": 40,
+   "time_h": 1.5,
+   "tip": "Book sunset; ticket also covers Chihuly Garden and Glass in combos."
+  },
+  {
+   "name": "Chihuly Garden and Glass",
+   "type": "museum",
+   "cost_usd": 35,
+   "time_h": 1.5,
+   "tip": "Glass sculptures under the Needle."
+  },
+  {
+   "name": "Washington State Ferry to Bainbridge Island",
+   "type": "outdoors",
+   "cost_usd": 10,
+   "time_h": 3,
+   "tip": "Round trip for foot passengers is about $10; great views."
+  },
+  {
+   "name": "Mount Rainier National Park",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 9,
+   "tip": "Plan a full day; Paradise has wildflowers in July."
+  },
+  {
+   "name": "Museum of Pop Culture",
+   "type": "museum",
+   "cost_usd": 32,
+   "time_h": 2.5,
+   "tip": "Fun music and pop culture exhibits."
+  },
+  {
+   "name": "Seattle Great Wheel and waterfront",
+   "type": "family",
+   "cost_usd": 18,
+   "time_h": 1,
+   "tip": "Pair with the aquarium and a fish and chips lunch."
+  },
+  {
+   "name": "Discovery Park and Alki Beach",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Lighthouse and city skyline from West Seattle."
+  },
+  {
+   "name": "Underground Tour",
+   "type": "tour",
+   "cost_usd": 22,
+   "time_h": 1.5,
+   "tip": "Quirky history walk under Pioneer Square."
+  },
+  {
+   "name": "Fremont and Ballard",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Troll under the bridge, breweries, locks."
+  },
+  {
+   "name": "Olympic Peninsula day trip",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 9,
+   "tip": "Ferry, Hurricane Ridge or Port Angeles; long but scenic."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh seafood",
+   "where": "Pike Place Chowder or Taylor Shellfish",
+   "cost_usd": 20
+  },
+  {
+   "name": "Coffee",
+   "where": "Starbucks Reserve Roastery or Victrola",
+   "cost_usd": 5
+  },
+  {
+   "name": "Teriyaki",
+   "where": "Toshi's Teriyaki",
+   "cost_usd": 12
+  },
+  {
+   "name": "Dim sum",
+   "where": "Jade Garden or Harbor City",
+   "cost_usd": 20
+  },
+  {
+   "name": "Pho and Vietnamese",
+   "where": "Ba Bar or Pho Bac",
+   "cost_usd": 15
+  },
+  {
+   "name": "Salmon dinner",
+   "where": "Ivar's Acres of Clams",
+   "cost_usd": 35
+  }
+ ],
+ "getting_around": "From SEA, Link light rail runs to Westlake in about 40 minutes for $3; a rideshare costs about $40-50. Downtown is walkable; the monorail goes to Seattle Center. Orca card covers buses, rail and ferries.",
+ "airport_transfer_usd": 45,
+ "safety": "Downtown has visible street issues, especially around Third Avenue and Pioneer Square at night. Car break-ins are common; leave nothing in the vehicle.",
+ "traveler_digest": {
+  "loved": [
+   "Waterfront, mountains and food",
+   "Seafood and coffee",
+   "Easy ferry trips"
+  ],
+  "complaints": [
+   "Gray, drizzly weather in winter",
+   "Homelessness and open drug use in some downtown areas",
+   "Expensive hotels in summer"
+  ],
+  "tips": [
+   "Visit July-September for dry weather",
+   "Rent a car only for Rainier or Olympic day trips",
+   "Take a ferry for cheap views"
+  ],
+  "skip": [
+   "Fish-throwing crowds at peak times",
+   "Eating at tourist waterfront restaurants",
+   "Driving downtown"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Pike Place, waterfront, Great Wheel, dinner in Belltown",
+  "Day 2: Space Needle, Chihuly, MoPOP, Capitol Hill",
+  "Day 3: Ferry to Bainbridge, Discovery Park or Alki",
+  "Day 4: Mount Rainier day trip or Fremont and Ballard breweries"
+ ]
+}

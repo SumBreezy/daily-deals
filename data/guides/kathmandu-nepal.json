@@ -1,0 +1,434 @@
+{
+ "slug": "kathmandu-nepal",
+ "updated": "2026-12",
+ "wiki_title": "Kathmandu",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 65,
+   "lo_f": 38,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold mornings, clear skies"
+  },
+  {
+   "m": 2,
+   "hi_f": 69,
+   "lo_f": 41,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, hazy, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 76,
+   "lo_f": 47,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, trekking season starts"
+  },
+  {
+   "m": 4,
+   "hi_f": 81,
+   "lo_f": 53,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring bloom, trekkers busy"
+  },
+  {
+   "m": 5,
+   "hi_f": 82,
+   "lo_f": 60,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Humid, pre-monsoon storms"
+  },
+  {
+   "m": 6,
+   "hi_f": 83,
+   "lo_f": 65,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Monsoon begins, cloudy"
+  },
+  {
+   "m": 7,
+   "hi_f": 81,
+   "lo_f": 67,
+   "rain_days": 24,
+   "crowds": 1,
+   "price": 1,
+   "note": "Heavy monsoon, leeches on trails"
+  },
+  {
+   "m": 8,
+   "hi_f": 81,
+   "lo_f": 67,
+   "rain_days": 23,
+   "crowds": 1,
+   "price": 1,
+   "note": "Heavy monsoon, landslides"
+  },
+  {
+   "m": 9,
+   "hi_f": 80,
+   "lo_f": 65,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Clearing skies, festival season"
+  },
+  {
+   "m": 10,
+   "hi_f": 77,
+   "lo_f": 56,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak: clear Himalaya views"
+  },
+  {
+   "m": 11,
+   "hi_f": 72,
+   "lo_f": 46,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, crisp, best views"
+  },
+  {
+   "m": 12,
+   "hi_f": 67,
+   "lo_f": 40,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, dry, clear mountains"
+  }
+ ],
+ "when_to_go": "October-November and March-April are peak: clear skies, mild days and best mountain views. December-February is cold but bright for the valley, while June-August is monsoon with rain, leeches and landslides on trails.",
+ "events": [
+  {
+   "name": "Dashain",
+   "month": 10,
+   "note": "Nepal's biggest festival (Sept/Oct); shops close, buses packed"
+  },
+  {
+   "name": "Tihar (Festival of Lights)",
+   "month": 11,
+   "note": "Lights and flower garlands around Diwali"
+  },
+  {
+   "name": "Holi",
+   "month": 3,
+   "note": "Colour festival; expect water and powders"
+  },
+  {
+   "name": "Buddha Jayanti",
+   "month": 5,
+   "note": "Buddha's birthday; Boudhanath and Lumbini busy"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Kathmandu Guest House",
+   "area": "Thamel",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    40,
+    90
+   ],
+   "known_for": "Legendary Thamel guesthouse with garden and range of rooms.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Zostel Kathmandu",
+   "area": "Thamel",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    8,
+    30
+   ],
+   "known_for": "Social hostel with private rooms and a rooftop.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Kantipur Temple House",
+   "area": "Thamel",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Newari-style boutique hotel with a quiet courtyard.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hotel Shanker",
+   "area": "Lazimpat",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    80,
+    140
+   ],
+   "known_for": "Converted Rana palace with large gardens near Thamel.",
+   "good_for": [
+    "quiet",
+    "couples"
+   ]
+  },
+  {
+   "name": "Dwarika's Hotel",
+   "area": "Battisputali",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Heritage hotel built from salvaged Newari woodwork; renowned for dining.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Hyatt Regency Kathmandu",
+   "area": "Boudha",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    260
+   ],
+   "known_for": "Resort-style hotel near Boudhanath with gardens and pool.",
+   "good_for": [
+    "pool",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Hotel Yak & Yeti",
+   "area": "Durbar Marg",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Long-standing hotel with gardens and casino near Thamel.",
+   "good_for": [
+    "luxury",
+    "business"
+   ]
+  },
+  {
+   "name": "Soaltee Crowne Plaza",
+   "area": "Tahachal",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Large hotel with pool and gardens, a little further from Thamel.",
+   "good_for": [
+    "pool",
+    "families"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Qatar Airways via Doha",
+   "Emirates via Dubai",
+   "Turkish Airlines via Istanbul",
+   "Air India via Delhi"
+  ],
+  "typical_duration_h": 24,
+  "cheapest_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "priciest_months": [
+   10,
+   11,
+   3,
+   4
+  ],
+  "booking_tip": "No nonstops from Chicago; Gulf or Istanbul connections are common. Peak Oct-Nov and Mar-Apr are expensive, so book 4-6 months ahead. Pad domestic connections for weather delays."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Taxis and drivers are cheap; self-driving is hard.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 50,
+   "suv": 70,
+   "minivan": 90
+  },
+  "notes": "Driving is on the left and traffic and roads are rough; hire a car with driver for $50-80 a day.",
+  "alternatives": "Taxis, ride apps (Pathao, inDrive), local buses, domestic flights for Pokhara."
+ },
+ "things_to_do": [
+  {
+   "name": "Boudhanath Stupa",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1.5,
+   "tip": "Visit at dawn or dusk for kora walks."
+  },
+  {
+   "name": "Pashupatinath Temple",
+   "type": "sight",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Hindu cremation ghats; dress respectfully."
+  },
+  {
+   "name": "Swayambhunath (Monkey Temple)",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1.5,
+   "tip": "Go early; watch for monkeys."
+  },
+  {
+   "name": "Patan Durbar Square",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Museum and old Newari lanes."
+  },
+  {
+   "name": "Bhaktapur Durbar Square",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Medieval city with pottery square."
+  },
+  {
+   "name": "Nagarkot sunrise",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 5,
+   "tip": "Mountain views on clear mornings."
+  },
+  {
+   "name": "Everest mountain flight",
+   "type": "tour",
+   "cost_usd": 200,
+   "time_h": 1.5,
+   "tip": "Book with a reputable airline; weather can cancel."
+  },
+  {
+   "name": "Pokhara and Annapurna views",
+   "type": "daytrip",
+   "cost_usd": 120,
+   "time_h": 24,
+   "tip": "Fly or take tourist bus; 25-minute flight."
+  },
+  {
+   "name": "Garden of Dreams",
+   "type": "outdoors",
+   "cost_usd": 4,
+   "time_h": 1.5,
+   "tip": "Peaceful garden in Thamel."
+  },
+  {
+   "name": "Thamel gear shopping",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Bargain for trekking gear; check quality."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Dal bhat",
+   "where": "Local thali restaurants",
+   "cost_usd": 3
+  },
+  {
+   "name": "Momo",
+   "where": "Momo shops in Thamel and Patan",
+   "cost_usd": 3
+  },
+  {
+   "name": "Newari feast",
+   "where": "Newa Lahana or Bhojan Griha",
+   "cost_usd": 12
+  },
+  {
+   "name": "Sel roti",
+   "where": "Street sweet shops",
+   "cost_usd": 1
+  },
+  {
+   "name": "Chiya (milk tea)",
+   "where": "Tea stalls",
+   "cost_usd": 0.5
+  }
+ ],
+ "getting_around": "Taxis are plentiful; negotiate or use the Pathao app. Thamel and Patan are walkable, but traffic is intense. From TIA airport to Thamel, a prepaid taxi costs about $6-10 in 30-60 minutes.",
+ "airport_transfer_usd": 8,
+ "safety": "Altitude (1,400m) is mild, but air pollution and dust can be intense, so bring a mask. Beware of trekking-touts, unlicensed guides and taxi overcharging; use registered trekking agencies.",
+ "traveler_digest": {
+  "loved": [
+   "Ancient temples and culture",
+   "Mountain views on clear days",
+   "Friendly people",
+   "Cheap food and lodging"
+  ],
+  "complaints": [
+   "Dust and pollution",
+   "Traffic and noise",
+   "Power cuts and bad roads",
+   "Flight delays to Lukla and Pokhara"
+  ],
+  "tips": [
+   "Travel Oct-Nov or Mar-Apr",
+   "Give yourself buffer days for flights",
+   "Use registered trekking agencies",
+   "Get a cheap local SIM at the airport"
+  ],
+  "skip": [
+   "Monsoon trekking",
+   "Rushing Everest in 2 days",
+   "Unlicensed guides"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, Thamel stroll and dinner",
+  "Day 2: Boudhanath, Pashupatinath, Swayambhunath",
+  "Day 3: Patan and Bhaktapur",
+  "Day 4: Nagarkot sunrise or fly to Pokhara"
+ ]
+}

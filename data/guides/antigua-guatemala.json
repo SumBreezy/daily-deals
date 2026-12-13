@@ -1,0 +1,433 @@
+{
+ "wiki_title": "Antigua Guatemala",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 74,
+   "lo_f": 51,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny days, cold nights"
+  },
+  {
+   "m": 2,
+   "hi_f": 76,
+   "lo_f": 52,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and pleasant, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 78,
+   "lo_f": 55,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry; Semana Santa lead-up"
+  },
+  {
+   "m": 4,
+   "hi_f": 78,
+   "lo_f": 57,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm; Semana Santa can fall here"
+  },
+  {
+   "m": 5,
+   "hi_f": 77,
+   "lo_f": 58,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy season starts, greener"
+  },
+  {
+   "m": 6,
+   "hi_f": 75,
+   "lo_f": 58,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Afternoon rains, fewer tourists"
+  },
+  {
+   "m": 7,
+   "hi_f": 75,
+   "lo_f": 57,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy; mid-summer lull"
+  },
+  {
+   "m": 8,
+   "hi_f": 75,
+   "lo_f": 57,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rains; some roads wet"
+  },
+  {
+   "m": 9,
+   "hi_f": 74,
+   "lo_f": 58,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wettest, quiet and cheap"
+  },
+  {
+   "m": 10,
+   "hi_f": 74,
+   "lo_f": 57,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy; All Saints festivals"
+  },
+  {
+   "m": 11,
+   "hi_f": 74,
+   "lo_f": 54,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry returns, great weather"
+  },
+  {
+   "m": 12,
+   "hi_f": 73,
+   "lo_f": 52,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool, festive, holiday prices"
+  }
+ ],
+ "when_to_go": "November to April is dry and sunny, with pleasant days (mid-70s) and chilly nights, and it is the busiest season. May to October is the rainy season with afternoon storms; mornings are often clear, prices drop and crowds thin. Semana Santa (Holy Week) is spectacular but crowded and expensive.",
+ "events": [
+  {
+   "name": "Semana Santa",
+   "month": 3,
+   "note": "Famous alfombras and processions; book months ahead (date shifts to April some years)"
+  },
+  {
+   "name": "Festival of the Giant Kites",
+   "month": 11,
+   "note": "Nov 1 in nearby Sumpango and Santiago Sacatepéquez"
+  },
+  {
+   "name": "Burning of the Devil",
+   "month": 12,
+   "note": "Dec 7 community bonfires across Guatemala"
+  },
+  {
+   "name": "Independence Day",
+   "month": 9,
+   "note": "Sept 15 parades and fireworks"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Black Cat Hostel Antigua",
+   "area": "Centro",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    18,
+    60
+   ],
+   "known_for": "Social hostel in Antigua with dorms and private rooms, close to bars and tours.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hotel Casa Rústica",
+   "area": "Centro",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    45,
+    80
+   ],
+   "known_for": "Budget-friendly guesthouse with garden courtyard near the center.",
+   "good_for": [
+    "value",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hotel Aurora",
+   "area": "Centro",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    75,
+    120
+   ],
+   "known_for": "Family-run hotel with a garden courtyard a short walk from Parque Central.",
+   "good_for": [
+    "quiet",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Porta Hotel Antigua",
+   "area": "Centro",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    95,
+    150
+   ],
+   "known_for": "Spacious hotel with a courtyard and pool near the town center.",
+   "good_for": [
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Posada de Don Rodrigo",
+   "area": "Centro",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Colonial-style inn with marimba music at dinner and a central location.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Casa Santo Domingo",
+   "area": "Centro",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    330
+   ],
+   "known_for": "Large convent-turned-hotel with museums, gardens and ruins inside the property.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Palacio de Doña Leonor",
+   "area": "Centro",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    160,
+    280
+   ],
+   "known_for": "Elegant boutique hotel in a restored colonial palace near the center.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Camino Real Antigua",
+   "area": "Centro",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    160,
+    270
+   ],
+   "known_for": "Colonial-style resort with a pool and gardens just outside the central grid.",
+   "good_for": [
+    "pool",
+    "families"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Dallas or Miami",
+   "United via Houston (IAH)",
+   "Delta via Atlanta",
+   "Southwest via Houston"
+  ],
+  "typical_duration_h": 7.0,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   3
+  ],
+  "booking_tip": "You fly into Guatemala City (GUA), about 1 hour from Antigua by shuttle. I did not confirm Chicago nonstops, so assume a connection. Book shuttles in advance."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Antigua is compact and walkable, and shuttles handle airport and Atitlán trips.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Drive on the right; US license accepted. Guatemala City traffic is chaotic, night driving is unsafe and roads to the lake are steep. Parking in Antigua is limited and cobbled.",
+  "alternatives": "Shuttles, private drivers, tours, and chicken buses for the adventurous."
+ },
+ "things_to_do": [
+  {
+   "name": "Acatenango overnight hike",
+   "type": "outdoors",
+   "cost_usd": 110,
+   "time_h": 24,
+   "tip": "Two-day hike to see Fuego erupt; book with a reputable operator and bring warm clothes."
+  },
+  {
+   "name": "Arco de Santa Catalina and Parque Central",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Walk the streets, then coffee in the park."
+  },
+  {
+   "name": "Cerro de la Cruz viewpoint",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Best in the morning; go with a group for safety."
+  },
+  {
+   "name": "Lake Atitlán day or overnight",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 10,
+   "tip": "Take a shuttle to Panajachel and boat to villages; overnight is better."
+  },
+  {
+   "name": "Tikal ruins",
+   "type": "daytrip",
+   "cost_usd": 200,
+   "time_h": 14,
+   "tip": "Usually a flight from Guatemala City to Flores; best as a separate trip."
+  },
+  {
+   "name": "Chichicastenango market",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 9,
+   "tip": "Thursday and Sunday market day; go with a shuttle tour."
+  },
+  {
+   "name": "Coffee farm tour",
+   "type": "tour",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Finca Filadelfia or Tanque Hui."
+  },
+  {
+   "name": "Pacaya volcano",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 5,
+   "tip": "Easier hike with lava heat in the distance; confirm conditions."
+  },
+  {
+   "name": "Chocolate workshop",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "ChocoMuseo for bean-to-bar workshops."
+  },
+  {
+   "name": "Convento de Capuchinas",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "Ruins and architecture."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Pepián or kak'ik stew",
+   "where": "Local comedores and Casa Santo Domingo area",
+   "cost_usd": 9
+  },
+  {
+   "name": "Street tacos and tostadas",
+   "where": "Mercado stalls",
+   "cost_usd": 3
+  },
+  {
+   "name": "Guatemalan coffee and pastries",
+   "where": "Cafés near Parque Central",
+   "cost_usd": 5
+  },
+  {
+   "name": "Rooftop dinner",
+   "where": "Rooftop restaurants",
+   "cost_usd": 20
+  },
+  {
+   "name": "Hot chocolate and churros",
+   "where": "ChocoMuseo or local cafés",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "From GUA, a pre-booked shuttle to Antigua takes about 45 to 60 minutes and costs roughly $15 to $25 per person (private car $35 to $50). Within Antigua everything is walkable; tuk-tuks cost a couple of dollars. Shuttles to Lake Atitlán run $20 to $35.",
+ "airport_transfer_usd": 35,
+ "safety": "Antigua's center is relatively safe, but muggings occur on hiking routes like Cerro de la Cruz and in quiet streets at night; stay in groups and use tuk-tuks after dark. Guatemala City and some highways require extra caution, so use licensed shuttles and check the State Department advisory.",
+ "traveler_digest": {
+  "loved": [
+   "Colorful colonial streets under volcanoes",
+   "Great food and coffee for the price",
+   "Affordable tours and easy shuttles",
+   "Acatenango's views of erupting Fuego"
+  ],
+  "complaints": [
+   "Cobblestones are tough on feet",
+   "Guatemala City airport arrival can feel chaotic",
+   "Cold nights and no heating",
+   "Occasional hiking safety issues"
+  ],
+  "tips": [
+   "Book shuttles ahead",
+   "Bring warm layers for Acatenango",
+   "Carry small bills (quetzales)",
+   "Stay on main streets at night"
+  ],
+  "skip": [
+   "Driving yourself in Guatemala City",
+   "Doing unsupervised hikes"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, shuttle to Antigua, walk Parque Central and Santa Catalina Arch.",
+  "Day 2: Coffee tour and chocolate workshop; dinner on a rooftop.",
+  "Day 3: Acatenango overnight hike start.",
+  "Day 4: Hike down, rest day.",
+  "Day 5: Lake Atitlán side trip or Chichicastenango market."
+ ],
+ "slug": "antigua-guatemala",
+ "updated": "2026-12"
+}

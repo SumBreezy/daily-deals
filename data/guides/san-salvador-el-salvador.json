@@ -1,0 +1,403 @@
+{
+ "wiki_title": "San Salvador",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 91,
+   "lo_f": 65,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, hot, perfect beach weather"
+  },
+  {
+   "m": 2,
+   "hi_f": 92,
+   "lo_f": 66,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and sunny, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 93,
+   "lo_f": 68,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Very hot, dry"
+  },
+  {
+   "m": 4,
+   "hi_f": 93,
+   "lo_f": 70,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hottest before rains"
+  },
+  {
+   "m": 5,
+   "hi_f": 90,
+   "lo_f": 71,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rains begin, quieter"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 70,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet season, good surf swells"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 70,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wet but fine mornings"
+  },
+  {
+   "m": 8,
+   "hi_f": 89,
+   "lo_f": 70,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy; surf still good"
+  },
+  {
+   "m": 9,
+   "hi_f": 87,
+   "lo_f": 70,
+   "rain_days": 20,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wettest; heavy storms possible"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 69,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy; bargains"
+  },
+  {
+   "m": 11,
+   "hi_f": 88,
+   "lo_f": 67,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry returns, comfortable"
+  },
+  {
+   "m": 12,
+   "hi_f": 89,
+   "lo_f": 66,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, holiday prices"
+  }
+ ],
+ "when_to_go": "November to April is dry and sunny, which is ideal for beaches, volcanoes and the Ruta de las Flores. May to October is the wet season with warm afternoon storms and the best surf swells; prices dip. Semana Santa and the New Year period are crowded.",
+ "events": [
+  {
+   "name": "Juayúa weekend food festival",
+   "month": 1,
+   "note": "Weekly food market on the Ruta de las Flores, best Saturday and Sunday"
+  },
+  {
+   "name": "Fiestas Agostinas",
+   "month": 8,
+   "note": "San Salvador's August festival, early August"
+  },
+  {
+   "name": "Semana Santa",
+   "month": 4,
+   "note": "Sonsonate and other towns hold processions; beaches full"
+  },
+  {
+   "name": "Independence Day",
+   "month": 9,
+   "note": "Sept 15 parades and fireworks"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Tunco Lodge",
+   "area": "El Tunco",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    60,
+    100
+   ],
+   "known_for": "Small hotel with a pool a short walk from El Tunco's beach and bars.",
+   "good_for": [
+    "value",
+    "beach",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hotel Villa Florencia",
+   "area": "San Salvador (Colonia Escalón)",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    60,
+    100
+   ],
+   "known_for": "Simple guesthouse-style stay in the Escalón area of the capital.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Crowne Plaza San Salvador",
+   "area": "Colonia Escalón",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    160
+   ],
+   "known_for": "Chain hotel in the upscale Escalón area with a pool and restaurant.",
+   "good_for": [
+    "business",
+    "pool"
+   ]
+  },
+  {
+   "name": "Barceló San Salvador",
+   "area": "Colonia Escalón",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Modern tower hotel in Escalón near restaurants and shopping.",
+   "good_for": [
+    "business",
+    "pool"
+   ]
+  },
+  {
+   "name": "Real InterContinental San Salvador",
+   "area": "Colonia Escalón",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    250
+   ],
+   "known_for": "Full-service hotel with a pool and a casino near Metrocentro Mall.",
+   "good_for": [
+    "luxury",
+    "business"
+   ]
+  },
+  {
+   "name": "Sheraton Presidente San Salvador",
+   "area": "Colonia Escalón",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    270
+   ],
+   "known_for": "Large hotel with a pool, restaurants and easy access to shopping.",
+   "good_for": [
+    "business",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via Houston (IAH)",
+   "American via Dallas or Miami",
+   "Delta via Atlanta",
+   "Avianca via San Salvador hub"
+  ],
+  "typical_duration_h": 6.5,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   3
+  ],
+  "booking_tip": "I did not confirm a Chicago nonstop, so plan on one connection. San Salvador's airport (SAL) is about 45 minutes from the capital and close to the beaches at La Libertad."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Beaches, volcanoes and the Ruta de las Flores are spread out and public transport is limited; rideshares and private drivers help.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 85,
+   "minivan": 120
+  },
+  "notes": "Drive on the right; US license accepted for tourists. Insurance is mandatory, roads are generally decent but traffic around the capital is heavy. Avoid night driving and park in guarded lots.",
+  "alternatives": "Private drivers, Uber in San Salvador, tourist shuttles, and buses (cheap but crowded)."
+ },
+ "things_to_do": [
+  {
+   "name": "Surf at El Tunco and El Zonte",
+   "type": "outdoors",
+   "cost_usd": 60,
+   "time_h": 3,
+   "tip": "Lessons and board rentals are cheap; El Zonte is more laid-back."
+  },
+  {
+   "name": "Santa Ana volcano hike",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 5,
+   "tip": "Climb to the crater lake; go with a guide and an early start."
+  },
+  {
+   "name": "Ruta de las Flores towns",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 8,
+   "tip": "Juayúa food market on weekends, Apaneca and Ataco murals."
+  },
+  {
+   "name": "Lake Coatepeque",
+   "type": "outdoors",
+   "cost_usd": 10,
+   "time_h": 4,
+   "tip": "Crater lake for swimming and kayaking; good restaurants on the shore."
+  },
+  {
+   "name": "Joya de Cerén",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 1.5,
+   "tip": "UNESCO site, a preserved Mayan farming village."
+  },
+  {
+   "name": "San Salvador historic center",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "National Palace, cathedral and Teatro Nacional."
+  },
+  {
+   "name": "Museo de la Palabra y la Imagen",
+   "type": "museum",
+   "cost_usd": 3,
+   "time_h": 1.5,
+   "tip": "Small museum on the civil war era."
+  },
+  {
+   "name": "Tazumal ruins",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1.5,
+   "tip": "Mayan site near Chalchuapa."
+  },
+  {
+   "name": "Playa El Cuco or Playa Las Flores",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Quiet east-coast surf beaches."
+  },
+  {
+   "name": "Pupusa-making class",
+   "type": "tour",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Learn to make pupusas; some hotels and tours offer it."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Pupusas",
+   "where": "Pupuserías in Puerta del Diablo or El Tunco",
+   "cost_usd": 2
+  },
+  {
+   "name": "Yuca frita and fried fish",
+   "where": "Beach stands",
+   "cost_usd": 6
+  },
+  {
+   "name": "Sopa de pata or tamales",
+   "where": "Local markets",
+   "cost_usd": 5
+  },
+  {
+   "name": "Seafood dinner",
+   "where": "El Tunco or La Libertad",
+   "cost_usd": 15
+  },
+  {
+   "name": "Horchata and coffee",
+   "where": "Cafés in San Salvador",
+   "cost_usd": 3
+  }
+ ],
+ "getting_around": "From SAL, a taxi or Uber to San Salvador costs about $25 to $35 and takes 45 minutes; to El Tunco is around 40 minutes and $30 to $40. Private drivers are common for day trips. Buses run everywhere but are crowded and best avoided with luggage.",
+ "airport_transfer_usd": 30,
+ "safety": "Violent crime has fallen sharply, but El Salvador remains under a state of emergency with heavy security presence. Stick to well-known tourist zones, avoid walking at night in San Salvador, use official taxis or Uber, and check the current State Department advisory.",
+ "traveler_digest": {
+  "loved": [
+   "World-class surf and cheap beach towns",
+   "Very affordable food and tours",
+   "Dramatic volcano and lake scenery",
+   "Friendly locals"
+  ],
+  "complaints": [
+   "Heavy military and police presence can feel intense",
+   "Capital traffic",
+   "Heat and humidity",
+   "Limited public transit"
+  ],
+  "tips": [
+   "Use USD (the official currency)",
+   "Carry small bills",
+   "Book a driver for volcano days",
+   "Check the latest advisory before booking"
+  ],
+  "skip": [
+   "Wandering the capital at night",
+   "Renting a car if you won't be driving much"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, transfer to El Tunco, sunset on the beach.",
+  "Day 2: Surf lesson and pupusas.",
+  "Day 3: Ruta de las Flores day trip.",
+  "Day 4: Santa Ana volcano and Lake Coatepeque.",
+  "Day 5: San Salvador historic center, depart."
+ ],
+ "slug": "san-salvador-el-salvador",
+ "updated": "2026-12"
+}

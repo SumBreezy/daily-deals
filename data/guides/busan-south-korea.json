@@ -1,0 +1,409 @@
+{
+ "slug": "busan-south-korea",
+ "updated": "2026-12",
+ "wiki_title": "Busan",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 49,
+   "lo_f": 32,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, dry, quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 52,
+   "lo_f": 34,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold; Lunar New Year spike"
+  },
+  {
+   "m": 3,
+   "hi_f": 58,
+   "lo_f": 40,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool; early spring"
+  },
+  {
+   "m": 4,
+   "hi_f": 66,
+   "lo_f": 48,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild; blossoms"
+  },
+  {
+   "m": 5,
+   "hi_f": 72,
+   "lo_f": 55,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm; pleasant"
+  },
+  {
+   "m": 6,
+   "hi_f": 77,
+   "lo_f": 63,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Rainy season begins"
+  },
+  {
+   "m": 7,
+   "hi_f": 82,
+   "lo_f": 70,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Monsoon, humid; busy beaches"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 72,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot; peak beach season"
+  },
+  {
+   "m": 9,
+   "hi_f": 80,
+   "lo_f": 65,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm; typhoon risk"
+  },
+  {
+   "m": 10,
+   "hi_f": 73,
+   "lo_f": 55,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, fall colour; film festival"
+  },
+  {
+   "m": 11,
+   "hi_f": 63,
+   "lo_f": 45,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, quiet; good value"
+  },
+  {
+   "m": 12,
+   "hi_f": 53,
+   "lo_f": 36,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold; light festivals"
+  }
+ ],
+ "when_to_go": "May to June and September to October are the best for comfortable weather and fewer crowds. Haeundae beach season runs July to August but is hot, humid and packed. Winter is cold but dry and cheap.",
+ "events": [
+  {
+   "name": "Busan International Film Festival",
+   "month": 10,
+   "note": "Early October; Nampo-dong and Haeundae"
+  },
+  {
+   "name": "Busan Fireworks Festival",
+   "month": 11,
+   "note": "Gwangalli Beach fireworks show, usually in autumn"
+  },
+  {
+   "name": "Haeundae Sand Festival",
+   "month": 5,
+   "note": "Sand sculptures on the beach in late May"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Commodore Hotel Busan",
+   "area": "Busan Station",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    100
+   ],
+   "known_for": "Older but comfortable hotel near Busan Station and Chinatown.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Toyoko Inn Busan Station",
+   "area": "Busan Station",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    50,
+    90
+   ],
+   "known_for": "Budget chain hotel near the train and subway stations.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Novotel Ambassador Busan",
+   "area": "Haeundae",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Beachfront hotel with an outdoor pool.",
+   "good_for": [
+    "beach",
+    "families"
+   ]
+  },
+  {
+   "name": "Hotel Nongshim",
+   "area": "Dongnae",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    160
+   ],
+   "known_for": "Onsen hotel in Oncheonjang with a hot spring and a nearby park.",
+   "good_for": [
+    "quiet",
+    "couples"
+   ]
+  },
+  {
+   "name": "Park Hyatt Busan",
+   "area": "Haeundae",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Luxury hotel in the Marine City with sea views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Paradise Hotel Busan",
+   "area": "Haeundae",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    430
+   ],
+   "known_for": "Beachfront resort with a spa and casino.",
+   "good_for": [
+    "beach",
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "The Westin Josun Busan",
+   "area": "Haeundae",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Well-run beach hotel with a pool and spa.",
+   "good_for": [
+    "pool",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Korean Air via Seoul Incheon, then a 1 hour domestic flight or KTX",
+   "United via Tokyo",
+   "Delta via Seoul"
+  ],
+  "typical_duration_h": 19,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   7,
+   8,
+   10
+  ],
+  "booking_tip": "No nonstop from Chicago; fly to Seoul and take a 2.5 hour KTX train or a 1 hour domestic flight to Busan."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Busan has a decent subway and taxis are cheap.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 65,
+   "suv": 90,
+   "minivan": 130
+  },
+  "notes": "Drive on the right; an international driving permit is required. Parking is tight around Haeundae and Jagalchi.",
+  "alternatives": "Busan subway, city tour bus, taxis, and Kakao T."
+ },
+ "things_to_do": [
+  {
+   "name": "Gamcheon Culture Village",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "Colourful hillside houses; buy the stamp-tour map for about $2."
+  },
+  {
+   "name": "Haeundae Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Busy in summer; walk to Dongbaek Island."
+  },
+  {
+   "name": "Jagalchi Fish Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Choose live fish and have it prepared upstairs."
+  },
+  {
+   "name": "Haedong Yonggungsa Temple",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Seaside temple; go early to avoid crowds."
+  },
+  {
+   "name": "Haeundae Blueline Park",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Sky Capsule and coastal train."
+  },
+  {
+   "name": "Taejongdae Park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Cliffs and a lighthouse."
+  },
+  {
+   "name": "Gwangalli Beach and Gwangan Bridge",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Night view with a light show."
+  },
+  {
+   "name": "Beomeosa Temple",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Mountain temple; combine with Geumjeongsanseong."
+  },
+  {
+   "name": "BIFF Square and Nampo-dong",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Ssiat hotteok pancakes."
+  },
+  {
+   "name": "Huinnyeoul Culture Village",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Seaside lanes and cafes."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Dwaeji gukbap (pork soup)",
+   "where": "Local restaurants near Busan Station",
+   "cost_usd": 8
+  },
+  {
+   "name": "Milmyeon (wheat noodles)",
+   "where": "Gaya Milmyeon",
+   "cost_usd": 8
+  },
+  {
+   "name": "Hoe (raw fish)",
+   "where": "Jagalchi Market upper floors",
+   "cost_usd": 30
+  },
+  {
+   "name": "Eomuk (fish cake)",
+   "where": "Samjin Eomuk",
+   "cost_usd": 4
+  },
+  {
+   "name": "Ssiat hotteok",
+   "where": "BIFF Square stalls",
+   "cost_usd": 2
+  }
+ ],
+ "getting_around": "From Gimhae Airport, the light rail to Sasang then subway or a taxi to central Busan takes about 35-50 minutes for $15-25. From Seoul, the KTX to Busan Station takes about 2.5 hours for about $50.",
+ "airport_transfer_usd": 20,
+ "safety": "Very safe. Watch out for strong currents and jellyfish at beaches, and for pickpockets at crowded markets and festivals.",
+ "traveler_digest": {
+  "loved": [
+   "Beach plus city plus seafood",
+   "Colourful Gamcheon village",
+   "Less crowded than Seoul",
+   "KTX makes it easy to pair with Seoul"
+  ],
+  "complaints": [
+   "Summer beach crowds",
+   "Hilly walking",
+   "Typhoon season",
+   "Limited English"
+  ],
+  "tips": [
+   "Stay in Haeundae or Seomyeon",
+   "Visit Yonggungsa early",
+   "Use Naver Map",
+   "Pair with Gyeongju"
+  ],
+  "skip": [
+   "Haeundae Beach in peak August",
+   "Crowded Gamcheon midday"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive; Haeundae Beach, Blueline Park.",
+  "Day 2: Gamcheon Village, Jagalchi Market, BIFF Square.",
+  "Day 3: Haedong Yonggungsa, Taejongdae.",
+  "Day 4: Day trip to Gyeongju."
+ ]
+}

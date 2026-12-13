@@ -1,0 +1,422 @@
+{
+ "slug": "west-palm-beach-usa",
+ "updated": "2026-12",
+ "wiki_title": "West Palm Beach",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 75,
+   "lo_f": 59,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "High season, dry and sunny"
+  },
+  {
+   "m": 2,
+   "hi_f": 77,
+   "lo_f": 60,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak season, pricey"
+  },
+  {
+   "m": 3,
+   "hi_f": 79,
+   "lo_f": 63,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break, busy"
+  },
+  {
+   "m": 4,
+   "hi_f": 82,
+   "lo_f": 66,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, last of high season"
+  },
+  {
+   "m": 5,
+   "hi_f": 86,
+   "lo_f": 71,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Humid, storms start"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 74,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet season, hot"
+  },
+  {
+   "m": 7,
+   "hi_f": 91,
+   "lo_f": 75,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, stormy, cheap"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, storms, hurricane risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak hurricane risk, cheap"
+  },
+  {
+   "m": 10,
+   "hi_f": 85,
+   "lo_f": 72,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Storms ease, more bargains"
+  },
+  {
+   "m": 11,
+   "hi_f": 80,
+   "lo_f": 66,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry and pleasant"
+  },
+  {
+   "m": 12,
+   "hi_f": 77,
+   "lo_f": 61,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday high season"
+  }
+ ],
+ "when_to_go": "December to April is the dry, sunny peak season, with high prices but great weather. May and November are good shoulder months. June to October is hot, humid and stormy, with hurricane risk, though rates drop.",
+ "events": [
+  {
+   "name": "Palm Beach International Boat Show",
+   "month": 3,
+   "note": "Large waterfront boat show in March"
+  },
+  {
+   "name": "SunFest",
+   "month": 5,
+   "note": "Music festival on the waterfront, usually early May"
+  },
+  {
+   "name": "Delray Beach Art & Wine events",
+   "month": 11,
+   "note": "Arts and food festivals in neighboring Delray"
+  },
+  {
+   "name": "Holiday Lights on Worth Avenue",
+   "month": 12,
+   "note": "Festive lights and shopping"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hampton Inn West Palm Beach Central Airport",
+   "area": "Airport",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Basic chain near the airport and I-95; free breakfast and shuttle.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Hyatt Place West Palm Beach Downtown",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Newer hotel a block from CityPlace/Rosemary Square; walkable and good value.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Canopy by Hilton West Palm Beach Downtown",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    190,
+    330
+   ],
+   "known_for": "Modern hotel with a rooftop bar in the downtown core.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hilton West Palm Beach",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Comfortable downtown tower near the Clematis Street dining scene.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel Biba",
+   "area": "Flamingo Park",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Charming Mediterranean-style boutique with a courtyard pool, near Antique Row.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "The Breakers Palm Beach",
+   "area": "Palm Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    550,
+    1200
+   ],
+   "known_for": "Historic oceanfront resort with beaches, golf, spas and multiple pools.",
+   "good_for": [
+    "luxury",
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "The Brazilian Court Hotel",
+   "area": "Palm Beach",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    450,
+    900
+   ],
+   "known_for": "Intimate boutique near Worth Avenue with a famous restaurant.",
+   "good_for": [
+    "couples",
+    "luxury"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American",
+    "United"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Miami or Charlotte",
+   "Southwest via Orlando"
+  ],
+  "typical_duration_h": 3.7,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   1,
+   2,
+   3,
+   12
+  ],
+  "booking_tip": "PBI is smaller but easy; flights from ORD and MDW are plentiful, while IND often connects. Fort Lauderdale (FLL) and Miami can be cheaper but are 45-90 minutes away."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Palm Beach, Delray and Jupiter are spread out; downtown West Palm is walkable but beaches need a drive.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 60,
+   "suv": 85,
+   "minivan": 115
+  },
+  "notes": "Drive on the right; I-95 traffic is heavy, and tolls (SunPass) are common on Florida's Turnpike. Parking downtown is $10-30; Palm Beach parking is free but limited.",
+  "alternatives": "Brightline train connects to Miami and Orlando; Palm Tran buses; rideshare."
+ },
+ "things_to_do": [
+  {
+   "name": "Palm Beach Worth Avenue",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Luxury shopping in a Mediterranean arcade; window-shopping is free."
+  },
+  {
+   "name": "Flagler Museum (Whitehall)",
+   "type": "museum",
+   "cost_usd": 28,
+   "time_h": 2,
+   "tip": "Gilded Age mansion of Henry Flagler; excellent tours."
+  },
+  {
+   "name": "Norton Museum of Art",
+   "type": "museum",
+   "cost_usd": 18,
+   "time_h": 2,
+   "tip": "Strong collection with a sculpture garden; free on some days."
+  },
+  {
+   "name": "Lion Country Safari",
+   "type": "family",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Drive-through safari with animals; arrive early."
+  },
+  {
+   "name": "Jupiter Inlet Lighthouse",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Climb to the top; combine with beach time."
+  },
+  {
+   "name": "Peanut Island",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Boat to a small island for snorkeling and camping."
+  },
+  {
+   "name": "Rosemary Square and Clematis Street",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Waterfront dining, shops and a weekend farmers market."
+  },
+  {
+   "name": "Lake Worth Beach and Pier",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Local hangout with a casual vibe and murals."
+  },
+  {
+   "name": "Delray Beach Atlantic Avenue",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Lively dining and bar scene 20 minutes south."
+  },
+  {
+   "name": "Brightline to Miami",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 6,
+   "tip": "Fast, comfortable train; a day in Wynwood or South Beach."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Tacos and margaritas",
+   "where": "Rocco's Tacos",
+   "cost_usd": 20
+  },
+  {
+   "name": "Waterfront seafood",
+   "where": "Guanabanas in Jupiter",
+   "cost_usd": 28
+  },
+  {
+   "name": "Fine dining",
+   "where": "Cafe Boulud in Palm Beach",
+   "cost_usd": 85
+  },
+  {
+   "name": "Casual lunch",
+   "where": "Rosemary Square and Clematis Street cafes",
+   "cost_usd": 18
+  },
+  {
+   "name": "Brunch",
+   "where": "Pistache or Cafe Chardonnay",
+   "cost_usd": 20
+  }
+ ],
+ "getting_around": "From PBI, rideshare to downtown West Palm is $12-20 and 10 minutes. Brightline connects to Miami and Orlando; locally, downtown is walkable but a car is recommended for the beaches.",
+ "airport_transfer_usd": 18,
+ "safety": "Rip currents and heat are the main risks; heed beach flags. Petty theft from cars happens, and sudden thunderstorms are common in summer.",
+ "traveler_digest": {
+  "loved": [
+   "Polished beaches and walkable downtown",
+   "Easy Brightline day trips",
+   "Great weather in winter",
+   "Gilded Age history"
+  ],
+  "complaints": [
+   "High-season prices",
+   "Traffic on I-95",
+   "Limited transit",
+   "Humidity and storms in summer"
+  ],
+  "tips": [
+   "Book winter early",
+   "Use Brightline for Miami",
+   "Visit the Flagler Museum",
+   "Park once and walk downtown"
+  ],
+  "skip": [
+   "Skip August and September if you dislike storms",
+   "Do not stay by the airport for beach days"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Downtown West Palm, Rosemary Square dinner",
+  "Day 2: Flagler Museum and Worth Avenue, beach time",
+  "Day 3: Norton Museum, Lake Worth Beach",
+  "Day 4: Brightline to Miami or Jupiter Lighthouse"
+ ]
+}

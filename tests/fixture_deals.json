@@ -1275,7 +1275,9 @@
     "hotels": "https://www.hotels.com/Hotel-Search?destination=Canc%C3%BAn%2C%20Mexico",
     "tripadvisor": "https://www.tripadvisor.com/Search?q=Canc%C3%BAn%2C%20Mexico",
     "maps": "https://www.google.com/maps/search/Canc%C3%BAn%2C%20Mexico"
-   }
+   },
+   "hotel_name": "Hotel Riu Caribe",
+   "nights": 4
   },
   {
    "id": "aefd86188353",

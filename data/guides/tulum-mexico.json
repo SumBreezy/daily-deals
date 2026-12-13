@@ -1,0 +1,427 @@
+{
+ "slug": "tulum-mexico",
+ "updated": "2026-12",
+ "wiki_title": "Tulum",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 84,
+   "lo_f": 67,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 85,
+   "lo_f": 68,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 87,
+   "lo_f": 70,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break, busy"
+  },
+  {
+   "m": 4,
+   "hi_f": 89,
+   "lo_f": 73,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, Easter crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 91,
+   "lo_f": 75,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, sargassum risk"
+  },
+  {
+   "m": 6,
+   "hi_f": 91,
+   "lo_f": 76,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 1,
+   "note": "Sargassum, humid, cheaper"
+  },
+  {
+   "m": 7,
+   "hi_f": 91,
+   "lo_f": 76,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Summer, hot"
+  },
+  {
+   "m": 8,
+   "hi_f": 92,
+   "lo_f": 76,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, hurricane season"
+  },
+  {
+   "m": 9,
+   "hi_f": 91,
+   "lo_f": 75,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane risk, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 89,
+   "lo_f": 73,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane risk, cheap"
+  },
+  {
+   "m": 11,
+   "hi_f": 86,
+   "lo_f": 70,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooler, shoulder season"
+  },
+  {
+   "m": 12,
+   "hi_f": 84,
+   "lo_f": 68,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak, book early"
+  }
+ ],
+ "when_to_go": "December to April is dry and pleasant but crowded and expensive. November is a sweet spot with fewer crowds. May to October is hot, humid and rainy with sargassum some years, but cheap.",
+ "events": [
+  {
+   "name": "Zamna / Tulum electronic music season",
+   "month": 12,
+   "note": "Parties around the new year; hotels fill"
+  },
+  {
+   "name": "Tulum Art Week",
+   "month": 2,
+   "note": "Art events across the hotel zone"
+  },
+  {
+   "name": "Spring equinox at Chichén Itzá",
+   "month": 3,
+   "note": "Serpent shadow at El Castillo, busy day trip"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Posada Luna del Sur",
+   "area": "Tulum Pueblo",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Simple, long-running guesthouse in the town centre, good for budget travelers.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Posada Lamat",
+   "area": "Tulum Pueblo",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Small hotel in the pueblo with pool and breakfast.",
+   "good_for": [
+    "value",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Papaya Playa Project",
+   "area": "Beach Zone",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    180,
+    340
+   ],
+   "known_for": "Beachfront bungalows with a boho feel.",
+   "good_for": [
+    "beach",
+    "couples",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hotel Diamante K",
+   "area": "Beach Zone",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    220,
+    420
+   ],
+   "known_for": "Palm-shaded beach-and-jungle property with a loyal following.",
+   "good_for": [
+    "couples",
+    "beach",
+    "quiet"
+   ]
+  },
+  {
+   "name": "La Zebra Colibrí Boutique Hotel",
+   "area": "Beach Zone",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    220,
+    400
+   ],
+   "known_for": "Beachfront boutique with a restaurant and pool.",
+   "good_for": [
+    "foodies",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Be Tulum Beach & Spa Resort",
+   "area": "Beach Zone",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Design-led beachfront spa resort.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Azulik",
+   "area": "Beach Zone",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    800,
+    1500
+   ],
+   "known_for": "Adults-only treehouse villas, no electricity in the rooms, famed architecture.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Casa Malca",
+   "area": "Beach Zone",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    500,
+    1000
+   ],
+   "known_for": "Former Pablo Escobar mansion turned art hotel.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "nightlife"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Fly to Cancún (CUN) nonstop from ORD/MDW, then transfer ~1.5-2 h",
+   "Fly to Tulum (TQO) via Mexico City or Houston"
+  ],
+  "typical_duration_h": 6.0,
+  "cheapest_months": [
+   9,
+   10,
+   5,
+   6
+  ],
+  "priciest_months": [
+   12,
+   1,
+   3,
+   7
+  ],
+  "booking_tip": "Tulum's Felipe Carrillo Puerto airport (TQO) has limited US service; most people fly into Cancún (CUN) where Chicago nonstops exist. Compare TQO via Mexico City or Houston if you want a shorter transfer."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Tulum's hotel zone is a long strip and taxis are pricey; a car helps for cenotes and Coba.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 50,
+   "suv": 70,
+   "minivan": 90
+  },
+  "notes": "Mandatory Mexican liability insurance is extra at the counter; watch speed bumps (topes) and police checkpoints.",
+  "alternatives": "Bikes, colectivos, ADO buses from Cancún and Playa, taxis (set fare)."
+ },
+ "things_to_do": [
+  {
+   "name": "Tulum Archaeological Zone",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Arrive at opening to avoid crowds and heat; bring water."
+  },
+  {
+   "name": "Gran Cenote",
+   "type": "outdoors",
+   "cost_usd": 18,
+   "time_h": 2,
+   "tip": "Clear cave-like cenote with turtles."
+  },
+  {
+   "name": "Cenote Dos Ojos",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Snorkel-friendly cavern system."
+  },
+  {
+   "name": "Playa Paraiso",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Beautiful beach near the ruins; limited facilities."
+  },
+  {
+   "name": "Sian Ka'an Biosphere Reserve",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 6,
+   "tip": "Boat and wildlife tours; book with a licensed operator."
+  },
+  {
+   "name": "Coba ruins",
+   "type": "daytrip",
+   "cost_usd": 10,
+   "time_h": 3,
+   "tip": "Climb or bike through jungle ruins."
+  },
+  {
+   "name": "Akumal snorkeling with turtles",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Protected zone; use a guide."
+  },
+  {
+   "name": "Tulum Town dining and shops",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Plenty of casual tacos and craft spots."
+  },
+  {
+   "name": "Hotel zone beach clubs",
+   "type": "nightlife",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "Day passes and parties; check minimum spend."
+  },
+  {
+   "name": "Cenote Calavera",
+   "type": "outdoors",
+   "cost_usd": 8,
+   "time_h": 1,
+   "tip": "Small and fun jumping cenote."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Tacos al pastor",
+   "where": "El Pibil or Taqueria Honorio",
+   "cost_usd": 6
+  },
+  {
+   "name": "Cochinita pibil",
+   "where": "Local restaurants in Tulum Pueblo",
+   "cost_usd": 10
+  },
+  {
+   "name": "Fresh ceviche",
+   "where": "Beachfront restaurants",
+   "cost_usd": 16
+  },
+  {
+   "name": "Mezcal cocktails",
+   "where": "Bars on Calle Centauro",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "From Cancún airport it is about 1.5 hours to Tulum by ADO bus (around US$15-20), shuttle (US$40-60 per person) or taxi (US$100-130). Taxis in Tulum are not metered, so agree prices first.",
+ "airport_transfer_usd": 110,
+ "safety": "Tulum is popular and generally safe in tourist zones, but petty theft and overpriced taxis are common. Avoid unlicensed ATMs and beware of drug-related trouble at night.",
+ "traveler_digest": {
+  "loved": [
+   "Beautiful beaches and cenotes",
+   "Ruins on the sea",
+   "Great food and wellness scene",
+   "Boho atmosphere"
+  ],
+  "complaints": [
+   "Expensive and crowded",
+   "Beach road traffic",
+   "Sargassum",
+   "No ATM or card fees"
+  ],
+  "tips": [
+   "Stay in town if on a budget",
+   "Visit ruins early",
+   "Bring cash for entrances",
+   "Book beach club in advance"
+  ],
+  "skip": [
+   "Hotel zone if you dislike traffic",
+   "Midday at the ruins"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, beach.",
+  "Day 2: Tulum ruins and Playa Paraiso.",
+  "Day 3: Cenotes and Coba.",
+  "Day 4: Sian Ka'an tour.",
+  "Day 5: Akumal turtles and dinner in town."
+ ]
+}

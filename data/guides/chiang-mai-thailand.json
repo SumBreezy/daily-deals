@@ -1,0 +1,411 @@
+{
+ "slug": "chiang-mai-thailand",
+ "updated": "2026-12",
+ "wiki_title": "Chiang Mai",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 83,
+   "lo_f": 59,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool, dry mornings; high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 88,
+   "lo_f": 62,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, dry; burning season starts"
+  },
+  {
+   "m": 3,
+   "hi_f": 93,
+   "lo_f": 67,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 1,
+   "note": "Smoky haze, hot"
+  },
+  {
+   "m": 4,
+   "hi_f": 96,
+   "lo_f": 73,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, smoky; Songkran"
+  },
+  {
+   "m": 5,
+   "hi_f": 92,
+   "lo_f": 75,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy season starts, greener"
+  },
+  {
+   "m": 6,
+   "hi_f": 90,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy; green, cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 74,
+   "rain_days": 19,
+   "crowds": 2,
+   "price": 1,
+   "note": "Rainy; fewer visitors"
+  },
+  {
+   "m": 8,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 20,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy; wet, very green"
+  },
+  {
+   "m": 9,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Heavy rain; cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 86,
+   "lo_f": 72,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rain easing; festival season"
+  },
+  {
+   "m": 11,
+   "hi_f": 84,
+   "lo_f": 67,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 2,
+   "note": "Cooler; Yi Peng lanterns"
+  },
+  {
+   "m": 12,
+   "hi_f": 81,
+   "lo_f": 60,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool, dry; peak season"
+  }
+ ],
+ "when_to_go": "November to February is the coolest and driest and best for visiting, with Yi Peng lantern festival in November. February to April is the burning season, with heavy smoke and poor air quality. The rainy season is lush and cheap but wet.",
+ "events": [
+  {
+   "name": "Yi Peng and Loy Krathong",
+   "month": 11,
+   "note": "Lantern festival; book months ahead, tickets for the main lantern release are pricey"
+  },
+  {
+   "name": "Songkran",
+   "month": 4,
+   "note": "Mid-April water festival; the city is soaked"
+  },
+  {
+   "name": "Flower Festival",
+   "month": 2,
+   "note": "Parade of flower floats in early February"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Stamps Backpackers",
+   "area": "Old City",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    15,
+    40
+   ],
+   "known_for": "Social hostel with private rooms and a pool.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Libra Guesthouse",
+   "area": "Old City",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    20,
+    45
+   ],
+   "known_for": "Small family-run guesthouse close to Wat Chedi Luang.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Tamarind Village",
+   "area": "Old City",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Peaceful lodge built around a 200-year-old tamarind tree.",
+   "good_for": [
+    "quiet",
+    "couples"
+   ]
+  },
+  {
+   "name": "Ratilanna Riverside Spa Resort",
+   "area": "Riverside",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Riverside hotel with a pool and spa.",
+   "good_for": [
+    "pool",
+    "couples"
+   ]
+  },
+  {
+   "name": "Shangri-La Chiang Mai",
+   "area": "Night Bazaar",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    220
+   ],
+   "known_for": "Large resort-style hotel with pool and spa near the Night Bazaar.",
+   "good_for": [
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "137 Pillars House",
+   "area": "Riverside",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Teak colonial mansion hotel with a lovely pool and spa.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Four Seasons Resort Chiang Mai",
+   "area": "Mae Rim",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    700,
+    1100
+   ],
+   "known_for": "Rice terrace-view luxury resort 30 minutes from town.",
+   "good_for": [
+    "luxury",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Bangkok connection via Thai Airways, EVA Air or Cathay Pacific",
+   "Singapore Airlines via Singapore",
+   "Delta via Tokyo or Seoul"
+  ],
+  "typical_duration_h": 24,
+  "cheapest_months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2
+  ],
+  "booking_tip": "There is no nonstop; most itineraries connect in Bangkok, Singapore or Hong Kong, then a 1.2 hour domestic hop to Chiang Mai."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Songthaews and Grab handle the city, but a car or motorbike helps for Doi Inthanon and the Mae Hong Son loop.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 60,
+   "minivan": 85
+  },
+  "notes": "Drive on the left; an International Driving Permit is required. Motorbike accidents are common; helmets are mandatory, and insurance often excludes unlicensed riders.",
+  "alternatives": "Red songthaew shared taxis, Grab, tuk-tuks, and day tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Doi Suthep",
+   "type": "sight",
+   "cost_usd": 1,
+   "time_h": 3,
+   "tip": "Temple on the mountain; climb 300 steps or take the cable car."
+  },
+  {
+   "name": "Old City temples (Wat Chedi Luang, Wat Phra Singh)",
+   "type": "sight",
+   "cost_usd": 1,
+   "time_h": 3,
+   "tip": "Walk or cycle the moat; dress modestly."
+  },
+  {
+   "name": "Ethical elephant sanctuary day",
+   "type": "tour",
+   "cost_usd": 80,
+   "time_h": 7,
+   "tip": "Choose a place that bans riding; Elephant Nature Park is well known."
+  },
+  {
+   "name": "Thai cooking class",
+   "type": "tour",
+   "cost_usd": 35,
+   "time_h": 5,
+   "tip": "Includes a market visit; book a day ahead."
+  },
+  {
+   "name": "Sunday Walking Street",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Ratchadamnoen Road market from late afternoon."
+  },
+  {
+   "name": "Doi Inthanon National Park",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 10,
+   "tip": "Thailand's highest peak with waterfalls."
+  },
+  {
+   "name": "Nimmanhaemin Road",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Cafes, boutiques and nightlife."
+  },
+  {
+   "name": "Warorot Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Local market for snacks and fabrics."
+  },
+  {
+   "name": "Mae Kampong or Bua Thong sticky waterfalls",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "The Sticky Waterfalls let you climb up the limestone."
+  },
+  {
+   "name": "Thai massage and spa",
+   "type": "tour",
+   "cost_usd": 12,
+   "time_h": 1.5,
+   "tip": "Very cheap and good."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Khao soi",
+   "where": "Khao Soi Khun Yai or Khao Soi Lam Duan",
+   "cost_usd": 3
+  },
+  {
+   "name": "Sai oua (northern sausage)",
+   "where": "Local market stalls",
+   "cost_usd": 3
+  },
+  {
+   "name": "Cafe culture",
+   "where": "Nimmanhaemin cafes",
+   "cost_usd": 3
+  },
+  {
+   "name": "Khantoke dinner",
+   "where": "Restaurants near Old City",
+   "cost_usd": 15
+  },
+  {
+   "name": "Mango sticky rice",
+   "where": "Night market stalls",
+   "cost_usd": 2
+  }
+ ],
+ "getting_around": "From Chiang Mai International Airport, the city is about 15 minutes by Grab or taxi for $4-7. Red songthaews cost about 30 baht ($1) in town. Rent a scooter only if you are experienced.",
+ "airport_transfer_usd": 6,
+ "safety": "Very safe. Bikes and scooters cause injuries; wear helmets. In smoky season, air quality is poor, so check AQI before booking.",
+ "traveler_digest": {
+  "loved": [
+   "Relaxed pace and great food",
+   "Temples and mountains nearby",
+   "Ethical elephant visits",
+   "Cheap spas and cooking classes"
+  ],
+  "complaints": [
+   "Smoky air in spring",
+   "Heat in April",
+   "Tourist crowds in high season",
+   "Scooter accidents"
+  ],
+  "tips": [
+   "Avoid March and April for air quality",
+   "Book elephant visits that ban riding",
+   "Use Grab or songthaews",
+   "Stay in Old City or Nimman"
+  ],
+  "skip": [
+   "Riding elephants",
+   "Smoky season"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Old City temples, Sunday market if on Sunday.",
+  "Day 2: Elephant sanctuary.",
+  "Day 3: Doi Suthep, cooking class.",
+  "Day 4: Doi Inthanon or Nimman cafes."
+ ]
+}

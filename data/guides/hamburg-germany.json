@@ -1,0 +1,417 @@
+{
+ "wiki_title": "Hamburg",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 38,
+   "lo_f": 31,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, gray, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 41,
+   "lo_f": 31,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, windy"
+  },
+  {
+   "m": 3,
+   "hi_f": 48,
+   "lo_f": 34,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, early spring"
+  },
+  {
+   "m": 4,
+   "hi_f": 56,
+   "lo_f": 39,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, harbor cruises start"
+  },
+  {
+   "m": 5,
+   "hi_f": 64,
+   "lo_f": 46,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm, long days"
+  },
+  {
+   "m": 6,
+   "hi_f": 69,
+   "lo_f": 51,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 72,
+   "lo_f": 55,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, harbor festivals"
+  },
+  {
+   "m": 8,
+   "hi_f": 72,
+   "lo_f": 55,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 67,
+   "lo_f": 50,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 2,
+   "note": "Mild, festivals"
+  },
+  {
+   "m": 10,
+   "hi_f": 57,
+   "lo_f": 44,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fall color, rain"
+  },
+  {
+   "m": 11,
+   "hi_f": 47,
+   "lo_f": 38,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 1,
+   "note": "Cold, gray, cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 40,
+   "lo_f": 34,
+   "rain_days": 18,
+   "crowds": 3,
+   "price": 2,
+   "note": "Christmas markets, festive"
+  }
+ ],
+ "when_to_go": "May-September offers long days, harbor cruises and festivals, though summer rain is common. December has several atmospheric Christmas markets, and January-February are cold, gray and cheap. Hamburg's weather is unpredictable year-round, so pack layers.",
+ "events": [
+  {
+   "name": "Hafengeburtstag (Port Birthday)",
+   "month": 5,
+   "note": "Harbor festival and ship parade in May"
+  },
+  {
+   "name": "Reeperbahn Festival",
+   "month": 9,
+   "note": "Big club and music festival"
+  },
+  {
+   "name": "Hamburger Dom",
+   "month": 11,
+   "note": "Funfair on the Heiligengeistfeld, spring, summer, winter editions"
+  },
+  {
+   "name": "Christmas markets",
+   "month": 12,
+   "note": "Rathausmarkt and Jungfernstieg are the best"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "a&o Hamburg Hauptbahnhof",
+   "area": "St. Georg",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    120
+   ],
+   "known_for": "Large budget hostel and hotel near the main station.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Superbude Hotel & Hostel St. Pauli",
+   "area": "St. Pauli",
+   "tier": "budget",
+   "style": "design",
+   "typical_usd": [
+    60,
+    180
+   ],
+   "known_for": "Fun, design-forward hostel and hotel near the Reeperbahn.",
+   "good_for": [
+    "nightlife",
+    "value"
+   ]
+  },
+  {
+   "name": "Motel One Hamburg-Alster",
+   "area": "St. Georg",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    190
+   ],
+   "known_for": "Stylish budget-mid chain with a view of the Alster lake.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "25hours Hotel HafenCity",
+   "area": "HafenCity",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    170,
+    310
+   ],
+   "known_for": "Nautical-themed hotel in HafenCity, near the Elbphilharmonie.",
+   "good_for": [
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Fairmont Hotel Vier Jahreszeiten",
+   "area": "Neustadt",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    330,
+    650
+   ],
+   "known_for": "Hamburg's grand hotel on the Binnenalster with a famed restaurant.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Fontenay",
+   "area": "Rotherbaum",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    400,
+    800
+   ],
+   "known_for": "Modern luxury hotel on the Outer Alster lake with a spa.",
+   "good_for": [
+    "luxury",
+    "views",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Park Hyatt Hamburg",
+   "area": "Altstadt",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Luxury hotel in a former trading house near the Rathaus.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "KLM via Amsterdam",
+   "Air France via Paris",
+   "Delta via Amsterdam"
+  ],
+  "typical_duration_h": 12,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstops from Chicago. Connect via Frankfurt, Munich or Amsterdam; or fly nonstop into Frankfurt and take an ICE train (about 4 hours)."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Hamburg is a dense city with good transit; a car is unnecessary and parking is difficult.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 70,
+   "suv": 105,
+   "minivan": 140
+  },
+  "notes": "Germany drives on the right; a US license is accepted for short stays and an IDP is a cheap precaution. Low-emission zones apply on some streets; parking in the center is costly. Rent only for day trips to Lübeck or the North Sea.",
+  "alternatives": "U-Bahn, S-Bahn, ferries (line 62), regional trains to Lübeck and Bremen."
+ },
+ "things_to_do": [
+  {
+   "name": "Elbphilharmonie Plaza",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Free plaza ticket via the tube escalator; book a concert separately."
+  },
+  {
+   "name": "Speicherstadt and HafenCity",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "UNESCO warehouse district best at dusk."
+  },
+  {
+   "name": "Miniatur Wunderland",
+   "type": "museum",
+   "cost_usd": 22,
+   "time_h": 3,
+   "tip": "Book slots early; one of the largest model railways."
+  },
+  {
+   "name": "St. Pauli and the Reeperbahn",
+   "type": "nightlife",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Lively but rowdy at night; go with a plan."
+  },
+  {
+   "name": "Hamburg harbor cruise or ferry line 62",
+   "type": "tour",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Public ferry doubles as a cheap harbor tour."
+  },
+  {
+   "name": "Fish market (Sunday morning)",
+   "type": "food",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Opens at 5am (7am in winter); go early for bargains and breakfast."
+  },
+  {
+   "name": "Planten un Blomen park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Gardens and fountain show in the city center."
+  },
+  {
+   "name": "Kunsthalle Hamburg",
+   "type": "museum",
+   "cost_usd": 14,
+   "time_h": 2,
+   "tip": "Strong art collection near the Hauptbahnhof."
+  },
+  {
+   "name": "Blankenese village and Elbstrand",
+   "type": "outdoors",
+   "cost_usd": 3,
+   "time_h": 3,
+   "tip": "Take ferry or S-Bahn; hillside lanes and river beaches."
+  },
+  {
+   "name": "Lübeck day trip",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 6,
+   "tip": "Medieval Hanseatic old town; marzipan; about 45 minutes by train."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fischbrötchen (fish sandwich)",
+   "where": "Brücke 10 or Bahne Fischbrötchen",
+   "cost_usd": 6
+  },
+  {
+   "name": "Labskaus",
+   "where": "Old Commercial Room",
+   "cost_usd": 18
+  },
+  {
+   "name": "Franzbrötchen",
+   "where": "Local bakeries",
+   "cost_usd": 3
+  },
+  {
+   "name": "Hamburg Rundstück warm",
+   "where": "Cafés in the Altstadt",
+   "cost_usd": 8
+  },
+  {
+   "name": "Seafood on the harbor",
+   "where": "Restaurants on Landungsbrücken",
+   "cost_usd": 25
+  }
+ ],
+ "getting_around": "Hamburg's U-Bahn, S-Bahn, buses and harbor ferries are all covered by a single HVV day ticket (about 8 euro). The S1 train from the airport to the Hauptbahnhof takes about 25 minutes for about 4 euro; a taxi is about 30 euro. Ferries on line 62 are a scenic bonus.",
+ "airport_transfer_usd": 5,
+ "safety": "Hamburg is safe, but pickpockets operate around the Hauptbahnhof and in the Reeperbahn nightlife area, where drinks are sometimes spiked and prices can be inflated. Stay alert in St. Georg and the Reeperbahn at night.",
+ "traveler_digest": {
+  "loved": [
+   "The harbor and canal setting",
+   "Elbphilharmonie views and concerts",
+   "Great nightlife and Fischmarkt",
+   "Cheaper than Munich or Berlin for hotels"
+  ],
+  "complaints": [
+   "Gray, rainy weather",
+   "Seedy parts of St. Georg and Reeperbahn",
+   "No nonstop flights from Chicago",
+   "Fewer big-ticket sights"
+  ],
+  "tips": [
+   "Use the HVV day ticket for ferries",
+   "Go early to the Fischmarkt",
+   "Book Miniatur Wunderland ahead",
+   "Stay in Sternschanze for nightlife"
+  ],
+  "skip": [
+   "Reeperbahn tourist bars",
+   "Harbor restaurants with touts"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Rathaus, Speicherstadt and HafenCity, Elbphilharmonie sunset.",
+  "Day 2: Miniatur Wunderland, harbor ferry, Sternschanze dinner.",
+  "Day 3: Sunday fish market, Planten un Blomen, Blankenese.",
+  "Day 4: Lübeck day trip."
+ ],
+ "slug": "hamburg-germany",
+ "updated": "2026-12",
+ "threads": []
+}

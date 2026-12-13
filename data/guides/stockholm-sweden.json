@@ -1,0 +1,403 @@
+{
+ "slug": "stockholm-sweden",
+ "updated": "2026-12",
+ "wiki_title": "Stockholm",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 31,
+   "lo_f": 24,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark, cold, cheapest"
+  },
+  {
+   "m": 2,
+   "hi_f": 32,
+   "lo_f": 24,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, snowy, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 40,
+   "lo_f": 29,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Chilly, lighter days"
+  },
+  {
+   "m": 4,
+   "hi_f": 50,
+   "lo_f": 36,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, Easter, cool"
+  },
+  {
+   "m": 5,
+   "hi_f": 61,
+   "lo_f": 45,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fresh, long evenings"
+  },
+  {
+   "m": 6,
+   "hi_f": 69,
+   "lo_f": 53,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Midsummer, near-midnight sun"
+  },
+  {
+   "m": 7,
+   "hi_f": 73,
+   "lo_f": 58,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, busiest"
+  },
+  {
+   "m": 8,
+   "hi_f": 70,
+   "lo_f": 56,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy, archipelago"
+  },
+  {
+   "m": 9,
+   "hi_f": 61,
+   "lo_f": 48,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Crisp, golden, good value"
+  },
+  {
+   "m": 10,
+   "hi_f": 48,
+   "lo_f": 40,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, dark early"
+  },
+  {
+   "m": 11,
+   "hi_f": 39,
+   "lo_f": 33,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark and damp"
+  },
+  {
+   "m": 12,
+   "hi_f": 33,
+   "lo_f": 27,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas markets, pricey"
+  }
+ ],
+ "when_to_go": "Late May through August is prime time, with long light and archipelago ferries. June and September are the best balance of weather and cost. Winter is dark and cold, but Gamla Stan's Christmas market and fika make December cozy.",
+ "events": [
+  {
+   "name": "Midsummer Eve",
+   "month": 6,
+   "note": "Maypole and dancing, around June 19-25; city nearly closes"
+  },
+  {
+   "name": "Stockholm Pride",
+   "month": 8,
+   "note": "Late July-early August parade and parties"
+  },
+  {
+   "name": "Christmas Markets",
+   "month": 12,
+   "note": "Gamla Stan Stortorget and Skansen"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "City Backpackers Hostel",
+   "area": "Norrmalm",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    45,
+    110
+   ],
+   "known_for": "Friendly hostel with private rooms near Central Station.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Generator Stockholm",
+   "area": "Norrmalm",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    60,
+    130
+   ],
+   "known_for": "Design hostel with a bar and private rooms near Tegnérlunden.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hobo Hotel",
+   "area": "Norrmalm",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Lively design hotel near Hötorget with a lively food hall.",
+   "good_for": [
+    "nightlife",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Hotel Rival",
+   "area": "Mariatorget, Södermalm",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    200,
+    330
+   ],
+   "known_for": "Benny Andersson's boutique hotel with a theater cafe and Södermalm location.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Lydmar Hotel",
+   "area": "Blasieholmen",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    330,
+    550
+   ],
+   "known_for": "Rock-and-roll boutique hotel on Blasieholmen with waterfront views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Grand Hotel Stockholm",
+   "area": "Blasieholmen",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Waterfront luxury hotel opposite the Royal Palace and home of the Nobel dinner.",
+   "good_for": [
+    "luxury",
+    "views",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "SAS via Copenhagen or Oslo",
+   "Lufthansa via Frankfurt or Munich",
+   "United via Newark or Frankfurt",
+   "KLM via Amsterdam"
+  ],
+  "typical_duration_h": 11,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "I could not confirm a Chicago-Stockholm nonstop for 2026-27; check for seasonal SAS service. Connections via Copenhagen, Helsinki or Frankfurt are common."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Stockholm is compact with fantastic public transport; city parking and congestion charges make driving awkward.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 65,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Right-hand traffic. Congestion tax applies on weekdays (about 1-3 USD per pass; rental cars get billed). Headlights must be on all day. Sweden is nearly cashless.",
+  "alternatives": "T-bana (metro), buses, commuter trains, ferries to archipelago; SL travel card and the SL app."
+ },
+ "things_to_do": [
+  {
+   "name": "Gamla Stan (Old Town) and Royal Palace",
+   "type": "sight",
+   "cost_usd": 18,
+   "time_h": 2.5,
+   "tip": "Walk the narrow lanes and watch the guard change at noon."
+  },
+  {
+   "name": "Vasa Museum",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "17th-century warship raised from the sea; go at opening."
+  },
+  {
+   "name": "ABBA The Museum",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Interactive and fun even for casual fans; book online."
+  },
+  {
+   "name": "Fotografiska",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Photography museum with a rooftop bar and views."
+  },
+  {
+   "name": "Skansen open-air museum",
+   "type": "family",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Historic buildings, Nordic animals and views."
+  },
+  {
+   "name": "Archipelago ferry to Vaxholm or Fjäderholmarna",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Use SL ferries for cheap and scenic trips."
+  },
+  {
+   "name": "Djurgården Island bike or walk",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Beautiful park island; rent a bike."
+  },
+  {
+   "name": "Fika in Södermalm",
+   "type": "food",
+   "cost_usd": 8,
+   "time_h": 1.5,
+   "tip": "Try cardamom buns at Fabrique or Café Mariatorget."
+  },
+  {
+   "name": "Stockholm City Hall tower",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 1,
+   "tip": "Small, but a good view; open in summer."
+  },
+  {
+   "name": "Drottningholm Palace",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "UNESCO palace reachable by boat or metro plus bus."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Kanelbullar (cinnamon bun)",
+   "where": "Fabrique or Bageri Petrus",
+   "cost_usd": 5
+  },
+  {
+   "name": "Swedish meatballs",
+   "where": "Meatballs for the People or Restaurant Pelikan",
+   "cost_usd": 25
+  },
+  {
+   "name": "Fika",
+   "where": "Vete-Katten",
+   "cost_usd": 9
+  },
+  {
+   "name": "Herring plate",
+   "where": "Nystekt Strömming stand (Slussen)",
+   "cost_usd": 12
+  },
+  {
+   "name": "Smörgåsbord brunch",
+   "where": "Grand Hôtel Verandan",
+   "cost_usd": 85
+  },
+  {
+   "name": "Craft beer",
+   "where": "Omnipollos Hatt or Akkurat",
+   "cost_usd": 10
+  }
+ ],
+ "getting_around": "The T-bana runs everywhere; a 72-hour SL card is about 25 USD. From ARN, take the Arlanda Express (about 20 minutes, 30 USD) or commuter train (about 15 USD) or flygbussarna bus (about 12 USD). Taxis cost 50-70 USD.",
+ "airport_transfer_usd": 30,
+ "safety": "Stockholm is very safe; watch for pickpockets on the T-bana and around Gamla Stan. Beware of unregistered taxis; pre-book.",
+ "traveler_digest": {
+  "loved": [
+   "Beautiful waterfront city",
+   "Great museums",
+   "Fika culture",
+   "Archipelago escapes"
+  ],
+  "complaints": [
+   "Very expensive food and drink",
+   "Cashless and app-based tickets",
+   "Dark winters",
+   "Crowds at Vasa and ABBA"
+  ],
+  "tips": [
+   "Buy SL travel card for transit",
+   "Book ABBA and Vasa tickets ahead",
+   "Eat lunch dagens for savings",
+   "Visit in June or September"
+  ],
+  "skip": [
+   "Overpriced Gamla Stan restaurants",
+   "Skipping the archipelago"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Gamla Stan, Royal Palace, Nobel Museum, fika.",
+  "Day 2: Vasa, ABBA Museum, Skansen, Djurgården.",
+  "Day 3: Archipelago ferry to Vaxholm, seafood lunch.",
+  "Day 4: Södermalm walking, Fotografiska, rooftop view."
+ ]
+}

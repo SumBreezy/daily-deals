@@ -1,0 +1,398 @@
+{
+ "slug": "paris-france",
+ "wiki_title": "Paris",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 45,
+   "lo_f": 36,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet, January sales"
+  },
+  {
+   "m": 2,
+   "hi_f": 48,
+   "lo_f": 37,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, cheapest, short lines"
+  },
+  {
+   "m": 3,
+   "hi_f": 54,
+   "lo_f": 40,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, early spring, Easter"
+  },
+  {
+   "m": 4,
+   "hi_f": 60,
+   "lo_f": 43,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring flowers, Easter busy"
+  },
+  {
+   "m": 5,
+   "hi_f": 67,
+   "lo_f": 49,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Lovely and crowded"
+  },
+  {
+   "m": 6,
+   "hi_f": 72,
+   "lo_f": 54,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Long days, busy, fete"
+  },
+  {
+   "m": 7,
+   "hi_f": 76,
+   "lo_f": 57,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak heat, tourists"
+  },
+  {
+   "m": 8,
+   "hi_f": 76,
+   "lo_f": 57,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Locals away, tourists crowd"
+  },
+  {
+   "m": 9,
+   "hi_f": 70,
+   "lo_f": 52,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Fashion Week, still warm"
+  },
+  {
+   "m": 10,
+   "hi_f": 61,
+   "lo_f": 47,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Autumn colors, good all round"
+  },
+  {
+   "m": 11,
+   "hi_f": 51,
+   "lo_f": 41,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Gray and cool, quieter"
+  },
+  {
+   "m": 12,
+   "hi_f": 46,
+   "lo_f": 38,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas lights and markets"
+  }
+ ],
+ "when_to_go": "April-June and September-October are the sweet spot for weather and sights, though busy. Winter is gray but cheaper, with Christmas lights in December. August is hot and many small restaurants close.",
+ "events": [
+  {
+   "name": "Bastille Day (July 14)",
+   "month": 7,
+   "note": "Military parade and fireworks"
+  },
+  {
+   "name": "Nuit Blanche",
+   "month": 10,
+   "note": "All-night art event"
+  },
+  {
+   "name": "Christmas lights on the Champs-Elysees",
+   "month": 12,
+   "note": "Markets and decorations"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Generator Paris",
+   "area": "10th arr.",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    45,
+    170
+   ],
+   "known_for": "Design hostel with private rooms near Canal Saint-Martin and Gare de l'Est.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hotel Tiquetonne",
+   "area": "Sentier / Montorgueil",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    95,
+    160
+   ],
+   "known_for": "Old-school small hotel near Montorgueil with good value and location.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Caron de Beaumarchais",
+   "area": "Le Marais",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    190,
+    300
+   ],
+   "known_for": "Small 18th-century-style hotel in the Marais.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Jeanne d'Arc Le Marais",
+   "area": "Le Marais",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Friendly small hotel near Place des Vosges.",
+   "good_for": [
+    "couples",
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Lutetia",
+   "area": "Saint-Germain",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    700,
+    1400
+   ],
+   "known_for": "Art Deco landmark on the Left Bank, reopened after a major renovation.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Le Meurice",
+   "area": "Tuileries",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    1000,
+    2000
+   ],
+   "known_for": "Palace hotel across from the Tuileries Garden and near the Louvre.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Air France",
+    "United Airlines",
+    "American Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Detroit/Atlanta",
+   "United via Newark/Washington",
+   "Air Canada via Toronto",
+   "KLM via Amsterdam"
+  ],
+  "typical_duration_h": 8.5,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "O'Hare to Paris is a competitive nonstop route with frequent sales; American may operate seasonally. January-March and November are usually cheapest."
+ },
+ "car": {
+  "needed": "no",
+  "why": "The Metro covers the city; driving is slow and parking expensive.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. Paris has low-emission zones requiring a Crit'Air sticker for some vehicles; rent only if heading to the countryside. Autoroutes are tolled.",
+  "alternatives": "Metro, RER, buses, taxis, rideshare, and trains to Versailles, Giverny and Reims."
+ },
+ "things_to_do": [
+  {
+   "name": "Louvre Museum",
+   "type": "museum",
+   "cost_usd": 24,
+   "time_h": 4,
+   "tip": "Timed tickets required; enter via the Carrousel side and avoid Monday."
+  },
+  {
+   "name": "Eiffel Tower",
+   "type": "sight",
+   "cost_usd": 35,
+   "time_h": 2,
+   "tip": "Book summit tickets weeks ahead; sunset is popular."
+  },
+  {
+   "name": "Musee d'Orsay",
+   "type": "museum",
+   "cost_usd": 18,
+   "time_h": 2.5,
+   "tip": "Impressionist collection; closed Mondays."
+  },
+  {
+   "name": "Versailles day trip",
+   "type": "daytrip",
+   "cost_usd": 35,
+   "time_h": 6,
+   "tip": "RER C; go on a weekday to avoid peak crowds."
+  },
+  {
+   "name": "Montmartre and Sacre-Coeur",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Visit early before artists square fills."
+  },
+  {
+   "name": "Seine cruise",
+   "type": "tour",
+   "cost_usd": 20,
+   "time_h": 1,
+   "tip": "Evening cruises are easy and scenic."
+  },
+  {
+   "name": "Sainte-Chapelle and Notre-Dame area",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Sainte-Chapelle's stained glass is spectacular; Notre-Dame reopened."
+  },
+  {
+   "name": "Le Marais food crawl",
+   "type": "food",
+   "cost_usd": 30,
+   "time_h": 2.5,
+   "tip": "Falafel on rue des Rosiers, cafes and boutiques."
+  },
+  {
+   "name": "Luxembourg Gardens",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Rent a sailboat on the pond in warm weather."
+  },
+  {
+   "name": "Musee de l'Orangerie or Rodin Museum",
+   "type": "museum",
+   "cost_usd": 14,
+   "time_h": 1.5,
+   "tip": "Quieter alternatives with great art."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Croissant and cafe creme",
+   "where": "Neighborhood boulangeries",
+   "cost_usd": 4
+  },
+  {
+   "name": "Croque monsieur or jambon-beurre",
+   "where": "Cafes",
+   "cost_usd": 9
+  },
+  {
+   "name": "Prix-fixe bistro dinner",
+   "where": "Bistros in the Marais or 11th",
+   "cost_usd": 35
+  },
+  {
+   "name": "Steak frites",
+   "where": "Brasseries",
+   "cost_usd": 25
+  },
+  {
+   "name": "Cheese and wine",
+   "where": "Fromageries/wine bars",
+   "cost_usd": 20
+  }
+ ],
+ "getting_around": "The Metro and RER are the best way around; use a Navigo Easy card. From Charles de Gaulle, RER B takes about 35-45 minutes to central Paris for roughly 13 EUR; taxis use a flat fare of 56 EUR (Right Bank) or 65 EUR (Left Bank).",
+ "airport_transfer_usd": 60,
+ "safety": "Paris is generally safe, but pickpockets target the Metro, Eiffel Tower, and Sacre-Coeur. Beware petition clipboard distraction and friendship-bracelet scams, and use a crossbody bag.",
+ "traveler_digest": {
+  "loved": [
+   "Art, food and walkable neighborhoods",
+   "Iconic sights and cafe culture",
+   "Easy Metro and day trips"
+  ],
+  "complaints": [
+   "High prices",
+   "Crowds at the Louvre and Eiffel Tower",
+   "Pickpockets and scams"
+  ],
+  "tips": [
+   "Book Louvre and Eiffel tickets online",
+   "Eat away from sights",
+   "Learn basic French greetings"
+  ],
+  "skip": [
+   "Skip tourist cafes around the Eiffel Tower",
+   "Do not rush too many sights in a day"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Ile de la Cite, Sainte-Chapelle, Notre-Dame area, Marais dinner",
+  "Day 2: Louvre, Tuileries, Eiffel Tower at night",
+  "Day 3: Versailles day trip",
+  "Day 4: Montmartre and Orsay Museum",
+  "Day 5: Luxembourg Gardens, Saint-Germain, Seine cruise"
+ ],
+ "updated": "2026-12"
+}

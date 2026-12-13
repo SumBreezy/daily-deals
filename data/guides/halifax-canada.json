@@ -1,0 +1,396 @@
+{
+ "slug": "halifax-canada",
+ "updated": "2026-12",
+ "wiki_title": "Halifax, Nova Scotia",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 31,
+   "lo_f": 18,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, snowy; quiet and cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 32,
+   "lo_f": 19,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, icy; few visitors"
+  },
+  {
+   "m": 3,
+   "hi_f": 39,
+   "lo_f": 26,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Raw, slushy; many seasonal sights closed"
+  },
+  {
+   "m": 4,
+   "hi_f": 48,
+   "lo_f": 35,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, damp; spring slow to arrive"
+  },
+  {
+   "m": 5,
+   "hi_f": 59,
+   "lo_f": 43,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant; flowers, fewer crowds"
+  },
+  {
+   "m": 6,
+   "hi_f": 68,
+   "lo_f": 51,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild and nice; cruise ships appear"
+  },
+  {
+   "m": 7,
+   "hi_f": 74,
+   "lo_f": 58,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm; peak season and festivals"
+  },
+  {
+   "m": 8,
+   "hi_f": 74,
+   "lo_f": 58,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm; peak; busy waterfront"
+  },
+  {
+   "m": 9,
+   "hi_f": 67,
+   "lo_f": 52,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm days, cruise ship peak"
+  },
+  {
+   "m": 10,
+   "hi_f": 57,
+   "lo_f": 43,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fall colour on Cabot Trail; busy"
+  },
+  {
+   "m": 11,
+   "hi_f": 47,
+   "lo_f": 35,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Chilly; limited services"
+  },
+  {
+   "m": 12,
+   "hi_f": 36,
+   "lo_f": 25,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 2,
+   "note": "Festive but cold; some closures"
+  }
+ ],
+ "when_to_go": "July through September has the warmest weather, lobster, festivals and the Cabot Trail open, though it is also the busiest and most expensive. September to early October mixes fall colour, mild days and fewer people. Winter is dark, damp and quiet, and many coastal attractions close.",
+ "events": [
+  {
+   "name": "Halifax Busker Festival",
+   "month": 8,
+   "note": "Street performers on the waterfront; typically early August"
+  },
+  {
+   "name": "Halifax Jazz Festival",
+   "month": 7,
+   "note": "Concerts around the waterfront"
+  },
+  {
+   "name": "Celtic Colours International Festival",
+   "month": 10,
+   "note": "Cape Breton fiddle and music festival with Cabot Trail fall colour"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Waverley Inn",
+   "area": "Downtown Halifax",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Victorian inn near Spring Garden Road that once hosted Oscar Wilde; breakfast included.",
+   "good_for": [
+    "value",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Atlantica Hotel Halifax",
+   "area": "South End",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    170
+   ],
+   "known_for": "Straightforward, affordable hotel on Robie Street a short drive from the Common.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Cambridge Suites Halifax",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    170,
+    270
+   ],
+   "known_for": "All-suite hotel close to the waterfront and Citadel.",
+   "good_for": [
+    "families",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Prince George Hotel",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    290
+   ],
+   "known_for": "Downtown hotel near the Citadel with a rooftop terrace in summer.",
+   "good_for": [
+    "business",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Westin Nova Scotian",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    230,
+    360
+   ],
+   "known_for": "Waterfront property next to the Halifax train station and close to the harbour boardwalk.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "The Muir Halifax, Autograph Collection",
+   "area": "Downtown waterfront",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    280,
+    430
+   ],
+   "known_for": "Modern boutique-style hotel on the waterfront near the Seaport.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air Canada via Toronto",
+   "Air Canada via Montreal",
+   "United or American via Newark/Toronto",
+   "WestJet via Toronto"
+  ],
+  "typical_duration_h": 6.5,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   4,
+   11
+  ],
+  "priciest_months": [
+   7,
+   8,
+   10
+  ],
+  "booking_tip": "There is no regular nonstop from Chicago that I am confident about, so plan on one stop in Toronto or Montreal. Midweek winter flights are the cheapest."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Halifax city is walkable, but Peggy's Cove, Lunenburg and the Cabot Trail need a car for flexibility.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 65,
+   "suv": 90,
+   "minivan": 130
+  },
+  "notes": "Drive on the right; US licenses are fine. Coastal roads are narrow and winter driving can mean ice and fog. The Cabot Trail is roughly a 4.5 hour drive from Halifax, so plan an overnight. Confirm insurance coverage in Canada.",
+  "alternatives": "Halifax Transit buses and ferries across to Dartmouth; Maritime Bus; tours to Peggy's Cove (about $60-100)."
+ },
+ "things_to_do": [
+  {
+   "name": "Halifax Waterfront Boardwalk",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Easy walk along the harbour with shops and ice cream; ferries across to Dartmouth are cheap."
+  },
+  {
+   "name": "Citadel Hill National Historic Site",
+   "type": "sight",
+   "cost_usd": 14,
+   "time_h": 2,
+   "tip": "Star fort with costumed interpreters; best views of the harbour."
+  },
+  {
+   "name": "Peggy's Cove",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Famous lighthouse, 45 minutes away; go early or at sunset and stay off the wet black rocks."
+  },
+  {
+   "name": "Maritime Museum of the Atlantic",
+   "type": "museum",
+   "cost_usd": 12,
+   "time_h": 1.5,
+   "tip": "Titanic and Halifax Explosion exhibits."
+  },
+  {
+   "name": "Canadian Museum of Immigration at Pier 21",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Moving museum about newcomers to Canada."
+  },
+  {
+   "name": "Lunenburg day trip",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "UNESCO fishing town; pair with Mahone Bay and a coastal drive."
+  },
+  {
+   "name": "Point Pleasant Park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Forested park at the tip of the peninsula with harbour views and trails."
+  },
+  {
+   "name": "Citadel to Public Gardens walk",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Victorian public gardens near the Common; open late spring to fall."
+  },
+  {
+   "name": "Cabot Trail drive",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 16,
+   "tip": "A multi-day trip better done in 2-3 days with an overnight in Ingonish or Baddeck."
+  },
+  {
+   "name": "Alexander Keith's Brewery tour",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Costumed historic brewery tour in the Brewery Market area."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Lobster roll",
+   "where": "Nova Scotia seafood spots like Fish and Chips or Murphy's on the Water",
+   "cost_usd": 25
+  },
+  {
+   "name": "Donair",
+   "where": "Halifax late-night pizza and donair shops, the city's signature",
+   "cost_usd": 8
+  },
+  {
+   "name": "Digby scallops",
+   "where": "Seafood restaurants on Argyle and the Waterfront",
+   "cost_usd": 30
+  },
+  {
+   "name": "Craft beer",
+   "where": "Garrison, Propeller or Good Robot",
+   "cost_usd": 8
+  },
+  {
+   "name": "Seafood chowder",
+   "where": "Pubs on Argyle Street",
+   "cost_usd": 14
+  }
+ ],
+ "getting_around": "Halifax Stanfield Airport is 25 minutes north of the city; the Airport Express shuttle is about C$25-30 one way, a taxi is a flat rate of about C$65-70, and Uber is a bit less. Downtown, the waterfront and South End are walkable, and buses and ferries cover the rest.",
+ "airport_transfer_usd": 60,
+ "safety": "Very safe and friendly. Hazards are mostly natural: wet rocks and big waves at Peggy's Cove (several tourists have been swept off), fog and ice on winter roads, and ticks in tall grass.",
+ "traveler_digest": {
+  "loved": [
+   "Friendly locals and a relaxed pace",
+   "Fresh seafood at fair prices",
+   "Peggy's Cove and Lunenburg are easy day trips",
+   "The Cabot Trail scenery in fall"
+  ],
+  "complaints": [
+   "Winters are grey and damp",
+   "Few nonstop flights",
+   "Many coastal attractions are seasonal",
+   "Bus service is limited for day trips"
+  ],
+  "tips": [
+   "Rent a car for coast trips",
+   "Book summer and October lodging early",
+   "Pack layers; coastal fog is common",
+   "Plan for tide and weather"
+  ],
+  "skip": [
+   "Peggy's Cove midday in July when tour buses arrive",
+   "Halifax in March"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Waterfront boardwalk, Citadel Hill, Argyle Street dinner.",
+  "Day 2: Peggy's Cove at sunrise, then Lunenburg and Mahone Bay.",
+  "Day 3: Maritime Museum, Pier 21, Point Pleasant Park, ferry to Dartmouth.",
+  "Day 4: Day trip to Annapolis Valley wineries or Kejimkujik."
+ ]
+}

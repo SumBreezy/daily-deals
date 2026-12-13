@@ -1,0 +1,391 @@
+{
+ "slug": "valencia-spain",
+ "wiki_title": "Valencia",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 61,
+   "lo_f": 43,
+   "rain_days": 4,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, quiet, good value"
+  },
+  {
+   "m": 2,
+   "hi_f": 62,
+   "lo_f": 44,
+   "rain_days": 4,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, cheap"
+  },
+  {
+   "m": 3,
+   "hi_f": 65,
+   "lo_f": 47,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Las Fallas: huge, hotels triple"
+  },
+  {
+   "m": 4,
+   "hi_f": 68,
+   "lo_f": 51,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring warmth, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 73,
+   "lo_f": 56,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, pleasant, busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 80,
+   "lo_f": 63,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, beach season"
+  },
+  {
+   "m": 7,
+   "hi_f": 84,
+   "lo_f": 67,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and peak priced"
+  },
+  {
+   "m": 8,
+   "hi_f": 85,
+   "lo_f": 68,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, crowded"
+  },
+  {
+   "m": 9,
+   "hi_f": 80,
+   "lo_f": 63,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm sea, easier"
+  },
+  {
+   "m": 10,
+   "hi_f": 73,
+   "lo_f": 56,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, lovely, good value"
+  },
+  {
+   "m": 11,
+   "hi_f": 66,
+   "lo_f": 49,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 62,
+   "lo_f": 45,
+   "rain_days": 4,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, festive"
+  }
+ ],
+ "when_to_go": "April-June and September-October are warm and pleasant. Las Fallas (March 15-19) is spectacular but expensive and loud. July-August are hot and humid.",
+ "events": [
+  {
+   "name": "Las Fallas",
+   "month": 3,
+   "note": "Mid-March fire festival; book early"
+  },
+  {
+   "name": "Tomatina (Bunol)",
+   "month": 8,
+   "note": "Last Wednesday of August"
+  },
+  {
+   "name": "Fiesta de la Mare de Deu",
+   "month": 5,
+   "note": "Local religious festival"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Sorolla Centro",
+   "area": "Ciutat Vella",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    65,
+    115
+   ],
+   "known_for": "Simple central hotel close to the train station.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Red Nest Hostel",
+   "area": "Ciutat Vella",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    85
+   ],
+   "known_for": "Hostel with private rooms close to the center.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Ad Hoc Monumental Hotel",
+   "area": "Ciutat Vella",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Small hotel in a 19th-century building near the cathedral.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Marques House",
+   "area": "Ciutat Vella",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Small boutique hotel with a central location.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Caro Hotel",
+   "area": "Ciutat Vella",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Boutique hotel built over Roman and Moorish walls; very atmospheric.",
+   "good_for": [
+    "couples",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Las Arenas Balneario Resort",
+   "area": "Malvarrosa beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    200,
+    400
+   ],
+   "known_for": "Beachfront resort with spa and pool.",
+   "good_for": [
+    "beach",
+    "pool",
+    "luxury"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Iberia via Madrid",
+   "Air France/KLM via Paris/Amsterdam",
+   "Lufthansa via Frankfurt",
+   "United via Newark"
+  ],
+  "typical_duration_h": 12,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstop from Chicago. Fly nonstop to Madrid or Barcelona and take the AVE train or a Vueling/Iberia flight."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Valencia is flat, walkable and bikeable; trains cover the region.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 65,
+   "minivan": 90
+  },
+  "notes": "Drive on the right. The center has restricted traffic zones. A car helps for Albufera and Sagunto but isn't necessary.",
+  "alternatives": "Metro, tram to the beach, Valenbisi bikes, Cercanias trains."
+ },
+ "things_to_do": [
+  {
+   "name": "City of Arts and Sciences",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Oceanografic is the main attraction; pick one ticket."
+  },
+  {
+   "name": "Turia Gardens by bike",
+   "type": "outdoors",
+   "cost_usd": 3,
+   "time_h": 2,
+   "tip": "Rent a bike; the old riverbed park is 9 km long."
+  },
+  {
+   "name": "Central Market (Mercado Central)",
+   "type": "food",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Go in the morning for the best stalls."
+  },
+  {
+   "name": "La Lonja de la Seda",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1,
+   "tip": "UNESCO silk exchange."
+  },
+  {
+   "name": "Valencia Cathedral and Miguelete tower",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Climb the tower for views."
+  },
+  {
+   "name": "Paella at La Albufera",
+   "type": "food",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Lagoon boat ride at sunset; lunch is traditional."
+  },
+  {
+   "name": "Malvarrosa and Las Arenas beaches",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Tram or bus from the center."
+  },
+  {
+   "name": "El Carmen old quarter walk",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Street art and bars."
+  },
+  {
+   "name": "Ruzafa neighborhood",
+   "type": "food",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Tapas and craft cocktails."
+  },
+  {
+   "name": "Sagunto Castle day trip",
+   "type": "daytrip",
+   "cost_usd": 10,
+   "time_h": 4,
+   "tip": "Cercanias train from the center."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Paella valenciana",
+   "where": "Albufera restaurants (lunch)",
+   "cost_usd": 25
+  },
+  {
+   "name": "Horchata and fartons",
+   "where": "Horchateria Santa Catalina",
+   "cost_usd": 6
+  },
+  {
+   "name": "Esgarraet",
+   "where": "Local tapas bars",
+   "cost_usd": 8
+  },
+  {
+   "name": "Agua de Valencia cocktail",
+   "where": "Bars in El Carmen",
+   "cost_usd": 8
+  },
+  {
+   "name": "Bocadillos",
+   "where": "Central Market stalls",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "Metro lines 3 and 5 connect the airport to the center in about 25 minutes for about 4.50 EUR; a taxi is about 25 EUR flat. The center is walkable and bike-friendly.",
+ "airport_transfer_usd": 27,
+ "safety": "Valencia is safe, with typical pickpocketing around the cathedral and train station. Bike thefts are common; lock yours well.",
+ "traveler_digest": {
+  "loved": [
+   "Flat, bikeable, and cheaper than Barcelona",
+   "Great food and beaches",
+   "Modern architecture and gardens"
+  ],
+  "complaints": [
+   "Las Fallas is crowded and loud",
+   "Summer humidity",
+   "Less well known so fewer English menus"
+  ],
+  "tips": [
+   "Eat paella at lunchtime near Albufera",
+   "Rent a bike",
+   "Visit outside Fallas"
+  ],
+  "skip": [
+   "Skip beachfront paella; it's often frozen"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Old town, Central Market, Cathedral, Lonja",
+  "Day 2: City of Arts and Sciences, Turia Gardens bike ride",
+  "Day 3: Albufera paella lunch and sunset boat",
+  "Day 4: Ruzafa, beach, evening tapas"
+ ],
+ "updated": "2026-12"
+}

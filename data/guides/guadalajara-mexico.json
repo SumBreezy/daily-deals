@@ -1,0 +1,435 @@
+{
+ "slug": "guadalajara-mexico",
+ "updated": "2026-12",
+ "wiki_title": "Guadalajara",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 76,
+   "lo_f": 46,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, mild"
+  },
+  {
+   "m": 2,
+   "hi_f": 79,
+   "lo_f": 48,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, pleasant"
+  },
+  {
+   "m": 3,
+   "hi_f": 83,
+   "lo_f": 51,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, dry"
+  },
+  {
+   "m": 4,
+   "hi_f": 87,
+   "lo_f": 55,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, Semana Santa"
+  },
+  {
+   "m": 5,
+   "hi_f": 90,
+   "lo_f": 59,
+   "rain_days": 4,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, dry before rains"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 62,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy season, green"
+  },
+  {
+   "m": 7,
+   "hi_f": 82,
+   "lo_f": 61,
+   "rain_days": 21,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy afternoons"
+  },
+  {
+   "m": 8,
+   "hi_f": 81,
+   "lo_f": 61,
+   "rain_days": 20,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy afternoons"
+  },
+  {
+   "m": 9,
+   "hi_f": 81,
+   "lo_f": 61,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy"
+  },
+  {
+   "m": 10,
+   "hi_f": 81,
+   "lo_f": 57,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Drier, harvest and festivals"
+  },
+  {
+   "m": 11,
+   "hi_f": 79,
+   "lo_f": 51,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, dry"
+  },
+  {
+   "m": 12,
+   "hi_f": 76,
+   "lo_f": 47,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holidays, cool nights"
+  }
+ ],
+ "when_to_go": "October to April is dry and pleasant. May is hot, then June to September has daily afternoon storms but lush greenery and cheap rates. The October Fiestas del Octubre and Guadalajara International Film Festival draw crowds.",
+ "events": [
+  {
+   "name": "Fiestas de Octubre",
+   "month": 10,
+   "note": "Month-long festival"
+  },
+  {
+   "name": "Feria Internacional del Libro (FIL)",
+   "month": 11,
+   "note": "Large book fair, late Nov to early Dec"
+  },
+  {
+   "name": "Guadalajara International Film Festival",
+   "month": 6,
+   "note": "Check date"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hospedarte Chapultepec",
+   "area": "Chapultepec",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    30,
+    70
+   ],
+   "known_for": "Popular hostel with private rooms in a lively area.",
+   "good_for": [
+    "value",
+    "nightlife",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Francés",
+   "area": "Centro Histórico",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    55,
+    90
+   ],
+   "known_for": "One of the oldest hotels in the city, on a central street.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel de Mendoza",
+   "area": "Centro Histórico",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Hotel within a historic convent near the centre.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Morales Historical & Colonial Downtown",
+   "area": "Centro Histórico",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Historic hotel with restaurant by Plaza de Armas.",
+   "good_for": [
+    "walkable",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Hilton Guadalajara Midtown",
+   "area": "Providencia",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Modern hotel in a quiet business area.",
+   "good_for": [
+    "business",
+    "pool"
+   ]
+  },
+  {
+   "name": "Riu Plaza Guadalajara",
+   "area": "Av. México",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Large hotel with rooftop pool and views.",
+   "good_for": [
+    "pool",
+    "views",
+    "business"
+   ]
+  },
+  {
+   "name": "Presidente InterContinental Guadalajara",
+   "area": "Zona Real",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    280
+   ],
+   "known_for": "Luxury hotel with pool and restaurants.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel Demetria",
+   "area": "Colonia Lafayette",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Design hotel in a leafy neighborhood with rooftop dining.",
+   "good_for": [
+    "foodies",
+    "couples",
+    "luxury"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "Volaris"
+   ],
+   "MDW": [
+    "Volaris"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Dallas",
+   "Delta via Atlanta",
+   "United via Houston"
+  ],
+  "typical_duration_h": 4.5,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "Nonstops from ORD and MDW are frequent and often cheap on Volaris and others. IND typically connects through Houston or Dallas."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The city can be explored by Uber and Metro; a car helps for Tequila and Lake Chapala.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 65,
+   "minivan": 85
+  },
+  "notes": "Mandatory liability insurance; parking downtown is limited; traffic can be heavy.",
+  "alternatives": "Uber, Mi Macro bus, Tequila Express train, tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Centro Histórico and Cathedral",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Plaza de Armas and Rotonda de los Jaliscienses Ilustres."
+  },
+  {
+   "name": "Hospicio Cabañas",
+   "type": "museum",
+   "cost_usd": 4,
+   "time_h": 2,
+   "tip": "UNESCO site with Orozco murals."
+  },
+  {
+   "name": "Tequila town and distilleries",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 7,
+   "tip": "José Cuervo or Casa Sauza tours."
+  },
+  {
+   "name": "Tlaquepaque artisans village",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Galleries, pottery and mariachi."
+  },
+  {
+   "name": "Mercado San Juan de Dios",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "One of the largest indoor markets."
+  },
+  {
+   "name": "Tonalá market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Handcrafts, Thursdays and Sundays."
+  },
+  {
+   "name": "Lake Chapala and Ajijic",
+   "type": "daytrip",
+   "cost_usd": 10,
+   "time_h": 6,
+   "tip": "Expat-friendly lake towns."
+  },
+  {
+   "name": "Plaza Garibaldi mariachi",
+   "type": "nightlife",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Evenings of live mariachi."
+  },
+  {
+   "name": "Barranca de Huentitán",
+   "type": "outdoors",
+   "cost_usd": 3,
+   "time_h": 3,
+   "tip": "Canyon views and hike."
+  },
+  {
+   "name": "Torta ahogada tour",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Local sandwich in spicy sauce."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Torta ahogada",
+   "where": "Tortas Toño or local stands",
+   "cost_usd": 4
+  },
+  {
+   "name": "Birria",
+   "where": "Birrieria Las 9 Esquinas",
+   "cost_usd": 8
+  },
+  {
+   "name": "Carne en su jugo",
+   "where": "Local restaurants",
+   "cost_usd": 8
+  },
+  {
+   "name": "Tejuino",
+   "where": "Street vendors",
+   "cost_usd": 2
+  },
+  {
+   "name": "Tequila flights",
+   "where": "Cantinas in Tlaquepaque",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "From Miguel Hidalgo airport, taxi to downtown is about US$20-25 and Uber is cheaper, around 25-35 minutes. In the city, use Uber, the light rail and the Mi Macro buses.",
+ "airport_transfer_usd": 22,
+ "safety": "Guadalajara's tourist districts are generally safe, though petty theft occurs in crowded areas. Avoid unlit streets at night, and check travel advisories for Jalisco outside the metro area.",
+ "traveler_digest": {
+  "loved": [
+   "Real-Mexican atmosphere with food and mariachi",
+   "Tequila and Tlaquepaque",
+   "Walkable center",
+   "Affordable and nonstop flights"
+  ],
+  "complaints": [
+   "Traffic",
+   "Little English",
+   "Rainy season downpours",
+   "Some neighborhoods are rough"
+  ],
+  "tips": [
+   "Use Uber at night",
+   "Tour Tequila by train or small group",
+   "Stay in Chapultepec or Centro",
+   "Eat at markets"
+  ],
+  "skip": [
+   "Peripheral neighborhoods after dark",
+   "Rainy afternoons for outdoor plans"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Centro Histórico.",
+  "Day 2: Hospicio Cabañas and markets.",
+  "Day 3: Tequila day trip.",
+  "Day 4: Tlaquepaque and Tonalá.",
+  "Day 5: Lake Chapala or relax."
+ ]
+}

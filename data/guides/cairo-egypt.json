@@ -1,0 +1,412 @@
+{
+ "slug": "cairo-egypt",
+ "updated": "2026-12",
+ "wiki_title": "Cairo",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 66,
+   "lo_f": 49,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool, peak season, high prices"
+  },
+  {
+   "m": 2,
+   "hi_f": 69,
+   "lo_f": 51,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 2,
+   "note": "Mild and busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 75,
+   "lo_f": 54,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm and pleasant"
+  },
+  {
+   "m": 4,
+   "hi_f": 83,
+   "lo_f": 59,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Getting hot, shoulder"
+  },
+  {
+   "m": 5,
+   "hi_f": 91,
+   "lo_f": 65,
+   "rain_days": 1,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, low prices"
+  },
+  {
+   "m": 6,
+   "hi_f": 95,
+   "lo_f": 69,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, quiet"
+  },
+  {
+   "m": 7,
+   "hi_f": 96,
+   "lo_f": 72,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hottest, cheapest"
+  },
+  {
+   "m": 8,
+   "hi_f": 95,
+   "lo_f": 72,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, cheapest"
+  },
+  {
+   "m": 9,
+   "hi_f": 92,
+   "lo_f": 69,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, rates start to rise"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 65,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Best weather returns"
+  },
+  {
+   "m": 11,
+   "hi_f": 78,
+   "lo_f": 58,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Great weather, busy"
+  },
+  {
+   "m": 12,
+   "hi_f": 69,
+   "lo_f": 51,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak, top prices"
+  }
+ ],
+ "when_to_go": "Oct to Apr has the best weather for the Pyramids and Nile, with Dec to Jan the busiest. May to Sep is very hot, especially for Luxor and Aswan, but hotel rates fall. Ramadan changes opening hours and dining.",
+ "events": [
+  {
+   "name": "Cairo International Film Festival",
+   "month": 11,
+   "note": "Screenings across the city"
+  },
+  {
+   "name": "Sham el-Nessim",
+   "month": 4,
+   "note": "Spring festival with picnics"
+  },
+  {
+   "name": "Abu Simbel Sun Festival",
+   "month": 10,
+   "note": "Sunrise phenomenon at the temple"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Dahab Hostel",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    15,
+    45
+   ],
+   "known_for": "Backpacker hostel with private rooms in a central location.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Guardian Guest House",
+   "area": "Giza",
+   "tier": "budget",
+   "style": "apartment",
+   "typical_usd": [
+    35,
+    80
+   ],
+   "known_for": "Guesthouse with views of the Pyramids and a rooftop.",
+   "good_for": [
+    "views",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Longchamps",
+   "area": "Zamalek",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Small hotel on a quiet street in Zamalek.",
+   "good_for": [
+    "quiet",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Steigenberger Hotel El Tahrir",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Modern hotel near Tahrir Square and the Egyptian Museum.",
+   "good_for": [
+    "business"
+   ]
+  },
+  {
+   "name": "Marriott Mena House",
+   "area": "Giza",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    180,
+    400
+   ],
+   "known_for": "Historic palace hotel with direct Pyramid views.",
+   "good_for": [
+    "views",
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Four Seasons Hotel Cairo at Nile Plaza",
+   "area": "Garden City",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    500
+   ],
+   "known_for": "Nile-side luxury hotel with pool and excellent service.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Sofitel Cairo Nile El Gezirah",
+   "area": "Zamalek",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    350
+   ],
+   "known_for": "Hotel on Gezira Island with Nile views.",
+   "good_for": [
+    "views",
+    "luxury"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Turkish Airlines via Istanbul",
+   "Lufthansa via Frankfurt",
+   "EgyptAir via New York"
+  ],
+  "typical_duration_h": 15,
+  "cheapest_months": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   10
+  ],
+  "booking_tip": "There is no regular nonstop to Cairo from Chicago. Connect through Istanbul, Frankfurt or Doha, or EgyptAir via a US gateway such as JFK."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Traffic is chaotic and rideshare is cheap, so driving yourself is not worth it.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 50,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. An IDP is required; rules are loosely observed and parking is difficult.",
+  "alternatives": "Uber and Careem, Cairo Metro, taxis, private drivers for day trips."
+ },
+ "things_to_do": [
+  {
+   "name": "Pyramids of Giza and the Sphinx",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 4,
+   "tip": "Go early to beat heat and crowds; agree prices for camel rides first."
+  },
+  {
+   "name": "Grand Egyptian Museum",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 3.5,
+   "tip": "Newest, huge museum near the Pyramids; book timed tickets."
+  },
+  {
+   "name": "Egyptian Museum (Tahrir)",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Classic museum; check which collections remain."
+  },
+  {
+   "name": "Khan el-Khalili bazaar",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Haggle politely; visit in the evening."
+  },
+  {
+   "name": "Islamic Cairo and Al-Azhar",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 3,
+   "tip": "Mosques, madrasas and old streets."
+  },
+  {
+   "name": "Coptic Cairo",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Hanging Church and Ben Ezra Synagogue."
+  },
+  {
+   "name": "Saqqara and Dahshur day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 6,
+   "tip": "Step Pyramid and Bent Pyramid, less crowded."
+  },
+  {
+   "name": "Nile felucca ride",
+   "type": "tour",
+   "cost_usd": 10,
+   "time_h": 1,
+   "tip": "Sunset ride; settle fare first."
+  },
+  {
+   "name": "Citadel of Saladin",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Mohamed Ali Mosque and views."
+  },
+  {
+   "name": "Luxor and Aswan Nile cruise",
+   "type": "daytrip",
+   "cost_usd": 400,
+   "time_h": 24,
+   "tip": "Fly south or take an overnight train; plan at least 3 days."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Koshari",
+   "where": "Abou Tarek",
+   "cost_usd": 2
+  },
+  {
+   "name": "Ful medames and ta'ameya",
+   "where": "Street shops",
+   "cost_usd": 2
+  },
+  {
+   "name": "Mahshi and grilled meats",
+   "where": "Local restaurants",
+   "cost_usd": 8
+  },
+  {
+   "name": "Fresh fruit juice",
+   "where": "Street stands",
+   "cost_usd": 1
+  },
+  {
+   "name": "Fiteer",
+   "where": "Fiteer shops",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "From CAI, Uber or a taxi to central Cairo costs about $10 to $20, and a hotel transfer is more. Use Uber or Careem inside the city. The Metro is cheap but crowded; use a driver or fly for Luxor and Aswan.",
+ "airport_transfer_usd": 15,
+ "safety": "Cairo is busy and tourist hotspots attract touts and fake guides; agree prices before you ride or enter a site. Petty theft, scams (fake taxi meters, camel rides) and aggressive vendors are common, while violent crime against tourists is rare. Check government advisories before booking.",
+ "traveler_digest": {
+  "loved": [
+   "Pyramids and the new museum are awe-inspiring",
+   "Cheap food and transport",
+   "Rich history everywhere",
+   "Warm locals"
+  ],
+  "complaints": [
+   "Touts and hassle",
+   "Traffic and air quality",
+   "Heat in summer",
+   "Crowded sights"
+  ],
+  "tips": [
+   "Use Uber",
+   "Go early to the Pyramids",
+   "Carry small bills for tips",
+   "Hire a licensed guide for a day"
+  ],
+  "skip": [
+   "Camel and horse ride upsells",
+   "Overpriced papyrus shops"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Zamalek walk, Nile dinner.",
+  "Day 2: Pyramids of Giza, Sphinx, Grand Egyptian Museum.",
+  "Day 3: Islamic Cairo, Khan el-Khalili.",
+  "Day 4: Saqqara and Dahshur.",
+  "Day 5: Coptic Cairo, felucca at sunset, then optional flight to Luxor."
+ ]
+}

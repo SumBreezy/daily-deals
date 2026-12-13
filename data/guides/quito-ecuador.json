@@ -1,0 +1,413 @@
+{
+ "wiki_title": "Quito",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 70,
+   "lo_f": 49,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Drier, holiday period"
+  },
+  {
+   "m": 2,
+   "hi_f": 70,
+   "lo_f": 49,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wetter, Carnival"
+  },
+  {
+   "m": 3,
+   "hi_f": 70,
+   "lo_f": 50,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy, Carnival/Easter"
+  },
+  {
+   "m": 4,
+   "hi_f": 70,
+   "lo_f": 50,
+   "rain_days": 21,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wettest, Semana Santa"
+  },
+  {
+   "m": 5,
+   "hi_f": 70,
+   "lo_f": 49,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, quieter"
+  },
+  {
+   "m": 6,
+   "hi_f": 71,
+   "lo_f": 48,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Drier, cool"
+  },
+  {
+   "m": 7,
+   "hi_f": 72,
+   "lo_f": 48,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny, busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 73,
+   "lo_f": 48,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, windy, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 72,
+   "lo_f": 48,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, warming"
+  },
+  {
+   "m": 10,
+   "hi_f": 70,
+   "lo_f": 49,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Showers return"
+  },
+  {
+   "m": 11,
+   "hi_f": 70,
+   "lo_f": 49,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, low season"
+  },
+  {
+   "m": 12,
+   "hi_f": 70,
+   "lo_f": 49,
+   "rain_days": 15,
+   "crowds": 3,
+   "price": 3,
+   "note": "Festive, Fiestas de Quito"
+  }
+ ],
+ "when_to_go": "Quito has 'eternal spring' at 9,350 ft, so the real variable is rain. June to September is the driest and sunniest season, ideal for volcano views and hiking. The wet months (March to May and October to November) still have clear mornings, with afternoon showers.",
+ "events": [
+  {
+   "name": "Fiestas de Quito",
+   "month": 12,
+   "note": "Early December city founding celebrations with parades and chivas"
+  },
+  {
+   "name": "Inti Raymi (Indigenous festival)",
+   "month": 6,
+   "note": "Solstice celebrations in the Andean communities"
+  },
+  {
+   "name": "Carnival",
+   "month": 2,
+   "note": "Water fights nationwide; dates vary with Easter"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Secret Garden Quito",
+   "area": "Old Town",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    20,
+    60
+   ],
+   "known_for": "Popular hostel with a rooftop terrace and private rooms in the Old Town.",
+   "good_for": [
+    "value",
+    "views"
+   ]
+  },
+  {
+   "name": "Casa Aliso",
+   "area": "La Floresta",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    55,
+    90
+   ],
+   "known_for": "Quiet boutique B&B in a leafy neighborhood outside the main hub.",
+   "good_for": [
+    "quiet",
+    "value",
+    "couples"
+   ]
+  },
+  {
+   "name": "Mercure Alameda Quito",
+   "area": "La Mariscal / Alameda",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Reliable hotel near La Alameda park and the Mariscal restaurant area.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Hilton Colón Quito",
+   "area": "La Mariscal",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Large chain hotel with pool, near Parque El Ejido and the Mariscal.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Casa Gangotena",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    250,
+    400
+   ],
+   "known_for": "Restored mansion on Plaza San Francisco, a top boutique stay with city views.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Illa Experience Hotel",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    150,
+    250
+   ],
+   "known_for": "Small boutique hotel in a restored colonial building in Old Town.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Swissôtel Quito",
+   "area": "La Floresta / Mariscal",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Tower hotel with good views, pool and spa near Quito's business area.",
+   "good_for": [
+    "views",
+    "luxury",
+    "business"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "United via Houston",
+   "Avianca via Bogotá",
+   "Delta via Atlanta"
+  ],
+  "typical_duration_h": 9.5,
+  "cheapest_months": [
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "priciest_months": [
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "No nonstop I could confirm from Chicago or Indianapolis; connect through Miami, Houston or Atlanta. Quito's new airport (UIO) is 45-60 minutes from the center. Fares jump in July-August and at Christmas."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Quito itself is best without a car; one is helpful for Cotopaxi or Otavalo loops.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. Mountain roads with sudden weather, theft from parked cars, and 'pico y placa' plate restrictions in the city.",
+  "alternatives": "Uber/inDrive, Metro de Quito, buses and guided day trips to Cotopaxi, Otavalo and Mindo."
+ },
+ "things_to_do": [
+  {
+   "name": "Old Town (Centro Histórico)",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "UNESCO-listed historic center; visit during the day and stay on the main plazas."
+  },
+  {
+   "name": "TelefériQo cable car",
+   "type": "outdoors",
+   "cost_usd": 12,
+   "time_h": 3,
+   "tip": "Ride up to 13,000 ft for views; go in the morning for clear skies."
+  },
+  {
+   "name": "Mitad del Mundo and Intiñan Museum",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 3,
+   "tip": "The equator monument is touristy; the Intiñan museum is the fun side."
+  },
+  {
+   "name": "Basílica del Voto Nacional",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1,
+   "tip": "Climb the towers for a rooftop view."
+  },
+  {
+   "name": "Cotopaxi National Park",
+   "type": "daytrip",
+   "cost_usd": 70,
+   "time_h": 8,
+   "tip": "Tour with a guide; limited access during volcanic activity, so check status."
+  },
+  {
+   "name": "Otavalo Market",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 8,
+   "tip": "Saturdays are best; go with a tour or by bus from Ofelia."
+  },
+  {
+   "name": "Mindo Cloud Forest",
+   "type": "daytrip",
+   "cost_usd": 65,
+   "time_h": 9,
+   "tip": "Birdwatching, waterfalls, chocolate tours and ziplining."
+  },
+  {
+   "name": "Museo del Oro (Casa del Alabado)",
+   "type": "museum",
+   "cost_usd": 8,
+   "time_h": 1.5,
+   "tip": "Pre-Columbian art in a restored mansion."
+  },
+  {
+   "name": "La Ronda street",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Cobbled alley with cafes and music in the evenings."
+  },
+  {
+   "name": "Quitsato sundial and Cayambe",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Optional add-on to Otavalo trips."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Locro de papa",
+   "where": "La Choza or Mercado Central",
+   "cost_usd": 6
+  },
+  {
+   "name": "Hornado (roast pork)",
+   "where": "Mercado Central stalls",
+   "cost_usd": 6
+  },
+  {
+   "name": "Empanadas de viento",
+   "where": "Bakeries and La Ronda",
+   "cost_usd": 2
+  },
+  {
+   "name": "Ecuadorian chocolate",
+   "where": "Pacari or Chocolates Republica",
+   "cost_usd": 5
+  },
+  {
+   "name": "Menu del día",
+   "where": "Anywhere in Mariscal or Centro",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "Uber and inDrive are cheap and easy; the Metro de Quito runs north-south and passes the Old Town. Airport to the center by taxi is about $25-30 fixed fare, or $8-10 on the airport bus.",
+ "airport_transfer_usd": 27,
+ "safety": "Old Town is safe in the day, but stay alert in La Mariscal at night; avoid walking on hills like El Panecillo after dark. Pickpocketing, bag slashing and 'express' taxi robberies occur, so use apps. Altitude can cause headaches in the first days.",
+ "traveler_digest": {
+  "loved": [
+   "Impressive colonial center and surrounding volcano views",
+   "Super cheap dining and tours",
+   "Easy gateway to the Andes and cloud forest"
+  ],
+  "complaints": [
+   "Altitude on arrival",
+   "Rain and cloud in the afternoons",
+   "Safety anxiety in some neighborhoods"
+  ],
+  "tips": [
+   "Drink water and rest the first day",
+   "Use apps for taxis",
+   "Go up TelefériQo in the morning"
+  ],
+  "skip": [
+   "Walking Old Town after dark",
+   "Skipping Quito; it is more charming than people expect"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive and rest, light stroll around La Floresta or Old Town.",
+  "Day 2: Old Town: plazas, churches, La Ronda dinner.",
+  "Day 3: TelefériQo, Mitad del Mundo and Intiñan.",
+  "Day 4: Day trip to Otavalo or Cotopaxi.",
+  "Day 5: Mindo cloud forest or free morning, depart."
+ ],
+ "slug": "quito-ecuador",
+ "updated": "2026-12",
+ "threads": []
+}

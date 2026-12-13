@@ -1,0 +1,432 @@
+{
+ "wiki_title": "Berlin",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 35,
+   "lo_f": 28,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, gray, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 38,
+   "lo_f": 28,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 46,
+   "lo_f": 33,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, early spring"
+  },
+  {
+   "m": 4,
+   "hi_f": 56,
+   "lo_f": 40,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 65,
+   "lo_f": 48,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild and green"
+  },
+  {
+   "m": 6,
+   "hi_f": 71,
+   "lo_f": 53,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, long days"
+  },
+  {
+   "m": 7,
+   "hi_f": 75,
+   "lo_f": 57,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, peak season"
+  },
+  {
+   "m": 8,
+   "hi_f": 74,
+   "lo_f": 57,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, festivals"
+  },
+  {
+   "m": 9,
+   "hi_f": 67,
+   "lo_f": 51,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, golden light"
+  },
+  {
+   "m": 10,
+   "hi_f": 56,
+   "lo_f": 43,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, fall color"
+  },
+  {
+   "m": 11,
+   "hi_f": 45,
+   "lo_f": 36,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, gray, cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 37,
+   "lo_f": 30,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 2,
+   "note": "Christmas markets, festive"
+  }
+ ],
+ "when_to_go": "May-September offers long days, beer gardens and festivals, though July-August can be hot and busy. December has some of Europe's best Christmas markets and January-February are cold, gray and cheap. Berlin is great year-round for museums and nightlife.",
+ "events": [
+  {
+   "name": "Berlinale Film Festival",
+   "month": 2,
+   "note": "Major film festival; hotels fill"
+  },
+  {
+   "name": "Carnival of Cultures",
+   "month": 5,
+   "note": "Multi-day street parade in Kreuzberg"
+  },
+  {
+   "name": "Berlin Marathon",
+   "month": 9,
+   "note": "Late September; hotels fill"
+  },
+  {
+   "name": "Christmas markets",
+   "month": 12,
+   "note": "Gendarmenmarkt and Charlottenburg are the best"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "a&o Berlin Hauptbahnhof",
+   "area": "Moabit",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    120
+   ],
+   "known_for": "Large budget hostel and hotel steps from the main station.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Generator Berlin Prenzlauer Berg",
+   "area": "Prenzlauer Berg",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    40,
+    130
+   ],
+   "known_for": "Design hostel with private rooms in a leafy neighborhood.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Motel One Berlin-Alexanderplatz",
+   "area": "Mitte",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    190
+   ],
+   "known_for": "Affordable, stylish chain with a bar and views over the TV tower.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "25hours Hotel Bikini Berlin",
+   "area": "Charlottenburg",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Playful design hotel with zoo views and a rooftop bar.",
+   "good_for": [
+    "views",
+    "nightlife",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Adlon Kempinski",
+   "area": "Mitte",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    800
+   ],
+   "known_for": "Berlin's grand hotel beside the Brandenburg Gate.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel de Rome",
+   "area": "Mitte",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Luxury hotel in a former bank on Bebelplatz with a rooftop terrace.",
+   "good_for": [
+    "luxury",
+    "walkable",
+    "views"
+   ]
+  },
+  {
+   "name": "Orania.Berlin",
+   "area": "Kreuzberg",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    260,
+    480
+   ],
+   "known_for": "Stylish hotel in Kreuzberg known for its bar and cultural events.",
+   "good_for": [
+    "nightlife",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "United via Frankfurt or Newark",
+   "Delta via Amsterdam or Paris",
+   "Air France via Paris"
+  ],
+  "typical_duration_h": 11,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "No nonstops from Chicago to Berlin that I could confirm. Connections via Frankfurt or Munich are the norm; Frankfurt-Berlin trains (4 hours) are an alternative if you land in Frankfurt."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Berlin has excellent public transport and parking is a headache.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 65,
+   "suv": 100,
+   "minivan": 135
+  },
+  "notes": "Germany drives on the right; a US license is accepted for short stays and an IDP is a cheap precaution. Berlin has a low-emission zone (green sticker). Rent only for day trips to Potsdam or Spreewald.",
+  "alternatives": "U-Bahn, S-Bahn, trams, buses, Deutschlandticket for regional trains, and rental bikes."
+ },
+ "things_to_do": [
+  {
+   "name": "Reichstag dome",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Free; reserve online ahead."
+  },
+  {
+   "name": "Brandenburg Gate and Holocaust Memorial",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Walk the area; the memorial's information center is free."
+  },
+  {
+   "name": "Museum Island",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 4,
+   "tip": "Pergamon, Neues and Altes; check which sections are open."
+  },
+  {
+   "name": "Berlin Wall Memorial and East Side Gallery",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Bernauer Strasse and the mural stretch tell the story."
+  },
+  {
+   "name": "Checkpoint Charlie and Topography of Terror",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free exhibits; Topography of Terror is the stronger."
+  },
+  {
+   "name": "Tempelhofer Feld",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Former airport turned park, popular for picnics."
+  },
+  {
+   "name": "Sachsenhausen Memorial",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Short train trip; powerful concentration camp memorial."
+  },
+  {
+   "name": "Potsdam day trip",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 6,
+   "tip": "Sanssouci Palace and parks; short S-Bahn ride."
+  },
+  {
+   "name": "Kreuzberg street food and nightlife",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Markthalle Neun on Thursdays for street food."
+  },
+  {
+   "name": "Berlin nightlife and clubs",
+   "type": "nightlife",
+   "cost_usd": 20,
+   "time_h": 5,
+   "tip": "Berghain is notoriously selective; other clubs are friendlier."
+  },
+  {
+   "name": "Charlottenburg Palace",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Baroque palace and gardens in the west."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Currywurst",
+   "where": "Curry 36 or Konnopke's Imbiss",
+   "cost_usd": 5
+  },
+  {
+   "name": "Doner kebab",
+   "where": "Mustafa's Gemuse Kebap or Rüyam Gemüse",
+   "cost_usd": 6
+  },
+  {
+   "name": "Schnitzel and potatoes",
+   "where": "Zur letzten Instanz",
+   "cost_usd": 18
+  },
+  {
+   "name": "Berliner Pfannkuchen",
+   "where": "Local bakeries",
+   "cost_usd": 2
+  },
+  {
+   "name": "Vietnamese and Turkish food",
+   "where": "Dong Xuan Center or Kreuzberg",
+   "cost_usd": 10
+  },
+  {
+   "name": "German beer",
+   "where": "Beer gardens like Prater Garten",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "Berlin's U-Bahn, S-Bahn and trams are extensive; a day ticket is about 9 euro (zones AB). BER airport to the center takes about 30 minutes by FEX train for about 4 euro, and a taxi is about 50 euro. Many sights are walkable from Mitte.",
+ "airport_transfer_usd": 6,
+ "safety": "Berlin is generally safe, but pickpockets are active around Alexanderplatz, the Hauptbahnhof and busy U-Bahn lines. Be careful in some areas at night (Kottbusser Tor, Görlitzer Park) and watch for street scams.",
+ "traveler_digest": {
+  "loved": [
+   "Great value and endless history",
+   "Nightlife and creative energy",
+   "Free or cheap museums and memorials",
+   "Parks and beer gardens"
+  ],
+  "complaints": [
+   "Gritty, graffiti-covered areas",
+   "Sprawling city with long distances",
+   "No major nonstop flights from Chicago",
+   "Cold, gray winters"
+  ],
+  "tips": [
+   "Stay in Mitte or Prenzlauer Berg",
+   "Buy day tickets for the BVG",
+   "Book the Reichstag dome online",
+   "Carry some cash, as some places don't take cards"
+  ],
+  "skip": [
+   "Checkpoint Charlie souvenirs",
+   "Overpriced Kurfürstendamm shops"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Reichstag dome, Brandenburg Gate, Holocaust Memorial, Unter den Linden.",
+  "Day 2: Museum Island, Hackescher Markt, currywurst, evening in Kreuzberg.",
+  "Day 3: Berlin Wall Memorial, East Side Gallery, Tempelhofer Feld.",
+  "Day 4: Potsdam or Sachsenhausen day trip.",
+  "Day 5: Charlottenburg and last-night beer garden."
+ ],
+ "slug": "berlin-germany",
+ "updated": "2026-12",
+ "threads": []
+}

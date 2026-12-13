@@ -1,0 +1,412 @@
+{
+ "slug": "huatulco-mexico",
+ "updated": "2026-12",
+ "wiki_title": "Huatulco",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 88,
+   "lo_f": 70,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, hot, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 88,
+   "lo_f": 70,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, hot"
+  },
+  {
+   "m": 3,
+   "hi_f": 88,
+   "lo_f": 71,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 89,
+   "lo_f": 73,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Semana Santa busy"
+  },
+  {
+   "m": 5,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, humid, rain starts"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy season"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy, quiet"
+  },
+  {
+   "m": 8,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane risk, wettest"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 74,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, shoulder"
+  },
+  {
+   "m": 11,
+   "hi_f": 88,
+   "lo_f": 72,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry again, great weather"
+  },
+  {
+   "m": 12,
+   "hi_f": 88,
+   "lo_f": 71,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak"
+  }
+ ],
+ "when_to_go": "November to April is dry, hot and sunny. May to October is hot, humid and rainy with some storms, but cheaper. Semana Santa and Christmas are busy with Mexican families.",
+ "events": [
+  {
+   "name": "Huatulco Gastronomic Festival",
+   "month": 11,
+   "note": "Typically November; check dates"
+  },
+  {
+   "name": "Semana Santa",
+   "month": 4,
+   "note": "Busy beaches"
+  },
+  {
+   "name": "Huatulco Jazz Festival",
+   "month": 11,
+   "note": "Usually in November"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Misión de los Arcos",
+   "area": "Santa Cruz Huatulco",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Simple hotel close to Santa Cruz bay.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Binniguenda Huatulco",
+   "area": "Santa Cruz Huatulco",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    90,
+    160
+   ],
+   "known_for": "Hotel with pool near the marina.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Las Brisas Resort Huatulco",
+   "area": "Bahía Tangolunda",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    140,
+    260
+   ],
+   "known_for": "Hillside resort with pool and beach access.",
+   "good_for": [
+    "views",
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "Barceló Huatulco",
+   "area": "Bahía Tangolunda",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "All-inclusive beach resort.",
+   "good_for": [
+    "families",
+    "beach",
+    "value"
+   ]
+  },
+  {
+   "name": "Dreams Huatulco Resort & Spa",
+   "area": "Bahía Chahué",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    250,
+    500
+   ],
+   "known_for": "All-inclusive on a quiet beach with several restaurants.",
+   "good_for": [
+    "families",
+    "beach",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Secrets Huatulco Resort & Spa",
+   "area": "Bahía Tangolunda",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    300,
+    600
+   ],
+   "known_for": "Adults-only all-inclusive with swim-out suites.",
+   "good_for": [
+    "couples",
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Camino Real Zaashila",
+   "area": "Bahía Tangolunda",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    200,
+    380
+   ],
+   "known_for": "Resort on Tangolunda Bay with pools.",
+   "good_for": [
+    "pool",
+    "beach",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Dallas",
+   "United via Houston",
+   "Aeroméxico via Mexico City",
+   "Volaris via Mexico City"
+  ],
+  "typical_duration_h": 7.0,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   3
+  ],
+  "booking_tip": "There are no nonstops from Chicago that I can confirm; a few seasonal flights from US hubs may exist, so check. Typical itineraries connect through Houston, Dallas or Mexico City."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Bays are spread out; taxis and boats work well, but a car helps for Mazunte and Zipolite.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 75,
+   "minivan": 95
+  },
+  "notes": "Mandatory liability insurance; winding roads; road blockades occasionally.",
+  "alternatives": "Taxis, boat tours, colectivos, boat taxis."
+ },
+ "things_to_do": [
+  {
+   "name": "Boat tour of the bays",
+   "type": "tour",
+   "cost_usd": 55,
+   "time_h": 5,
+   "tip": "Visit Maguey, Organo, and Cacaluta bays."
+  },
+  {
+   "name": "Playa La Entrega",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Popular beach with palapas."
+  },
+  {
+   "name": "Playa Maguey",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Calm water for snorkeling."
+  },
+  {
+   "name": "Cacaluta Bay",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Quiet, protected bay."
+  },
+  {
+   "name": "Parque Eco-Archeológico Copalita",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Zapotec site with views."
+  },
+  {
+   "name": "Coffee plantation tour",
+   "type": "tour",
+   "cost_usd": 50,
+   "time_h": 4,
+   "tip": "Learn about local coffee."
+  },
+  {
+   "name": "Chachacual Bay snorkeling",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Clear water."
+  },
+  {
+   "name": "Santa Cruz marina",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Restaurants and market."
+  },
+  {
+   "name": "Zipolite or Mazunte day trip",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 6,
+   "tip": "Surfy beach towns."
+  },
+  {
+   "name": "Sunset at La Crucecita plaza",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Local food and church."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh grilled fish",
+   "where": "Playa La Entrega palapas",
+   "cost_usd": 14
+  },
+  {
+   "name": "Tlayudas",
+   "where": "La Crucecita stalls",
+   "cost_usd": 6
+  },
+  {
+   "name": "Mole negro",
+   "where": "Local restaurants",
+   "cost_usd": 10
+  },
+  {
+   "name": "Mezcal",
+   "where": "Bars in La Crucecita",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "From Huatulco airport (HUX), a taxi to Tangolunda is about US$15-25 and to Santa Cruz around US$25-30. Local taxis are fixed-fare and boats link the bays.",
+ "airport_transfer_usd": 25,
+ "safety": "Huatulco is considered one of Mexico's safer and more tranquil resort areas, but ocean currents can be strong and road blockades occur occasionally in Oaxaca. Be careful with swimming on the Pacific side.",
+ "traveler_digest": {
+  "loved": [
+   "Quiet, uncrowded bays",
+   "Clear water for snorkeling",
+   "Eco-friendly feel",
+   "Great seafood"
+  ],
+  "complaints": [
+   "Hard to reach from Chicago",
+   "Hot and humid",
+   "Limited nightlife",
+   "Road blockades occasionally"
+  ],
+  "tips": [
+   "Take a bay-hopping boat",
+   "Stay in Tangolunda for resorts",
+   "Use taxis",
+   "Bring sun protection"
+  ],
+  "skip": [
+   "Rainy season",
+   "Excessive reliance on one beach"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, beach.",
+  "Day 2: Bay-hopping boat tour.",
+  "Day 3: Copalita ruins and coffee.",
+  "Day 4: Snorkel day.",
+  "Day 5: La Crucecita and relax."
+ ]
+}

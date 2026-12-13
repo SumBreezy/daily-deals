@@ -1,0 +1,415 @@
+{
+ "wiki_title": "Rio de Janeiro",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 85,
+   "lo_f": 74,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid, New Year peak"
+  },
+  {
+   "m": 2,
+   "hi_f": 86,
+   "lo_f": 74,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, Carnival season"
+  },
+  {
+   "m": 3,
+   "hi_f": 84,
+   "lo_f": 73,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Humid, rain bursts"
+  },
+  {
+   "m": 4,
+   "hi_f": 82,
+   "lo_f": 71,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Easing, good deals"
+  },
+  {
+   "m": 5,
+   "hi_f": 79,
+   "lo_f": 68,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, calmer"
+  },
+  {
+   "m": 6,
+   "hi_f": 78,
+   "lo_f": 66,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dry, comfortable"
+  },
+  {
+   "m": 7,
+   "hi_f": 77,
+   "lo_f": 65,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, school holiday"
+  },
+  {
+   "m": 8,
+   "hi_f": 78,
+   "lo_f": 66,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dry, pleasant"
+  },
+  {
+   "m": 9,
+   "hi_f": 77,
+   "lo_f": 67,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, some showers"
+  },
+  {
+   "m": 10,
+   "hi_f": 79,
+   "lo_f": 69,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warming, good"
+  },
+  {
+   "m": 11,
+   "hi_f": 81,
+   "lo_f": 71,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, pleasant"
+  },
+  {
+   "m": 12,
+   "hi_f": 83,
+   "lo_f": 73,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, holiday peak"
+  }
+ ],
+ "when_to_go": "Autumn and spring (April to June, September to November) are the sweet spot: sunny, less humid and cheaper. December to March is hot and humid with thunderstorms, and also the peak for Réveillon (New Year) and Carnival. Winter (June to August) is dry and mild but ocean water is cool.",
+ "events": [
+  {
+   "name": "Carnival",
+   "month": 2,
+   "note": "Parades at Sambadrome; Feb 2027 around Feb 5-10; book far ahead"
+  },
+  {
+   "name": "Réveillon on Copacabana",
+   "month": 12,
+   "note": "New Year's Eve fireworks; sold out and pricey"
+  },
+  {
+   "name": "Rock in Rio",
+   "month": 9,
+   "note": "Big music festival, held in some years (Sept); check dates"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Selina Lapa",
+   "area": "Lapa",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    30,
+    80
+   ],
+   "known_for": "Social hostel/hotel hybrid in a lively nightlife district.",
+   "good_for": [
+    "nightlife",
+    "value"
+   ]
+  },
+  {
+   "name": "Ipanema Beach House",
+   "area": "Ipanema",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    30,
+    80
+   ],
+   "known_for": "Popular hostel close to the beach with private rooms.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Arpoador Inn",
+   "area": "Arpoador / Ipanema",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    200
+   ],
+   "known_for": "Simple oceanfront hotel at the end of Ipanema, with surf and sunset views.",
+   "good_for": [
+    "beach",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Mar Ipanema Hotel",
+   "area": "Ipanema",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Well-located hotel a block from the beach and Rio's best restaurants.",
+   "good_for": [
+    "walkable",
+    "beach"
+   ]
+  },
+  {
+   "name": "Belmond Copacabana Palace",
+   "area": "Copacabana",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    700
+   ],
+   "known_for": "Landmark 1923 beach hotel with a famed pool.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Fasano Rio de Janeiro",
+   "area": "Ipanema",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    500,
+    850
+   ],
+   "known_for": "Chic hotel on Ipanema Beach with a rooftop pool and a stylish bar.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Emiliano Rio",
+   "area": "Copacabana",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Boutique luxury beachfront hotel with a rooftop pool.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Dallas",
+   "United via Houston or Newark",
+   "Delta via Atlanta",
+   "LATAM via a US hub"
+  ],
+  "typical_duration_h": 13,
+  "cheapest_months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   7
+  ],
+  "booking_tip": "No nonstop I could confirm from Chicago or Indianapolis; connect in Miami, Dallas, Houston, Atlanta or Newark. Galeão (GIG) is the international airport, about 45 minutes from Ipanema, and Santos Dumont (SDU) handles domestic flights. Most US visitors need an e-visa; check current rules before you go."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Traffic and parking are hard and taxis/apps are cheap.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 48,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Drive on the right. Congested streets, tunnels and car theft risks; some areas are best avoided. Insurance is mandatory and may add cost.",
+  "alternatives": "Metro, Uber/99, buses, bikes and tours for Paraty or Petrópolis."
+ },
+ "things_to_do": [
+  {
+   "name": "Christ the Redeemer",
+   "type": "sight",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Go on a clear day by the Trem do Corcovado or van; buy timed tickets online."
+  },
+  {
+   "name": "Sugarloaf Mountain",
+   "type": "sight",
+   "cost_usd": 35,
+   "time_h": 2,
+   "tip": "Take the cable car at sunset for city views."
+  },
+  {
+   "name": "Ipanema and Copacabana beaches",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Rent a chair and umbrella, and drink coconut water."
+  },
+  {
+   "name": "Santa Teresa and Escadaria Selarón",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Ride the tram or walk; the colorful tiled steps are a short stroll."
+  },
+  {
+   "name": "Jardim Botânico and Parque Lage",
+   "type": "outdoors",
+   "cost_usd": 8,
+   "time_h": 3,
+   "tip": "Rainforest garden walk; reserve tickets."
+  },
+  {
+   "name": "Tijuca Forest hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Hike to Pedra da Gávea or the Cascatinha with a guide."
+  },
+  {
+   "name": "Museu do Amanhã and Porto Maravilha",
+   "type": "museum",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Futuristic science museum; combine with the AquaRio."
+  },
+  {
+   "name": "Samba night in Lapa",
+   "type": "nightlife",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Pedra do Sal on Mondays is free outdoor roda de samba."
+  },
+  {
+   "name": "Pedra do Telégrafo",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "The Instagram cliff; go with a group and early."
+  },
+  {
+   "name": "Day trip to Paraty or Ilha Grande",
+   "type": "daytrip",
+   "cost_usd": 80,
+   "time_h": 12,
+   "tip": "Beautiful colonial town and island beaches; overnight is better."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Feijoada",
+   "where": "Casa da Feijoada or Bar do Mineiro",
+   "cost_usd": 15
+  },
+  {
+   "name": "Açaí bowl and fresh juices",
+   "where": "Polis Sucos stands",
+   "cost_usd": 4
+  },
+  {
+   "name": "Pão de queijo and coffee",
+   "where": "Colombo or any padaria",
+   "cost_usd": 3
+  },
+  {
+   "name": "Churrascaria rodízio",
+   "where": "Fogo de Chão or Porcão",
+   "cost_usd": 45
+  },
+  {
+   "name": "Caipirinha",
+   "where": "Beach kiosks",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "The Metro is cheap, safe and connects Copacabana, Ipanema and Centro; Uber and 99 fill the gaps. Airport to Ipanema from Galeão is about $20-30 by app or taxi, or use the BRT/Premium bus.",
+ "airport_transfer_usd": 25,
+ "safety": "Beach theft, phone snatching and bag grabs are the main risks; carry only cash and a cheap phone on the beach, and use apps after dark. Avoid favelas without a vetted guide and do not walk empty streets at night.",
+ "traveler_digest": {
+  "loved": [
+   "Spectacular scenery with beaches and mountains in the city",
+   "Warm, fun atmosphere and great music",
+   "Open-air lifestyle and affordable food"
+  ],
+  "complaints": [
+   "Safety worries and theft",
+   "Heat and humidity in summer",
+   "Crowded viewpoints",
+   "Prices rising for hotels at Carnival"
+  ],
+  "tips": [
+   "Go to Christ the Redeemer first thing",
+   "Leave jewelry and expensive watches at home",
+   "Take Uber instead of walking at night"
+  ],
+  "skip": [
+   "Wandering the center after business hours",
+   "Visiting favelas on an unvetted tour"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive, Ipanema beach and sunset at Arpoador.",
+  "Day 2: Christ the Redeemer in the morning, Santa Teresa and Escadaria Selarón.",
+  "Day 3: Sugarloaf at sunset, Lapa for samba.",
+  "Day 4: Jardim Botânico, Tijuca Forest and Museu do Amanhã.",
+  "Day 5: Beach morning and depart, or day trip to Paraty."
+ ],
+ "slug": "rio-de-janeiro-brazil",
+ "updated": "2026-12",
+ "threads": []
+}

@@ -1,0 +1,438 @@
+{
+ "slug": "maui-hawaii",
+ "updated": "2026-12",
+ "wiki_title": "Maui",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 81,
+   "lo_f": 65,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Whale season, peak"
+  },
+  {
+   "m": 2,
+   "hi_f": 81,
+   "lo_f": 65,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Whales, pricey"
+  },
+  {
+   "m": 3,
+   "hi_f": 82,
+   "lo_f": 67,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break, whales end"
+  },
+  {
+   "m": 4,
+   "hi_f": 83,
+   "lo_f": 68,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Shoulder, good value"
+  },
+  {
+   "m": 5,
+   "hi_f": 85,
+   "lo_f": 70,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, dry, shoulder"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 72,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 3,
+   "note": "Dry, summer starts"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 73,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer"
+  },
+  {
+   "m": 8,
+   "hi_f": 89,
+   "lo_f": 74,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 73,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Quieter, good weather"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 72,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Shoulder, good value"
+  },
+  {
+   "m": 11,
+   "hi_f": 84,
+   "lo_f": 70,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wetter, calm"
+  },
+  {
+   "m": 12,
+   "hi_f": 82,
+   "lo_f": 67,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak"
+  }
+ ],
+ "when_to_go": "April to May and September to November are the sweet spots: fewer crowds and lower prices. December to March is whale season but peak pricing. West Maui continues to rebuild after the 2023 fires, so be respectful and check current conditions.",
+ "events": [
+  {
+   "name": "Maui Whale Festival",
+   "month": 2,
+   "note": "Celebrates humpback whales, February"
+  },
+  {
+   "name": "Maui County Fair",
+   "month": 10,
+   "note": "Local fair with food and rides"
+  },
+  {
+   "name": "Kapalua Wine & Food Festival",
+   "month": 6,
+   "note": "Annual wine and food event at Kapalua"
+  },
+  {
+   "name": "Maui Film Festival",
+   "month": 6,
+   "note": "Outdoor screenings in Wailea"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Maui Seaside Hotel",
+   "area": "Kahului",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Basic, convenient hotel near the airport; good for early flights.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Courtyard by Marriott Maui Kahului Airport",
+   "area": "Kahului",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Reliable chain close to the airport and Costco, handy for the first or last night.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Maui Coast Hotel",
+   "area": "Kihei",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    170,
+    310
+   ],
+   "known_for": "Mid-range Kihei hotel with a pool, close to beaches.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Mana Kai Maui",
+   "area": "Kihei",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    230,
+    400
+   ],
+   "known_for": "Oceanfront condo-hotel on Keawakapu Beach.",
+   "good_for": [
+    "beach",
+    "value"
+   ]
+  },
+  {
+   "name": "Hyatt Regency Maui Resort & Spa",
+   "area": "Kaanapali",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Large Kaanapali beach resort; West Maui is recovering, so check status.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Grand Wailea, A Waldorf Astoria Resort",
+   "area": "Wailea",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    600,
+    1100
+   ],
+   "known_for": "Famous for the pools, waterslides and the spa.",
+   "good_for": [
+    "families",
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Four Seasons Resort Maui at Wailea",
+   "area": "Wailea",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    800,
+    1400
+   ],
+   "known_for": "Top-tier luxury resort on Wailea Beach.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Andaz Maui at Wailea Resort",
+   "area": "Wailea",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    600,
+    1000
+   ],
+   "known_for": "Stylish resort with a pool and good restaurants.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via San Francisco or Denver",
+   "Alaska or Delta via Seattle",
+   "American via Phoenix"
+  ],
+  "typical_duration_h": 11.0,
+  "cheapest_months": [
+   4,
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   1,
+   2,
+   6,
+   7,
+   12
+  ],
+  "booking_tip": "Seasonal United nonstops from ORD to OGG operate at times; most itineraries connect on the West Coast. Fares are lowest in spring and fall."
+ },
+ "car": {
+  "needed": "essential",
+  "why": "Maui is spread out and sights like Hana, Haleakala and the beaches need a car.",
+  "per_day_usd": {
+   "economy": 65,
+   "midsize": 80,
+   "suv": 115,
+   "minivan": 170
+  },
+  "notes": "Drive on the right; the Road to Hana has narrow curves and one-lane bridges; parking is tight. Car rental inventory is limited in peak periods, and rates spike.",
+  "alternatives": "Limited shuttles; guided tours for Hana and Haleakala."
+ },
+ "things_to_do": [
+  {
+   "name": "Haleakala sunrise",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 5,
+   "tip": "Reservations required for sunrise; dress warmly. Alternative is sunset or stargazing."
+  },
+  {
+   "name": "Road to Hana",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 10,
+   "tip": "Start early and be patient; stop at Waianapanapa State Park (reservation required)."
+  },
+  {
+   "name": "Molokini snorkel tour",
+   "type": "tour",
+   "cost_usd": 130,
+   "time_h": 5,
+   "tip": "Crescent crater snorkeling; book morning trips."
+  },
+  {
+   "name": "Whale watching (winter)",
+   "type": "tour",
+   "cost_usd": 75,
+   "time_h": 2,
+   "tip": "December to April; boats from Maalaea and Kihei."
+  },
+  {
+   "name": "Iao Valley State Park",
+   "type": "outdoors",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Iconic green needle formation; short walks."
+  },
+  {
+   "name": "Wailea beach and coastal walk",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Beautiful resort beaches and a 1.5 mile path."
+  },
+  {
+   "name": "Makena Beach (Big Beach)",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Wide and wild; watch the shore break."
+  },
+  {
+   "name": "Upcountry Maui and Surfing Goat Dairy",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 4,
+   "tip": "Farms, lavender and cooler air."
+  },
+  {
+   "name": "Maui Ocean Center",
+   "type": "family",
+   "cost_usd": 40,
+   "time_h": 2,
+   "tip": "Good aquarium with local marine life."
+  },
+  {
+   "name": "Luau (Feast at Mokapu, Wailea)",
+   "type": "show",
+   "cost_usd": 150,
+   "time_h": 3,
+   "tip": "Book ahead; several West Maui luau venues were affected by the 2023 fires."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh poke",
+   "where": "Tamura's Fine Wine & Liquors or Foodland",
+   "cost_usd": 12
+  },
+  {
+   "name": "Shave ice",
+   "where": "Ululani's",
+   "cost_usd": 6
+  },
+  {
+   "name": "Banana bread",
+   "where": "Aunty Sandy's near Hana",
+   "cost_usd": 8
+  },
+  {
+   "name": "Tropical drinks",
+   "where": "Mama's Fish House (splurge)",
+   "cost_usd": 60
+  },
+  {
+   "name": "Plate lunch",
+   "where": "Da Kitchen or Kihei Caffe",
+   "cost_usd": 16
+  }
+ ],
+ "getting_around": "From OGG, rental cars are the norm; rideshare to Wailea is $45-65 and to Kaanapali $70-100. There is little public transit, and tours handle the Hana and Haleakala drives.",
+ "airport_transfer_usd": 60,
+ "safety": "Strong currents and shore break are the top hazards; read signs. Car break-ins are common at trailheads and viewpoints, and Haleakala's altitude and cold surprise people.",
+ "traveler_digest": {
+  "loved": [
+   "Beaches in Wailea and Kapalua",
+   "Haleakala sunrise",
+   "Whale watching",
+   "Great snorkeling"
+  ],
+  "complaints": [
+   "Very high prices",
+   "Rental car shortages",
+   "Road to Hana crowds",
+   "West Maui recovery limits"
+  ],
+  "tips": [
+   "Book rental car and Haleakala permit early",
+   "Start Hana before 7 a.m.",
+   "Consider a Wailea base",
+   "Respect Lahaina's recovery"
+  ],
+  "skip": [
+   "Do not rush the Road to Hana in one day with kids",
+   "Skip the cheapest snorkel tours with overcrowded boats"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Wailea beaches, sunset",
+  "Day 2: Haleakala sunrise, upcountry lunch",
+  "Day 3: Road to Hana",
+  "Day 4: Molokini snorkel, Makena",
+  "Day 5: Iao Valley, Maui Ocean Center, luau"
+ ]
+}

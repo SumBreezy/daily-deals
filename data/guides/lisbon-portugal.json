@@ -1,0 +1,410 @@
+{
+ "slug": "lisbon-portugal",
+ "wiki_title": "Lisbon",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 59,
+   "lo_f": 47,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild and wet, cheapest month"
+  },
+  {
+   "m": 2,
+   "hi_f": 61,
+   "lo_f": 48,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, quiet, almond blossom"
+  },
+  {
+   "m": 3,
+   "hi_f": 65,
+   "lo_f": 51,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warming up, Easter crowds late"
+  },
+  {
+   "m": 4,
+   "hi_f": 68,
+   "lo_f": 53,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring sun, good value"
+  },
+  {
+   "m": 5,
+   "hi_f": 73,
+   "lo_f": 57,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, long days, busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 79,
+   "lo_f": 62,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Festas de Lisboa, hot, packed"
+  },
+  {
+   "m": 7,
+   "hi_f": 83,
+   "lo_f": 65,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and peak priced"
+  },
+  {
+   "m": 8,
+   "hi_f": 84,
+   "lo_f": 65,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hottest, crowded, pricey"
+  },
+  {
+   "m": 9,
+   "hi_f": 79,
+   "lo_f": 63,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, fewer crowds"
+  },
+  {
+   "m": 10,
+   "hi_f": 72,
+   "lo_f": 58,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mellow and golden, easy"
+  },
+  {
+   "m": 11,
+   "hi_f": 64,
+   "lo_f": 52,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, quiet, cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 59,
+   "lo_f": 48,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 2,
+   "note": "Festive lights, Christmas bump"
+  }
+ ],
+ "when_to_go": "April-June and September-October give warm, dry days without the August crush. Winter is mild but genuinely rainy, and the tiled hills turn slippery. Avoid August if you dislike heat, crowds and peak prices.",
+ "events": [
+  {
+   "name": "Festas de Lisboa / Santo Antonio (June 12-13 street parties)",
+   "month": 6,
+   "note": "Sardines and street parties; book early"
+  },
+  {
+   "name": "Rock in Rio Lisboa (even years)",
+   "month": 6,
+   "note": "Hotels spike when it runs"
+  },
+  {
+   "name": "Lisbon Christmas markets and lights",
+   "month": 12,
+   "note": "Praca do Comercio and Rossio"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Lisbon Destination Hostel",
+   "area": "Baixa (Rossio station)",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    30,
+    90
+   ],
+   "known_for": "Hostel inside Rossio station with private rooms; unbeatable location for the price.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Duas Nacoes",
+   "area": "Baixa",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Long-running, simple Baixa hotel on a pedestrian street near Praca do Comercio.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Borges Chiado",
+   "area": "Chiado",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Old-style hotel in Chiado with a prime location steps from Rua Garrett.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Mundial",
+   "area": "Martim Moniz",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    180
+   ],
+   "known_for": "Big central hotel with a well-known rooftop restaurant and city views.",
+   "good_for": [
+    "views",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Memmo Alfama",
+   "area": "Alfama",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    230,
+    400
+   ],
+   "known_for": "Small design hotel with a rooftop pool and Tagus views in the old quarter.",
+   "good_for": [
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Avenida Palace",
+   "area": "Restauradores",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Grand 1892 hotel beside Rossio station with classic rooms.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Pestana Palace Lisboa",
+   "area": "Alcantara",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    230,
+    420
+   ],
+   "known_for": "19th-century palace hotel with gardens and a pool, near Belem by tram.",
+   "good_for": [
+    "luxury",
+    "quiet",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "TAP Air Portugal"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via Newark",
+   "Delta via JFK or Atlanta",
+   "TAP via Newark/Boston",
+   "Air France or KLM via Europe"
+  ],
+  "typical_duration_h": 8.5,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "TAP's O'Hare route may be seasonal or change schedule; verify before planning. Connecting through the East Coast is often cheaper in winter."
+ },
+ "car": {
+  "needed": "no",
+  "why": "The city is compact, hilly and tram/metro-served; parking is a hassle.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 70,
+   "minivan": 95
+  },
+  "notes": "Drive on the right. Many highways use electronic tolls; get the rental's transponder. US licenses are usually accepted for tourist stays but an IDP is cheap insurance. Old-town streets are narrow and parking is scarce.",
+  "alternatives": "Metro, trams, Ubers/Bolts, and the Cascais and Sintra trains from Rossio/Cais do Sodre."
+ },
+ "things_to_do": [
+  {
+   "name": "Belem Tower and Jeronimos Monastery",
+   "type": "sight",
+   "cost_usd": 14,
+   "time_h": 3,
+   "tip": "Go on a weekday morning; buy tickets online to skip queues."
+  },
+  {
+   "name": "Sintra day trip (Pena Palace, Quinta da Regaleira)",
+   "type": "daytrip",
+   "cost_usd": 35,
+   "time_h": 8,
+   "tip": "Train from Rossio about 40 minutes; start early and do two sights, not four."
+  },
+  {
+   "name": "Tram 28 or walk Alfama",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 2,
+   "tip": "Tram 28 is crowded and pickpocket-prone; walking Alfama early is better."
+  },
+  {
+   "name": "Miradouro da Senhora do Monte at sunset",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Take the tram or walk up; bring a drink from the kiosk."
+  },
+  {
+   "name": "Fado night in Alfama or Mouraria",
+   "type": "show",
+   "cost_usd": 35,
+   "time_h": 2.5,
+   "tip": "Pick a small casa de fados with dinner; avoid touts on the street."
+  },
+  {
+   "name": "LX Factory and Time Out Market",
+   "type": "food",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Time Out Market is touristy but good for sampling; LX Factory is better for browsing."
+  },
+  {
+   "name": "Cascais and Cabo da Roca",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 6,
+   "tip": "Train from Cais do Sodre about 40 minutes; swim at Guincho if windy conditions allow."
+  },
+  {
+   "name": "Sao Jorge Castle",
+   "type": "sight",
+   "cost_usd": 16,
+   "time_h": 1.5,
+   "tip": "Go late afternoon for light and fewer groups."
+  },
+  {
+   "name": "Oceanario de Lisboa",
+   "type": "family",
+   "cost_usd": 25,
+   "time_h": 2.5,
+   "tip": "One of Europe's better aquariums; good rainy-day option."
+  },
+  {
+   "name": "Tagus sunset sail",
+   "type": "tour",
+   "cost_usd": 40,
+   "time_h": 2,
+   "tip": "Small-group sailboats leave from Doca de Santo Amaro or near Belem."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Pastel de nata",
+   "where": "Pasteis de Belem or Manteigaria",
+   "cost_usd": 2
+  },
+  {
+   "name": "Bifana sandwich",
+   "where": "Casa das Bifanas or any tasca",
+   "cost_usd": 4
+  },
+  {
+   "name": "Grilled sardines and bacalhau",
+   "where": "Tascas in Alfama or Bairro Alto",
+   "cost_usd": 18
+  },
+  {
+   "name": "Seafood rice (arroz de marisco)",
+   "where": "Ramiro or local marisqueiras",
+   "cost_usd": 30
+  },
+  {
+   "name": "Ginjinha cherry liqueur",
+   "where": "A Ginjinha near Rossio",
+   "cost_usd": 2
+  }
+ ],
+ "getting_around": "Metro and trams cover the center; buy a rechargeable Viva Viagem card. From Humberto Delgado airport the metro (red line) takes about 25 minutes to the center for roughly 2 EUR; a taxi or rideshare costs about 15-20 EUR. Rideshares are cheap, and hills mean you will use them.",
+ "airport_transfer_usd": 18,
+ "safety": "Lisbon is safe overall, but pickpockets work Tram 28, Alfama and crowded metro stops. Street dealers in Baixa and Bairro Alto offer drugs; just keep walking.",
+ "traveler_digest": {
+  "loved": [
+   "Compact, walkable neighborhoods with views and cheap, excellent food",
+   "Sintra and Cascais are easy day trips",
+   "Friendly locals and good value compared with other Western European capitals"
+  ],
+  "complaints": [
+   "Steep hills and slick cobblestones are tiring",
+   "Tram 28 and popular sights are crowded and pickpocketed",
+   "August is hot and packed"
+  ],
+  "tips": [
+   "Wear grippy shoes",
+   "Book Sintra palaces online",
+   "Use rideshares for the hills and late nights"
+  ],
+  "skip": [
+   "Do not queue for Tram 28 at midday",
+   "Skip tourist-trap restaurants in the main squares"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Baixa, Chiado, Miradouro sunset and fado dinner in Alfama",
+  "Day 2: Belem monuments, pasteis de nata, LX Factory, riverfront walk",
+  "Day 3: Sintra by train for Pena Palace and Regaleira",
+  "Day 4: Cascais or Sao Jorge Castle, then Time Out Market and Bairro Alto"
+ ],
+ "updated": "2026-12"
+}

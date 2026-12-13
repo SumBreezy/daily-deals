@@ -1,0 +1,433 @@
+{
+ "slug": "auckland-new-zealand",
+ "updated": "2026-12",
+ "wiki_title": "Auckland",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 74,
+   "lo_f": 63,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, pricey"
+  },
+  {
+   "m": 2,
+   "hi_f": 75,
+   "lo_f": 64,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, sunny, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 73,
+   "lo_f": 62,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, still lovely"
+  },
+  {
+   "m": 4,
+   "hi_f": 69,
+   "lo_f": 58,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooler, Easter busy"
+  },
+  {
+   "m": 5,
+   "hi_f": 64,
+   "lo_f": 54,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, quiet"
+  },
+  {
+   "m": 6,
+   "hi_f": 60,
+   "lo_f": 51,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool and wet, cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 58,
+   "lo_f": 49,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Coldest, cheapest"
+  },
+  {
+   "m": 8,
+   "hi_f": 59,
+   "lo_f": 49,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, windy"
+  },
+  {
+   "m": 9,
+   "hi_f": 62,
+   "lo_f": 52,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring warming"
+  },
+  {
+   "m": 10,
+   "hi_f": 65,
+   "lo_f": 54,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, spring flowers"
+  },
+  {
+   "m": 11,
+   "hi_f": 68,
+   "lo_f": 57,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, nice"
+  },
+  {
+   "m": 12,
+   "hi_f": 71,
+   "lo_f": 60,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Summer starts, Christmas pricey"
+  }
+ ],
+ "when_to_go": "November-April is the best: warm, long days, and beach weather. January is peak holiday season and busy, while May-September is cool and wet but cheap. Weather can change quickly, so pack layers.",
+ "events": [
+  {
+   "name": "Auckland Anniversary Weekend and Regatta",
+   "month": 1,
+   "note": "Harbour sailing events on the Waitematā"
+  },
+  {
+   "name": "Pasifika Festival",
+   "month": 3,
+   "note": "Pacific Islands festival in Western Springs"
+  },
+  {
+   "name": "Matariki",
+   "month": 6,
+   "note": "Maori New Year; events and lights"
+  },
+  {
+   "name": "Auckland Arts Festival",
+   "month": 3,
+   "note": "March; performances across the city"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Haka Lodge Auckland",
+   "area": "Grafton",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    90
+   ],
+   "known_for": "Modern hostel with private rooms and a lounge.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Jucy Snooze Auckland",
+   "area": "CBD",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    40,
+    100
+   ],
+   "known_for": "Capsule and private rooms near the Sky Tower.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Sudima Auckland City",
+   "area": "CBD",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    200
+   ],
+   "known_for": "Comfortable hotel near the Sky Tower with a pool.",
+   "good_for": [
+    "families",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel DeBrett",
+   "area": "CBD",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Boutique hotel with a lively bar on High Street.",
+   "good_for": [
+    "couples"
+   ]
+  },
+  {
+   "name": "SkyCity Grand Hotel",
+   "area": "CBD",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Casino complex hotel next to the Sky Tower with restaurants.",
+   "good_for": [
+    "business",
+    "pool"
+   ]
+  },
+  {
+   "name": "The Hotel Britomart",
+   "area": "Britomart",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Stylish waterfront hotel near ferries.",
+   "good_for": [
+    "couples",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Park Hyatt Auckland",
+   "area": "Wynyard Quarter",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Waterfront luxury with marina views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Cordis Auckland",
+   "area": "CBD",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Luxury hotel with a large pool and spa.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Air New Zealand"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air New Zealand via San Francisco or LA",
+   "United via SFO",
+   "Qantas via LAX or DFW",
+   "Delta via LAX"
+  ],
+  "typical_duration_h": 17,
+  "cheapest_months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2
+  ],
+  "booking_tip": "Air New Zealand operates a seasonal nonstop from Chicago; check the current schedule, as it may not run year-round. Otherwise connect via SFO, LAX or Vancouver. Midyear is cheapest."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "North Island sights like Rotorua, Waitomo and Hobbiton need a car.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 120
+  },
+  "notes": "Drive on the left; NZ roads are narrow and winding. Fuel is pricey and parking in the city is costly.",
+  "alternatives": "Buses, trains, ferries (to Waiheke), tours, Uber."
+ },
+ "things_to_do": [
+  {
+   "name": "Waiheke Island wineries",
+   "type": "daytrip",
+   "cost_usd": 100,
+   "time_h": 8,
+   "tip": "Ferry from the city takes 40 minutes; hire a bus tour."
+  },
+  {
+   "name": "Sky Tower",
+   "type": "sight",
+   "cost_usd": 30,
+   "time_h": 1.5,
+   "tip": "Great views; try the Skywalk if brave."
+  },
+  {
+   "name": "Hobbiton Movie Set",
+   "type": "daytrip",
+   "cost_usd": 100,
+   "time_h": 9,
+   "tip": "Book ahead; 2 hours each way."
+  },
+  {
+   "name": "Rotorua geothermal and Maori culture",
+   "type": "daytrip",
+   "cost_usd": 120,
+   "time_h": 12,
+   "tip": "Te Puia or Whakarewarewa; 3 hours from Auckland."
+  },
+  {
+   "name": "Waitomo Glowworm Caves",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 10,
+   "tip": "Pair with Hobbiton for a long day."
+  },
+  {
+   "name": "Rangitoto Island hike",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 5,
+   "tip": "Volcanic island; ferry from downtown."
+  },
+  {
+   "name": "Auckland Domain and War Memorial Museum",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Good intro to Maori and Pacific culture."
+  },
+  {
+   "name": "Viaduct Harbour and waterfront",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Evening bars."
+  },
+  {
+   "name": "Piha Beach and west coast",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Black sand beach; strong currents."
+  },
+  {
+   "name": "Mount Eden summit",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Great city views."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fish and chips",
+   "where": "Local beachfront takeaways",
+   "cost_usd": 12
+  },
+  {
+   "name": "Flat white",
+   "where": "Any cafe",
+   "cost_usd": 4
+  },
+  {
+   "name": "Hangi",
+   "where": "Rotorua tourist experiences",
+   "cost_usd": 50
+  },
+  {
+   "name": "Pavlova",
+   "where": "Cafes",
+   "cost_usd": 8
+  },
+  {
+   "name": "Whitebait fritters",
+   "where": "Seasonal in cafes",
+   "cost_usd": 18
+  }
+ ],
+ "getting_around": "Auckland's public transport uses the AT HOP card; buses, trains and ferries cover the city. The Airbus express from the airport to the CBD costs about $12-15; Uber is $40-60. Rent a car for areas outside the city.",
+ "airport_transfer_usd": 18,
+ "safety": "Auckland is safe, but watch for car break-ins at trailheads and beaches, so don't leave valuables in cars. Beaches have rips; swim between the flags.",
+ "traveler_digest": {
+  "loved": [
+   "Harbour views and nature close to the city",
+   "Waiheke wineries",
+   "Hobbiton and Rotorua day trips",
+   "Friendly Kiwis"
+  ],
+  "complaints": [
+   "Traffic and parking",
+   "Weather swings",
+   "Pricey",
+   "Public transport limitations"
+  ],
+  "tips": [
+   "Rent a car for 2-3 days",
+   "Book Hobbiton ahead",
+   "Take the ferry to Waiheke",
+   "Keep valuables out of cars"
+  ],
+  "skip": [
+   "Peak January crowds if possible",
+   "Rushing all sights in 2 days",
+   "Leaving valuables in cars"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, Viaduct Harbour, Sky Tower",
+  "Day 2: Waiheke Island wineries",
+  "Day 3: Hobbiton and Waitomo day trip",
+  "Day 4: Rotorua geothermal and Maori culture"
+ ]
+}

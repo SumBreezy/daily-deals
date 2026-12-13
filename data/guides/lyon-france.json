@@ -1,0 +1,391 @@
+{
+ "slug": "lyon-france",
+ "wiki_title": "Lyon",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 44,
+   "lo_f": 32,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet, low prices"
+  },
+  {
+   "m": 2,
+   "hi_f": 49,
+   "lo_f": 33,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 58,
+   "lo_f": 38,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, early spring"
+  },
+  {
+   "m": 4,
+   "hi_f": 64,
+   "lo_f": 42,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, Easter bump"
+  },
+  {
+   "m": 5,
+   "hi_f": 71,
+   "lo_f": 49,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 2,
+   "note": "Pleasant, trade fairs"
+  },
+  {
+   "m": 6,
+   "hi_f": 78,
+   "lo_f": 55,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm, longer days"
+  },
+  {
+   "m": 7,
+   "hi_f": 83,
+   "lo_f": 59,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, a bit quieter than Paris"
+  },
+  {
+   "m": 8,
+   "hi_f": 82,
+   "lo_f": 58,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, many restaurants close"
+  },
+  {
+   "m": 9,
+   "hi_f": 74,
+   "lo_f": 52,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, harvest season"
+  },
+  {
+   "m": 10,
+   "hi_f": 63,
+   "lo_f": 45,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Autumn color, good value"
+  },
+  {
+   "m": 11,
+   "hi_f": 51,
+   "lo_f": 37,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, gray, quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 45,
+   "lo_f": 33,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Fete des Lumieres, hotels sell out"
+  }
+ ],
+ "when_to_go": "April-June and September-October are the best months. Early December's Fete des Lumieres is magical but books out. August is hot and some restaurants close.",
+ "events": [
+  {
+   "name": "Fete des Lumieres",
+   "month": 12,
+   "note": "Four nights around Dec 8; book very early"
+  },
+  {
+   "name": "Nuits de Fourviere",
+   "month": 6,
+   "note": "Summer performing arts festival"
+  },
+  {
+   "name": "Beaujolais Nouveau",
+   "month": 11,
+   "note": "Third Thursday of November"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Vaubecour",
+   "area": "Ainay / Bellecour",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    85,
+    140
+   ],
+   "known_for": "Small, long-running hotel near Place Bellecour.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel des Savoies",
+   "area": "Perrache",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    130
+   ],
+   "known_for": "Simple hotel near Perrache station and the Confluence area.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Mama Shelter Lyon",
+   "area": "Part-Dieu / Villette",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    110,
+    210
+   ],
+   "known_for": "Fun design hotel with a rooftop and good restaurant, near Part-Dieu.",
+   "good_for": [
+    "nightlife",
+    "pool"
+   ]
+  },
+  {
+   "name": "Mercure Lyon Centre Beaux-Arts",
+   "area": "Presqu'ile",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Reliable chain hotel in a central location.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "Cour des Loges",
+   "area": "Vieux Lyon",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    280,
+    550
+   ],
+   "known_for": "Renaissance buildings turned into an atmospheric hotel with a spa.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Villa Maia",
+   "area": "Fourviere",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    500
+   ],
+   "known_for": "Hilltop boutique hotel with a pool and views over the city.",
+   "good_for": [
+    "views",
+    "luxury",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air France via Paris",
+   "United via Newark/Frankfurt",
+   "Delta via Amsterdam/Paris",
+   "Lufthansa via Frankfurt"
+  ],
+  "typical_duration_h": 12,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstop from Chicago. The most common option is a nonstop to Paris plus a short Air France flight or the TGV (about 2 hours from Paris Gare de Lyon)."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Lyon is compact with metro, tram and funiculars; a car is only useful for the Beaujolais and Alps.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. Central Lyon has low-emission zones and costly parking. Autoroutes are tolled.",
+  "alternatives": "Metro, tram, funicular, Rhone buses, and TER trains to Beaujolais."
+ },
+ "things_to_do": [
+  {
+   "name": "Eat at a traditional bouchon",
+   "type": "food",
+   "cost_usd": 35,
+   "time_h": 2,
+   "tip": "Reserve at places like Daniel et Denise; try quenelles and andouillette."
+  },
+  {
+   "name": "Vieux Lyon traboules",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Hidden passageways; look for doors with the traboule plaque."
+  },
+  {
+   "name": "Basilica of Fourviere and Roman Theatre",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Funicular up; panoramic view."
+  },
+  {
+   "name": "Les Halles de Lyon Paul Bocuse",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Closed Mondays; go for lunch."
+  },
+  {
+   "name": "Musee des Confluences",
+   "type": "museum",
+   "cost_usd": 9,
+   "time_h": 2,
+   "tip": "Striking science museum at the confluence."
+  },
+  {
+   "name": "Croix-Rousse silk-weaver quarter",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Street art and market on Boulevard de la Croix-Rousse."
+  },
+  {
+   "name": "Parc de la Tete d'Or",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Large park with a free zoo."
+  },
+  {
+   "name": "Beaujolais wine day trip",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 7,
+   "tip": "Villages like Oingt; book a tour or rent a car."
+  },
+  {
+   "name": "Musee des Beaux-Arts",
+   "type": "museum",
+   "cost_usd": 9,
+   "time_h": 2,
+   "tip": "One of France's best, in a former abbey."
+  },
+  {
+   "name": "Fete des Lumieres light shows",
+   "type": "show",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Dec 5-8 projections across the city."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Quenelles de brochet",
+   "where": "Bouchons",
+   "cost_usd": 20
+  },
+  {
+   "name": "Salade lyonnaise",
+   "where": "Bouchons",
+   "cost_usd": 12
+  },
+  {
+   "name": "Praline tart (tarte aux pralines)",
+   "where": "Bakeries",
+   "cost_usd": 4
+  },
+  {
+   "name": "Cervelle de canut (herbed cheese)",
+   "where": "Bouchons and markets",
+   "cost_usd": 6
+  },
+  {
+   "name": "Beaujolais wine",
+   "where": "Wine bars",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "Metro, trams and funiculars cover the city; a Tecely card or contactless works. From Lyon-Saint Exupery airport the Rhonexpress tram takes about 30 minutes to Part-Dieu for about 17 EUR; a taxi is roughly 60-70 EUR.",
+ "airport_transfer_usd": 20,
+ "safety": "Lyon is safe, with pickpocketing around Bellecour, Part-Dieu and the metro. Some areas near Guillotiere are rough at night.",
+ "traveler_digest": {
+  "loved": [
+   "France's food capital with affordable bouchons",
+   "Beautiful old town and hills",
+   "Less crowded than Paris"
+  ],
+  "complaints": [
+   "Few direct US flights",
+   "Closures on Sundays and Mondays",
+   "Winter is gray"
+  ],
+  "tips": [
+   "Reserve bouchons",
+   "Walk or use funicular for Fourviere",
+   "Visit in December for the lights"
+  ],
+  "skip": [
+   "Skip the Part-Dieu area for your hotel if you want atmosphere"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Vieux Lyon, traboules, Fourviere, bouchon dinner",
+  "Day 2: Les Halles, Presqu'ile, Musee des Beaux-Arts",
+  "Day 3: Croix-Rousse and Confluences",
+  "Day 4: Beaujolais day trip"
+ ],
+ "updated": "2026-12"
+}

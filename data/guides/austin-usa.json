@@ -1,0 +1,462 @@
+{
+ "slug": "austin-usa",
+ "updated": "2026-12",
+ "wiki_title": "Austin",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 61,
+   "lo_f": 40,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, cool nights, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 65,
+   "lo_f": 43,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 2,
+   "note": "Mild and pleasant"
+  },
+  {
+   "m": 3,
+   "hi_f": 72,
+   "lo_f": 50,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "SXSW and spring breakers"
+  },
+  {
+   "m": 4,
+   "hi_f": 79,
+   "lo_f": 58,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, wildflowers"
+  },
+  {
+   "m": 5,
+   "hi_f": 86,
+   "lo_f": 66,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, pleasant"
+  },
+  {
+   "m": 6,
+   "hi_f": 92,
+   "lo_f": 72,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, bat season"
+  },
+  {
+   "m": 7,
+   "hi_f": 97,
+   "lo_f": 75,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Very hot, quieter"
+  },
+  {
+   "m": 8,
+   "hi_f": 98,
+   "lo_f": 75,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Brutal heat, cheap"
+  },
+  {
+   "m": 9,
+   "hi_f": 91,
+   "lo_f": 70,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 2,
+   "note": "Still hot, improving"
+  },
+  {
+   "m": 10,
+   "hi_f": 82,
+   "lo_f": 60,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "ACL and perfect weather"
+  },
+  {
+   "m": 11,
+   "hi_f": 71,
+   "lo_f": 49,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, pleasant"
+  },
+  {
+   "m": 12,
+   "hi_f": 63,
+   "lo_f": 42,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, holiday lights"
+  }
+ ],
+ "when_to_go": "Spring and fall are best: March-May and October-November have warm days and low humidity. July and August are very hot; SXSW (March) and Austin City Limits (October) spike hotel prices.",
+ "events": [
+  {
+   "name": "SXSW",
+   "month": 3,
+   "note": "Film, tech and music conference; hotels triple"
+  },
+  {
+   "name": "Austin City Limits Music Festival",
+   "month": 10,
+   "note": "Two weekends at Zilker Park"
+  },
+  {
+   "name": "F1 United States Grand Prix",
+   "month": 10,
+   "note": "At Circuit of the Americas; prices spike"
+  },
+  {
+   "name": "Eeyore's Birthday Party",
+   "month": 4,
+   "note": "Quirky free festival at Pease Park"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel San José",
+   "area": "South Congress",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Retro-cool motel hotel on South Congress.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Saint Cecilia",
+   "area": "South Congress",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    450,
+    750
+   ],
+   "known_for": "Luxury boutique hotel hidden off South Congress.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Driskill",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "1886 Romanesque hotel near Sixth Street.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Fairmont Austin",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    300,
+    520
+   ],
+   "known_for": "Big modern hotel with rooftop pool near the convention center.",
+   "good_for": [
+    "pool",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Hotel Ella",
+   "area": "University",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    520
+   ],
+   "known_for": "Greek Revival mansion hotel near the UT campus.",
+   "good_for": [
+    "quiet",
+    "couples"
+   ]
+  },
+  {
+   "name": "Austin Motel",
+   "area": "South Congress",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    170,
+    300
+   ],
+   "known_for": "Retro motel with a famous pool and neon sign.",
+   "good_for": [
+    "value",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hyatt Place Austin Downtown",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Reliable midpriced chain near Rainey Street.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "HI Austin Hostel",
+   "area": "Riverside",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    40,
+    100
+   ],
+   "known_for": "Hostel on Lady Bird Lake with dorm and private rooms.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "The Firehouse Hostel",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    130
+   ],
+   "known_for": "Hostel in a historic firehouse with private rooms, close to Sixth Street.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "Southwest"
+   ]
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "United via Houston",
+   "American via Dallas"
+  ],
+  "typical_duration_h": 3.5,
+  "cheapest_months": [
+   1,
+   2,
+   8,
+   9,
+   11
+  ],
+  "priciest_months": [
+   3,
+   10,
+   12
+  ],
+  "booking_tip": "Southwest from Midway is the easiest. Avoid SXSW and ACL weeks if you can."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Downtown is walkable, but barbecue spots, Hill Country swimming holes and wineries need a car.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Downtown parking is $20-40 a night. Traffic on I-35 is bad. Avoid driving during football gamedays. Scooters are common but regulated.",
+  "alternatives": "Capital Metro buses, MetroRail, rideshare, scooters."
+ },
+ "things_to_do": [
+  {
+   "name": "Franklin Barbecue",
+   "type": "food",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Line starts early; order ahead or try La Barbecue, Terry Black's."
+  },
+  {
+   "name": "Barton Springs Pool",
+   "type": "outdoors",
+   "cost_usd": 9,
+   "time_h": 2,
+   "tip": "Spring-fed pool stays about 68F; open year-round."
+  },
+  {
+   "name": "South Congress Avenue",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Shops, murals and food trucks; Instagram stops at Hi, How Are You."
+  },
+  {
+   "name": "Congress Avenue Bridge bat flight",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Nightly March-October at sunset; arrive early."
+  },
+  {
+   "name": "Rainey Street and Sixth Street",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Rainey has bars in old bungalows; Sixth Street is rowdy."
+  },
+  {
+   "name": "Lady Bird Lake paddle or trail",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Rent a kayak or paddleboard, or walk the 10-mile trail."
+  },
+  {
+   "name": "Texas State Capitol and Bullock Museum",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Free capitol tours; Bullock charges about $16."
+  },
+  {
+   "name": "Hill Country day trip",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 8,
+   "tip": "Wineries, Hamilton Pool (reserve) and Fredericksburg."
+  },
+  {
+   "name": "Zilker Park and Botanical Garden",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Austin's central park; Trail of Lights in December."
+  },
+  {
+   "name": "Live music at the Continental Club",
+   "type": "show",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Free-to-cheap live music most nights."
+  },
+  {
+   "name": "Lady Bird Johnson Wildflower Center",
+   "type": "outdoors",
+   "cost_usd": 14,
+   "time_h": 2,
+   "tip": "Peak spring bloom in April."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Brisket",
+   "where": "Franklin Barbecue or Terry Black's",
+   "cost_usd": 25
+  },
+  {
+   "name": "Breakfast tacos",
+   "where": "Veracruz All Natural or Torchy's",
+   "cost_usd": 5
+  },
+  {
+   "name": "Tex-Mex",
+   "where": "Matt's El Rancho or Chuy's",
+   "cost_usd": 18
+  },
+  {
+   "name": "Kolaches",
+   "where": "Kolache Factory",
+   "cost_usd": 4
+  },
+  {
+   "name": "Food truck",
+   "where": "South Congress or Rainey Street",
+   "cost_usd": 12
+  },
+  {
+   "name": "Craft beer",
+   "where": "Jester King or Pinthouse",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "From AUS, the airport is 6 miles from downtown; rideshare is about $25-35 and bus 20 is about $1.25. Downtown is walkable; use rideshare for South Austin and Hill Country.",
+ "airport_transfer_usd": 25,
+ "safety": "Sixth Street is rowdy at night, with fights and pickpockets; take care. Summer heat and flash floods are the real hazards.",
+ "traveler_digest": {
+  "loved": [
+   "Live music and BBQ",
+   "Swimming holes and outdoors",
+   "Easygoing vibe"
+  ],
+  "complaints": [
+   "Long barbecue lines",
+   "Hot summers",
+   "Traffic and parking"
+  ],
+  "tips": [
+   "Pre-order BBQ or go at opening",
+   "Visit Barton Springs for free relief",
+   "Book SXSW and ACL hotels far ahead"
+  ],
+  "skip": [
+   "Sixth Street late",
+   "Tourist BBQ lines at peak",
+   "July and August heat"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: South Congress, bats at sunset, Rainey Street",
+  "Day 2: BBQ lunch, Barton Springs, Zilker, live music",
+  "Day 3: Hill Country wineries or Hamilton Pool",
+  "Day 4: Capitol, Lady Bird Lake paddle, tacos"
+ ]
+}

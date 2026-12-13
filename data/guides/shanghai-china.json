@@ -1,0 +1,430 @@
+{
+ "slug": "shanghai-china",
+ "updated": "2026-12",
+ "wiki_title": "Shanghai",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 47,
+   "lo_f": 35,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, damp, cheap and quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 50,
+   "lo_f": 37,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 1,
+   "note": "Chinese New Year spikes sometimes"
+  },
+  {
+   "m": 3,
+   "hi_f": 57,
+   "lo_f": 43,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, spring blossoms start"
+  },
+  {
+   "m": 4,
+   "hi_f": 68,
+   "lo_f": 52,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and pleasant, peak start"
+  },
+  {
+   "m": 5,
+   "hi_f": 77,
+   "lo_f": 61,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, lively, some rain"
+  },
+  {
+   "m": 6,
+   "hi_f": 82,
+   "lo_f": 68,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Plum rain season, humid"
+  },
+  {
+   "m": 7,
+   "hi_f": 91,
+   "lo_f": 76,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and sticky, typhoon risk"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 76,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hottest, humid, typhoons"
+  },
+  {
+   "m": 9,
+   "hi_f": 83,
+   "lo_f": 69,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm and clear, great month"
+  },
+  {
+   "m": 10,
+   "hi_f": 75,
+   "lo_f": 58,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Best weather, golden week crowds"
+  },
+  {
+   "m": 11,
+   "hi_f": 64,
+   "lo_f": 48,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Crisp, clear, good value"
+  },
+  {
+   "m": 12,
+   "hi_f": 53,
+   "lo_f": 39,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Chilly but festive, low prices"
+  }
+ ],
+ "when_to_go": "Spring (April-May) and autumn (late September-November) are the sweet spots: mild, dry-ish and good for walking the Bund and French Concession. Avoid July-August heat and humidity, and the first week of October (Golden Week) when domestic crowds are huge. Winter is cold and grey but cheap.",
+ "events": [
+  {
+   "name": "Chinese New Year",
+   "month": 2,
+   "note": "Dates shift (Jan/Feb); city empties out, many shops close, flights pricey"
+  },
+  {
+   "name": "Shanghai International Film Festival",
+   "month": 6,
+   "note": "Mid-June screenings across the city"
+  },
+  {
+   "name": "Golden Week",
+   "month": 10,
+   "note": "Oct 1-7, packed sights and high prices"
+  },
+  {
+   "name": "China International Import Expo",
+   "month": 11,
+   "note": "Early Nov; hotel prices spike near the exhibition centre"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "YWCA Hotel Shanghai",
+   "area": "People's Square",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    45,
+    80
+   ],
+   "known_for": "Older but central hotel a short walk from Nanjing Road and People's Square; clean and simple.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Mingtown Etour Youth Hostel",
+   "area": "People's Square",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    18,
+    50
+   ],
+   "known_for": "Long-running hostel with private rooms next to the metro, easy for first-timers.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Pudi Boutique Hotel Fuxing Park",
+   "area": "French Concession",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Small boutique hotel on the edge of the French Concession and Xintiandi.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Les Suites Orient",
+   "area": "The Bund",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Apartment-style suites a block from the Bund with colonial-flavour decor.",
+   "good_for": [
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Jing An Shangri-La",
+   "area": "Jing'an",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    400
+   ],
+   "known_for": "Big luxury tower above Jing'an Temple with a huge pool and strong breakfast.",
+   "good_for": [
+    "luxury",
+    "families"
+   ]
+  },
+  {
+   "name": "The Peninsula Shanghai",
+   "area": "The Bund",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    550
+   ],
+   "known_for": "Classic Bund-front luxury with river and Pudong skyline views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "The Waterhouse at South Bund",
+   "area": "South Bund",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    200,
+    320
+   ],
+   "known_for": "Converted 1930s warehouse with rooftop terrace and Huangpu views.",
+   "good_for": [
+    "couples"
+   ]
+  },
+  {
+   "name": "Fairmont Peace Hotel",
+   "area": "The Bund",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    280,
+    450
+   ],
+   "known_for": "Art Deco 1929 landmark with live jazz bar on the Bund.",
+   "good_for": [
+    "couples",
+    "luxury"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via SFO or LAX",
+   "Delta via DTW/SEA (check carrier availability)",
+   "Korean Air via Seoul",
+   "Air Canada via Toronto/Vancouver"
+  ],
+  "typical_duration_h": 16.5,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   7,
+   8,
+   10
+  ],
+  "booking_tip": "US-China nonstops are very limited and none reliably leave Chicago in 2026; connections via Seoul, Tokyo or the US West Coast are the norm. Check nonstop availability before assuming. Book 3-4 months out and compare Seoul/Tokyo routings."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Driving in China requires a local licence; metro, taxis and DiDi are cheap and easy.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 75,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Foreign drivers cannot rent self-drive cars without a Chinese licence; don't plan on it. Use drivers for day trips. Rates shown are for a car with driver (chauffeur), the practical option.",
+  "alternatives": "Metro, DiDi, taxis, high-speed rail to Suzhou/Hangzhou."
+ },
+ "things_to_do": [
+  {
+   "name": "The Bund at night",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Go at dusk for the skyline; the Pudong lights come on around 7pm."
+  },
+  {
+   "name": "Yu Garden and Old City",
+   "type": "sight",
+   "cost_usd": 6,
+   "time_h": 2,
+   "tip": "Go at opening to beat tour groups; the bazaar is touristy."
+  },
+  {
+   "name": "French Concession bike or walk",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 3,
+   "tip": "Wukang Road and Fuxing Park are best on weekday mornings."
+  },
+  {
+   "name": "Shanghai Museum",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "Free but book a time slot via the WeChat/online reservation; bring passport."
+  },
+  {
+   "name": "Zhujiajiao water town",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Metro Line 17 plus a short walk; go early on weekdays."
+  },
+  {
+   "name": "Suzhou by high-speed train",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 8,
+   "tip": "30 minutes by train; see Humble Administrator's Garden."
+  },
+  {
+   "name": "Shanghai Tower observation deck",
+   "type": "sight",
+   "cost_usd": 30,
+   "time_h": 1,
+   "tip": "Go on a clear day, ideally late afternoon."
+  },
+  {
+   "name": "Tianzifang and Xintiandi",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Cafes and shops; touristy but fun at night."
+  },
+  {
+   "name": "Jazz at Fairmont Peace Hotel bar",
+   "type": "nightlife",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Cover-free but drinks are pricey; arrive early for seats."
+  },
+  {
+   "name": "Pudong riverside walk and ferry",
+   "type": "outdoors",
+   "cost_usd": 1,
+   "time_h": 1.5,
+   "tip": "The Huangpu ferry costs about 2 RMB."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Xiaolongbao",
+   "where": "Jia Jia Tang Bao or Din Tai Fung",
+   "cost_usd": 10
+  },
+  {
+   "name": "Shengjianbao pan-fried buns",
+   "where": "Yang's Fry Dumpling",
+   "cost_usd": 4
+  },
+  {
+   "name": "Local Shanghainese braised pork",
+   "where": "Ye Shanghai or Fu 1088",
+   "cost_usd": 25
+  },
+  {
+   "name": "Scallion oil noodles",
+   "where": "Any neighbourhood noodle shop",
+   "cost_usd": 3
+  },
+  {
+   "name": "Hot pot or Sichuan",
+   "where": "Haidilao (many branches)",
+   "cost_usd": 25
+  }
+ ],
+ "getting_around": "Metro is cheap (about $0.50-1.50 a ride), runs most of the city and has English signage. DiDi works via its international mode or taxis; set up Alipay or WeChat Pay with a foreign card before you land. From Pudong airport, the Maglev plus metro or a taxi to the centre takes 45-60 minutes.",
+ "airport_transfer_usd": 35,
+ "safety": "Shanghai is very safe for violent crime; watch for tea-house and art-student scams near People's Square and the Bund, and for pickpockets in crowds. Many Western apps (Google, WhatsApp, Instagram) are blocked, so install a VPN and eSIM before you go.",
+ "traveler_digest": {
+  "loved": [
+   "Futuristic skyline mixed with colonial streets",
+   "Cheap, fast metro and high-speed rail",
+   "Excellent food at every price",
+   "Very safe to walk at night"
+  ],
+  "complaints": [
+   "Payment apps and VPN setup is a hassle before arrival",
+   "Humid summers and grey winters",
+   "Tourist sights get packed during holidays",
+   "Language barrier outside hotels"
+  ],
+  "tips": [
+   "Get Alipay or WeChat Pay set up with a foreign card at home",
+   "Download a VPN and an eSIM before leaving",
+   "Carry passport; many sights need it for entry",
+   "Use the 240-hour transit visa-free if you fly onward"
+  ],
+  "skip": [
+   "Peak July and August heat",
+   "Tourist tea-house invites from strangers",
+   "Golden Week in early October"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, check in near the French Concession, evening Bund walk",
+  "Day 2: Yu Garden, Old City, Shanghai Museum, Xintiandi dinner",
+  "Day 3: Zhujiajiao or Suzhou day trip",
+  "Day 4: French Concession bike ride, Shanghai Tower view, jazz night"
+ ]
+}

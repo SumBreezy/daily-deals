@@ -1,0 +1,427 @@
+{
+ "wiki_title": "Orlando, Florida",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 71,
+   "lo_f": 50,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, quieter after New Year"
+  },
+  {
+   "m": 2,
+   "hi_f": 74,
+   "lo_f": 52,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, comfortable, crowds build"
+  },
+  {
+   "m": 3,
+   "hi_f": 78,
+   "lo_f": 56,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 83,
+   "lo_f": 60,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, Easter crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 88,
+   "lo_f": 67,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, Memorial Day"
+  },
+  {
+   "m": 6,
+   "hi_f": 91,
+   "lo_f": 72,
+   "rain_days": 15,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, afternoon storms, summer crowds"
+  },
+  {
+   "m": 7,
+   "hi_f": 92,
+   "lo_f": 74,
+   "rain_days": 17,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid, busy holiday"
+  },
+  {
+   "m": 8,
+   "hi_f": 92,
+   "lo_f": 74,
+   "rain_days": 17,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid, hurricane season"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 73,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, humid, cheapest period"
+  },
+  {
+   "m": 10,
+   "hi_f": 85,
+   "lo_f": 66,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooling, Halloween events"
+  },
+  {
+   "m": 11,
+   "hi_f": 78,
+   "lo_f": 58,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Comfortable, Thanksgiving peak"
+  },
+  {
+   "m": 12,
+   "hi_f": 73,
+   "lo_f": 52,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, holiday lights and crowds"
+  }
+ ],
+ "when_to_go": "January to February and October to early December offer comfortable weather and lighter crowds. Spring break and Easter, June-August, and Christmas week are the busiest and priciest. September is hot with low crowds and deals, though hurricane season is active.",
+ "events": [
+  {
+   "name": "EPCOT International Festival of the Arts / Flower & Garden",
+   "month": 3,
+   "note": "Seasonal festivals vary by year"
+  },
+  {
+   "name": "Halloween Horror Nights",
+   "month": 10,
+   "note": "Universal Orlando; separate ticket"
+  },
+  {
+   "name": "Mickey's Very Merry Christmas Party",
+   "month": 12,
+   "note": "Separate ticket; holiday decorations"
+  },
+  {
+   "name": "Orlando Fringe Festival",
+   "month": 5,
+   "note": "Downtown theater festival"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Rosen Inn at Pointe Orlando",
+   "area": "International Drive",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Budget hotel near Pointe Orlando and I-Drive attractions.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Disney's Pop Century Resort",
+   "area": "Walt Disney World",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    150,
+    270
+   ],
+   "known_for": "Value-tier Disney resort with Skyliner access to EPCOT and Hollywood Studios.",
+   "good_for": [
+    "families",
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Universal's Cabana Bay Beach Resort",
+   "area": "Universal Orlando",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    170,
+    310
+   ],
+   "known_for": "Retro-themed resort with a lazy river and a short walk or boat to the parks.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Gaylord Palms Resort",
+   "area": "Kissimmee",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Huge resort with atriums and indoor gardens, near Disney.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Loews Portofino Bay Hotel",
+   "area": "Universal Orlando",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    520
+   ],
+   "known_for": "Italian-themed luxury hotel with boat access to the parks.",
+   "good_for": [
+    "luxury",
+    "families"
+   ]
+  },
+  {
+   "name": "The Ritz-Carlton Orlando, Grande Lakes",
+   "area": "Grande Lakes",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    650
+   ],
+   "known_for": "Large luxury resort with spa, golf and pools, south of I-Drive.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Disney's Grand Floridian Resort & Spa",
+   "area": "Walt Disney World",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    700,
+    1200
+   ],
+   "known_for": "Victorian-style flagship resort on the Seven Seas Lagoon.",
+   "good_for": [
+    "luxury",
+    "families"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Spirit",
+    "Frontier"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "Southwest",
+    "Delta",
+    "Frontier",
+    "Allegiant"
+   ]
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "United via Newark"
+  ],
+  "typical_duration_h": 3.0,
+  "cheapest_months": [
+   1,
+   9,
+   10
+  ],
+  "priciest_months": [
+   3,
+   6,
+   12
+  ],
+  "booking_tip": "MCO has nonstops from all three home airports on multiple airlines. Check Sanford (SFB) for Allegiant fares. Avoid spring break and Christmas weeks if possible."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Attractions are spread out, and while Disney and Universal run buses, a car is easier for flexibility.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 52,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Parking at Disney costs about $30 per day; Universal parking about $35 or more. Tolls (SunPass) are common; rental companies charge convenience fees.",
+  "alternatives": "Disney buses and Skyliner, Brightline to Orlando, rideshare, and I-RIDE trolley."
+ },
+ "things_to_do": [
+  {
+   "name": "Magic Kingdom",
+   "type": "family",
+   "cost_usd": 160,
+   "time_h": 10,
+   "tip": "Use Lightning Lane or arrive at rope drop; prices vary by date."
+  },
+  {
+   "name": "Universal Epic Universe",
+   "type": "family",
+   "cost_usd": 155,
+   "time_h": 10,
+   "tip": "New park; strongly consider two-day tickets."
+  },
+  {
+   "name": "Universal Studios Florida and Islands of Adventure",
+   "type": "family",
+   "cost_usd": 140,
+   "time_h": 10,
+   "tip": "Buy multi-day tickets; Express passes cost extra."
+  },
+  {
+   "name": "Kennedy Space Center Visitor Complex",
+   "type": "daytrip",
+   "cost_usd": 75,
+   "time_h": 5,
+   "tip": "About an hour east; see rocket launches if scheduled."
+  },
+  {
+   "name": "Blue Spring State Park",
+   "type": "outdoors",
+   "cost_usd": 6,
+   "time_h": 4,
+   "tip": "Manatees in winter; arrive early since it fills."
+  },
+  {
+   "name": "Disney Springs",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Free to enter; shopping and dining."
+  },
+  {
+   "name": "EPCOT",
+   "type": "family",
+   "cost_usd": 150,
+   "time_h": 10,
+   "tip": "Food and wine festival and world showcase."
+  },
+  {
+   "name": "SeaWorld Orlando",
+   "type": "family",
+   "cost_usd": 100,
+   "time_h": 6,
+   "tip": "Rides and animal shows."
+  },
+  {
+   "name": "ICON Park",
+   "type": "family",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "The Wheel observation ride and shops on I-Drive."
+  },
+  {
+   "name": "Winter Park Scenic Boat Tour",
+   "type": "tour",
+   "cost_usd": 15,
+   "time_h": 1,
+   "tip": "Relaxed canal cruise through lakes."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Disney Springs food",
+   "where": "Chef Art Smith's Homecomin' or Morimoto Asia",
+   "cost_usd": 35
+  },
+  {
+   "name": "Cuban sandwich",
+   "where": "Local Cuban cafes in Orlando",
+   "cost_usd": 10
+  },
+  {
+   "name": "Barbecue",
+   "where": "4 Rivers Smokehouse",
+   "cost_usd": 18
+  },
+  {
+   "name": "Key lime pie",
+   "where": "Bakeries or restaurants",
+   "cost_usd": 6
+  },
+  {
+   "name": "Dole Whip",
+   "where": "Magic Kingdom Aloha Isle",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "From MCO, rideshare to Disney or I-Drive costs $25 to $50 and takes 20 to 40 minutes. Disney offers free buses between parks and resorts; Universal has walkways and boats. A car is useful for off-site trips; parking at parks costs extra.",
+ "airport_transfer_usd": 40,
+ "safety": "Orlando's tourist areas are safe, but the heat and sun are the main hazards, so hydrate. Watch for timeshare sales pitches, overpriced ticket resellers and car break-ins in parking lots.",
+ "traveler_digest": {
+  "loved": [
+   "Magic of the parks",
+   "Lots of non-park options",
+   "Easy flights from Chicago",
+   "Family-friendly"
+  ],
+  "complaints": [
+   "Long lines and heat",
+   "Costs add up quickly",
+   "Traffic on I-4",
+   "Crowds on holidays"
+  ],
+  "tips": [
+   "Buy tickets directly",
+   "Visit midweek",
+   "Take breaks at your hotel pool",
+   "Use mobile ordering"
+  ],
+  "skip": [
+   "Visiting in July if you dislike heat and crowds",
+   "Relying on unofficial ticket sellers"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Disney Springs dinner.",
+  "Day 2: Magic Kingdom from open to fireworks.",
+  "Day 3: EPCOT or Hollywood Studios.",
+  "Day 4: Universal Epic Universe.",
+  "Day 5: Universal Studios or Kennedy Space Center day trip."
+ ],
+ "slug": "orlando-usa",
+ "updated": "2026-12"
+}

@@ -1,0 +1,444 @@
+{
+ "slug": "turks-and-caicos",
+ "updated": "2026-12",
+ "wiki_title": "Turks and Caicos Islands",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 80,
+   "lo_f": 69,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny; high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 80,
+   "lo_f": 69,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Driest month; whales offshore"
+  },
+  {
+   "m": 3,
+   "hi_f": 82,
+   "lo_f": 71,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break; warm, busy"
+  },
+  {
+   "m": 4,
+   "hi_f": 84,
+   "lo_f": 73,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, Easter bump"
+  },
+  {
+   "m": 5,
+   "hi_f": 86,
+   "lo_f": 76,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, calm; shoulder deals"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, hurricane season starts"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, calm seas; summer families"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 79,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hottest, storm risk rising"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; closures"
+  },
+  {
+   "m": 11,
+   "hi_f": 84,
+   "lo_f": 74,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooler, storm risk fading"
+  },
+  {
+   "m": 12,
+   "hi_f": 81,
+   "lo_f": 71,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak holiday; book early"
+  }
+ ],
+ "when_to_go": "December to April is dry, sunny and busiest, with the highest hotel rates; humpback whales pass offshore from January to March. May and November are good-value shoulder months. September and October are in peak hurricane season and many restaurants close.",
+ "events": [
+  {
+   "name": "Conch Festival",
+   "month": 11,
+   "note": "Cooking contests and music at Blue Hills"
+  },
+  {
+   "name": "Humpback whale season",
+   "month": 2,
+   "note": "Whale watching January through March"
+  },
+  {
+   "name": "Junkanoo",
+   "month": 12,
+   "note": "Boxing Day parade and festivities"
+  },
+  {
+   "name": "Provo Regatta",
+   "month": 7,
+   "note": "Local sailing regatta"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Comfort Suites Turks and Caicos",
+   "area": "Grace Bay",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    320
+   ],
+   "known_for": "Value option near Grace Bay with free breakfast and a short walk to the beach.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Sibonné Beach Hotel",
+   "area": "Grace Bay",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    200,
+    340
+   ],
+   "known_for": "Small beachfront hotel with a pool, a good-value stay close to Grace Bay.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Alexandra Resort",
+   "area": "Grace Bay",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "All-inclusive resort on Grace Bay with a family-friendly vibe.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Ocean Club Resorts",
+   "area": "Grace Bay",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Beachfront condo-style suites with kitchens on Grace Bay.",
+   "good_for": [
+    "families",
+    "beach",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Sands at Grace Bay",
+   "area": "Grace Bay",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    380,
+    650
+   ],
+   "known_for": "Beachfront suites with pools, family-friendly and low-rise.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Grace Bay Club",
+   "area": "Grace Bay",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    900,
+    1800
+   ],
+   "known_for": "Luxury beachfront resort with spa and top-end restaurants.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "The Palms Turks & Caicos",
+   "area": "Grace Bay",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    800,
+    1500
+   ],
+   "known_for": "High-end suites, spa and a lively beach scene.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Seven Stars Resort",
+   "area": "Grace Bay",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    600,
+    1200
+   ],
+   "known_for": "Modern luxury resort with pool and beach on Grace Bay.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Charlotte",
+   "Delta via Atlanta",
+   "JetBlue via Boston or New York",
+   "United via Newark"
+  ],
+  "typical_duration_h": 5,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "Nonstops from ORD are seasonal and limited; verify for your dates. IND and MDW usually connect. Departure tax is included in the fare; US preclearance is not available at PLS, so expect standard US customs on return."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Grace Bay is walkable and has taxis, but a car helps reach restaurants and beaches elsewhere on Providenciales.",
+  "per_day_usd": {
+   "economy": 75,
+   "midsize": 90,
+   "suv": 110,
+   "minivan": 140
+  },
+  "notes": "Drive on the left, mostly in right-hand-drive cars; roundabouts are common. Rental rates are high and cars sell out in high season. Take care of potholes and unlit roads.",
+  "alternatives": "Taxis (expensive), resort shuttles, scooters, and boat tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Grace Bay Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Consistently rated among the world's best beaches; calm water and soft sand."
+  },
+  {
+   "name": "Snorkel Smith's Reef",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Easy shore snorkelling near Turtle Cove."
+  },
+  {
+   "name": "Boat to Iguana Island or Little Water Cay",
+   "type": "tour",
+   "cost_usd": 120,
+   "time_h": 5,
+   "tip": "Boat trips to see endangered rock iguanas."
+  },
+  {
+   "name": "Chalk Sound National Park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Turquoise lagoon; kayak or paddleboard."
+  },
+  {
+   "name": "Conch Bar Caves on Middle Caicos",
+   "type": "daytrip",
+   "cost_usd": 100,
+   "time_h": 8,
+   "tip": "Large cave system and beaches; reach by ferry and car."
+  },
+  {
+   "name": "Sunset cruise",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 2.5,
+   "tip": "Popular catamaran or sailboat sunset trips."
+  },
+  {
+   "name": "Bight Reef snorkel",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Shallow reef near Coral Gardens with colourful fish."
+  },
+  {
+   "name": "Cheshire Hall Plantation ruins",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "Remains of a loyalist cotton plantation."
+  },
+  {
+   "name": "Whale watching in season",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 3,
+   "tip": "Humpbacks pass January to March; use licensed operators."
+  },
+  {
+   "name": "Da Conch Shack",
+   "type": "food",
+   "cost_usd": 35,
+   "time_h": 1.5,
+   "tip": "Famous conch shack on Blue Hills with beach views."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh conch and fritters",
+   "where": "Da Conch Shack in Blue Hills",
+   "cost_usd": 20
+  },
+  {
+   "name": "Grilled lobster and fish",
+   "where": "Beachfront restaurants on Grace Bay",
+   "cost_usd": 45
+  },
+  {
+   "name": "Island rum punch",
+   "where": "Beach bars",
+   "cost_usd": 10
+  },
+  {
+   "name": "Local johnnycakes and fried fish",
+   "where": "Bight Bay Fish Fry on Thursday nights",
+   "cost_usd": 15
+  },
+  {
+   "name": "Gourmet tasting menus",
+   "where": "Grace Bay hotel restaurants",
+   "cost_usd": 100
+  },
+  {
+   "name": "Fresh breakfast",
+   "where": "Local cafes",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "From Providenciales airport, a taxi to Grace Bay is about 15-20 minutes and costs around $25-30 for two. Taxis are expensive for sightseeing, so many visitors rent cars. Walking along Grace Bay is easy; shuttle buses run between resorts and shops.",
+ "airport_transfer_usd": 30,
+ "safety": "Providenciales is generally safe but petty theft and some crime occur, so lock rental cars and keep valuables out of sight. Hazards include strong currents and sun exposure, and some beaches have limited lifeguards.",
+ "traveler_digest": {
+  "loved": [
+   "World-class Grace Bay Beach",
+   "Calm, clear water",
+   "Easy snorkelling and boat trips",
+   "Safe, polished and relaxing"
+  ],
+  "complaints": [
+   "Extremely high prices for hotels and food",
+   "Resort fees and taxes add up",
+   "Limited local culture beyond resorts",
+   "Car rentals and taxis are costly"
+  ],
+  "tips": [
+   "Consider a condo with a kitchen to save on food",
+   "Book rental cars and boat trips early",
+   "Visit shoulder seasons for better rates",
+   "Check for resort fees before booking"
+  ],
+  "skip": [
+   "Skip dining out every night unless budget allows",
+   "Skip overpriced tours without checking operators"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Grace Bay Beach walk and sunset dinner",
+  "Day 2: Snorkel Smith's Reef and Bight Reef",
+  "Day 3: Boat to Iguana Island, Chalk Sound kayak",
+  "Day 4: Conch lunch at Da Conch Shack, spa or relax",
+  "Day 5: Sunset cruise or whale watching in season"
+ ]
+}

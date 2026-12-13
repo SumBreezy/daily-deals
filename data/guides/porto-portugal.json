@@ -1,0 +1,407 @@
+{
+ "slug": "porto-portugal",
+ "wiki_title": "Porto",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 57,
+   "lo_f": 42,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, rainy, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 59,
+   "lo_f": 43,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool and wet, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 63,
+   "lo_f": 46,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Changeable, still low season"
+  },
+  {
+   "m": 4,
+   "hi_f": 65,
+   "lo_f": 48,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring greenery, Easter bump"
+  },
+  {
+   "m": 5,
+   "hi_f": 69,
+   "lo_f": 52,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, getting busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 74,
+   "lo_f": 56,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Sao Joao festival, peak starts"
+  },
+  {
+   "m": 7,
+   "hi_f": 77,
+   "lo_f": 58,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy, higher rates"
+  },
+  {
+   "m": 8,
+   "hi_f": 77,
+   "lo_f": 58,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and crowded"
+  },
+  {
+   "m": 9,
+   "hi_f": 75,
+   "lo_f": 56,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Harvest in the Douro, lovely"
+  },
+  {
+   "m": 10,
+   "hi_f": 68,
+   "lo_f": 52,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, golden, good value"
+  },
+  {
+   "m": 11,
+   "hi_f": 61,
+   "lo_f": 46,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet and gray, quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 57,
+   "lo_f": 43,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 2,
+   "note": "Lights and Christmas bump"
+  }
+ ],
+ "when_to_go": "May-June and September-October have mild weather and Douro harvest in autumn. Winter is wet and gray but cheap. The Sao Joao festival on June 23-24 is a fun, busy week.",
+ "events": [
+  {
+   "name": "Festa de Sao Joao",
+   "month": 6,
+   "note": "June 23-24 night street party; hotels fill"
+  },
+  {
+   "name": "Douro Valley grape harvest (vindima)",
+   "month": 9,
+   "note": "Quintas offer harvest experiences"
+  },
+  {
+   "name": "Porto Christmas lights and markets",
+   "month": 12,
+   "note": "Avenida dos Aliados"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Peninsular",
+   "area": "Sao Bento",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    65,
+    110
+   ],
+   "known_for": "Simple hotel next to Sao Bento station and the tiled station hall.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Passenger Hostel",
+   "area": "Campanha station",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    30,
+    95
+   ],
+   "known_for": "Design hostel inside a railway station with private rooms; handy for train trips.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Grande Hotel de Paris",
+   "area": "Baixa",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    90,
+    160
+   ],
+   "known_for": "Restored 1877 hotel with period decor on Rua da Fabrica.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel da Bolsa",
+   "area": "Ribeira",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    95,
+    170
+   ],
+   "known_for": "Small hotel close to the Palacio da Bolsa and Ribeira waterfront.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Torel Palace Porto",
+   "area": "Baixa",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Boutique palace hotel with garden views and a lovely terrace.",
+   "good_for": [
+    "couples",
+    "luxury"
+   ]
+  },
+  {
+   "name": "The Yeatman",
+   "area": "Vila Nova de Gaia",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    650
+   ],
+   "known_for": "Wine-themed luxury hotel above the Douro with a Michelin-starred restaurant.",
+   "good_for": [
+    "luxury",
+    "views",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Pestana Vintage Porto",
+   "area": "Ribeira",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    160,
+    280
+   ],
+   "known_for": "Historic buildings turned into a waterfront hotel on the Douro.",
+   "good_for": [
+    "views",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "TAP via Lisbon",
+   "United via Newark then Lisbon or Frankfurt",
+   "Delta via JFK or Amsterdam",
+   "Air France or KLM via Paris/Amsterdam"
+  ],
+  "typical_duration_h": 11,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstop from Chicago that I can confirm; connections via Lisbon or Newark are common. Flying into Lisbon and taking the train (about 3 hours) is another option."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Porto itself is walkable; a car is useful only for the Douro Valley.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 70,
+   "minivan": 95
+  },
+  "notes": "Drive on the right. Many motorways have electronic tolls; use the rental transponder. Douro roads are scenic but narrow; parking in Porto center is poor.",
+  "alternatives": "Metro from the airport, trams, rideshare, Douro train from Sao Bento/Campanha, and guided Douro tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Port cellars in Vila Nova de Gaia",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 2.5,
+   "tip": "Cross the lower deck of Dom Luis I Bridge; tour and taste at Graham's, Taylor's or Cálem."
+  },
+  {
+   "name": "Ribeira waterfront walk",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Go early before cruise boats and tour groups."
+  },
+  {
+   "name": "Livraria Lello",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 0.75,
+   "tip": "Entrance fee is credited toward a book; expect a queue."
+  },
+  {
+   "name": "Sao Bento station tile hall",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Free; arrive early morning."
+  },
+  {
+   "name": "Douro Valley day trip",
+   "type": "daytrip",
+   "cost_usd": 120,
+   "time_h": 9,
+   "tip": "Book a tour with wine and boat legs, or take the train to Pinhao."
+  },
+  {
+   "name": "Palacio da Bolsa",
+   "type": "museum",
+   "cost_usd": 14,
+   "time_h": 1,
+   "tip": "Guided tours only; the Arab Room is the highlight."
+  },
+  {
+   "name": "Clerigos Tower",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 1,
+   "tip": "Climb for the city view; go late afternoon."
+  },
+  {
+   "name": "Foz do Douro and beach walk",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "Tram 1 or bus to the seaside; sunset by the lighthouse."
+  },
+  {
+   "name": "Serralves Foundation and park",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Contemporary art museum with gardens; good in dry weather."
+  },
+  {
+   "name": "Matosinhos seafood lunch",
+   "type": "food",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Metro line A to Matosinhos Sul; grilled fish near the market."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Francesinha sandwich",
+   "where": "Cafe Santiago or Brasao",
+   "cost_usd": 14
+  },
+  {
+   "name": "Bacalhau a Bras",
+   "where": "Local tascas in Baixa",
+   "cost_usd": 15
+  },
+  {
+   "name": "Tripas a moda do Porto",
+   "where": "Traditional restaurants",
+   "cost_usd": 14
+  },
+  {
+   "name": "Pastel de nata and bica",
+   "where": "Confeitaria do Bolhao",
+   "cost_usd": 3
+  },
+  {
+   "name": "Port and tonic",
+   "where": "Rooftop bars and wine cellars",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "The center is walkable but steep. Metro line E from Francisco Sa Carneiro airport reaches the center in about 30 minutes for roughly 2.50 EUR, and a taxi or rideshare costs about 25-30 EUR. Get an Andante card for metro and buses.",
+ "airport_transfer_usd": 28,
+ "safety": "Porto is safe and relaxed, with the usual pickpocketing around Ribeira and the Livraria Lello queue. Cobbled hills are slippery in rain.",
+ "traveler_digest": {
+  "loved": [
+   "Compact, atmospheric riverfront at lower prices than Lisbon",
+   "Port cellars and Douro scenery",
+   "Hearty, affordable food"
+  ],
+  "complaints": [
+   "Steep, slippery hills",
+   "Livraria Lello and Ribeira get crowded",
+   "Winter rain"
+  ],
+  "tips": [
+   "Wear good shoes",
+   "Book Douro tours in advance in summer and harvest",
+   "Stay near Sao Bento to walk everywhere"
+  ],
+  "skip": [
+   "Skip crowded Ribeira restaurants with picture menus",
+   "Do not try to see the Douro in a rush"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Sao Bento, Se, Ribeira, port tasting in Gaia",
+  "Day 2: Livraria Lello, Clerigos, Palacio da Bolsa, Foz sunset",
+  "Day 3: Douro Valley day trip with lunch and boat",
+  "Day 4: Serralves or Matosinhos seafood lunch"
+ ],
+ "updated": "2026-12"
+}

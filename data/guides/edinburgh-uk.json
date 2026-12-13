@@ -1,0 +1,425 @@
+{
+ "wiki_title": "Edinburgh",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 44,
+   "lo_f": 35,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, dark, quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 45,
+   "lo_f": 35,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, cheap"
+  },
+  {
+   "m": 3,
+   "hi_f": 48,
+   "lo_f": 37,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Chilly, windy"
+  },
+  {
+   "m": 4,
+   "hi_f": 53,
+   "lo_f": 39,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, Easter crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 59,
+   "lo_f": 44,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, long days"
+  },
+  {
+   "m": 6,
+   "hi_f": 64,
+   "lo_f": 49,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Long days, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 67,
+   "lo_f": 52,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Busy, festivals"
+  },
+  {
+   "m": 8,
+   "hi_f": 66,
+   "lo_f": 52,
+   "rain_days": 15,
+   "crowds": 3,
+   "price": 3,
+   "note": "Fringe, extremely busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 62,
+   "lo_f": 48,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, still busy"
+  },
+  {
+   "m": 10,
+   "hi_f": 55,
+   "lo_f": 43,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, fall colors"
+  },
+  {
+   "m": 11,
+   "hi_f": 48,
+   "lo_f": 38,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark, damp, cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 44,
+   "lo_f": 35,
+   "rain_days": 17,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hogmanay, Christmas market"
+  }
+ ],
+ "when_to_go": "May-June and early September give long days and manageable crowds. August's Fringe festival triples hotel prices and fills the city. Winter is dark and chilly but atmospheric and cheaper, with Christmas markets and Hogmanay (New Year) at the end of December.",
+ "events": [
+  {
+   "name": "Edinburgh Festival Fringe",
+   "month": 8,
+   "note": "World's largest arts festival; book a year ahead"
+  },
+  {
+   "name": "Hogmanay",
+   "month": 12,
+   "note": "Huge New Year street party and concerts"
+  },
+  {
+   "name": "Beltane Fire Festival",
+   "month": 4,
+   "note": "Calton Hill ritual on April 30"
+  },
+  {
+   "name": "Royal Edinburgh Military Tattoo",
+   "month": 8,
+   "note": "Castle esplanade show, runs through August"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Motel One Edinburgh-Royal",
+   "area": "Old Town",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    210
+   ],
+   "known_for": "Compact, modern rooms and a good bar on the edge of the Old Town near Waverley.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Premier Inn Edinburgh City Centre (Princes Street)",
+   "area": "New Town",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    250
+   ],
+   "known_for": "Reliable chain on Princes Street, handy for the castle and the station.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Hotel Indigo Edinburgh - Princes Street",
+   "area": "New Town",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    180,
+    330
+   ],
+   "known_for": "Stylish rooms and views of the castle near Princes Street.",
+   "good_for": [
+    "couples",
+    "walkable",
+    "views"
+   ]
+  },
+  {
+   "name": "The Principal Edinburgh Charlotte Square",
+   "area": "New Town",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    190,
+    340
+   ],
+   "known_for": "Georgian townhouse hotel on Charlotte Square, quiet but central.",
+   "good_for": [
+    "walkable",
+    "quiet"
+   ]
+  },
+  {
+   "name": "The Balmoral",
+   "area": "Princes Street",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    420,
+    900
+   ],
+   "known_for": "Landmark clock-tower hotel at Waverley Bridge with a Michelin-starred dining room.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Waldorf Astoria Edinburgh - The Caledonian",
+   "area": "West End",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    850
+   ],
+   "known_for": "Grand red-sandstone hotel at the west end of Princes Street with a spa.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Scotsman Hotel",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    260,
+    550
+   ],
+   "known_for": "Former newspaper building with elegant interiors on North Bridge.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United (seasonal)"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via New York or Boston",
+   "American via Philadelphia or Heathrow",
+   "British Airways via London"
+  ],
+  "typical_duration_h": 10,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "United has run seasonal nonstops from Chicago to Edinburgh in summer; check the dates. Most travelers connect via London, Dublin or Reykjavik."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Not needed in Edinburgh itself but valuable for the Highlands or day trips beyond rail lines.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 65,
+   "suv": 100,
+   "minivan": 135
+  },
+  "notes": "Scotland drives on the left; roads are narrow in the Highlands and parking in the Old Town is hard. Book automatics early, and pick up at the airport.",
+  "alternatives": "Lothian buses and trams, ScotRail trains to Glasgow, Stirling, St Andrews, and bus tours to the Highlands."
+ },
+ "things_to_do": [
+  {
+   "name": "Edinburgh Castle",
+   "type": "sight",
+   "cost_usd": 25,
+   "time_h": 2.5,
+   "tip": "Book timed tickets; see the Crown Jewels and the One O'Clock Gun."
+  },
+  {
+   "name": "Royal Mile walk and St Giles' Cathedral",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Wander the closes and side lanes, many hide tiny pubs."
+  },
+  {
+   "name": "Arthur's Seat hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "Moderate climb, great views; start at Holyrood Park."
+  },
+  {
+   "name": "Palace of Holyroodhouse",
+   "type": "sight",
+   "cost_usd": 23,
+   "time_h": 2,
+   "tip": "Royal residence with the ruined abbey."
+  },
+  {
+   "name": "National Museum of Scotland",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "Free and excellent for all ages."
+  },
+  {
+   "name": "Scotch Whisky Experience or distillery tour",
+   "type": "tour",
+   "cost_usd": 35,
+   "time_h": 1.5,
+   "tip": "A tasting and history tour near the castle."
+  },
+  {
+   "name": "Dean Village and Stockbridge",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Quiet riverside walk and a cafe-lined neighbourhood."
+  },
+  {
+   "name": "Calton Hill at sunset",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Short climb with a skyline view."
+  },
+  {
+   "name": "Highlands and Loch Ness day tour",
+   "type": "tour",
+   "cost_usd": 75,
+   "time_h": 12,
+   "tip": "Long day; small-group tours are less hectic than big coaches."
+  },
+  {
+   "name": "Underground Vaults and ghost tours",
+   "type": "tour",
+   "cost_usd": 20,
+   "time_h": 1.5,
+   "tip": "Atmospheric but touristy, good for a rainy night."
+  },
+  {
+   "name": "Rosslyn Chapel",
+   "type": "daytrip",
+   "cost_usd": 18,
+   "time_h": 2,
+   "tip": "Short bus ride; the carved stone is superb."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Haggis, neeps and tatties",
+   "where": "Howies or Whiski Rooms",
+   "cost_usd": 18
+  },
+  {
+   "name": "Fish and chips",
+   "where": "Fishmarket Newhaven or Harry Ramsden's",
+   "cost_usd": 14
+  },
+  {
+   "name": "Scottish seafood",
+   "where": "The Ship on the Shore in Leith",
+   "cost_usd": 30
+  },
+  {
+   "name": "Full Scottish breakfast",
+   "where": "Cafe Marlayne or local cafes",
+   "cost_usd": 14
+  },
+  {
+   "name": "Cranachan and sticky toffee pudding",
+   "where": "Pubs across the Old Town",
+   "cost_usd": 9
+  }
+ ],
+ "getting_around": "Edinburgh's Old Town and New Town are walkable, though hilly and cobbled. From the airport, the Airlink 100 bus or tram to the center costs about 6 to 8 GBP and takes about 30 minutes; taxis are about 30 GBP. Lothian buses are cheap, and trains from Waverley reach Glasgow in under an hour.",
+ "airport_transfer_usd": 10,
+ "safety": "Edinburgh is very safe, though pickpockets operate during festival season and around the Royal Mile. Take care on wet cobbles and steep closes, and drink responsibly near Cowgate at night.",
+ "traveler_digest": {
+  "loved": [
+   "Medieval and Georgian architecture",
+   "Compact, walkable and friendly",
+   "Arthur's Seat and the castle views",
+   "Whisky and pub culture"
+  ],
+  "complaints": [
+   "High prices in August",
+   "Cold wind and rain",
+   "Hills and cobblestones",
+   "Royal Mile crowds and tourist shops"
+  ],
+  "tips": [
+   "Book the castle and Palace ahead",
+   "Avoid August unless you want the Fringe",
+   "Walk Dean Village and Stockbridge",
+   "Take a day trip to St Andrews or the Highlands"
+  ],
+  "skip": [
+   "Royal Mile souvenir shops",
+   "Rushed one-day Highlands tours"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Edinburgh Castle, Royal Mile, a pub dinner in the Old Town.",
+  "Day 2: Arthur's Seat, Holyrood, National Museum, whisky tasting.",
+  "Day 3: Dean Village, Stockbridge market, Calton Hill sunset.",
+  "Day 4: Highlands day tour or St Andrews by train."
+ ],
+ "slug": "edinburgh-uk",
+ "updated": "2026-12",
+ "threads": []
+}

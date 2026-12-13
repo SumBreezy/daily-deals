@@ -1,0 +1,412 @@
+{
+ "slug": "cape-town-south-africa",
+ "updated": "2026-12",
+ "wiki_title": "Cape Town",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 79,
+   "lo_f": 61,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, hot and busy"
+  },
+  {
+   "m": 2,
+   "hi_f": 79,
+   "lo_f": 62,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and busy, wine harvest"
+  },
+  {
+   "m": 3,
+   "hi_f": 77,
+   "lo_f": 59,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Lovely, fewer crowds"
+  },
+  {
+   "m": 4,
+   "hi_f": 72,
+   "lo_f": 55,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, Easter busy"
+  },
+  {
+   "m": 5,
+   "hi_f": 67,
+   "lo_f": 51,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cooler, rain begins"
+  },
+  {
+   "m": 6,
+   "hi_f": 64,
+   "lo_f": 48,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet and cold, cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 63,
+   "lo_f": 47,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold and wet, whales soon"
+  },
+  {
+   "m": 8,
+   "hi_f": 64,
+   "lo_f": 48,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, whale season starts"
+  },
+  {
+   "m": 9,
+   "hi_f": 66,
+   "lo_f": 50,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Spring flowers, whales"
+  },
+  {
+   "m": 10,
+   "hi_f": 71,
+   "lo_f": 54,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warming up, shoulder"
+  },
+  {
+   "m": 11,
+   "hi_f": 74,
+   "lo_f": 57,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Great weather, rising rates"
+  },
+  {
+   "m": 12,
+   "hi_f": 77,
+   "lo_f": 60,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, holidays"
+  }
+ ],
+ "when_to_go": "Nov to Mar is warm and dry with long days and beach weather, though Dec to Jan is the busiest and most expensive. Mar to Apr is a sweet spot with fewer crowds. Jun to Aug is cool and wet but cheaper, with good whale watching from Jul to Nov.",
+ "events": [
+  {
+   "name": "Cape Town International Jazz Festival",
+   "month": 3,
+   "note": "Large jazz festival at CTICC"
+  },
+  {
+   "name": "Cape Town Cycle Tour",
+   "month": 3,
+   "note": "Mass cycling event; road closures"
+  },
+  {
+   "name": "Cape Town Minstrel Carnival (Tweede Nuwe Jaar)",
+   "month": 1,
+   "note": "January 2 street parade"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Daddy Long Legs Hotel",
+   "area": "City Bowl",
+   "tier": "budget",
+   "style": "design",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Quirky art-themed rooms on Long Street.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Atlantic Point Backpackers",
+   "area": "Green Point",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    90
+   ],
+   "known_for": "Hostel near Green Point Stadium with private rooms.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Radisson Blu Hotel Waterfront",
+   "area": "V&A Waterfront",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    230
+   ],
+   "known_for": "Modern hotel with a waterfront location and rooftop pool.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Protea Hotel Cape Town Waterfront Breakwater Lodge",
+   "area": "V&A Waterfront",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    190
+   ],
+   "known_for": "Converted prison building turned hotel at the Waterfront.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Silo Hotel",
+   "area": "V&A Waterfront",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    600,
+    1300
+   ],
+   "known_for": "Design hotel in a grain silo with a rooftop bar and art.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Belmond Mount Nelson",
+   "area": "Gardens",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Pink historic hotel with gardens and afternoon tea.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "One&Only Cape Town",
+   "area": "V&A Waterfront",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    500,
+    1000
+   ],
+   "known_for": "Luxury resort with an island setting and Nobu.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta or Johannesburg",
+   "United via Newark or Washington",
+   "Qatar Airways via Doha",
+   "Emirates via Dubai"
+  ],
+  "typical_duration_h": 21,
+  "cheapest_months": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   7
+  ],
+  "booking_tip": "No nonstop from Chicago; most pair a US gateway (Atlanta or Washington) with nonstop service to Johannesburg or Cape Town. Cape Town can be added to a Johannesburg arrival via a short domestic flight."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Cape Peninsula, Winelands and the Garden Route are best by car, though central areas are fine with Uber.",
+  "per_day_usd": {
+   "economy": 25,
+   "midsize": 35,
+   "suv": 60,
+   "minivan": 90
+  },
+  "notes": "Drive on the left. A US license in English is accepted; an IDP is wise. Avoid leaving valuables visible in cars, use secure parking, and avoid driving after dark outside tourist areas.",
+  "alternatives": "Uber, MyCiTi bus, hop-on-hop-off bus, Cape Winelands tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Table Mountain cable car or hike",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 4,
+   "tip": "Cable car closes in high wind; hike Platteklip Gorge early."
+  },
+  {
+   "name": "Cape Peninsula and Boulders Beach penguins",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 8,
+   "tip": "Full-day loop with Cape Point and penguins."
+  },
+  {
+   "name": "Stellenbosch and Franschhoek wine tasting",
+   "type": "food",
+   "cost_usd": 40,
+   "time_h": 6,
+   "tip": "Book tastings; use a driver or tour."
+  },
+  {
+   "name": "Robben Island tour",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "Book well ahead; ferry may cancel in rough seas."
+  },
+  {
+   "name": "Chapman's Peak drive",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "Scenic toll road."
+  },
+  {
+   "name": "V&A Waterfront",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Shops, restaurants, Two Oceans Aquarium."
+  },
+  {
+   "name": "Kirstenbosch Botanical Garden",
+   "type": "outdoors",
+   "cost_usd": 8,
+   "time_h": 2.5,
+   "tip": "Sunset concerts in summer."
+  },
+  {
+   "name": "Lion's Head hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Sunrise or sunset hike; go in a group."
+  },
+  {
+   "name": "Bo-Kaap",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Colorful houses and Cape Malay food."
+  },
+  {
+   "name": "Whale watching in Hermanus",
+   "type": "daytrip",
+   "cost_usd": 70,
+   "time_h": 6,
+   "tip": "Jul to Nov; boat or land-based."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Bobotie or Cape Malay curry",
+   "where": "Bo-Kaap restaurants",
+   "cost_usd": 14
+  },
+  {
+   "name": "Fish and chips",
+   "where": "Kalk Bay",
+   "cost_usd": 10
+  },
+  {
+   "name": "Biltong",
+   "where": "Local shops",
+   "cost_usd": 5
+  },
+  {
+   "name": "Braai (barbecue)",
+   "where": "Local restaurants",
+   "cost_usd": 20
+  },
+  {
+   "name": "Wine and cheese",
+   "where": "Winelands",
+   "cost_usd": 30
+  }
+ ],
+ "getting_around": "From CPT, Uber to the City Bowl or Waterfront is about $15 to $25, and the MyCiTi bus is cheaper. Uber is cheap and the safest way around at night. Rent a car for the peninsula and Winelands.",
+ "airport_transfer_usd": 20,
+ "safety": "Cape Town's tourist areas are generally safe in daytime, but petty crime and occasional muggings occur. Use Uber at night, don't hike remote trails alone, and keep valuables out of sight.",
+ "traveler_digest": {
+  "loved": [
+   "Incredible scenery",
+   "Great wine and food at low prices",
+   "Penguins and whales",
+   "Friendly people"
+  ],
+  "complaints": [
+   "Crime and safety concerns",
+   "Long flight",
+   "Wind can close Table Mountain",
+   "Load-shedding"
+  ],
+  "tips": [
+   "Use Uber",
+   "Book Robben Island early",
+   "Rent a car for the peninsula",
+   "Check cable car status"
+  ],
+  "skip": [
+   "Walking at night in quiet areas",
+   "Over-packed itineraries"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, V&A Waterfront.",
+  "Day 2: Table Mountain, Bo-Kaap.",
+  "Day 3: Cape Peninsula and penguins.",
+  "Day 4: Stellenbosch winelands.",
+  "Day 5: Robben Island, Kirstenbosch, then whale watching in Hermanus or Lion's Head hike."
+ ]
+}

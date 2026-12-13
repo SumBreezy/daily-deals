@@ -1,0 +1,433 @@
+{
+ "wiki_title": "Munich",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 36,
+   "lo_f": 25,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, snowy, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 40,
+   "lo_f": 26,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, Fasching, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 50,
+   "lo_f": 33,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, early spring"
+  },
+  {
+   "m": 4,
+   "hi_f": 57,
+   "lo_f": 38,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 66,
+   "lo_f": 46,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, beer gardens open"
+  },
+  {
+   "m": 6,
+   "hi_f": 71,
+   "lo_f": 51,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, afternoon storms"
+  },
+  {
+   "m": 7,
+   "hi_f": 76,
+   "lo_f": 55,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, peak season"
+  },
+  {
+   "m": 8,
+   "hi_f": 75,
+   "lo_f": 55,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, Alps day trips"
+  },
+  {
+   "m": 9,
+   "hi_f": 68,
+   "lo_f": 48,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Oktoberfest, very pricey"
+  },
+  {
+   "m": 10,
+   "hi_f": 57,
+   "lo_f": 40,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Fall color, Oktoberfest tail"
+  },
+  {
+   "m": 11,
+   "hi_f": 44,
+   "lo_f": 33,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 1,
+   "note": "Cold, gray, cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 37,
+   "lo_f": 27,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 2,
+   "note": "Christmas markets, festive"
+  }
+ ],
+ "when_to_go": "May-September is beer-garden season with long days and good Alps access, though Oktoberfest (mid September to first weekend in October) triples hotel prices. December is magical for Christmas markets, and January-February are cold and cheap with snow.",
+ "events": [
+  {
+   "name": "Oktoberfest",
+   "month": 9,
+   "note": "Mid Sept to early Oct; hotels triple, book a year ahead"
+  },
+  {
+   "name": "Christkindlmarkt",
+   "month": 12,
+   "note": "Marienplatz Christmas market, late Nov to Dec 24"
+  },
+  {
+   "name": "Starkbierzeit (strong beer season)",
+   "month": 3,
+   "note": "Lent-time beer festival at Paulaner and others"
+  },
+  {
+   "name": "Tollwood Festival",
+   "month": 7,
+   "note": "Summer arts and food festival"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Wombat's City Hostel Munich",
+   "area": "Hauptbahnhof",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    40,
+    150
+   ],
+   "known_for": "Popular hostel with private rooms and a bar near the station.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Jaeger's Munich",
+   "area": "Hauptbahnhof",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    140
+   ],
+   "known_for": "Friendly hostel with a garden, a short walk from the station.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Motel One Munich-Sendlinger Tor",
+   "area": "Altstadt",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    210
+   ],
+   "known_for": "Stylish budget-mid chain steps from Sendlinger Tor and Marienplatz.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Torbraeu",
+   "area": "Altstadt",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    150,
+    270
+   ],
+   "known_for": "Family-run hotel by Isartor, one of Munich's oldest hotels.",
+   "good_for": [
+    "walkable",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hotel Bayerischer Hof",
+   "area": "Altstadt",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    600
+   ],
+   "known_for": "Grand hotel with rooftop pool and many bars, a Munich landmark.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Mandarin Oriental Munich",
+   "area": "Altstadt",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    600,
+    1100
+   ],
+   "known_for": "Luxury hotel near the Residenz with a rooftop pool.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Vier Jahreszeiten Kempinski",
+   "area": "Maximilianstrasse",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    650
+   ],
+   "known_for": "Classic luxury hotel on Maximilianstrasse near the opera.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Lufthansa",
+    "United"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt",
+   "Delta via Amsterdam or Paris",
+   "Air France via Paris",
+   "Swiss via Zurich"
+  ],
+  "typical_duration_h": 9,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "booking_tip": "Lufthansa and United run daily ORD-MUC nonstops; fares spike for Oktoberfest and summer. IND and MDW have no nonstop."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Munich has a good metro, S-Bahn and walkable center; use trains for the Alps.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 70,
+   "suv": 105,
+   "minivan": 140
+  },
+  "notes": "Germany drives on the right; a US license is accepted for short stays and an IDP is a cheap precaution. The city has an environmental zone requiring a green sticker. Autobahn sections have no speed limit but traffic and construction are heavy. Rent only for a Bavarian road trip and pick up away from the center.",
+  "alternatives": "U-Bahn and S-Bahn, trams, Bayern-Ticket day pass for regional trains to Salzburg and Garmisch, and guided Neuschwanstein tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Marienplatz and the Glockenspiel",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Glockenspiel chimes at 11am and noon (and 5pm in summer)."
+  },
+  {
+   "name": "Viktualienmarkt",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Great for lunch; the market and beer garden are the classic stop."
+  },
+  {
+   "name": "English Garden and Eisbach surfers",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Walk to the Chinese Tower beer garden for a stein."
+  },
+  {
+   "name": "Hofbraeuhaus",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Touristy but a must; go in the morning or off-peak."
+  },
+  {
+   "name": "Neuschwanstein Castle day trip",
+   "type": "daytrip",
+   "cost_usd": 75,
+   "time_h": 10,
+   "tip": "Book tickets ahead; go early or by guided tour."
+  },
+  {
+   "name": "Nymphenburg Palace",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Baroque palace and park."
+  },
+  {
+   "name": "Deutsches Museum",
+   "type": "museum",
+   "cost_usd": 18,
+   "time_h": 3,
+   "tip": "One of the biggest science and technology museums."
+  },
+  {
+   "name": "Dachau Memorial",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Short S-Bahn ride; allow time for the audio guide."
+  },
+  {
+   "name": "BMW Welt and Museum",
+   "type": "museum",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Free in the hall; paid museum; great for car fans."
+  },
+  {
+   "name": "Salzburg day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 10,
+   "tip": "Use the Bayern-Ticket (about 1.5 hours each way)."
+  },
+  {
+   "name": "Alps hike from Garmisch or Tegernsee",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 7,
+   "tip": "Train plus cable car; best June-September."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Weisswurst breakfast",
+   "where": "Weisses Brauhaus or Schneider Brauhaus",
+   "cost_usd": 12
+  },
+  {
+   "name": "Pretzel and Obatzda",
+   "where": "Beer gardens like Augustiner Keller",
+   "cost_usd": 8
+  },
+  {
+   "name": "Schweinsbraten and Knodel",
+   "where": "Augustiner Stammhaus",
+   "cost_usd": 18
+  },
+  {
+   "name": "Schnitzel",
+   "where": "Wirtshaus in der Au",
+   "cost_usd": 20
+  },
+  {
+   "name": "Currywurst and sausages",
+   "where": "Viktualienmarkt stalls",
+   "cost_usd": 7
+  },
+  {
+   "name": "Apfelstrudel",
+   "where": "Cafe Kreutzkamm",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "Munich's center is walkable and the U-Bahn, S-Bahn and trams are excellent; a day ticket costs about 9 euro. The S1/S8 train from MUC airport to Marienplatz takes about 40 minutes for about 15 euro; a taxi is around 75 euro. The Bayern-Ticket is a bargain for regional day trips.",
+ "airport_transfer_usd": 15,
+ "safety": "Munich is among Europe's safest big cities, though pickpockets operate around the Hauptbahnhof and Oktoberfest. Watch for drunk crowds in festival season and unattended drinks.",
+ "traveler_digest": {
+  "loved": [
+   "Beer gardens and hearty food",
+   "Clean, safe and easy to navigate",
+   "Quick access to the Alps and castles",
+   "Great Christmas markets"
+  ],
+  "complaints": [
+   "Pricey hotels, especially during Oktoberfest",
+   "Touristy Hofbräuhaus",
+   "Closed shops on Sunday",
+   "Winter cold"
+  ],
+  "tips": [
+   "Book Neuschwanstein early",
+   "Stay in Altstadt or Haidhausen",
+   "Use the Bayern-Ticket for day trips",
+   "Go to a beer garden on a sunny afternoon"
+  ],
+  "skip": [
+   "Hofbräuhaus dinner at peak times",
+   "Oktoberfest unless you book early"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Marienplatz, Viktualienmarkt, English Garden beer garden.",
+  "Day 2: Neuschwanstein day trip with a stop in Fussen.",
+  "Day 3: Nymphenburg, Deutsches Museum or BMW Welt, Haidhausen dinner.",
+  "Day 4: Salzburg or Dachau day trip."
+ ],
+ "slug": "munich-germany",
+ "updated": "2026-12",
+ "threads": []
+}

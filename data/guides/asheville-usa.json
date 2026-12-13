@@ -1,0 +1,443 @@
+{
+ "slug": "asheville-usa",
+ "updated": "2026-12",
+ "wiki_title": "Asheville",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 47,
+   "lo_f": 27,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 51,
+   "lo_f": 29,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 59,
+   "lo_f": 35,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Early spring"
+  },
+  {
+   "m": 4,
+   "hi_f": 68,
+   "lo_f": 42,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring blooms"
+  },
+  {
+   "m": 5,
+   "hi_f": 75,
+   "lo_f": 51,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and green"
+  },
+  {
+   "m": 6,
+   "hi_f": 81,
+   "lo_f": 59,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, summer busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 84,
+   "lo_f": 63,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 83,
+   "lo_f": 62,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, peak summer"
+  },
+  {
+   "m": 9,
+   "hi_f": 77,
+   "lo_f": 56,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, fall begins"
+  },
+  {
+   "m": 10,
+   "hi_f": 68,
+   "lo_f": 44,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Fall color peak"
+  },
+  {
+   "m": 11,
+   "hi_f": 58,
+   "lo_f": 36,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, quieter"
+  },
+  {
+   "m": 12,
+   "hi_f": 49,
+   "lo_f": 29,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, holiday lights"
+  }
+ ],
+ "when_to_go": "Mid-October is peak fall color and the busiest and priciest time. May-June and September are lovely; winter is cold and quiet, with Biltmore Christmas lights. Check road and attraction status after Hurricane Helene recovery.",
+ "events": [
+  {
+   "name": "Biltmore Christmas at Biltmore",
+   "month": 12,
+   "note": "Candlelight evenings and decorated house"
+  },
+  {
+   "name": "Asheville Oktoberfest",
+   "month": 10,
+   "note": "Beer festival"
+  },
+  {
+   "name": "Blue Ridge Parkway fall color",
+   "month": 10,
+   "note": "Peak color mid-October"
+  },
+  {
+   "name": "Spring wildflowers on the Parkway",
+   "month": 4,
+   "note": "Blooms in the high country through May"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Omni Grove Park Inn",
+   "area": "North Asheville",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Historic stone resort with mountain views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Biltmore Village Inn",
+   "area": "Biltmore Village",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    330
+   ],
+   "known_for": "Near Biltmore Estate.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Inn on Biltmore Estate",
+   "area": "Biltmore Estate",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    750
+   ],
+   "known_for": "Luxury stay on the estate grounds.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Indigo Asheville Downtown",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    190,
+    330
+   ],
+   "known_for": "Modern hotel in the heart of downtown.",
+   "good_for": [
+    "walkable",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Aloft Asheville Downtown",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Rooftop bar and central location.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "The Windsor Boutique Hotel",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Small downtown boutique hotel.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Haywood Park Hotel",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    170,
+    300
+   ],
+   "known_for": "Historic hotel in downtown.",
+   "good_for": [
+    "walkable"
+   ]
+  },
+  {
+   "name": "Days Inn West Asheville",
+   "area": "West Asheville",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    160
+   ],
+   "known_for": "Budget rooms west of downtown.",
+   "good_for": [
+    "value"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American",
+    "United (seasonal)"
+   ],
+   "MDW": [],
+   "IND": [
+    "Allegiant"
+   ]
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Charlotte",
+   "United via Newark"
+  ],
+  "typical_duration_h": 3.5,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   10
+  ],
+  "booking_tip": "AVL is a small airport; fares are higher than other southeast cities. Flying to Charlotte or Greenville and driving is an option."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Asheville is small but the Parkway, trailheads and Biltmore need a car.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Parts of the Blue Ridge Parkway had closures after Helene; check NPS status. Mountain roads are curvy; avoid driving at night in fog.",
+  "alternatives": "Downtown is walkable; ART buses, rideshare, Blue Ridge Parkway shuttles are limited."
+ },
+ "things_to_do": [
+  {
+   "name": "Biltmore Estate",
+   "type": "sight",
+   "cost_usd": 85,
+   "time_h": 5,
+   "tip": "Buy tickets online ahead; the estate is huge."
+  },
+  {
+   "name": "Blue Ridge Parkway drive",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Check closures; stop at overlooks."
+  },
+  {
+   "name": "Downtown breweries",
+   "type": "food",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Asheville has more than 50 breweries; try Wicked Weed or Burial."
+  },
+  {
+   "name": "River Arts District",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Studios and murals; open weekends."
+  },
+  {
+   "name": "Waterfall hikes",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Looking Glass Falls and Graveyard Fields."
+  },
+  {
+   "name": "Grove Arcade",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Historic indoor market."
+  },
+  {
+   "name": "Chimney Rock State Park",
+   "type": "daytrip",
+   "cost_usd": 18,
+   "time_h": 3,
+   "tip": "Views and trails; check status."
+  },
+  {
+   "name": "Mount Mitchell",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Highest peak east of the Mississippi."
+  },
+  {
+   "name": "North Carolina Arboretum",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Trails and gardens."
+  },
+  {
+   "name": "Pisgah National Forest hikes",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Dozens of trails."
+  },
+  {
+   "name": "Sliding Rock",
+   "type": "family",
+   "cost_usd": 8,
+   "time_h": 2,
+   "tip": "Summer natural water slide."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Southern breakfast",
+   "where": "Biscuit Head or Tupelo Honey",
+   "cost_usd": 14
+  },
+  {
+   "name": "BBQ",
+   "where": "12 Bones Smokehouse",
+   "cost_usd": 18
+  },
+  {
+   "name": "Craft beer",
+   "where": "Burial or Wicked Weed",
+   "cost_usd": 7
+  },
+  {
+   "name": "Farm-to-table",
+   "where": "Cúrate (tapas) or Rhubarb",
+   "cost_usd": 35
+  },
+  {
+   "name": "Pizza",
+   "where": "Pizza Pura",
+   "cost_usd": 16
+  },
+  {
+   "name": "Apple cider donuts",
+   "where": "Local orchards in fall",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "From AVL, a taxi or rideshare to downtown costs about $30-40 and takes 25 minutes. Downtown is walkable; a car is needed beyond. Parking decks charge $10-15 a day.",
+ "airport_transfer_usd": 35,
+ "safety": "Asheville is generally safe; watch for panhandling downtown. Wildlife and mountain weather are bigger risks; bring rain gear and respect trail closures after storm damage.",
+ "traveler_digest": {
+  "loved": [
+   "Mountain scenery and food",
+   "Breweries and music",
+   "Biltmore and Parkway"
+  ],
+  "complaints": [
+   "Crowds in October",
+   "Hurricane damage still visible",
+   "Hard to get around without a car"
+  ],
+  "tips": [
+   "Check road status",
+   "Book fall lodging months ahead",
+   "Reserve Biltmore tickets"
+  ],
+  "skip": [
+   "Peak October Saturday traffic",
+   "Overpriced downtown parking",
+   "Hiking in fog"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Downtown, breweries, dinner",
+  "Day 2: Biltmore Estate",
+  "Day 3: Blue Ridge Parkway and waterfall hikes",
+  "Day 4: River Arts District, West Asheville lunch"
+ ]
+}

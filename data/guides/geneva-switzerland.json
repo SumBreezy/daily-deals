@@ -1,0 +1,415 @@
+{
+ "slug": "geneva-switzerland",
+ "updated": "2026-12",
+ "wiki_title": "Geneva",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 40,
+   "lo_f": 30,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 2,
+   "note": "Cold, ski access, quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 43,
+   "lo_f": 31,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 2,
+   "note": "Cold, quiet, ski season"
+  },
+  {
+   "m": 3,
+   "hi_f": 52,
+   "lo_f": 36,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Chilly, spring starts"
+  },
+  {
+   "m": 4,
+   "hi_f": 59,
+   "lo_f": 41,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 68,
+   "lo_f": 49,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 3,
+   "note": "Green, lake life begins"
+  },
+  {
+   "m": 6,
+   "hi_f": 75,
+   "lo_f": 55,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, long days, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 80,
+   "lo_f": 59,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, lake swimming"
+  },
+  {
+   "m": 8,
+   "hi_f": 78,
+   "lo_f": 58,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, busy, many events"
+  },
+  {
+   "m": 9,
+   "hi_f": 70,
+   "lo_f": 52,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Golden, mild, good value"
+  },
+  {
+   "m": 10,
+   "hi_f": 59,
+   "lo_f": 45,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, fall color"
+  },
+  {
+   "m": 11,
+   "hi_f": 47,
+   "lo_f": 37,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 2,
+   "note": "Gray, damp"
+  },
+  {
+   "m": 12,
+   "hi_f": 40,
+   "lo_f": 32,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Festive lights, markets"
+  }
+ ],
+ "when_to_go": "June through September is best for lake boats, swimming and Alpine day trips. May and September offer lower prices and good weather. Winter is gray in the city but gives quick access to Chamonix and Swiss ski areas.",
+ "events": [
+  {
+   "name": "Montreux Jazz Festival",
+   "month": 7,
+   "note": "Early-mid July, 1 hour by train; book hotels early"
+  },
+  {
+   "name": "Fêtes de Genève",
+   "month": 7,
+   "note": "Late July-August, fireworks over the lake"
+  },
+  {
+   "name": "L'Escalade",
+   "month": 12,
+   "note": "Early December, Old Town historic festival with chocolate cauldrons"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Geneva Hostel",
+   "area": "Pâquis",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    130
+   ],
+   "known_for": "Basic hostel near the station and lake.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "ibis Genève Centre Gare",
+   "area": "Pâquis",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    200
+   ],
+   "known_for": "Reliable budget chain a few minutes from Cornavin station.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel Cornavin",
+   "area": "Pâquis",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    320
+   ],
+   "known_for": "Old-school hotel directly opposite the main station.",
+   "good_for": [
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hôtel N'vY",
+   "area": "Pâquis",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Design hotel with rooftop views and a bar in the Pâquis district.",
+   "good_for": [
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Les Armures",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    650
+   ],
+   "known_for": "Intimate luxury hotel in a 17th-century building in the Old Town.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Fairmont Grand Hotel Geneva",
+   "area": "Pâquis",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    450,
+    750
+   ],
+   "known_for": "Large lakefront hotel with a spa and views of the Jet d'Eau.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel d'Angleterre",
+   "area": "Pâquis",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    750
+   ],
+   "known_for": "Boutique luxury on the lakefront with a classic bar.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Swiss via Zurich",
+   "Lufthansa via Frankfurt",
+   "United via Newark",
+   "KLM via Amsterdam"
+  ],
+  "typical_duration_h": 11,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "No nonstop from Chicago to Geneva that I could confirm; United flies from the East Coast. Connect via Zurich, Frankfurt or Paris."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Geneva's trams and trains cover the city, but a car helps for French Alps day trips (Chamonix, Annecy).",
+  "per_day_usd": {
+   "economy": 65,
+   "midsize": 80,
+   "suv": 120,
+   "minivan": 160
+  },
+  "notes": "Right-hand traffic. A Swiss vignette (about 45 CHF) is required on motorways; the French side has different toll rules. Check cross-border rental fees. Winter tires or chains are required in the Alps.",
+  "alternatives": "Trams, buses, lake boats (Mouettes), trains to Lausanne and Montreux; Mont Blanc bus to Chamonix."
+ },
+ "things_to_do": [
+  {
+   "name": "Jet d'Eau and lakeside promenade",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Walk the Quai Wilson to see the 140m fountain."
+  },
+  {
+   "name": "Old Town and St. Pierre Cathedral",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 2,
+   "tip": "Tower climb offers views of the lake."
+  },
+  {
+   "name": "Palais des Nations (UN) tour",
+   "type": "tour",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Book ahead and bring your passport."
+  },
+  {
+   "name": "CERN visitor centre",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free exhibits; guided tours must be booked far ahead."
+  },
+  {
+   "name": "Day trip to Chamonix and Aiguille du Midi",
+   "type": "daytrip",
+   "cost_usd": 90,
+   "time_h": 10,
+   "tip": "Cable car to 3,842m; book in advance; check weather."
+  },
+  {
+   "name": "Château de Chillon (Montreux)",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Train from Geneva takes 1 hour; combine with Lavaux vineyards."
+  },
+  {
+   "name": "Lake Geneva boat cruise",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "CGN steamers are classic; also the Mouettes shuttle."
+  },
+  {
+   "name": "Patek Philippe Museum",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Watchmaking history; closed Sundays/Mondays."
+  },
+  {
+   "name": "Bains des Pâquis",
+   "type": "outdoors",
+   "cost_usd": 3,
+   "time_h": 2,
+   "tip": "Public lakeside baths; fondue in winter."
+  },
+  {
+   "name": "Annecy day trip",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 8,
+   "tip": "Pretty lakeside French town about 1 hour by bus or train."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fondue",
+   "where": "Café du Soleil or Chez Ma Cousine",
+   "cost_usd": 35
+  },
+  {
+   "name": "Longeole sausage",
+   "where": "Brasserie des Halles de l'Ile",
+   "cost_usd": 25
+  },
+  {
+   "name": "Filets de perche",
+   "where": "Café du Centre",
+   "cost_usd": 35
+  },
+  {
+   "name": "Swiss chocolate",
+   "where": "Favarger or Auer",
+   "cost_usd": 10
+  },
+  {
+   "name": "Raclette",
+   "where": "Café du Soleil or Chez Ma Cousine",
+   "cost_usd": 32
+  },
+  {
+   "name": "Lake wine tasting",
+   "where": "Lavaux vineyard terraces (day trip)",
+   "cost_usd": 20
+  }
+ ],
+ "getting_around": "Geneva's trams and buses are efficient, and hotels give free public transit cards for the length of your stay. From GVA, the train to Cornavin takes 7 minutes (about 4 USD, free with the hotel pass on arrival); a taxi is about 40-50 USD. Mouettes boats cross the lake cheaply.",
+ "airport_transfer_usd": 5,
+ "safety": "Geneva is very safe; petty theft can occur around the station and Rue du Mont-Blanc. Beware of overpriced taxis and of pricey restaurant prix-fixe near the lake.",
+ "traveler_digest": {
+  "loved": [
+   "Beautiful lake and mountain views",
+   "Clean, efficient and safe",
+   "Gateway to Alps and Chamonix",
+   "International dining"
+  ],
+  "complaints": [
+   "Very expensive",
+   "Quiet nightlife",
+   "Can feel formal and reserved",
+   "Weather in winter is gray"
+  ],
+  "tips": [
+   "Use the free hotel transport card",
+   "Buy groceries at Coop and Migros",
+   "Take day trips to Lausanne and Montreux",
+   "Book Aiguille du Midi early"
+  ],
+  "skip": [
+   "Lakeside dining prices",
+   "Spending a long stay in the city alone"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Old Town, St. Pierre, Jet d'Eau, lakeside walk, fondue dinner.",
+  "Day 2: UN tour, Patek Philippe Museum, Bains des Pâquis at sunset.",
+  "Day 3: Day trip to Chamonix and Aiguille du Midi.",
+  "Day 4: Montreux, Chillon and Lavaux vineyards."
+ ]
+}

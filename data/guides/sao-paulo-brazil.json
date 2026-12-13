@@ -1,0 +1,414 @@
+{
+ "wiki_title": "São Paulo",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 82,
+   "lo_f": 65,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, rainy, city quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 83,
+   "lo_f": 65,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot and wet, Carnival"
+  },
+  {
+   "m": 3,
+   "hi_f": 81,
+   "lo_f": 64,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, showers"
+  },
+  {
+   "m": 4,
+   "hi_f": 78,
+   "lo_f": 61,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, drier"
+  },
+  {
+   "m": 5,
+   "hi_f": 73,
+   "lo_f": 57,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool and dry"
+  },
+  {
+   "m": 6,
+   "hi_f": 72,
+   "lo_f": 54,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, winter begins"
+  },
+  {
+   "m": 7,
+   "hi_f": 72,
+   "lo_f": 53,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, cool, clear"
+  },
+  {
+   "m": 8,
+   "hi_f": 75,
+   "lo_f": 54,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, smoggy at times"
+  },
+  {
+   "m": 9,
+   "hi_f": 75,
+   "lo_f": 57,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Busy business season"
+  },
+  {
+   "m": 10,
+   "hi_f": 77,
+   "lo_f": 59,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, trade fairs"
+  },
+  {
+   "m": 11,
+   "hi_f": 78,
+   "lo_f": 61,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, some rain"
+  },
+  {
+   "m": 12,
+   "hi_f": 80,
+   "lo_f": 63,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, wet, holidays"
+  }
+ ],
+ "when_to_go": "April to September is drier and cooler, so it is best for walking, museums and food crawls. October and November have the most business trade fairs and priciest hotels. December to March is warm and wet, with daily storms, but the city is quieter and cheaper in January.",
+ "events": [
+  {
+   "name": "Carnival (SP parades)",
+   "month": 2,
+   "note": "Sambadrome parades; local scene is big but less touristy than Rio"
+  },
+  {
+   "name": "Virada Cultural",
+   "month": 5,
+   "note": "24-hour free culture marathon across the city, typically May"
+  },
+  {
+   "name": "Pride Parade",
+   "month": 6,
+   "note": "One of the world's largest, usually around June"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "ibis São Paulo Paulista",
+   "area": "Bela Vista / Paulista",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    45,
+    80
+   ],
+   "known_for": "Basic hotel steps from Avenida Paulista and the Metro.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Normandie",
+   "area": "Centro",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    45,
+    75
+   ],
+   "known_for": "Long-established downtown hotel near Luz and the Pinacoteca.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Maksoud Plaza",
+   "area": "Bela Vista",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Classic big hotel near Paulista with a large pool.",
+   "good_for": [
+    "business",
+    "pool"
+   ]
+  },
+  {
+   "name": "Renaissance São Paulo Hotel",
+   "area": "Jardins",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Polished hotel in Jardins close to restaurants and shops.",
+   "good_for": [
+    "business",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Hotel Unique",
+   "area": "Jardins",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Ship-shaped architectural landmark with a rooftop bar and pool.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Rosewood São Paulo",
+   "area": "Jardins",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    650
+   ],
+   "known_for": "A luxury hotel with a large garden, spa and acclaimed restaurants.",
+   "good_for": [
+    "luxury",
+    "foodies",
+    "couples"
+   ]
+  },
+  {
+   "name": "Emiliano São Paulo",
+   "area": "Jardins",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Boutique luxury with gorgeous rooms and a rooftop pool.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "foodies"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Dallas",
+   "United via Houston or Newark",
+   "Delta via Atlanta",
+   "LATAM via a US hub"
+  ],
+  "typical_duration_h": 12,
+  "cheapest_months": [
+   4,
+   5,
+   6,
+   8,
+   9
+  ],
+  "priciest_months": [
+   12,
+   1,
+   7
+  ],
+  "booking_tip": "No nonstop I could confirm from Chicago or Indianapolis; connect through Miami, Dallas, Houston, Newark or Atlanta. Guarulhos (GRU) is the main international airport, 45-90 minutes from the center depending on traffic. Check current Brazil e-visa rules for US citizens."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Traffic is notorious, and ride-hailing and the Metro are faster.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 48,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Drive on the right. Rodízio restricts cars by plate number on weekdays in the center, parking is costly and car theft is a risk.",
+  "alternatives": "Metro, CPTM trains, Uber/99, and buses for beach trips to Santos."
+ },
+ "things_to_do": [
+  {
+   "name": "MASP and Avenida Paulista",
+   "type": "museum",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Ride up to the museum; free Tuesdays; Paulista is closed to cars on Sundays."
+  },
+  {
+   "name": "Pinacoteca de São Paulo",
+   "type": "museum",
+   "cost_usd": 6,
+   "time_h": 2,
+   "tip": "Beautiful art museum next to Luz station; free Saturdays."
+  },
+  {
+   "name": "Municipal Market (Mercadão)",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Famous mortadella sandwich; go early to avoid crowds."
+  },
+  {
+   "name": "Vila Madalena and Beco do Batman",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Street art alleys and Saturday crafts; bars at night."
+  },
+  {
+   "name": "Ibirapuera Park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Big green park with museums and a bike path."
+  },
+  {
+   "name": "Liberdade (Japanese district)",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Home to the largest Japanese community outside Japan; Sunday fair."
+  },
+  {
+   "name": "Edifício Copan and Altino Arantes tower (Banespa)",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "City viewpoints from the old center; book ahead."
+  },
+  {
+   "name": "Museu do Futebol",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Fun for soccer fans, under Pacaembu stadium."
+  },
+  {
+   "name": "Day trip to Paranapiacaba or Santos",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 8,
+   "tip": "Misty old railway village or beach town."
+  },
+  {
+   "name": "Rooftop bars and live music",
+   "type": "nightlife",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Try Terraço Itália or Sampa Sky."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Mortadella sandwich",
+   "where": "Mercadão (Hocca Bar)",
+   "cost_usd": 12
+  },
+  {
+   "name": "Pastel de feira",
+   "where": "Street markets and Mercadão",
+   "cost_usd": 4
+  },
+  {
+   "name": "Pizza paulistana",
+   "where": "Speranza or Braz",
+   "cost_usd": 18
+  },
+  {
+   "name": "Japanese lunch or ramen",
+   "where": "Liberdade",
+   "cost_usd": 12
+  },
+  {
+   "name": "Modern Brazilian tasting",
+   "where": "D.O.M. or Maní (reserve ahead)",
+   "cost_usd": 120
+  }
+ ],
+ "getting_around": "The Metro is efficient but does not reach every neighborhood; Uber and 99 are cheap. From Guarulhos, a taxi or Uber to Jardins costs about $30-45 and takes 45-90 minutes; Airport Bus Service is cheaper.",
+ "airport_transfer_usd": 35,
+ "safety": "Phone and bag snatching, car-window robberies at traffic lights, and the Cracolândia area near Luz (avoid) are the main hazards; use ride-hailing and keep phones out of sight. Stay in Jardins, Pinheiros, Vila Madalena and Paulista for ease.",
+ "traveler_digest": {
+  "loved": [
+   "World-class food and cultural scene",
+   "Huge variety of museums and neighborhoods",
+   "Cheaper than New York for similar quality"
+  ],
+  "complaints": [
+   "Brutal traffic",
+   "No beach, concrete cityscape",
+   "Safety concerns in some areas",
+   "Less tourist infrastructure than Rio"
+  ],
+  "tips": [
+   "Stay near Paulista or Jardins",
+   "Use the Metro at rush hour",
+   "Reserve top restaurants weeks ahead"
+  ],
+  "skip": [
+   "Staying around Luz station",
+   "Expecting a 'pretty' city; it is a gritty metropolis"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive, Avenida Paulista walk and dinner in Jardins.",
+  "Day 2: MASP, Mercadão lunch and Pinacoteca, Liberdade in the evening.",
+  "Day 3: Ibirapuera Park and Vila Madalena street art.",
+  "Day 4: Day trip to Santos or Paranapiacaba.",
+  "Day 5: Brunch and depart."
+ ],
+ "slug": "sao-paulo-brazil",
+ "updated": "2026-12",
+ "threads": []
+}

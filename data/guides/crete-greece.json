@@ -1,0 +1,420 @@
+{
+ "wiki_title": "Crete",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 59,
+   "lo_f": 47,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, rainy, quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 59,
+   "lo_f": 46,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet, almond blossom"
+  },
+  {
+   "m": 3,
+   "hi_f": 62,
+   "lo_f": 48,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wildflowers, cool"
+  },
+  {
+   "m": 4,
+   "hi_f": 68,
+   "lo_f": 52,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easter, green hills"
+  },
+  {
+   "m": 5,
+   "hi_f": 75,
+   "lo_f": 58,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 2,
+   "note": "Perfect, hiking"
+  },
+  {
+   "m": 6,
+   "hi_f": 82,
+   "lo_f": 65,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, beaches busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 86,
+   "lo_f": 69,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 70,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak crowds, windy"
+  },
+  {
+   "m": 9,
+   "hi_f": 81,
+   "lo_f": 65,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, ideal"
+  },
+  {
+   "m": 10,
+   "hi_f": 75,
+   "lo_f": 60,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, harvest"
+  },
+  {
+   "m": 11,
+   "hi_f": 67,
+   "lo_f": 54,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, many closures"
+  },
+  {
+   "m": 12,
+   "hi_f": 61,
+   "lo_f": 50,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet, mild"
+  }
+ ],
+ "when_to_go": "May-June and September-October are best for hiking, swimming and fewer crowds. July-August are hot and busy, with the Samaria Gorge only open roughly May-October. Winter is rainy and some beach towns shut, but Chania and Heraklion stay lively and prices drop.",
+ "events": [
+  {
+   "name": "Orthodox Easter",
+   "month": 4,
+   "note": "Big celebrations across the island"
+  },
+  {
+   "name": "Rethymno Renaissance Festival",
+   "month": 7,
+   "note": "Summer music and theatre in the Venetian fortress"
+  },
+  {
+   "name": "Raki-making season",
+   "month": 11,
+   "note": "Villages distill tsikoudia; local festivals"
+  },
+  {
+   "name": "Chania Wine and Food events",
+   "month": 9,
+   "note": "Harvest-time tastings"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Kronos",
+   "area": "Heraklion",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    65,
+    110
+   ],
+   "known_for": "Simple, central Heraklion hotel with harbor views, handy for Knossos and the museum.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Lato",
+   "area": "Heraklion",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    160
+   ],
+   "known_for": "Well-located Heraklion hotel with a rooftop view, near the port and old town.",
+   "good_for": [
+    "value",
+    "views",
+    "business"
+   ]
+  },
+  {
+   "name": "Porto Veneziano",
+   "area": "Chania Old Harbor",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    130,
+    250
+   ],
+   "known_for": "Hotel right on Chania's Venetian harbor with sea views and an easy walk to old-town lanes.",
+   "good_for": [
+    "walkable",
+    "views"
+   ]
+  },
+  {
+   "name": "Fortezza Hotel",
+   "area": "Rethymno",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    100,
+    190
+   ],
+   "known_for": "Hotel in the old town of Rethymno with a pool and a quiet courtyard.",
+   "good_for": [
+    "couples",
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Casa Delfino Hotel & Spa",
+   "area": "Chania Old Town",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    230,
+    480
+   ],
+   "known_for": "Boutique hotel in a restored mansion in the old Venetian quarter.",
+   "good_for": [
+    "couples",
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Blue Palace Elounda",
+   "area": "Elounda",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    1200
+   ],
+   "known_for": "Luxury Starwood resort with private-pool suites and sea views near Elounda.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "views"
+   ]
+  },
+  {
+   "name": "Domes of Elounda",
+   "area": "Elounda",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    400,
+    950
+   ],
+   "known_for": "Large beachfront resort near Elounda with pools and a spa.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich to Athens, then onward to Heraklion or Chania",
+   "Delta via Amsterdam or Paris to Athens, then onward",
+   "United via Newark/Frankfurt then Athens"
+  ],
+  "typical_duration_h": 17,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstops from Chicago. Fly to Athens, then take a 50-minute domestic flight to Heraklion (HER) or Chania (CHQ); some European hubs also run seasonal direct flights to Crete."
+ },
+ "car": {
+  "needed": "essential",
+  "why": "Crete is huge and public transport reaches only the north coast, so a car is the best way to see beaches, gorges and villages.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 75,
+   "minivan": 105
+  },
+  "notes": "Greece requires an International Driving Permit with your US license; they drive on the right. Mountain roads are winding, with goats and few guardrails. Take full insurance, and fill up before remote drives. Parking in Chania and Rethymno is tight.",
+  "alternatives": "KTEL intercity buses along the north coast; organised tours to Samaria Gorge, Balos and Elafonisi; taxis for short hops."
+ },
+ "things_to_do": [
+  {
+   "name": "Knossos Palace",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Go at opening or late afternoon; consider a guide for context."
+  },
+  {
+   "name": "Heraklion Archaeological Museum",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Houses the best Minoan artifacts; do it with or before Knossos."
+  },
+  {
+   "name": "Samaria Gorge hike",
+   "type": "outdoors",
+   "cost_usd": 50,
+   "time_h": 8,
+   "tip": "About 16 km downhill; start early, wear sturdy shoes; open roughly May-October."
+  },
+  {
+   "name": "Balos Lagoon and Gramvousa",
+   "type": "beach",
+   "cost_usd": 30,
+   "time_h": 6,
+   "tip": "Boat from Kissamos or a long, bumpy drive; go early to avoid crowds."
+  },
+  {
+   "name": "Elafonisi beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Pink-tinged sand; arrive before 10am for space."
+  },
+  {
+   "name": "Chania old harbor and lighthouse",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "Wander at sunset, then dinner in the lanes."
+  },
+  {
+   "name": "Rethymno Fortezza and old town",
+   "type": "sight",
+   "cost_usd": 4,
+   "time_h": 2,
+   "tip": "Venetian fortress and a mosaic of lanes."
+  },
+  {
+   "name": "Spinalonga island",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "Boat from Elounda or Plaka; former leper colony."
+  },
+  {
+   "name": "Mountain village food tour",
+   "type": "tour",
+   "cost_usd": 80,
+   "time_h": 6,
+   "tip": "Taste cheese, honey and raki in highland villages."
+  },
+  {
+   "name": "Preveli beach and palm gorge",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 4,
+   "tip": "Walk down from the parking, or visit by boat from Plakias."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Dakos and Cretan salad",
+   "where": "Tavernas in Chania or Rethymno",
+   "cost_usd": 9
+  },
+  {
+   "name": "Gamopilafo and lamb",
+   "where": "Village tavernas around Anogeia",
+   "cost_usd": 15
+  },
+  {
+   "name": "Kalitsounia (sweet cheese pies)",
+   "where": "Bakeries in Chania and Rethymno",
+   "cost_usd": 3
+  },
+  {
+   "name": "Snails (chochlioi) and local wine",
+   "where": "Tavernas in Heraklion's old center",
+   "cost_usd": 12
+  },
+  {
+   "name": "Raki and mezes",
+   "where": "Almost any taverna; host often offers a free bottle",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "Rent a car for most trips, though KTEL buses serve Heraklion, Rethymno and Chania along the north coast. From Heraklion airport (HER), a taxi to town is about 15 euro and the bus is about 2 euro; Chania airport to town is about 30 euro by taxi. Distances are long, with Heraklion to Chania taking about 2.5 hours by road.",
+ "airport_transfer_usd": 25,
+ "safety": "Crete is very safe, with warm hospitality; the main risks are driving on mountain roads, strong sun, and hiking without enough water. Be careful on steep trails and gorge hikes, and don't swim in rough seas on the north coast.",
+ "traveler_digest": {
+  "loved": [
+   "Beaches, gorges and villages in one island",
+   "Cheap, hearty food and generous hosts",
+   "Chania's Venetian harbor",
+   "Plenty of space compared to Santorini"
+  ],
+  "complaints": [
+   "Long drives on winding roads",
+   "Crowded Balos and Elafonisi in summer",
+   "Windy weather affecting boats",
+   "Rental-car damage disputes"
+  ],
+  "tips": [
+   "Base in Chania and Rethymno for variety",
+   "Book Balos boat tickets ahead",
+   "Rent a car with full insurance",
+   "Do Samaria Gorge on a weekday morning"
+  ],
+  "skip": [
+   "Trying to see the whole island in 4 days",
+   "Midday at Balos in August"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive in Chania, harbor walk and dinner in the old town.",
+  "Day 2: Elafonisi beach by car or tour, return via mountain villages.",
+  "Day 3: Samaria Gorge hike and bus back.",
+  "Day 4: Rethymno old town and Fortezza, then on to Heraklion.",
+  "Day 5: Knossos and the Archaeological Museum, last-night raki."
+ ],
+ "slug": "crete-greece",
+ "updated": "2026-12",
+ "threads": []
+}

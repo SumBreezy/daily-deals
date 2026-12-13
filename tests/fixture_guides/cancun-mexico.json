@@ -1,0 +1,377 @@
+{
+ "slug": "cancun-mexico",
+ "updated": "2026-12",
+ "wiki_title": "Cancún",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 83,
+   "lo_f": 67,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and busy; peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 84,
+   "lo_f": 68,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Ideal weather, spring-break builds"
+  },
+  {
+   "m": 3,
+   "hi_f": 86,
+   "lo_f": 70,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break crowds"
+  },
+  {
+   "m": 4,
+   "hi_f": 88,
+   "lo_f": 73,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and dry, still great"
+  },
+  {
+   "m": 5,
+   "hi_f": 90,
+   "lo_f": 75,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Sargassum seaweed season starts"
+  },
+  {
+   "m": 6,
+   "hi_f": 91,
+   "lo_f": 76,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane season begins"
+  },
+  {
+   "m": 7,
+   "hi_f": 92,
+   "lo_f": 76,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Summer family crowds"
+  },
+  {
+   "m": 8,
+   "hi_f": 92,
+   "lo_f": 76,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid, sargassum"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 75,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak hurricane risk; cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 73,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, storm risk"
+  },
+  {
+   "m": 11,
+   "hi_f": 85,
+   "lo_f": 71,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Weather improves"
+  },
+  {
+   "m": 12,
+   "hi_f": 83,
+   "lo_f": 68,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak late month"
+  }
+ ],
+ "when_to_go": "December to April is dry, sunny and busy, with the highest prices around Christmas and spring break. September and October are the cheapest but carry hurricane risk and frequent rain.",
+ "events": [
+  {
+   "name": "Spring break",
+   "month": 3,
+   "note": "Hotel Zone parties; book early or avoid"
+  },
+  {
+   "name": "Day of the Dead",
+   "month": 11,
+   "note": "Altars and events around Nov 1-2"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Ibis Cancun Centro",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    55,
+    85
+   ],
+   "known_for": "No-frills chain hotel downtown, a bus ride from the beaches.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Fiesta Inn Cancun Las Americas",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    120
+   ],
+   "known_for": "Business-style hotel next to Plaza Las Américas mall.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel Riu Caribe",
+   "area": "Hotel Zone",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    250,
+    380
+   ],
+   "known_for": "Big all-inclusive on a calm-water beach in the Hotel Zone.",
+   "good_for": [
+    "beach",
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "Grand Oasis Cancun",
+   "area": "Hotel Zone",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    220,
+    360
+   ],
+   "known_for": "Huge lively all-inclusive with many pools and restaurants.",
+   "good_for": [
+    "beach",
+    "nightlife",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hyatt Ziva Cancun",
+   "area": "Punta Cancún",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    550,
+    850
+   ],
+   "known_for": "All-inclusive on the point with water on three sides.",
+   "good_for": [
+    "beach",
+    "families",
+    "views"
+   ]
+  },
+  {
+   "name": "Nizuc Resort & Spa",
+   "area": "Punta Nizuc",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    700,
+    1200
+   ],
+   "known_for": "Secluded luxury resort with private pools and a large spa.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Volaris"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "Southwest (seasonal)"
+   ]
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Charlotte"
+  ],
+  "typical_duration_h": 4.2,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   3,
+   7,
+   12
+  ],
+  "booking_tip": "Fixture data. Nonstops from both Chicago airports keep fares low; avoid spring-break weeks."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Not needed for the Hotel Zone, but handy for Tulum, cenotes and Chichén Itzá.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Mexican liability insurance is mandatory and often not in the online quote. Watch for gas station scams.",
+  "alternatives": "R-1 bus along the Hotel Zone, ADO buses to Playa del Carmen and Tulum, taxis."
+ },
+ "things_to_do": [
+  {
+   "name": "Isla Mujeres ferry",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 6,
+   "tip": "Rent a golf cart to see Punta Sur."
+  },
+  {
+   "name": "Chichén Itzá",
+   "type": "daytrip",
+   "cost_usd": 40,
+   "time_h": 10,
+   "tip": "Leave early to beat heat and tour buses."
+  },
+  {
+   "name": "Cenote Ik Kil",
+   "type": "outdoors",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Pair it with Chichén Itzá."
+  },
+  {
+   "name": "Museo Subacuático de Arte",
+   "type": "tour",
+   "cost_usd": 60,
+   "time_h": 3,
+   "tip": "Snorkel tours leave from Playa Tortugas."
+  },
+  {
+   "name": "Playa Delfines",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Public beach with the big Cancún sign."
+  },
+  {
+   "name": "Mercado 28",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Haggle; prices start high."
+  },
+  {
+   "name": "Coco Bongo",
+   "type": "nightlife",
+   "cost_usd": 85,
+   "time_h": 4,
+   "tip": "Buy tickets ahead to skip the line."
+  },
+  {
+   "name": "Xcaret Park",
+   "type": "family",
+   "cost_usd": 130,
+   "time_h": 9,
+   "tip": "The evening show is the highlight."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Tacos al pastor",
+   "where": "Taquería El Pocito, downtown",
+   "cost_usd": 6
+  },
+  {
+   "name": "Cochinita pibil",
+   "where": "Downtown markets",
+   "cost_usd": 8
+  },
+  {
+   "name": "Fresh ceviche",
+   "where": "Mercado 28",
+   "cost_usd": 12
+  },
+  {
+   "name": "Marquesitas",
+   "where": "Parque de las Palapas at night",
+   "cost_usd": 3
+  }
+ ],
+ "getting_around": "ADO buses run from the airport to downtown for about $7; shuttles to the Hotel Zone cost $15-25 per person. The R-1 bus runs the whole Hotel Zone for about $1.",
+ "airport_transfer_usd": 45,
+ "safety": "Hotel Zone and downtown are generally safe for tourists. Avoid street drug offers and use official taxis or pre-booked shuttles.",
+ "traveler_digest": {
+  "loved": [
+   "Turquoise water and easy beach days",
+   "Cheap nonstop flights from Chicago",
+   "Day trips to Isla Mujeres and cenotes"
+  ],
+  "complaints": [
+   "Sargassum seaweed in summer",
+   "Timeshare pitches at the airport",
+   "Hotel Zone prices"
+  ],
+  "tips": [
+   "Walk past the airport timeshare reps",
+   "Carry pesos for buses and markets",
+   "Check sargassum reports before booking"
+  ],
+  "skip": [
+   "Airport currency exchange",
+   "Unofficial taxis"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, beach and sunset at Playa Delfines",
+  "Day 2: Isla Mujeres by ferry",
+  "Day 3: Chichén Itzá and a cenote",
+  "Day 4: Snorkel the underwater museum"
+ ]
+}

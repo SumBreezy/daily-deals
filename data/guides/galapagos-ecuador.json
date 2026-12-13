@@ -1,0 +1,398 @@
+{
+ "wiki_title": "Galápagos Islands",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 87,
+   "lo_f": 73,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, wet, sea warm"
+  },
+  {
+   "m": 2,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, best snorkeling"
+  },
+  {
+   "m": 3,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hottest, rainy"
+  },
+  {
+   "m": 4,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, calm seas"
+  },
+  {
+   "m": 5,
+   "hi_f": 86,
+   "lo_f": 73,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Warm, mixed weather"
+  },
+  {
+   "m": 6,
+   "hi_f": 82,
+   "lo_f": 70,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooler, garúa season"
+  },
+  {
+   "m": 7,
+   "hi_f": 80,
+   "lo_f": 68,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool, wildlife active"
+  },
+  {
+   "m": 8,
+   "hi_f": 79,
+   "lo_f": 67,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool, choppy seas"
+  },
+  {
+   "m": 9,
+   "hi_f": 80,
+   "lo_f": 67,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, cool"
+  },
+  {
+   "m": 10,
+   "hi_f": 81,
+   "lo_f": 68,
+   "rain_days": 4,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, quieter"
+  },
+  {
+   "m": 11,
+   "hi_f": 83,
+   "lo_f": 70,
+   "rain_days": 4,
+   "crowds": 1,
+   "price": 1,
+   "note": "Warming, calm"
+  },
+  {
+   "m": 12,
+   "hi_f": 85,
+   "lo_f": 72,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak"
+  }
+ ],
+ "when_to_go": "There is no bad time, since wildlife is active year-round. December to May is warm with calmer seas and warm water for snorkeling, though with occasional rain. June to November is cooler, drier and the sea can be choppy, but marine life is busy and visibility is good. Christmas, New Year and July-August are the priciest.",
+ "events": [
+  {
+   "name": "Sea turtle nesting season",
+   "month": 2,
+   "note": "Roughly Jan-May on beaches such as Las Bachas"
+  },
+  {
+   "name": "Blue-footed booby courtship",
+   "month": 5,
+   "note": "May-June at Española and North Seymour"
+  },
+  {
+   "name": "Galápagos Day (Nov 15 foundation)",
+   "month": 11,
+   "note": "Local festivities and parades"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Silberstein",
+   "area": "Puerto Ayora, Santa Cruz",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    130
+   ],
+   "known_for": "Long-running central hotel with a pool, near the main street.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Mainao",
+   "area": "Puerto Ayora, Santa Cruz",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Small, simple hotel close to the harbor and restaurants.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Angermeyer Waterfront Inn",
+   "area": "Puerto Ayora, Santa Cruz",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    180,
+    280
+   ],
+   "known_for": "Waterfront inn with a restaurant and views over the bay.",
+   "good_for": [
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Iguana Crossing Hotel",
+   "area": "Puerto Ayora, Santa Cruz",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    160,
+    260
+   ],
+   "known_for": "Modern small hotel with a pool and garden near town.",
+   "good_for": [
+    "quiet",
+    "couples"
+   ]
+  },
+  {
+   "name": "Finch Bay Galápagos Hotel",
+   "area": "Puerto Ayora, Santa Cruz",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    750
+   ],
+   "known_for": "Beachfront resort across the bay from town, reachable by water taxi.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Pikaia Lodge",
+   "area": "Santa Cruz highlands",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    900,
+    1500
+   ],
+   "known_for": "All-inclusive eco-lodge in the highlands with a rim-top pool and guided tours.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami then Quito or Guayaquil",
+   "United via Houston then Guayaquil",
+   "Avianca via Bogotá then Guayaquil",
+   "Delta via Atlanta then Quito"
+  ],
+  "typical_duration_h": 12,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "priciest_months": [
+   7,
+   8,
+   12,
+   1
+  ],
+  "booking_tip": "No nonstop I could confirm from Chicago or Indianapolis; you fly to Quito (UIO) or Guayaquil (GYE), then on LATAM, Avianca or Sky to Baltra (GPS) or San Cristóbal (SCY) for about 3.5 hours total. On top of airfare budget for a $200 national park fee and about a $20 transit control card, paid on arrival in cash."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Islands are small; taxis (pickup trucks) and boats do the rest.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 80,
+   "suv": 120,
+   "minivan": 150
+  },
+  "notes": "Almost no useful rental cars; a few jeeps are available but not necessary. Boats between islands are strictly regulated.",
+  "alternatives": "Taxis ($1-2 in town), inter-island speedboats ($30-40, 2 hours), day tours and live-aboard cruises."
+ },
+ "things_to_do": [
+  {
+   "name": "Charles Darwin Research Station",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Giant tortoise breeding center, free with the national park fee."
+  },
+  {
+   "name": "Tortuga Bay",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "A 2.5 km walk each way from Puerto Ayora; swim and snorkel in the calm bay."
+  },
+  {
+   "name": "Giant tortoises in the highlands (El Chato)",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Tortoises roam in the wild; wear rubber boots (lent at the reserve)."
+  },
+  {
+   "name": "Las Grietas",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Swim in a flooded fissure; reach by water taxi and a short hike."
+  },
+  {
+   "name": "Day trip to Bartolomé",
+   "type": "tour",
+   "cost_usd": 160,
+   "time_h": 9,
+   "tip": "Climb the iconic summit and snorkel with penguins; usually from Santa Cruz."
+  },
+  {
+   "name": "Day trip to Isabela",
+   "type": "daytrip",
+   "cost_usd": 190,
+   "time_h": 10,
+   "tip": "Tintoreras, flamingos and Sierra Negra."
+  },
+  {
+   "name": "North Seymour day tour",
+   "type": "tour",
+   "cost_usd": 200,
+   "time_h": 8,
+   "tip": "Frigatebirds and blue-footed boobies in a nesting colony."
+  },
+  {
+   "name": "Snorkel at Isla Lobos (San Cristóbal)",
+   "type": "outdoors",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Sea lions and turtles close to Puerto Baquerizo Moreno."
+  },
+  {
+   "name": "Lava tunnels",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Underground tubes in the highlands."
+  },
+  {
+   "name": "Scuba at Gordon Rocks",
+   "type": "tour",
+   "cost_usd": 170,
+   "time_h": 5,
+   "tip": "For experienced divers only: hammerheads and strong currents."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh seafood at Charles Binford kiosks",
+   "where": "Calle Charles Binford, Puerto Ayora (evenings)",
+   "cost_usd": 15
+  },
+  {
+   "name": "Ceviche and encebollado",
+   "where": "Local restaurants",
+   "cost_usd": 8
+  },
+  {
+   "name": "Almuerzo menu",
+   "where": "Puerto Ayora side streets",
+   "cost_usd": 6
+  },
+  {
+   "name": "Coffee from San Cristóbal",
+   "where": "Local cafes",
+   "cost_usd": 3
+  },
+  {
+   "name": "Lobster dinner",
+   "where": "Waterfront restaurants",
+   "cost_usd": 30
+  }
+ ],
+ "getting_around": "Puerto Ayora is walkable with cheap pickup-truck taxis. Baltra airport is north of Santa Cruz: bus plus ferry to town costs about $6 or a taxi for $25, then 45 minutes. San Cristóbal's airport is 5 minutes from town.",
+ "airport_transfer_usd": 25,
+ "safety": "Very safe for visitors and petty crime is minimal. Real hazards are sun, dehydration, strong currents and wildlife rules: stay on trails, keep 6 feet from animals and never touch. Only licensed guides run national park visits.",
+ "traveler_digest": {
+  "loved": [
+   "Animals unafraid of people up close",
+   "Easy snorkeling with sea lions and turtles",
+   "A land-based trip suits those who dislike cruises"
+  ],
+  "complaints": [
+   "Costs are high compared with the mainland",
+   "Day trips involve early starts and rough boat rides",
+   "Fees and permits add surprises"
+  ],
+  "tips": [
+   "Book a few days on land first, then choose tours locally to save money",
+   "Bring reef-safe sunscreen and your own snorkel gear if you can",
+   "Bring cash for the park fee"
+  ],
+  "skip": [
+   "Overpriced last-minute tours booked far from the islands",
+   "Over-packing the schedule"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Fly to Baltra, bus to Puerto Ayora, Charles Darwin Station and dinner by the pier.",
+  "Day 2: Tortuga Bay and snorkeling.",
+  "Day 3: Highlands: giant tortoises and lava tunnels, Las Grietas.",
+  "Day 4: Day trip to Bartolomé or North Seymour.",
+  "Day 5: Speedboat to Isabela for Tintoreras and flamingos, then return and fly out."
+ ],
+ "slug": "galapagos-ecuador",
+ "updated": "2026-12",
+ "threads": []
+}

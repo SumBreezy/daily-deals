@@ -1,0 +1,430 @@
+{
+ "wiki_title": "Medellín",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 82,
+   "lo_f": 63,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, festive, busy"
+  },
+  {
+   "m": 2,
+   "hi_f": 83,
+   "lo_f": 64,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Sunny and pleasant"
+  },
+  {
+   "m": 3,
+   "hi_f": 82,
+   "lo_f": 64,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, rains arriving"
+  },
+  {
+   "m": 4,
+   "hi_f": 81,
+   "lo_f": 65,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wet, Semana Santa busy"
+  },
+  {
+   "m": 5,
+   "hi_f": 81,
+   "lo_f": 65,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy afternoons, cheap"
+  },
+  {
+   "m": 6,
+   "hi_f": 82,
+   "lo_f": 64,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quieter, mild"
+  },
+  {
+   "m": 7,
+   "hi_f": 83,
+   "lo_f": 64,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Drier, vacations"
+  },
+  {
+   "m": 8,
+   "hi_f": 83,
+   "lo_f": 64,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 2,
+   "note": "Feria de las Flores"
+  },
+  {
+   "m": 9,
+   "hi_f": 82,
+   "lo_f": 64,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, low prices"
+  },
+  {
+   "m": 10,
+   "hi_f": 80,
+   "lo_f": 64,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wettest month"
+  },
+  {
+   "m": 11,
+   "hi_f": 80,
+   "lo_f": 64,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 81,
+   "lo_f": 64,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Alumbrados lights, peak"
+  }
+ ],
+ "when_to_go": "Medellín has spring-like weather all year, so timing is more about rain than temperature. December to March and July to August are the driest, with December's Alumbrados lights and August's Feria de las Flores the highlights. April, May, October and November bring daily afternoon downpours but lower prices.",
+ "events": [
+  {
+   "name": "Feria de las Flores",
+   "month": 8,
+   "note": "Silleteros parade, book hotels months ahead"
+  },
+  {
+   "name": "Alumbrados Navideños",
+   "month": 12,
+   "note": "Millions of lights along the river and parks, runs Dec-Jan"
+  },
+  {
+   "name": "Medellín Fashion Week (Colombiamoda)",
+   "month": 7,
+   "note": "Industry event that fills hotels; dates vary"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Selina Medellín",
+   "area": "El Poblado",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    30,
+    80
+   ],
+   "known_for": "Social hostel/hotel hybrid with private rooms and coworking in El Poblado.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Los Patios Hostel",
+   "area": "El Poblado",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    60
+   ],
+   "known_for": "Well-liked hostel with private rooms and a central courtyard.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Click Clack Hotel Medellín",
+   "area": "El Poblado",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Design hotel with rooftop pool and scene bar in Provenza.",
+   "good_for": [
+    "nightlife",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Park 10 Hotel",
+   "area": "El Poblado",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    130
+   ],
+   "known_for": "Comfortable, reliable business-style hotel near Parque Lleras.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Four Points by Sheraton Medellín",
+   "area": "El Poblado",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Modern hotel with a pool and mountain views close to restaurants.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Charlee",
+   "area": "El Poblado",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    170,
+    280
+   ],
+   "known_for": "Boutique hotel with a famous rooftop pool and bar on the Parque Lleras edge.",
+   "good_for": [
+    "couples",
+    "views",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "InterContinental Medellín",
+   "area": "El Poblado",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    240
+   ],
+   "known_for": "Hillside tower with panoramas, pool and a quiet corner of the neighborhood.",
+   "good_for": [
+    "luxury",
+    "views",
+    "families"
+   ]
+  },
+  {
+   "name": "Dann Carlton Medellín",
+   "area": "El Poblado",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    210
+   ],
+   "known_for": "Long-running upscale hotel with pool and good breakfast.",
+   "good_for": [
+    "business",
+    "luxury"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "Avianca via a US hub or Bogotá",
+   "United via Houston",
+   "Delta via Atlanta"
+  ],
+  "typical_duration_h": 10,
+  "cheapest_months": [
+   4,
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "priciest_months": [
+   12,
+   1,
+   7
+  ],
+  "booking_tip": "No nonstop I could confirm from Chicago or Indianapolis; most itineraries connect in Miami, Houston or Atlanta; Spirit or JetBlue from Florida can be cheaper on some days. Airport José María Córdova (MDE) is 45-60 minutes from the center."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Ride-hailing and the Metro are cheap; driving is stressful and parking scarce.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 48,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Drive on the right. Mountain roads and motorbike traffic make city driving hard; theft from parked cars happens. For Guatapé a tour or bus is easier.",
+  "alternatives": "Metro and Metrocable, Uber/DiDi/inDrive, Guatapé tour from Terminal Norte."
+ },
+ "things_to_do": [
+  {
+   "name": "Comuna 13 tour",
+   "type": "tour",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Outdoor escalators and street art; go with a local guide so locals benefit."
+  },
+  {
+   "name": "Metrocable to Parque Arví",
+   "type": "outdoors",
+   "cost_usd": 3,
+   "time_h": 4,
+   "tip": "Cable car over the hills to a forested park; a cheap scenic ride."
+  },
+  {
+   "name": "Guatapé and El Peñón de Guatapé",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 8,
+   "tip": "Climb 740 steps to the rock summit; start early, avoid weekends."
+  },
+  {
+   "name": "Museo de Antioquia and Plaza Botero",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Botero sculptures in the plaza outside; keep valuables close."
+  },
+  {
+   "name": "Pueblito Paisa",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Quick view-and-photo stop on Cerro Nutibara."
+  },
+  {
+   "name": "Coffee farm tour in Jericó/Jardín",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 10,
+   "tip": "Day or overnight trip; check the road conditions."
+  },
+  {
+   "name": "Parque Lleras and Provenza nightlife",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Party central; be wary of tourist-targeting drink scams."
+  },
+  {
+   "name": "Botanical Garden (Jardín Botánico)",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free, with orchid house and city quiet."
+  },
+  {
+   "name": "Paragliding in San Félix",
+   "type": "outdoors",
+   "cost_usd": 60,
+   "time_h": 3,
+   "tip": "Often with mountain views; book with a certified operator."
+  },
+  {
+   "name": "Cooking class or market tour",
+   "type": "food",
+   "cost_usd": 50,
+   "time_h": 3,
+   "tip": "Plaza Minorista or a bandeja paisa lesson."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Bandeja paisa",
+   "where": "Hatoviejo or El Rancherito",
+   "cost_usd": 12
+  },
+  {
+   "name": "Arepa de choclo with cheese",
+   "where": "Street carts or Mercado del Río",
+   "cost_usd": 3
+  },
+  {
+   "name": "Trout and Colombian fusion",
+   "where": "El Cielo, Carmen or Alambique",
+   "cost_usd": 35
+  },
+  {
+   "name": "Fresh fruit juice",
+   "where": "Local stalls",
+   "cost_usd": 2
+  },
+  {
+   "name": "Specialty coffee",
+   "where": "Pergamino or Café Velvet",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "Ride-hailing apps are cheap and quick for El Poblado. The Metro is clean and safe, linking to Metrocable lines; use a Cívica card. Airport to El Poblado by taxi is about $20-30 (fixed fares posted).",
+ "airport_transfer_usd": 25,
+ "safety": "El Poblado, Laureles and Envigado are the usual tourist neighborhoods. Watch for drink spiking and tourist-targeted scams, especially around Parque Lleras; dating app setups have caused real problems, so meet in public and keep drinks in sight. Phone snatching is common.",
+ "traveler_digest": {
+  "loved": [
+   "Spring-like weather year-round",
+   "Friendly, helpful people",
+   "The Metro and Comuna 13 show real city transformation"
+  ],
+  "complaints": [
+   "Rain in the afternoon during the wet seasons",
+   "El Poblado can feel touristy and pricey",
+   "Noise from nightlife",
+   "Concerns about sex tourism and scams in certain areas"
+  ],
+  "tips": [
+   "Base in Laureles for a more local feel",
+   "Book Guatapé early in the day",
+   "Use Uber/DiDi and avoid street hails"
+  ],
+  "skip": [
+   "Late-night walking alone",
+   "Overstuffing days; Medellín is relaxed"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive, Parque Lleras area and dinner in Provenza.",
+  "Day 2: Comuna 13 tour, Plaza Botero and Museo de Antioquia.",
+  "Day 3: Guatapé day trip, climb El Peñón and boat or lunch.",
+  "Day 4: Metrocable to Parque Arví, then coffee tasting and dinner.",
+  "Day 5: Botanical garden, Pueblito Paisa and depart."
+ ],
+ "slug": "medellin-colombia",
+ "updated": "2026-12",
+ "threads": []
+}

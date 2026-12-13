@@ -1,0 +1,412 @@
+{
+ "slug": "mauritius",
+ "updated": "2026-12",
+ "wiki_title": "Mauritius",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 86,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid, cyclone season"
+  },
+  {
+   "m": 2,
+   "hi_f": 87,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wettest, cyclones possible"
+  },
+  {
+   "m": 3,
+   "hi_f": 86,
+   "lo_f": 74,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Humid, rain, low rates"
+  },
+  {
+   "m": 4,
+   "hi_f": 84,
+   "lo_f": 73,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easing rains"
+  },
+  {
+   "m": 5,
+   "hi_f": 81,
+   "lo_f": 70,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild and drier, good value"
+  },
+  {
+   "m": 6,
+   "hi_f": 78,
+   "lo_f": 68,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, dry, pleasant"
+  },
+  {
+   "m": 7,
+   "hi_f": 77,
+   "lo_f": 66,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, winds, busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 77,
+   "lo_f": 66,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak dry, popular"
+  },
+  {
+   "m": 9,
+   "hi_f": 79,
+   "lo_f": 67,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, fewer crowds"
+  },
+  {
+   "m": 10,
+   "hi_f": 81,
+   "lo_f": 69,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and dry, great"
+  },
+  {
+   "m": 11,
+   "hi_f": 84,
+   "lo_f": 72,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, pre-holiday"
+  },
+  {
+   "m": 12,
+   "hi_f": 86,
+   "lo_f": 74,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas peak"
+  }
+ ],
+ "when_to_go": "May to Dec is the cooler, drier season and best for beaches, with Oct to Nov a sweet spot. Jan to Mar is hot, humid and cyclone season. Dec is peak with high prices.",
+ "events": [
+  {
+   "name": "Thaipoosam Cavadee",
+   "month": 1,
+   "note": "Hindu festival"
+  },
+  {
+   "name": "Diwali",
+   "month": 11,
+   "note": "Festival of lights"
+  },
+  {
+   "name": "Holi",
+   "month": 3,
+   "note": "Colour festival"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Villas Mon Plaisir",
+   "area": "Pereybere",
+   "tier": "budget",
+   "style": "apartment",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Self-catering rooms near Pereybere beach.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Coral Azur Beach Resort",
+   "area": "Mont Choisy",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    100,
+    200
+   ],
+   "known_for": "Simple beach resort near Grand Baie.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Veranda Paul et Virginie",
+   "area": "Grand Gaube",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Colonial-style hotel on a quiet beach.",
+   "good_for": [
+    "quiet",
+    "beach"
+   ]
+  },
+  {
+   "name": "Mauricia Beachcomber Resort & Spa",
+   "area": "Grand Baie",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Family-friendly resort on a calm beach.",
+   "good_for": [
+    "families",
+    "beach"
+   ]
+  },
+  {
+   "name": "Trou aux Biches Beachcomber Golf Resort & Spa",
+   "area": "Trou aux Biches",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Large beach resort with golf and spa.",
+   "good_for": [
+    "luxury",
+    "beach"
+   ]
+  },
+  {
+   "name": "Constance Prince Maurice",
+   "area": "Poste de Flacq",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    500,
+    1000
+   ],
+   "known_for": "Luxury resort on the east coast.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "LUX* Le Morne",
+   "area": "Le Morne",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    650
+   ],
+   "known_for": "Resort on Le Morne peninsula with kitesurfing.",
+   "good_for": [
+    "luxury",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air Mauritius via Paris or London",
+   "Emirates via Dubai",
+   "Qatar Airways via Doha",
+   "Turkish Airlines via Istanbul"
+  ],
+  "typical_duration_h": 24,
+  "cheapest_months": [
+   4,
+   5,
+   6,
+   9
+  ],
+  "priciest_months": [
+   12,
+   1,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstops from Chicago. Connect via Paris, London, or Gulf hubs. Plan for 24 hours or more of travel."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Public transport is limited; a car helps for exploring.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Drive on the left. A US license plus an IDP is recommended. Roads are narrow with heavy traffic near Port Louis.",
+  "alternatives": "Taxis, buses, resort transfers."
+ },
+ "things_to_do": [
+  {
+   "name": "Le Morne beach and underwater waterfall",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Seen best from a helicopter."
+  },
+  {
+   "name": "Chamarel seven-colored earth",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Waterfall and giant tortoises nearby."
+  },
+  {
+   "name": "Île aux Cerfs",
+   "type": "beach",
+   "cost_usd": 40,
+   "time_h": 6,
+   "tip": "Day trip by boat."
+  },
+  {
+   "name": "Black River Gorges",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Hike through rainforest."
+  },
+  {
+   "name": "Swim with dolphins in Tamarin",
+   "type": "tour",
+   "cost_usd": 60,
+   "time_h": 4,
+   "tip": "Early boat trips; respect wildlife rules."
+  },
+  {
+   "name": "Port Louis market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Local crafts and spices."
+  },
+  {
+   "name": "Pamplemousses Botanical Garden",
+   "type": "outdoors",
+   "cost_usd": 8,
+   "time_h": 2,
+   "tip": "Giant water lilies."
+  },
+  {
+   "name": "Grand Baie",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Shops and bars."
+  },
+  {
+   "name": "Sugar plantation visit (L'Aventure du Sucre)",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "History of sugar."
+  },
+  {
+   "name": "Catamaran cruise",
+   "type": "tour",
+   "cost_usd": 70,
+   "time_h": 6,
+   "tip": "Snorkeling and lunch."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Dholl puri",
+   "where": "Street vendors",
+   "cost_usd": 1
+  },
+  {
+   "name": "Gateaux piments",
+   "where": "Street stalls",
+   "cost_usd": 1
+  },
+  {
+   "name": "Rougaille",
+   "where": "Local restaurants",
+   "cost_usd": 8
+  },
+  {
+   "name": "Fish curry",
+   "where": "Local restaurants",
+   "cost_usd": 10
+  },
+  {
+   "name": "Seafood platter",
+   "where": "Coastal restaurants",
+   "cost_usd": 25
+  }
+ ],
+ "getting_around": "From MRU, taxis to resorts cost about $30 to $80, and many hotels offer transfers. Buses are cheap but slow, so rent a car or hire a driver. Distances are small but traffic is slow.",
+ "airport_transfer_usd": 50,
+ "safety": "Mauritius is generally safe, but petty theft occurs on beaches; use safes. Be careful swimming outside lagoons and with strong sun.",
+ "traveler_digest": {
+  "loved": [
+   "Beautiful beaches",
+   "Friendly multicultural people",
+   "Good value mid-range resorts",
+   "Great food"
+  ],
+  "complaints": [
+   "Very long flights",
+   "Resorts can feel isolated",
+   "Expensive for alcohol",
+   "Cyclone season"
+  ],
+  "tips": [
+   "Go May to Nov",
+   "Mix resort and local stays",
+   "Rent a car for a few days",
+   "Book flights early"
+  ],
+  "skip": [
+   "Staying only in one resort all week",
+   "Overpriced excursions"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, beach.",
+  "Day 2: Grand Baie, catamaran cruise.",
+  "Day 3: Chamarel and Black River Gorges.",
+  "Day 4: Le Morne.",
+  "Day 5: Île aux Cerfs, then Port Louis market, depart."
+ ]
+}

@@ -1,0 +1,457 @@
+{
+ "slug": "charleston-usa",
+ "updated": "2026-12",
+ "wiki_title": "Charleston, South Carolina",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 59,
+   "lo_f": 40,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 62,
+   "lo_f": 43,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 69,
+   "lo_f": 49,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, getting busy"
+  },
+  {
+   "m": 4,
+   "hi_f": 75,
+   "lo_f": 55,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring blooms, peak"
+  },
+  {
+   "m": 5,
+   "hi_f": 82,
+   "lo_f": 63,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 70,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 74,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, stormy"
+  },
+  {
+   "m": 8,
+   "hi_f": 89,
+   "lo_f": 74,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, hurricane season"
+  },
+  {
+   "m": 9,
+   "hi_f": 85,
+   "lo_f": 70,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, storm risk"
+  },
+  {
+   "m": 10,
+   "hi_f": 77,
+   "lo_f": 59,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Lovely, busy"
+  },
+  {
+   "m": 11,
+   "hi_f": 69,
+   "lo_f": 49,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, great"
+  },
+  {
+   "m": 12,
+   "hi_f": 61,
+   "lo_f": 42,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, holiday lights"
+  }
+ ],
+ "when_to_go": "March-May and October-November are best: mild, sunny and festival-rich. July and August are hot, humid and stormy, with hurricane risk into early fall; winter is quiet and cheap.",
+ "events": [
+  {
+   "name": "Charleston Wine + Food Festival",
+   "month": 3,
+   "note": "Big food festival in March"
+  },
+  {
+   "name": "Spoleto Festival USA",
+   "month": 5,
+   "note": "Arts festival late May to June"
+  },
+  {
+   "name": "Fall Candlelight Tours",
+   "month": 10,
+   "note": "Seasonal historic home tours"
+  },
+  {
+   "name": "Cooper River Bridge Run",
+   "month": 4,
+   "note": "10K run draws many visitors"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Belmond Charleston Place",
+   "area": "Historic Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Grand hotel with spa and pool in the heart of downtown.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Spectator Hotel",
+   "area": "Historic Downtown",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    350,
+    550
+   ],
+   "known_for": "Boutique hotel with Jazz Age feel.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Wentworth Mansion",
+   "area": "Historic Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    650
+   ],
+   "known_for": "Romantic Victorian mansion with a spa.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "The Dewberry Charleston",
+   "area": "Historic Downtown",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    400,
+    650
+   ],
+   "known_for": "Mid-century modern hotel with a stylish pool.",
+   "good_for": [
+    "couples",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Hampton Inn Charleston Historic District",
+   "area": "Historic Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    330
+   ],
+   "known_for": "Free breakfast, walking distance to sights.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Vendue",
+   "area": "Historic Downtown",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Art-filled boutique hotel with a rooftop bar.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Courtyard Charleston Historic District",
+   "area": "Historic Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    170,
+    320
+   ],
+   "known_for": "Dependable chain near the market.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Days Inn Charleston Historic District",
+   "area": "Historic Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    180
+   ],
+   "known_for": "Basic budget rooms on the peninsula.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Quality Inn Charleston Mount Pleasant",
+   "area": "Mount Pleasant",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    160
+   ],
+   "known_for": "Cheaper rooms across the bridge.",
+   "good_for": [
+    "value"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Charlotte",
+   "Southwest via Baltimore or Nashville"
+  ],
+  "typical_duration_h": 4.0,
+  "cheapest_months": [
+   1,
+   2,
+   8,
+   9
+  ],
+  "priciest_months": [
+   3,
+   4,
+   5,
+   10
+  ],
+  "booking_tip": "Nonstop options from MDW and IND are limited or seasonal; I could not confirm them."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The historic peninsula is compact and walkable; a car helps for plantations, Folly Beach and Mount Pleasant.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Parking downtown is expensive and tight ($15-30). Floods can close streets at high tide. Rainbow Row and the Battery are best on foot.",
+  "alternatives": "Walk, free DASH downtown shuttles, rideshare, bikes."
+ },
+ "things_to_do": [
+  {
+   "name": "Historic downtown walking tour",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Learn about Rainbow Row and the Battery with a guide."
+  },
+  {
+   "name": "Rainbow Row and The Battery",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Pastel houses and waterfront promenade; go early for photos."
+  },
+  {
+   "name": "Fort Sumter",
+   "type": "sight",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Ferry from Liberty Square; book ahead."
+  },
+  {
+   "name": "Magnolia Plantation and Gardens",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Gardens and slave cabins tour; also see McLeod or Boone Hall."
+  },
+  {
+   "name": "Charleston City Market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Local crafts; go early to avoid crowds."
+  },
+  {
+   "name": "Folly Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Surf, sand and casual bars, 20 minutes away."
+  },
+  {
+   "name": "Waterfront Park pineapple fountain",
+   "type": "family",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Pretty free park on the harbor."
+  },
+  {
+   "name": "Old Slave Mart Museum and International African American Museum",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "The IAAM opened in 2023; book timed tickets."
+  },
+  {
+   "name": "Ghost tour",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Fun with history; choose small groups."
+  },
+  {
+   "name": "Boone Hall Plantation",
+   "type": "daytrip",
+   "cost_usd": 28,
+   "time_h": 2.5,
+   "tip": "Avenue of oaks; tour options."
+  },
+  {
+   "name": "Kayak the marsh",
+   "type": "outdoors",
+   "cost_usd": 55,
+   "time_h": 2,
+   "tip": "Guided tours around Shem Creek."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Shrimp and grits",
+   "where": "Hominy Grill or Poogan's Porch",
+   "cost_usd": 22
+  },
+  {
+   "name": "She-crab soup",
+   "where": "Charleston Grill or Rita's",
+   "cost_usd": 12
+  },
+  {
+   "name": "Fried chicken",
+   "where": "Lewis Barbecue or Martha Lou's Kitchen",
+   "cost_usd": 16
+  },
+  {
+   "name": "Oysters",
+   "where": "The Ordinary or Leon's Oyster Shop",
+   "cost_usd": 20
+  },
+  {
+   "name": "Biscuits",
+   "where": "Callie's Hot Little Biscuit",
+   "cost_usd": 6
+  },
+  {
+   "name": "Lowcountry boil",
+   "where": "Bowens Island",
+   "cost_usd": 25
+  }
+ ],
+ "getting_around": "From CHS, rideshare to downtown costs about $25-35. The peninsula is walkable; DASH shuttles are free. Use rideshare for the beaches and plantations.",
+ "airport_transfer_usd": 30,
+ "safety": "Charleston is generally safe for visitors; watch for pickpockets at the market and street flooding in storms. Heat and bugs in summer matter more than crime.",
+ "traveler_digest": {
+  "loved": [
+   "Charming architecture and food",
+   "Beautiful walkable streets",
+   "Close beaches"
+  ],
+  "complaints": [
+   "Expensive hotels",
+   "Heat and humidity in summer",
+   "Crowds in spring"
+  ],
+  "tips": [
+   "Book top restaurants a few weeks ahead",
+   "Visit plantations early",
+   "Check flood forecasts after rain"
+  ],
+  "skip": [
+   "Carriage tours in July heat",
+   "King Street chain stores",
+   "Peak spring weekends"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Historic walk, Rainbow Row, Battery, dinner",
+  "Day 2: Fort Sumter, City Market, King Street",
+  "Day 3: Plantation visit, then Folly Beach",
+  "Day 4: IAAM, Mount Pleasant waterfront, biscuits"
+ ]
+}

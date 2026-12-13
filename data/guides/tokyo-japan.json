@@ -1,0 +1,434 @@
+{
+ "slug": "tokyo-japan",
+ "updated": "2026-12",
+ "wiki_title": "Tokyo",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 50,
+   "lo_f": 36,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, dry, sunny; New Year closures"
+  },
+  {
+   "m": 2,
+   "hi_f": 52,
+   "lo_f": 37,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Coldest, clear, great deals"
+  },
+  {
+   "m": 3,
+   "hi_f": 57,
+   "lo_f": 42,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Early cherry blossoms; spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 68,
+   "lo_f": 52,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak sakura then Golden Week crush"
+  },
+  {
+   "m": 5,
+   "hi_f": 75,
+   "lo_f": 60,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant; Golden Week early May"
+  },
+  {
+   "m": 6,
+   "hi_f": 79,
+   "lo_f": 66,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy season; cheaper and quieter"
+  },
+  {
+   "m": 7,
+   "hi_f": 86,
+   "lo_f": 73,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and humid; summer holidays"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Very hot, humid; typhoon risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 82,
+   "lo_f": 70,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm; typhoon risk, calmer crowds"
+  },
+  {
+   "m": 10,
+   "hi_f": 72,
+   "lo_f": 60,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Comfortable, popular; fall events"
+  },
+  {
+   "m": 11,
+   "hi_f": 63,
+   "lo_f": 50,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Autumn leaves, mild; busy"
+  },
+  {
+   "m": 12,
+   "hi_f": 54,
+   "lo_f": 40,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, clear; illuminations, NYE closures"
+  }
+ ],
+ "when_to_go": "Late March to mid-April for cherry blossoms and late October to late November for fall colour are the best seasons, but also the priciest and busiest. Winter is dry, clear and cheap, while July and August are brutally hot and humid. Avoid Golden Week (late April to early May) and New Year's.",
+ "events": [
+  {
+   "name": "Cherry blossom season",
+   "month": 3,
+   "note": "Peak bloom typically late March to early April; flexible by a week"
+  },
+  {
+   "name": "Sanja Matsuri, Asakusa",
+   "month": 5,
+   "note": "Huge mikoshi festival around Senso-ji, third weekend of May"
+  },
+  {
+   "name": "Sumida River Fireworks",
+   "month": 7,
+   "note": "Late July; arrive hours early"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Sakura Hotel Jimbocho",
+   "area": "Jimbocho / Kanda",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    100
+   ],
+   "known_for": "Friendly, social budget hotel with private rooms and dorms near the bookshop district.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Toyoko Inn Tokyo Shinagawa Konan-guchi",
+   "area": "Shinagawa",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    65,
+    110
+   ],
+   "known_for": "Reliable chain business hotel with free breakfast, near the Shinagawa shinkansen station.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel Gracery Shinjuku",
+   "area": "Shinjuku",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    210
+   ],
+   "known_for": "The Godzilla-head hotel in Kabukicho; compact rooms, central location.",
+   "good_for": [
+    "nightlife",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Shinjuku Granbell Hotel",
+   "area": "Shinjuku",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    100,
+    180
+   ],
+   "known_for": "Stylish design hotel steps from Golden Gai.",
+   "good_for": [
+    "nightlife",
+    "value"
+   ]
+  },
+  {
+   "name": "Mitsui Garden Hotel Ginza Premier",
+   "area": "Ginza",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    280
+   ],
+   "known_for": "Polished hotel in a high-rise near Tsukiji Outer Market and Hamarikyu Gardens.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Imperial Hotel Tokyo",
+   "area": "Hibiya / Ginza",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    650
+   ],
+   "known_for": "Grand old hotel opposite the Imperial Palace with strong service.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Okura Tokyo",
+   "area": "Toranomon",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Elegant, quiet rebuilt classic with Japanese design touches and garden views.",
+   "good_for": [
+    "luxury",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Park Hyatt Tokyo",
+   "area": "Shinjuku",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    650,
+    1100
+   ],
+   "known_for": "Skyscraper hotel known from Lost in Translation, with views of Mt. Fuji on clear days.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "ANA",
+    "Japan Airlines",
+    "United",
+    "American"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via San Francisco or Houston",
+   "Delta via Minneapolis or Seattle",
+   "Air Canada via Toronto or Vancouver"
+  ],
+  "typical_duration_h": 14,
+  "cheapest_months": [
+   1,
+   2,
+   5,
+   6,
+   11
+  ],
+  "priciest_months": [
+   3,
+   4,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "Chicago to Tokyo is one of the best nonstop routes on the map; fares are lowest in early winter and early summer. Check Haneda and Narita; Haneda is much closer to town."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Tokyo's trains and subway are better than driving; a car is a burden.",
+  "per_day_usd": {
+   "economy": 65,
+   "midsize": 80,
+   "suv": 110,
+   "minivan": 140
+  },
+  "notes": "Drive on the left. A Japanese or international driving permit is required, and tolls and parking are costly. Only rent for Fuji, Hakone or rural regions.",
+  "alternatives": "JR Pass is rarely worth it; use IC cards (Suica or Pasmo), the Shinkansen, and local express trains."
+ },
+ "things_to_do": [
+  {
+   "name": "Senso-ji and Asakusa",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Go before 8 am to beat the crowds; Nakamise-dori shops open later."
+  },
+  {
+   "name": "Meiji Shrine",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Forested shrine near Harajuku; combine with Takeshita Street."
+  },
+  {
+   "name": "Shibuya Crossing and Scramble Square",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 1.5,
+   "tip": "Rooftop views at sunset; free vantage points in Starbucks and Mag's Park."
+  },
+  {
+   "name": "teamLab Planets or Borderless",
+   "type": "museum",
+   "cost_usd": 32,
+   "time_h": 2.5,
+   "tip": "Immersive digital art; book timed tickets ahead."
+  },
+  {
+   "name": "Tsukiji Outer Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Eat breakfast here; most stalls close by early afternoon."
+  },
+  {
+   "name": "Shinjuku Gyoen",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Great for hanami; closed Mondays in some seasons."
+  },
+  {
+   "name": "Akihabara and Nakano Broadway",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Anime, retro games and gadgets."
+  },
+  {
+   "name": "Yanaka and Ueno",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Old Tokyo atmosphere, temples and the Tokyo National Museum."
+  },
+  {
+   "name": "Hakone or Nikko day trip",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 10,
+   "tip": "Hot springs and views of Mt. Fuji; Odakyu Romancecar from Shinjuku."
+  },
+  {
+   "name": "Shimokitazawa",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Vintage shops and cafes."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Ramen",
+   "where": "Ichiran, Fuunji or Ginza Kagari",
+   "cost_usd": 10
+  },
+  {
+   "name": "Sushi",
+   "where": "Standing sushi bars in Tsukiji or conveyor-belt chains like Sushiro",
+   "cost_usd": 25
+  },
+  {
+   "name": "Tonkatsu",
+   "where": "Maisen Aoyama honten",
+   "cost_usd": 18
+  },
+  {
+   "name": "Convenience-store breakfast",
+   "where": "7-Eleven, Lawson, FamilyMart egg sandwiches",
+   "cost_usd": 5
+  },
+  {
+   "name": "Izakaya dinner",
+   "where": "Omoide Yokocho or Yurakucho under the tracks",
+   "cost_usd": 35
+  }
+ ],
+ "getting_around": "From Haneda, the Keikyu or Tokyo Monorail takes 15-30 minutes into the city for about $4-6. From Narita, the Skyliner takes 40 minutes for $20-25, and the Access Express and Narita Express are slightly cheaper or similar. Buy a Suica or Pasmo IC card and use trains for everything else.",
+ "airport_transfer_usd": 25,
+ "safety": "Among the safest big cities in the world. The main risks are drink-spiking and overcharging in Kabukicho and Roppongi touts, and getting lost on a late last train, which usually leaves you with an expensive taxi.",
+ "traveler_digest": {
+  "loved": [
+   "Food at every price point",
+   "Spotless, punctual transit",
+   "Extremely safe",
+   "Mix of old temples and neon"
+  ],
+  "complaints": [
+   "Peak-season crowds",
+   "Cash still needed in some places",
+   "Small hotel rooms",
+   "Hard to navigate Shinjuku Station"
+  ],
+  "tips": [
+   "Get a Suica or Pasmo in your phone wallet",
+   "Use luggage forwarding (takkyubin) for bags",
+   "Book popular restaurants and teamLab ahead",
+   "Eat where locals line up"
+  ],
+  "skip": [
+   "Robot Restaurant style tourist shows",
+   "Tourist-trap Shibuya cafes with long queues"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Asakusa, Senso-ji, Ueno Park, evening in Akihabara.",
+  "Day 2: Meiji Shrine, Harajuku, Shibuya sunset.",
+  "Day 3: Tsukiji, Ginza, Imperial Palace East Gardens, Shinjuku nightlife.",
+  "Day 4: Day trip to Hakone or Nikko.",
+  "Day 5: teamLab, Shimokitazawa, farewell izakaya."
+ ]
+}

@@ -1,0 +1,423 @@
+{
+ "slug": "st-kitts",
+ "updated": "2026-12",
+ "wiki_title": "Saint Kitts and Nevis",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 83,
+   "lo_f": 73,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, breezy, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 83,
+   "lo_f": 73,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak season, driest"
+  },
+  {
+   "m": 3,
+   "hi_f": 84,
+   "lo_f": 73,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and sunny, spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 85,
+   "lo_f": 74,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 2,
+   "note": "Easter crowds, still dry"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Quieter, prices drop"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Start of hurricane season, cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, some showers, low prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot and humid, cheap"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak hurricane risk, many closures"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak hurricane risk, cheapest"
+  },
+  {
+   "m": 11,
+   "hi_f": 86,
+   "lo_f": 75,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rain easing, shoulder season"
+  },
+  {
+   "m": 12,
+   "hi_f": 84,
+   "lo_f": 74,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak, book early"
+  }
+ ],
+ "when_to_go": "December to April is dry, sunny and busiest, with breezes that keep it comfortable. May to June offers lower rates and still-good weather. September and October are peak hurricane season and quiet.",
+ "events": [
+  {
+   "name": "St. Kitts Music Festival",
+   "month": 6,
+   "note": "Late June; big regional and international acts"
+  },
+  {
+   "name": "Sugar Mas Carnival",
+   "month": 12,
+   "note": "Late Dec-early Jan; parades and street parties"
+  },
+  {
+   "name": "Culturama (Nevis)",
+   "month": 7,
+   "note": "Late Jul-early Aug; Nevis festival"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Timothy Beach Resort",
+   "area": "Frigate Bay",
+   "tier": "budget",
+   "style": "apartment",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Casual beachfront suites on Frigate Bay near bars and restaurants.",
+   "good_for": [
+    "value",
+    "beach",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Ocean Terrace Inn",
+   "area": "Basseterre",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Hillside inn above Basseterre with a pool and harbor views.",
+   "good_for": [
+    "views",
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Royal St. Kitts Hotel",
+   "area": "Frigate Bay",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    200,
+    360
+   ],
+   "known_for": "Beachside resort with a pool and casual restaurants, near the golf course.",
+   "good_for": [
+    "pool",
+    "beach",
+    "families"
+   ]
+  },
+  {
+   "name": "St. Kitts Marriott Resort & The Royal Beach Casino",
+   "area": "Frigate Bay",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    280,
+    500
+   ],
+   "known_for": "Big resort with a casino, long pool and beach access.",
+   "good_for": [
+    "pool",
+    "families",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Koi Resort Saint Kitts",
+   "area": "Frigate Bay",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    350,
+    650
+   ],
+   "known_for": "Curio Collection resort with swim-up suites on a quiet stretch.",
+   "good_for": [
+    "couples",
+    "pool",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Park Hyatt St. Kitts",
+   "area": "Christophe Harbour",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    650,
+    1200
+   ],
+   "known_for": "Luxury resort on the southeast peninsula with marina and beaches.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Four Seasons Resort Nevis",
+   "area": "Pinney's Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    650,
+    1400
+   ],
+   "known_for": "Beachfront luxury on Nevis, reached by ferry or flight.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Belle Mont Farm",
+   "area": "Kittitian Hill",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    600,
+    1100
+   ],
+   "known_for": "Farm-to-table eco-luxury cottages on a hillside plantation.",
+   "good_for": [
+    "foodies",
+    "couples",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Charlotte",
+   "Delta via Atlanta",
+   "United via Newark"
+  ],
+  "typical_duration_h": 9.5,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "booking_tip": "No Chicago nonstops I can confirm. Direct flights to St. Kitts from the US are limited and often seasonal, so check; connecting through Miami, Charlotte or Atlanta is typical."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Basseterre and Frigate Bay are close; a car helps for the scenic drive around the island.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 60,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Drive on the left. A temporary local license (about US$24) is required. Roads are narrow with some sharp turns and livestock.",
+  "alternatives": "Taxi tours, minibuses, and ferry to Nevis."
+ },
+ "things_to_do": [
+  {
+   "name": "Brimstone Hill Fortress",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 2.5,
+   "tip": "UNESCO fortress with sweeping views to Saba and St. Eustatius."
+  },
+  {
+   "name": "St. Kitts Scenic Railway",
+   "type": "tour",
+   "cost_usd": 110,
+   "time_h": 3,
+   "tip": "Narrow-gauge sugar train with double-decker cars and commentary."
+  },
+  {
+   "name": "Mount Liamuiga hike",
+   "type": "outdoors",
+   "cost_usd": 70,
+   "time_h": 6,
+   "tip": "Strenuous volcanic crater hike; use a guide."
+  },
+  {
+   "name": "South Friar's Bay",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Popular beach with Shipwreck Bar and Carambola."
+  },
+  {
+   "name": "Basseterre Circus and Independence Square",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Britain-style clock tower and old church."
+  },
+  {
+   "name": "Romney Manor and Caribelle Batik",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 1,
+   "tip": "Botanical garden and batik workshop on a former estate."
+  },
+  {
+   "name": "Ferry to Nevis",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 8,
+   "tip": "45-minute ferry; rent a golf cart, visit Pinney's Beach."
+  },
+  {
+   "name": "Catamaran snorkel trip",
+   "type": "tour",
+   "cost_usd": 95,
+   "time_h": 4,
+   "tip": "Kittitian Seas or similar; snorkel off the southeast peninsula."
+  },
+  {
+   "name": "Dieppe Bay black sand beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Quiet black-volcanic-sand coast on the north."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Goat water stew",
+   "where": "Local restaurants in Basseterre",
+   "cost_usd": 12
+  },
+  {
+   "name": "Fried fish and johnny cakes",
+   "where": "Frigate Bay beach shacks",
+   "cost_usd": 14
+  },
+  {
+   "name": "Cane Spirit Rothschild rum",
+   "where": "Bars everywhere",
+   "cost_usd": 7
+  },
+  {
+   "name": "Grilled lobster",
+   "where": "Shipwreck Beach Bar, Friar's Bay",
+   "cost_usd": 35
+  }
+ ],
+ "getting_around": "From Robert L. Bradshaw airport it is about 10 minutes to Basseterre and 15-20 to Frigate Bay by taxi, around US$15-25. Minivan buses run the main road cheaply but are infrequent in the evening.",
+ "airport_transfer_usd": 20,
+ "safety": "St. Kitts has had crime issues outside tourist areas; stay in resort areas at night and don't leave valuables on beaches. Cruise-ship days make Basseterre busy.",
+ "traveler_digest": {
+  "loved": [
+   "Green mountains and uncrowded beaches",
+   "Brimstone Hill and the Scenic Railway",
+   "Friendly locals and good value compared with bigger islands",
+   "Easy hop to Nevis"
+  ],
+  "complaints": [
+   "Fewer flights from the US",
+   "Pricey food and taxis",
+   "Limited nightlife",
+   "Cruise days crowded Basseterre"
+  ],
+  "tips": [
+   "Take a half-day island tour",
+   "Visit Nevis for the day",
+   "Book the railway ahead",
+   "Pack sunscreen and hiking shoes"
+  ],
+  "skip": [
+   "Staying in Basseterre if you want a beach hotel",
+   "Shopping at cruise port"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Frigate Bay beach.",
+  "Day 2: Brimstone Hill and island tour.",
+  "Day 3: Scenic Railway or catamaran sail.",
+  "Day 4: Ferry to Nevis.",
+  "Day 5: South Friar's Bay beach day."
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "wiki_title": "Dublin",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 47,
+   "lo_f": 37,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, wet, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 48,
+   "lo_f": 37,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet, good rates"
+  },
+  {
+   "m": 3,
+   "hi_f": 51,
+   "lo_f": 38,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, St Patrick's spike"
+  },
+  {
+   "m": 4,
+   "hi_f": 55,
+   "lo_f": 40,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easter, mild showers"
+  },
+  {
+   "m": 5,
+   "hi_f": 60,
+   "lo_f": 44,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Longer days, fresh"
+  },
+  {
+   "m": 6,
+   "hi_f": 65,
+   "lo_f": 49,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Long days, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 68,
+   "lo_f": 52,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak season, festivals"
+  },
+  {
+   "m": 8,
+   "hi_f": 67,
+   "lo_f": 52,
+   "rain_days": 15,
+   "crowds": 3,
+   "price": 3,
+   "note": "Busy, high prices"
+  },
+  {
+   "m": 9,
+   "hi_f": 63,
+   "lo_f": 48,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, school back"
+  },
+  {
+   "m": 10,
+   "hi_f": 57,
+   "lo_f": 44,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, Halloween events"
+  },
+  {
+   "m": 11,
+   "hi_f": 51,
+   "lo_f": 40,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Gray, cheapest"
+  },
+  {
+   "m": 12,
+   "hi_f": 48,
+   "lo_f": 38,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Christmas lights, pricier"
+  }
+ ],
+ "when_to_go": "May-September has the longest days (light until 10pm in June) and the best chance of dry weather, but July-August are busy and pricey. Spring and early fall are good compromises, and winter is mild but wet with short days. St Patrick's weekend (mid-March) is a huge party with premium prices.",
+ "events": [
+  {
+   "name": "St Patrick's Festival",
+   "month": 3,
+   "note": "Parade and events around March 17; book far ahead"
+  },
+  {
+   "name": "Bloomsday",
+   "month": 6,
+   "note": "Joyce celebration on June 16"
+  },
+  {
+   "name": "Dublin Fringe Festival",
+   "month": 9,
+   "note": "Theatre and comedy across the city"
+  },
+  {
+   "name": "Halloween (Samhain)",
+   "month": 10,
+   "note": "Dublin's Bram Stoker festival and Halloween events"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Generator Dublin",
+   "area": "Smithfield",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    140
+   ],
+   "known_for": "Big, modern hostel with private rooms and a cafe-bar in Smithfield.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Abigail's Hostel",
+   "area": "Temple Bar",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    45,
+    130
+   ],
+   "known_for": "Small central hostel with private rooms near Temple Bar and Trinity.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Maldron Hotel Parnell Square",
+   "area": "North City",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Reliable chain hotel near the Garden of Remembrance and a short walk to O'Connell Street.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Brooks Hotel",
+   "area": "Dawson Street",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    190,
+    330
+   ],
+   "known_for": "Boutique hotel off Grafton Street with a cinema room and a bar.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Clarence",
+   "area": "Temple Bar",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    330,
+    620
+   ],
+   "known_for": "Riverside boutique hotel in Temple Bar, famously owned by U2.",
+   "good_for": [
+    "luxury",
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Merrion Hotel",
+   "area": "Merrion Street",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    850
+   ],
+   "known_for": "Georgian townhouse hotel facing Government Buildings, with a 2-Michelin-star restaurant.",
+   "good_for": [
+    "luxury",
+    "quiet",
+    "foodies"
+   ]
+  },
+  {
+   "name": "The Shelbourne",
+   "area": "St Stephen's Green",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    380,
+    700
+   ],
+   "known_for": "Grand Marriott hotel on St Stephen's Green, famed for its afternoon tea.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Aer Lingus",
+    "United (seasonal)",
+    "American (seasonal)"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Aer Lingus via Boston, JFK or Chicago",
+   "Delta via Boston or JFK",
+   "United via Newark"
+  ],
+  "typical_duration_h": 8,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "Aer Lingus runs ORD-DUB year-round, and other airlines add seasonal service; no nonstop from MDW or IND. You clear US immigration in Dublin, so you arrive home as a domestic passenger; allow extra time at the airport."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Dublin is compact with good public transport; only rent for a countryside leg.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 125
+  },
+  "notes": "Ireland drives on the left; steering wheels are on the right and manual cars are standard, so book automatics early. Many rural roads are narrow, and the M50 has tolls. Collision-damage cover is often required by rental firms; check your credit card policy.",
+  "alternatives": "Luas tram, DART train, buses, walking; Irish Rail and Bus Eireann to Galway, Kilkenny; guided tours to Cliffs of Moher and Wicklow."
+ },
+ "things_to_do": [
+  {
+   "name": "Guinness Storehouse",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Book timed tickets; the Gravity Bar view is the highlight."
+  },
+  {
+   "name": "Trinity College and Book of Kells",
+   "type": "museum",
+   "cost_usd": 22,
+   "time_h": 1.5,
+   "tip": "Go early or late; combine with the Long Room library."
+  },
+  {
+   "name": "Dublin Castle and Chester Beatty Library",
+   "type": "museum",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "The Chester Beatty is free and underrated."
+  },
+  {
+   "name": "Kilmainham Gaol",
+   "type": "museum",
+   "cost_usd": 9,
+   "time_h": 1.5,
+   "tip": "Book ahead; tours are popular and sell out."
+  },
+  {
+   "name": "Jameson Distillery Bow St",
+   "type": "tour",
+   "cost_usd": 30,
+   "time_h": 1.5,
+   "tip": "Tour and tasting; or try Teeling Distillery for fewer crowds."
+  },
+  {
+   "name": "Howth cliff walk",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "DART train to Howth; coastal paths and seafood afterward."
+  },
+  {
+   "name": "Live trad music session",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Try The Cobblestone, O'Donoghue's or Hughes' Bar; skip Temple Bar's tourist places."
+  },
+  {
+   "name": "Phoenix Park and Dublin Zoo",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Big green park with wild deer; zoo is optional."
+  },
+  {
+   "name": "Cliffs of Moher day trip",
+   "type": "daytrip",
+   "cost_usd": 75,
+   "time_h": 12,
+   "tip": "Long day by bus tour; pick a weekday and good weather."
+  },
+  {
+   "name": "Wicklow Mountains and Glendalough",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 8,
+   "tip": "Easy day trip from Dublin by tour or car."
+  },
+  {
+   "name": "St Patrick's Cathedral",
+   "type": "sight",
+   "cost_usd": 9,
+   "time_h": 1,
+   "tip": "Historic church with Jonathan Swift's tomb."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Full Irish breakfast",
+   "where": "The Rotunda or local cafes",
+   "cost_usd": 15
+  },
+  {
+   "name": "Fish and chips",
+   "where": "Leo Burdock",
+   "cost_usd": 12
+  },
+  {
+   "name": "Irish stew and seafood chowder",
+   "where": "The Brazen Head or Gallagher's Boxty House",
+   "cost_usd": 20
+  },
+  {
+   "name": "Boxty",
+   "where": "Gallagher's Boxty House",
+   "cost_usd": 18
+  },
+  {
+   "name": "Pint of Guinness",
+   "where": "Any pub, from about 6 to 8 euro",
+   "cost_usd": 7
+  }
+ ],
+ "getting_around": "Central Dublin is walkable; use buses and the Luas tram for longer hops. The Airlink 747 or Dublin Express bus from the airport to the center costs about 7 to 9 euro and takes about 35 minutes, and taxis are about 30 to 40 euro. The DART coastal train reaches Howth and Dun Laoghaire in about 30 minutes.",
+ "airport_transfer_usd": 10,
+ "safety": "Dublin is generally safe but has pickpockets in Temple Bar and on O'Connell Street, and some areas around Connolly Station and the north inner city feel rougher at night. Watch phones on bar tables and bag-snatchers on bikes.",
+ "traveler_digest": {
+  "loved": [
+   "Friendly locals and live music in pubs",
+   "Compact, walkable city",
+   "Easy day trips to Howth and Wicklow",
+   "Nonstop flights and US preclearance"
+  ],
+  "complaints": [
+   "Expensive hotels and meals",
+   "Rain and short winter days",
+   "Temple Bar is touristy and pricey",
+   "Homelessness and gritty areas in the center"
+  ],
+  "tips": [
+   "Book hotels early; prices are high",
+   "Stay in Smithfield or Ballsbridge for better value",
+   "Pre-book Guinness and Kilmainham",
+   "Drink in local pubs outside Temple Bar"
+  ],
+  "skip": [
+   "Temple Bar bars on weekends",
+   "Cliffs of Moher in one rushed day if time is short"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Trinity College, Grafton Street, St Stephen's Green, trad music in the evening.",
+  "Day 2: Guinness Storehouse, Kilmainham Gaol, Smithfield pubs.",
+  "Day 3: Howth cliff walk by DART and a seafood lunch.",
+  "Day 4: Wicklow and Glendalough or Cliffs of Moher day tour."
+ ],
+ "slug": "dublin-ireland",
+ "updated": "2026-12",
+ "threads": []
+}

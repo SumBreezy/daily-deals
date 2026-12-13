@@ -1,0 +1,415 @@
+{
+ "slug": "queenstown-new-zealand",
+ "updated": "2026-12",
+ "wiki_title": "Queenstown, New Zealand",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 69,
+   "lo_f": 48,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Long warm days, peak summer prices"
+  },
+  {
+   "m": 2,
+   "hi_f": 69,
+   "lo_f": 48,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and busy; hiking at its best"
+  },
+  {
+   "m": 3,
+   "hi_f": 64,
+   "lo_f": 45,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Autumn colours start, calmer"
+  },
+  {
+   "m": 4,
+   "hi_f": 57,
+   "lo_f": 40,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Golden autumn; Easter spike"
+  },
+  {
+   "m": 5,
+   "hi_f": 51,
+   "lo_f": 36,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet shoulder, ski season prep"
+  },
+  {
+   "m": 6,
+   "hi_f": 46,
+   "lo_f": 32,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Ski fields open late June"
+  },
+  {
+   "m": 7,
+   "hi_f": 45,
+   "lo_f": 31,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak ski season, snow, high rates"
+  },
+  {
+   "m": 8,
+   "hi_f": 49,
+   "lo_f": 33,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak ski season, still busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 54,
+   "lo_f": 36,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring thaw, lambs, lower rates"
+  },
+  {
+   "m": 10,
+   "hi_f": 59,
+   "lo_f": 40,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, changeable weather"
+  },
+  {
+   "m": 11,
+   "hi_f": 63,
+   "lo_f": 43,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Lupins and long evenings"
+  },
+  {
+   "m": 12,
+   "hi_f": 67,
+   "lo_f": 47,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Summer starts, Christmas rush"
+  }
+ ],
+ "when_to_go": "Dec to Mar is best for hiking, lake days and long evenings, but it is peak season so book flights and rooms months ahead. Mar to Apr gives autumn colour and thinner crowds, and Jul to Aug is the ski season. The seasons are flipped from Indiana, so pack for the opposite of home.",
+ "events": [
+  {
+   "name": "Queenstown Winter Festival",
+   "month": 6,
+   "note": "Ten days of events around the start of ski season"
+  },
+  {
+   "name": "Arrowtown Autumn Festival",
+   "month": 4,
+   "note": "Golden leaves, parades, live music"
+  },
+  {
+   "name": "Queenstown Marathon",
+   "month": 11,
+   "note": "Scenic race; accommodation fills up"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Nomads Queenstown",
+   "area": "Central",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    110
+   ],
+   "known_for": "Lively central hostel with private rooms as well as dorms.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Haka Lodge",
+   "area": "Central",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    40,
+    120
+   ],
+   "known_for": "Smaller, tidier hostel with private doubles close to the lake.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Mercure Queenstown Resort",
+   "area": "Frankton",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    260
+   ],
+   "known_for": "Chain resort with lake views, a few minutes from the airport.",
+   "good_for": [
+    "families",
+    "value"
+   ]
+  },
+  {
+   "name": "Sherwood Queenstown",
+   "area": "Fernhill",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    150,
+    280
+   ],
+   "known_for": "Eco-minded rooms with a restaurant and a good outdoor feel, a short drive from town.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hotel St Moritz Queenstown MGallery",
+   "area": "Central",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Apartment-style suites and lake views a few steps from the waterfront.",
+   "good_for": [
+    "couples",
+    "views",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Eichardt's Private Hotel",
+   "area": "Central",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    650,
+    1100
+   ],
+   "known_for": "Small lakefront luxury hotel in a historic building on the main waterfront.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Matakauri Lodge",
+   "area": "Outside town",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    900,
+    1700
+   ],
+   "known_for": "Clifftop lodge on Lake Wakatipu with big lake and mountain views.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air New Zealand via San Francisco or Los Angeles then Auckland",
+   "United via San Francisco then Auckland",
+   "Qantas via Los Angeles then Sydney/Auckland"
+  ],
+  "typical_duration_h": 26,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   7
+  ],
+  "booking_tip": "Queenstown is reached via Auckland, Christchurch or Sydney, so price the whole routing and check bag rules on the domestic leg. Flying into Christchurch and driving can cost less, but it is a long day."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Town is walkable, but Glenorchy, Arrowtown, Wanaka and the Milford road are far easier with your own wheels.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 65,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Drive on the left. A US license in English is generally accepted; carry an IDP anyway if unsure. Winter roads may need chains, and rental agencies supply them. Milford Road is long and can close from weather.",
+  "alternatives": "Shuttles and buses (Orbus), tour coaches to Milford Sound, taxis and rideshare in town."
+ },
+ "things_to_do": [
+  {
+   "name": "Milford Sound cruise (coach or fly-cruise)",
+   "type": "tour",
+   "cost_usd": 150,
+   "time_h": 12,
+   "tip": "Coach days are very long; fly-cruise options cost much more but save hours."
+  },
+  {
+   "name": "Skyline Gondola and Luge",
+   "type": "family",
+   "cost_usd": 65,
+   "time_h": 2.5,
+   "tip": "Go late for sunset views over the lake."
+  },
+  {
+   "name": "Kawarau Bridge bungy",
+   "type": "outdoors",
+   "cost_usd": 160,
+   "time_h": 1.5,
+   "tip": "Original commercial bungy; book a combo with Nevis or Shotover."
+  },
+  {
+   "name": "Shotover Jet",
+   "type": "tour",
+   "cost_usd": 130,
+   "time_h": 1,
+   "tip": "Fast jetboat ride through a canyon; dress warm."
+  },
+  {
+   "name": "Arrowtown day trip",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Historic gold-rush village, very pretty in autumn."
+  },
+  {
+   "name": "Glenorchy and Lord of the Rings scenery",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Scenic drive; tours exist but you can self-drive."
+  },
+  {
+   "name": "Ski the Remarkables or Coronet Peak",
+   "type": "outdoors",
+   "cost_usd": 110,
+   "time_h": 7,
+   "tip": "Lift tickets run roughly $100 to $130; book rentals early on weekends."
+  },
+  {
+   "name": "Wine tasting in Gibbston Valley",
+   "type": "food",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Cellar doors in an old gold-mining gorge; pinot noir is the star."
+  },
+  {
+   "name": "Ben Lomond or Queenstown Hill hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Ben Lomond is a full-day trek; Queenstown Hill is the easier sunset option."
+  },
+  {
+   "name": "Cruise on the TSS Earnslaw steamship",
+   "type": "tour",
+   "cost_usd": 70,
+   "time_h": 1.75,
+   "tip": "Historic coal-fired steamship across Lake Wakatipu."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fergburger",
+   "where": "Shotover St",
+   "cost_usd": 12
+  },
+  {
+   "name": "Fergbaker pies",
+   "where": "Next to Fergburger",
+   "cost_usd": 6
+  },
+  {
+   "name": "Rata or Botswana Butchery (special occasion)",
+   "where": "Town centre",
+   "cost_usd": 70
+  },
+  {
+   "name": "Amisfield Bistro",
+   "where": "Lake Hayes",
+   "cost_usd": 90
+  },
+  {
+   "name": "Joe's Garage coffee",
+   "where": "Searle Lane",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "The centre is compact and walkable. From ZQN to town, a taxi or rideshare is about $20 to $30 and a shuttle bus runs cheaper, often around $10. Orbus buses link Frankton, Arrowtown and the lakeside suburbs.",
+ "airport_transfer_usd": 25,
+ "safety": "Very safe; the main risks are adventure sports accidents and mountain weather. Check conditions before alpine hikes, and lock valuables out of sight in parked cars at trailheads, where break-ins happen.",
+ "traveler_digest": {
+  "loved": [
+   "Dramatic scenery around every corner",
+   "Easy to fill days with adventure activities",
+   "Milford Sound is unforgettable on a clear day",
+   "Great wine and food for a small town"
+  ],
+  "complaints": [
+   "Very high prices for food and activities",
+   "Flights are long and expensive from the US",
+   "Milford coach day is exhausting",
+   "Peak-season crowds and traffic"
+  ],
+  "tips": [
+   "Book Milford and big activities early",
+   "Plan for rain; the sounds are impressive in the wet too",
+   "Rent a car for Glenorchy and Arrowtown",
+   "Combine with Wanaka or Fiordland if time allows"
+  ],
+  "skip": [
+   "Overpriced tourist dinner spots on the main strip",
+   "Too many activities packed into a short stay"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, walk the lakefront, Fergburger, gondola at sunset.",
+  "Day 2: Milford Sound fly-cruise or full-day coach trip.",
+  "Day 3: Bungy or jet boat in the morning, wine tasting in Gibbston.",
+  "Day 4: Arrowtown and Glenorchy scenic drive.",
+  "Day 5: Hike Ben Lomond or ski, farewell dinner in town."
+ ]
+}

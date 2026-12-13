@@ -1,0 +1,414 @@
+{
+ "slug": "okinawa-japan",
+ "updated": "2026-12",
+ "wiki_title": "Okinawa",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 68,
+   "lo_f": 58,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, breezy; whale season begins"
+  },
+  {
+   "m": 2,
+   "hi_f": 68,
+   "lo_f": 58,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool; whale watching, cherry blossoms early"
+  },
+  {
+   "m": 3,
+   "hi_f": 71,
+   "lo_f": 61,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warming; spring break, some rain"
+  },
+  {
+   "m": 4,
+   "hi_f": 75,
+   "lo_f": 65,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm; beaches open, Golden Week soon"
+  },
+  {
+   "m": 5,
+   "hi_f": 80,
+   "lo_f": 70,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Rainy season starts; Golden Week busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 85,
+   "lo_f": 75,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy season till mid-June, then hot"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, sunny; peak beach"
+  },
+  {
+   "m": 8,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot; typhoon risk, peak crowds"
+  },
+  {
+   "m": 9,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Typhoon season; hot"
+  },
+  {
+   "m": 10,
+   "hi_f": 82,
+   "lo_f": 72,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Typhoons possible; warm"
+  },
+  {
+   "m": 11,
+   "hi_f": 76,
+   "lo_f": 66,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Pleasant, dry, great value"
+  },
+  {
+   "m": 12,
+   "hi_f": 70,
+   "lo_f": 60,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 2,
+   "note": "Cool; mild; New Year trips"
+  }
+ ],
+ "when_to_go": "April to June and October to November are the best mix of warm weather and manageable crowds, though the rainy season runs through mid-June. July and August are best for beaches and diving but hot and crowded, with typhoon risk from August to October. Winter is mild but cool for swimming.",
+ "events": [
+  {
+   "name": "Naha Tug-of-War",
+   "month": 10,
+   "note": "Giant rope tug-of-war on a main street, October"
+  },
+  {
+   "name": "Whale watching season",
+   "month": 1,
+   "note": "Humpback whales visit from January to March"
+  },
+  {
+   "name": "Eisa festivals",
+   "month": 8,
+   "note": "Ryukyuan drum dances around Obon in August"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Gracery Naha",
+   "area": "Naha, Kokusai-dori",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Modern business hotel in the center of Naha.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Toyoko Inn Naha Kokusai-dori Miebashi-eki",
+   "area": "Naha",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    50,
+    90
+   ],
+   "known_for": "Cheap, reliable chain hotel near the monorail.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel JAL City Naha",
+   "area": "Naha",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    180
+   ],
+   "known_for": "Central hotel on Kokusai-dori with a good breakfast.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "Hilton Okinawa Chatan Resort",
+   "area": "Chatan, American Village",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Beachfront resort with a pool and easy nightlife access.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "The Busena Terrace",
+   "area": "Nago",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    520
+   ],
+   "known_for": "Beachfront resort in the north near Churaumi Aquarium.",
+   "good_for": [
+    "beach",
+    "luxury",
+    "families"
+   ]
+  },
+  {
+   "name": "Halekulani Okinawa",
+   "area": "Onna",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    850
+   ],
+   "known_for": "Beachfront luxury resort on the west coast.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hoshinoya Okinawa",
+   "area": "Yomitan",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    800,
+    1400
+   ],
+   "known_for": "Villa-style resort inspired by Ryukyu design.",
+   "good_for": [
+    "luxury",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United or ANA via Tokyo then a domestic flight to Naha",
+   "JAL via Tokyo",
+   "Delta via Seoul or Tokyo"
+  ],
+  "typical_duration_h": 20,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "priciest_months": [
+   4,
+   5,
+   7,
+   8
+  ],
+  "booking_tip": "There is no nonstop from Chicago; connect via Tokyo Haneda and a 2.5 hour domestic flight to Naha. Book domestic Japan legs on the same ticket."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Outside Naha, public transport is thin; a rental car is the best way to see the Churaumi Aquarium and beaches.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 70,
+   "suv": 100,
+   "minivan": 135
+  },
+  "notes": "Drive on the left; an International Driving Permit is required (as of 2026, check the requirement for your date). Most rentals include a navigation system. Speed limits are low and roads can be congested around Naha.",
+  "alternatives": "Naha monorail (Yui Rail), buses, and taxis; day tours to the aquarium."
+ },
+ "things_to_do": [
+  {
+   "name": "Churaumi Aquarium",
+   "type": "family",
+   "cost_usd": 18,
+   "time_h": 3,
+   "tip": "Whale sharks; go in the afternoon to avoid the morning rush."
+  },
+  {
+   "name": "Shuri Castle area",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Main hall under reconstruction; walk the grounds and surrounding ruins."
+  },
+  {
+   "name": "Kokusai-dori and Makishi Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Street food and fresh fish upstairs eateries."
+  },
+  {
+   "name": "Cape Manza and Zanpa Cape",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Cliff views and lighthouse."
+  },
+  {
+   "name": "Kouri Island",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Drive across the long bridge; white sand."
+  },
+  {
+   "name": "Kerama Islands day trip",
+   "type": "beach",
+   "cost_usd": 100,
+   "time_h": 8,
+   "tip": "Ferry from Tomari port; clear water for snorkeling."
+  },
+  {
+   "name": "Okinawa World and Gyokusendo Cave",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Limestone cave and Eisa dance show."
+  },
+  {
+   "name": "American Village, Chatan",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Shops, Ferris wheel and sunset beach."
+  },
+  {
+   "name": "Himeyuri Peace Museum",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Moving WWII memorial."
+  },
+  {
+   "name": "Snorkeling at Blue Cave",
+   "type": "tour",
+   "cost_usd": 50,
+   "time_h": 3,
+   "tip": "Guided trips from Maeda Point."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Okinawa soba",
+   "where": "Local noodle shops, such as Shuri Soba",
+   "cost_usd": 7
+  },
+  {
+   "name": "Goya champuru",
+   "where": "Izakaya in Naha",
+   "cost_usd": 10
+  },
+  {
+   "name": "Taco rice",
+   "where": "Kin Town cafes",
+   "cost_usd": 8
+  },
+  {
+   "name": "Umibudo (sea grapes)",
+   "where": "Seafood izakaya",
+   "cost_usd": 8
+  },
+  {
+   "name": "Awamori",
+   "where": "Naha bars",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "Naha Airport is directly connected to the Yui Rail monorail, taking 15 minutes to Kokusai-dori for about $2. A taxi downtown is around $10-15. Outside Naha, you need a car or a tour.",
+ "airport_transfer_usd": 12,
+ "safety": "Very safe. Main risks are strong sun, jellyfish in summer, habu snakes in vegetation, and typhoons between August and October.",
+ "traveler_digest": {
+  "loved": [
+   "Beaches and clear water",
+   "Island food culture",
+   "Laid-back vibe",
+   "Easy Naha base"
+  ],
+  "complaints": [
+   "Long travel from the US",
+   "Typhoon cancellations",
+   "Limited public transport",
+   "Many beaches have no facilities"
+  ],
+  "tips": [
+   "Rent a car with an IDP",
+   "Book domestic flights on the same ticket",
+   "Check typhoon forecasts",
+   "Bring reef-safe sunscreen"
+  ],
+  "skip": [
+   "Peak August heat",
+   "Overbuilt resort beaches if you want quiet"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Naha: Kokusai-dori, Makishi Market, Shuri.",
+  "Day 2: Drive north: Cape Zanpa, Churaumi Aquarium, Kouri Island.",
+  "Day 3: Kerama Islands snorkeling.",
+  "Day 4: American Village, Okinawa World."
+ ]
+}

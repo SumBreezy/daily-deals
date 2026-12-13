@@ -1,0 +1,425 @@
+{
+ "slug": "budapest-hungary",
+ "updated": "2026-12",
+ "wiki_title": "Budapest",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 37,
+   "lo_f": 28,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, thermal baths shine"
+  },
+  {
+   "m": 2,
+   "hi_f": 42,
+   "lo_f": 30,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, low season"
+  },
+  {
+   "m": 3,
+   "hi_f": 52,
+   "lo_f": 37,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Chilly, spring starts"
+  },
+  {
+   "m": 4,
+   "hi_f": 63,
+   "lo_f": 45,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring flowers, mild"
+  },
+  {
+   "m": 5,
+   "hi_f": 72,
+   "lo_f": 53,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and lively"
+  },
+  {
+   "m": 6,
+   "hi_f": 78,
+   "lo_f": 59,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, long days"
+  },
+  {
+   "m": 7,
+   "hi_f": 82,
+   "lo_f": 62,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, party crowds"
+  },
+  {
+   "m": 8,
+   "hi_f": 82,
+   "lo_f": 61,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, Sziget festival crowds"
+  },
+  {
+   "m": 9,
+   "hi_f": 73,
+   "lo_f": 54,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm, wine harvest"
+  },
+  {
+   "m": 10,
+   "hi_f": 61,
+   "lo_f": 45,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, quieter"
+  },
+  {
+   "m": 11,
+   "hi_f": 47,
+   "lo_f": 38,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Gray and cold, markets begin"
+  },
+  {
+   "m": 12,
+   "hi_f": 39,
+   "lo_f": 31,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas markets, busy"
+  }
+ ],
+ "when_to_go": "May-June and September are best: warm, lively terraces and not too hot. Winter is cold but the thermal baths are most atmospheric. July-August can be sweltering and crowded with stag groups; early December is festive with Christmas markets.",
+ "events": [
+  {
+   "name": "Spring Festival",
+   "month": 3,
+   "note": "Concerts and theater, March-April"
+  },
+  {
+   "name": "Sziget Festival",
+   "month": 8,
+   "note": "Giant music festival on Obuda Island"
+  },
+  {
+   "name": "Christmas Markets",
+   "month": 12,
+   "note": "Vorosmarty Square and St. Stephen's Basilica; mid-Nov to Dec 30"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Maverick City Lodge",
+   "area": "District VII",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    40,
+    90
+   ],
+   "known_for": "Modern hostel-hotel in the Jewish Quarter with private rooms.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Wombat's City Hostel Budapest",
+   "area": "District VII",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    85
+   ],
+   "known_for": "Clean hostel near Keleti with bar and private rooms.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Continental Hotel Budapest",
+   "area": "District VII",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Modern hotel with a rooftop pool and a short walk to ruin bars.",
+   "good_for": [
+    "pool",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hotel Moments Budapest",
+   "area": "District VI",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Boutique hotel on Andrassy Avenue near the Opera.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Prestige Hotel Budapest",
+   "area": "District V",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    170,
+    280
+   ],
+   "known_for": "Small, elegant hotel near the Danube and Vaci Street.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Four Seasons Hotel Gresham Palace",
+   "area": "District V",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    420,
+    750
+   ],
+   "known_for": "Art Nouveau landmark on the Danube with chain bridge views.",
+   "good_for": [
+    "luxury",
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Anantara New York Palace Budapest",
+   "area": "District VII",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Ornate former insurance palace with the famed New York Cafe.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "Air France / KLM via Paris or Amsterdam",
+   "United via Frankfurt or Newark",
+   "Delta via Amsterdam or Paris"
+  ],
+  "typical_duration_h": 12,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "I could not confirm a Chicago-Budapest nonstop for 2026-27; LOT has run seasonal service in the past, so check Google Flights. Connections are usually cheapest via Europe."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Budapest is walkable with trams, metro and cheap Bolt rides; parking is difficult and tolls apply.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 65,
+   "minivan": 90
+  },
+  "notes": "Right-hand traffic. Zero alcohol tolerance for drivers. Motorway e-vignette required (buy online). Parking zones are paid on weekdays. Rent only for day trips to Lake Balaton or Szentendre.",
+  "alternatives": "Metro M1-M4, trams 2, 4, 6, buses; Bolt taxis; HEV trains to Szentendre and Eger."
+ },
+ "things_to_do": [
+  {
+   "name": "Szechenyi Thermal Bath",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Book online and bring flip-flops and towel; evenings are less crowded."
+  },
+  {
+   "name": "Hungarian Parliament Building tour",
+   "type": "sight",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Book ahead for English tours; EU citizens get discounts."
+  },
+  {
+   "name": "Buda Castle and Fisherman's Bastion",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 3,
+   "tip": "Fisherman's Bastion upper terraces charge a fee; the view from lower is free."
+  },
+  {
+   "name": "Danube night cruise",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 1,
+   "tip": "Drinks included versions are overpriced; a simple cruise is enough."
+  },
+  {
+   "name": "Ruin bars (Szimpla Kert)",
+   "type": "nightlife",
+   "cost_usd": 8,
+   "time_h": 2,
+   "tip": "Go early evening to see the weirdness without crowds."
+  },
+  {
+   "name": "Gellert Hill and Citadella",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Walk up for panoramic views; free."
+  },
+  {
+   "name": "Great Market Hall",
+   "type": "food",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Eat langos upstairs; go before 11am."
+  },
+  {
+   "name": "Gellert Baths or Rudas Baths",
+   "type": "museum",
+   "cost_usd": 32,
+   "time_h": 3,
+   "tip": "Rudas has a rooftop pool with views; weekend nights are mixed-gender."
+  },
+  {
+   "name": "House of Terror museum",
+   "type": "museum",
+   "cost_usd": 12,
+   "time_h": 1.5,
+   "tip": "Moving Soviet-era history; plan for an hour or more."
+  },
+  {
+   "name": "Day trip to Szentendre",
+   "type": "daytrip",
+   "cost_usd": 8,
+   "time_h": 5,
+   "tip": "HEV suburban train from Batthyany ter; artist village with museums."
+  },
+  {
+   "name": "Shoes on the Danube memorial",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Moving Holocaust memorial; walk with respect."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Langos",
+   "where": "Retro Langos Buffet or Great Market Hall",
+   "cost_usd": 5
+  },
+  {
+   "name": "Chicken paprikash",
+   "where": "Menza or Rosenstein",
+   "cost_usd": 13
+  },
+  {
+   "name": "Goulash soup",
+   "where": "Gundel or Kisharang",
+   "cost_usd": 9
+  },
+  {
+   "name": "Chimney cake (kurtoskalacs)",
+   "where": "Molnar's or Street stalls",
+   "cost_usd": 4
+  },
+  {
+   "name": "Dobos torte",
+   "where": "Gerbeaud",
+   "cost_usd": 8
+  },
+  {
+   "name": "Tokaji wine tasting",
+   "where": "Faust Wine Cellar or DiVino",
+   "cost_usd": 15
+  }
+ ],
+ "getting_around": "Metro, trams and buses are cheap; a 24-hour pass is about 6 USD. From BUD, take the 100E airport express bus to Deak ter (about 6 USD, 40 minutes) or Bolt/taxi (about 20-25 USD). Validate tickets at machines.",
+ "airport_transfer_usd": 22,
+ "safety": "Budapest is generally safe, but pickpockets operate on trams and in ruin bars; beware of drink-pricing scams in some clubs and taxi overcharging. Use Bolt or FoTaxi.",
+ "traveler_digest": {
+  "loved": [
+   "Thermal baths and affordable luxury",
+   "Dramatic architecture on the Danube",
+   "Great food at low prices",
+   "Lively nightlife"
+  ],
+  "complaints": [
+   "Ruin bars are crowded and loud",
+   "Some bars add hidden charges",
+   "Hot summers",
+   "Touristy restaurants near the main sights"
+  ],
+  "tips": [
+   "Decline euro conversion at ATMs and shops",
+   "Use Bolt for taxis",
+   "Buy bath tickets online",
+   "Visit Parliament early"
+  ],
+  "skip": [
+   "Overpriced Danube dinner cruises",
+   "Tourist traps on Vaci Street"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Buda Castle, Fisherman's Bastion, Chain Bridge, goulash lunch, Danube night cruise.",
+  "Day 2: Parliament tour, St. Stephen's Basilica, Great Market Hall, ruin bars.",
+  "Day 3: Szechenyi bath in the morning, House of Terror, Andrassy Avenue.",
+  "Day 4: Day trip to Szentendre or Gellert Hill and Rudas bath."
+ ]
+}

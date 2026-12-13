@@ -1,0 +1,460 @@
+{
+ "slug": "key-west-usa",
+ "updated": "2026-12",
+ "wiki_title": "Key West",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 75,
+   "lo_f": 65,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, dry, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 76,
+   "lo_f": 66,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, dry, peak"
+  },
+  {
+   "m": 3,
+   "hi_f": 79,
+   "lo_f": 69,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break, busy"
+  },
+  {
+   "m": 4,
+   "hi_f": 82,
+   "lo_f": 72,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, still busy"
+  },
+  {
+   "m": 5,
+   "hi_f": 85,
+   "lo_f": 76,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, hotter, deals"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 79,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot and humid, rainy"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 80,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, rainy, cheaper"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 80,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, storm risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 79,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane peak, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 85,
+   "lo_f": 76,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane season, quiet"
+  },
+  {
+   "m": 11,
+   "hi_f": 80,
+   "lo_f": 71,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, improving"
+  },
+  {
+   "m": 12,
+   "hi_f": 77,
+   "lo_f": 67,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, holiday crowds"
+  }
+ ],
+ "when_to_go": "December to May is best: warm, dry and breezy. Winter is high season; hurricane season runs June through November, with September-October the riskiest and cheapest. Summer is hot and humid but good for diving and deals.",
+ "events": [
+  {
+   "name": "Fantasy Fest",
+   "month": 10,
+   "note": "Late October costume festival; hotels book out"
+  },
+  {
+   "name": "Hemingway Days",
+   "month": 7,
+   "note": "Look-alike contest in July"
+  },
+  {
+   "name": "Key West Holiday Parade and lights",
+   "month": 12,
+   "note": "Seasonal celebrations"
+  },
+  {
+   "name": "Key West Songwriters Festival",
+   "month": 5,
+   "note": "Music festival in May"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Southernmost Beach Resort",
+   "area": "Old Town",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Beachfront resort on the southern end of Duval.",
+   "good_for": [
+    "beach",
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Gates Hotel",
+   "area": "Old Town",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Design-minded hotel in a historic setting.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Ocean Key Resort & Spa",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Waterfront resort at Sunset Pier.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Casa Marina Key West, Curio Collection",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    750
+   ],
+   "known_for": "Historic beachfront 1920s resort.",
+   "good_for": [
+    "luxury",
+    "beach"
+   ]
+  },
+  {
+   "name": "Santa Maria Suites",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    400,
+    650
+   ],
+   "known_for": "Spacious suites near Duval.",
+   "good_for": [
+    "luxury",
+    "families"
+   ]
+  },
+  {
+   "name": "Best Western Key Ambassador Resort Inn",
+   "area": "Old Town",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    330
+   ],
+   "known_for": "Value option near the ocean.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Seashell Motel & Hostel",
+   "area": "Old Town",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    60,
+    200
+   ],
+   "known_for": "Simple private rooms and dorms steps from Duval.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hyatt Centric Key West Resort & Spa",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Beachfront resort with spa.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Courtyard Key West Waterfront",
+   "area": "Old Town",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Waterfront chain hotel near Mallory Square.",
+   "good_for": [
+    "value",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American (seasonal)"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Charlotte",
+   "Delta via Atlanta",
+   "United via Houston"
+  ],
+  "typical_duration_h": 5.5,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "booking_tip": "Key West is expensive to reach; many travelers fly to Miami or Fort Lauderdale and drive 3.5 hours. The ORD nonstop is seasonal and I couldn't confirm it."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Old Town is small and bikeable, but if you drive from Miami you'll have a car for the Keys.",
+  "per_day_usd": {
+   "economy": 75,
+   "midsize": 90,
+   "suv": 120,
+   "minivan": 160
+  },
+  "notes": "Parking in Old Town is tough and costs $20-40/night. The Overseas Highway is one lane each way and slow. Check ferry or scooter rules.",
+  "alternatives": "Walk, bikes, scooters, Duval Loop buses, rideshare, ferry to Dry Tortugas."
+ },
+ "things_to_do": [
+  {
+   "name": "Mallory Square Sunset Celebration",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Daily street performers; arrive early."
+  },
+  {
+   "name": "Hemingway Home & Museum",
+   "type": "museum",
+   "cost_usd": 18,
+   "time_h": 1.5,
+   "tip": "Famous six-toed cats roam the grounds."
+  },
+  {
+   "name": "Dry Tortugas National Park",
+   "type": "daytrip",
+   "cost_usd": 220,
+   "time_h": 10,
+   "tip": "Ferry or seaplane; reserve far ahead."
+  },
+  {
+   "name": "Snorkel or dive trip",
+   "type": "outdoors",
+   "cost_usd": 70,
+   "time_h": 4,
+   "tip": "Reef trips to Looe Key or Sambo Reef."
+  },
+  {
+   "name": "Duval Street and bars",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Sloppy Joe's and Captain Tony's are the classics."
+  },
+  {
+   "name": "Key West Butterfly & Nature Conservatory",
+   "type": "family",
+   "cost_usd": 20,
+   "time_h": 1,
+   "tip": "Air-conditioned and relaxed."
+  },
+  {
+   "name": "Southernmost Point buoy",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Photo spot; go early."
+  },
+  {
+   "name": "Fort Zachary Taylor Historic State Park",
+   "type": "beach",
+   "cost_usd": 10,
+   "time_h": 3,
+   "tip": "Best natural beach in Key West."
+  },
+  {
+   "name": "Sunset sail",
+   "type": "tour",
+   "cost_usd": 70,
+   "time_h": 2,
+   "tip": "Catamaran or schooner trips with drinks."
+  },
+  {
+   "name": "Harry S. Truman Little White House",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 1,
+   "tip": "Presidential retreat tour."
+  },
+  {
+   "name": "Kayak the mangroves",
+   "type": "outdoors",
+   "cost_usd": 50,
+   "time_h": 2.5,
+   "tip": "Guided tours to Sugarloaf area."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Key lime pie",
+   "where": "Kermit's Key West Lime Shoppe",
+   "cost_usd": 8
+  },
+  {
+   "name": "Conch fritters",
+   "where": "Conch Republic Seafood Company",
+   "cost_usd": 14
+  },
+  {
+   "name": "Fresh fish",
+   "where": "Blue Heaven or Santiago's Bodega",
+   "cost_usd": 30
+  },
+  {
+   "name": "Cuban sandwich",
+   "where": "El Siboney or Sandy's Cafe",
+   "cost_usd": 12
+  },
+  {
+   "name": "Margaritaville drinks",
+   "where": "Duval Street",
+   "cost_usd": 12
+  },
+  {
+   "name": "Seafood dinner",
+   "where": "Louie's Backyard",
+   "cost_usd": 50
+  }
+ ],
+ "getting_around": "From EYW, taxis to Old Town cost about $15-20 for the short ride. Old Town is walkable; bikes and scooters are popular. Use Duval Loop buses and rideshare for farther areas.",
+ "airport_transfer_usd": 20,
+ "safety": "Key West is generally safe, but Duval Street nights get rowdy and pickpockets happen. Sun, heat and hurricanes are the main risks; check storm forecasts in season.",
+ "traveler_digest": {
+  "loved": [
+   "Sunsets and laid-back island vibe",
+   "Snorkeling and Dry Tortugas",
+   "Great seafood"
+  ],
+  "complaints": [
+   "Very high hotel prices",
+   "Crowded Duval Street",
+   "Few beaches"
+  ],
+  "tips": [
+   "Book Dry Tortugas early",
+   "Fly to Miami for savings if you don't mind driving",
+   "Use a bike"
+  ],
+  "skip": [
+   "Duval Street souvenir shops",
+   "Peak winter weekends",
+   "Fantasy Fest unless you like it wild"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Mallory Square sunset, dinner",
+  "Day 2: Hemingway Home, Truman house, Fort Zachary beach",
+  "Day 3: Snorkel trip or Dry Tortugas ferry",
+  "Day 4: Bike Old Town, kayak the mangroves, Duval nightlife"
+ ]
+}

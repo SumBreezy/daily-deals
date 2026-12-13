@@ -1,0 +1,422 @@
+{
+ "slug": "sarasota-usa",
+ "updated": "2026-12",
+ "wiki_title": "Sarasota, Florida",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 73,
+   "lo_f": 55,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and sunny, high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 75,
+   "lo_f": 57,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak season, mild"
+  },
+  {
+   "m": 3,
+   "hi_f": 78,
+   "lo_f": 61,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break, busy"
+  },
+  {
+   "m": 4,
+   "hi_f": 82,
+   "lo_f": 65,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 3,
+   "note": "Warm, last of high season"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 71,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, afternoon storms start"
+  },
+  {
+   "m": 6,
+   "hi_f": 90,
+   "lo_f": 75,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet season begins, cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 91,
+   "lo_f": 76,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, stormy, cheap"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, storms, hurricane risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak hurricane risk, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 85,
+   "lo_f": 70,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Storms ease"
+  },
+  {
+   "m": 11,
+   "hi_f": 79,
+   "lo_f": 63,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, beautiful, good value"
+  },
+  {
+   "m": 12,
+   "hi_f": 75,
+   "lo_f": 58,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday high season"
+  }
+ ],
+ "when_to_go": "February to April is classic Florida: warm, dry and busy and expensive. November and early December are a good shoulder season; May and early June can be hot but cheap. August and September are hot and stormy with hurricane risk.",
+ "events": [
+  {
+   "name": "Siesta Key Crystal Classic Sand Sculpting",
+   "month": 11,
+   "note": "Master sand sculptors work on the beach in November"
+  },
+  {
+   "name": "Sarasota Film Festival",
+   "month": 4,
+   "note": "Independent films in downtown Sarasota"
+  },
+  {
+   "name": "Sarasota Chalk Festival",
+   "month": 11,
+   "note": "Street art festival, check dates"
+  },
+  {
+   "name": "Sarasota Medieval Fair",
+   "month": 2,
+   "note": "Large themed fair in February"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Tropical Breeze Resort",
+   "area": "Siesta Key",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    250
+   ],
+   "known_for": "Simple, well-kept resort a short walk to Siesta Beach.",
+   "good_for": [
+    "value",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Best Western Plus Siesta Key Gateway",
+   "area": "Siesta Key",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Value stay on the way to the beach with free breakfast.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Hyatt Regency Sarasota",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    220,
+    360
+   ],
+   "known_for": "Waterfront downtown hotel with a pool and marina views, walkable to dining.",
+   "good_for": [
+    "walkable",
+    "views",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel Indigo Sarasota",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    200,
+    340
+   ],
+   "known_for": "Modern boutique close to Main Street's restaurants and theaters.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Lido Beach Resort",
+   "area": "Lido Key",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    230,
+    400
+   ],
+   "known_for": "Beachfront resort with a spa, restaurants and suites.",
+   "good_for": [
+    "beach",
+    "families"
+   ]
+  },
+  {
+   "name": "Art Ovation Hotel, Autograph Collection",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    260,
+    420
+   ],
+   "known_for": "Contemporary hotel with art, a rooftop pool and walkable downtown dining.",
+   "good_for": [
+    "couples",
+    "luxury"
+   ]
+  },
+  {
+   "name": "The Ritz-Carlton, Sarasota",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    850
+   ],
+   "known_for": "Luxury bayfront hotel with a beach club on Lido Key and a spa.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Charlotte",
+   "United via Newark"
+  ],
+  "typical_duration_h": 3.7,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   1,
+   2,
+   3,
+   12
+  ],
+  "booking_tip": "SRQ is small, so nonstops from Chicago are limited and seasonal. Check Tampa (TPA, about an hour north) and Fort Myers for more choices; for IND check Allegiant or Southwest options."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Siesta Key, Lido and downtown are fine by rideshare, but the barrier islands and attractions are spread out.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 60,
+   "suv": 85,
+   "minivan": 120
+  },
+  "notes": "Drive on the right; the Siesta Key drawbridge backs up in season. Beach parking is $5-10/hour. Ringling grounds charge $15-25. Avoid I-75 at rush hour.",
+  "alternatives": "Siesta Key free trolley; Sarasota County Area Transit buses; rideshare is easy."
+ },
+ "things_to_do": [
+  {
+   "name": "Siesta Key Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Famous quartz sand stays cool; free parking lots fill by 10 a.m. in season."
+  },
+  {
+   "name": "The Ringling Museum and Ca' d'Zan",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 4,
+   "tip": "Circus museum, art museum and bayfront mansion; allow half a day."
+  },
+  {
+   "name": "Marie Selby Botanical Gardens",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Orchids, bromeliads and bayfront gardens."
+  },
+  {
+   "name": "Mote Marine Laboratory & Aquarium",
+   "type": "family",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Sharks, manatees and sea-turtle rehab; good with kids."
+  },
+  {
+   "name": "St. Armands Circle",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Ring of shops and restaurants on Lido Key; walk it in the evening."
+  },
+  {
+   "name": "Lido Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Quieter and more local than Siesta, with a pool and picnic area."
+  },
+  {
+   "name": "Sarasota Jungle Gardens",
+   "type": "family",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Old-school gardens with flamingos and animal shows."
+  },
+  {
+   "name": "Myakka River State Park",
+   "type": "outdoors",
+   "cost_usd": 6,
+   "time_h": 3,
+   "tip": "Airboat tours, canoeing and big alligators about 30 minutes east."
+  },
+  {
+   "name": "Anna Maria Island day trip",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Old-Florida beaches and cafes about 30-40 minutes north; parking is limited."
+  },
+  {
+   "name": "Sarasota Farmers Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Saturday market downtown, a good place for breakfast and local produce."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh grouper",
+   "where": "Phillippi Creek Oyster Bar or Yoder's",
+   "cost_usd": 20
+  },
+  {
+   "name": "Key lime pie",
+   "where": "Yoder's Restaurant & Pie Shop (Amish)",
+   "cost_usd": 6
+  },
+  {
+   "name": "Italian dinner",
+   "where": "Cafe Gabbiano",
+   "cost_usd": 32
+  },
+  {
+   "name": "Waterfront seafood",
+   "where": "Ophelia's on the Bay or Lazy Lobster",
+   "cost_usd": 35
+  },
+  {
+   "name": "Beach bar",
+   "where": "Siesta Key Oyster Bar",
+   "cost_usd": 15
+  }
+ ],
+ "getting_around": "From SRQ, a rideshare to downtown Sarasota is $12-20 and 10 minutes; to Siesta Key about $25-35. Downtown is walkable, but you will want rideshares or a car for the beaches.",
+ "airport_transfer_usd": 20,
+ "safety": "Beach safety is the main issue: watch for rip currents and jellyfish, and respect red tide advisories. Car break-ins at beach lots happen, so keep valuables out of sight.",
+ "traveler_digest": {
+  "loved": [
+   "Powdery white-sand Siesta Key",
+   "Walkable downtown with strong arts and dining",
+   "Ringling grounds and gardens",
+   "Quieter than Miami or Orlando"
+  ],
+  "complaints": [
+   "Traffic and parking at the beaches in season",
+   "Red tide can spoil beach days",
+   "Summer heat and storms",
+   "Siesta Key bridge backs up"
+  ],
+  "tips": [
+   "Arrive at Siesta Beach early",
+   "Book winter lodging well ahead",
+   "Check the red tide forecast",
+   "Try Lido Beach for quieter sand"
+  ],
+  "skip": [
+   "Skip midday beach parking on weekends",
+   "Avoid August to September if you dislike storms"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Siesta Key Beach, sunset at Siesta Village",
+  "Day 2: Ringling Museum and gardens, St. Armands Circle dinner",
+  "Day 3: Mote Marine, Lido Beach, downtown dinner",
+  "Day 4: Anna Maria Island day trip"
+ ]
+}

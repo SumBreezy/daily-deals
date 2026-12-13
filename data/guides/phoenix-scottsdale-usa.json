@@ -1,0 +1,470 @@
+{
+ "slug": "phoenix-scottsdale-usa",
+ "updated": "2026-12",
+ "wiki_title": "Phoenix, Arizona",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 67,
+   "lo_f": 46,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 71,
+   "lo_f": 49,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, spring training starts"
+  },
+  {
+   "m": 3,
+   "hi_f": 77,
+   "lo_f": 54,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring training crowds and top prices"
+  },
+  {
+   "m": 4,
+   "hi_f": 85,
+   "lo_f": 61,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, dry, peak season"
+  },
+  {
+   "m": 5,
+   "hi_f": 95,
+   "lo_f": 70,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Getting hot, deals begin"
+  },
+  {
+   "m": 6,
+   "hi_f": 104,
+   "lo_f": 79,
+   "rain_days": 1,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, resort deals"
+  },
+  {
+   "m": 7,
+   "hi_f": 106,
+   "lo_f": 84,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot monsoon, cheapest"
+  },
+  {
+   "m": 8,
+   "hi_f": 104,
+   "lo_f": 83,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot monsoon, cheapest"
+  },
+  {
+   "m": 9,
+   "hi_f": 100,
+   "lo_f": 77,
+   "rain_days": 3,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, prices start rising"
+  },
+  {
+   "m": 10,
+   "hi_f": 90,
+   "lo_f": 66,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant again"
+  },
+  {
+   "m": 11,
+   "hi_f": 77,
+   "lo_f": 53,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, great weather"
+  },
+  {
+   "m": 12,
+   "hi_f": 67,
+   "lo_f": 46,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild holidays, high prices"
+  }
+ ],
+ "when_to_go": "Go November through April, when days are warm, dry and sunny. March is spring training baseball and the priciest. June through September is dangerously hot (often 105-115F), though resort rates drop sharply.",
+ "events": [
+  {
+   "name": "Spring Training (Cactus League)",
+   "month": 3,
+   "note": "MLB teams train in the Valley; March is packed"
+  },
+  {
+   "name": "Waste Management Phoenix Open",
+   "month": 2,
+   "note": "Golf tournament in Scottsdale; prices spike"
+  },
+  {
+   "name": "Barrett-Jackson Auction",
+   "month": 1,
+   "note": "Huge collector car auction at WestWorld in Scottsdale"
+  },
+  {
+   "name": "Scottsdale Arts Festival",
+   "month": 3,
+   "note": "Free outdoor art festival in March"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Phoenician",
+   "area": "Scottsdale",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    650
+   ],
+   "known_for": "Luxury resort at the base of Camelback Mountain with multiple pools.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "couples"
+   ]
+  },
+  {
+   "name": "Four Seasons Resort Scottsdale at Troon North",
+   "area": "Scottsdale",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Quiet desert resort with golf and spa.",
+   "good_for": [
+    "luxury",
+    "quiet",
+    "views"
+   ]
+  },
+  {
+   "name": "Arizona Biltmore",
+   "area": "Phoenix",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Frank Lloyd Wright-influenced 1929 resort in Biltmore.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Valley Ho",
+   "area": "Old Town Scottsdale",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    220,
+    400
+   ],
+   "known_for": "Mid-century modern hotel with a pool scene, walkable to Old Town.",
+   "good_for": [
+    "couples",
+    "nightlife",
+    "pool"
+   ]
+  },
+  {
+   "name": "Andaz Scottsdale Resort & Bungalows",
+   "area": "Scottsdale",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    560
+   ],
+   "known_for": "Stylish Hyatt resort with bungalows and pools.",
+   "good_for": [
+    "pool",
+    "couples"
+   ]
+  },
+  {
+   "name": "Sheraton Phoenix Downtown",
+   "area": "Downtown Phoenix",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    260
+   ],
+   "known_for": "Large hotel next to the convention center and Chase Field.",
+   "good_for": [
+    "business",
+    "value"
+   ]
+  },
+  {
+   "name": "Embassy Suites by Hilton Scottsdale Resort",
+   "area": "Scottsdale",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    300
+   ],
+   "known_for": "Suites with free breakfast and pool, good for families.",
+   "good_for": [
+    "families",
+    "pool",
+    "value"
+   ]
+  },
+  {
+   "name": "Hampton Inn & Suites Phoenix Downtown",
+   "area": "Downtown Phoenix",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    200
+   ],
+   "known_for": "Reliable budget choice with free breakfast.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel San Carlos",
+   "area": "Downtown Phoenix",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Historic 1928 downtown hotel with a small pool.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Southwest"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "American",
+    "Southwest"
+   ]
+  },
+  "common_connections": [
+   "Delta via Atlanta or Minneapolis",
+   "American via Dallas",
+   "United via Denver"
+  ],
+  "typical_duration_h": 4.0,
+  "cheapest_months": [
+   7,
+   8,
+   9,
+   5
+  ],
+  "priciest_months": [
+   2,
+   3,
+   4,
+   12
+  ],
+  "booking_tip": "Southwest from Midway is often cheap; I'm not fully certain about the IND nonstops, so check. Book early for March."
+ },
+ "car": {
+  "needed": "essential",
+  "why": "The Valley of the Sun is huge and transit is limited; you need a car for Sedona, hikes and restaurants.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Resorts often charge parking fees; downtown Phoenix lots charge too. Summer heat can kill car batteries; never leave kids or pets in a car. Sedona is about 2 hours north, with traffic on weekends; red rock parking needs a Red Rock Pass.",
+  "alternatives": "Valley Metro light rail connects the airport sky train, Tempe and downtown; rideshare for Scottsdale."
+ },
+ "things_to_do": [
+  {
+   "name": "Desert Botanical Garden",
+   "type": "sight",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Go early or at sunset; has concerts in winter."
+  },
+  {
+   "name": "Camelback Mountain Echo Canyon Trail",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Steep and hot; start at sunrise and carry plenty of water."
+  },
+  {
+   "name": "Sedona day trip",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 9,
+   "tip": "Two hours north; stop at Slide Rock, Cathedral Rock and Chapel of the Holy Cross."
+  },
+  {
+   "name": "Old Town Scottsdale",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Galleries, bars and Western shops; ArtWalk on Thursdays."
+  },
+  {
+   "name": "Heard Museum",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Excellent Native American art museum."
+  },
+  {
+   "name": "Musical Instrument Museum",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Surprising and fun, with global instrument exhibits."
+  },
+  {
+   "name": "Spring training game",
+   "type": "show",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Cactus League games; get tickets early in March."
+  },
+  {
+   "name": "Taliesin West",
+   "type": "sight",
+   "cost_usd": 40,
+   "time_h": 2,
+   "tip": "Frank Lloyd Wright's winter home and school."
+  },
+  {
+   "name": "Hot air balloon ride",
+   "type": "tour",
+   "cost_usd": 250,
+   "time_h": 3,
+   "tip": "Sunrise rides over the Sonoran Desert, book ahead."
+  },
+  {
+   "name": "Papago Park and Hole in the Rock",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Easy red-rock views near the zoo and Botanical Garden."
+  },
+  {
+   "name": "Phoenix Zoo",
+   "type": "family",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Go in the morning in warm months."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Sonoran hot dog",
+   "where": "El Güero Canelo",
+   "cost_usd": 6
+  },
+  {
+   "name": "Mexican food",
+   "where": "Barrio Cafe or Los Dos Molinos",
+   "cost_usd": 16
+  },
+  {
+   "name": "Chimichanga",
+   "where": "Macayo's or El Charro",
+   "cost_usd": 15
+  },
+  {
+   "name": "Navajo taco and fry bread",
+   "where": "Fry bread house or Old Town spots",
+   "cost_usd": 10
+  },
+  {
+   "name": "Prickly pear margarita",
+   "where": "Old Town cantinas",
+   "cost_usd": 12
+  },
+  {
+   "name": "Steak and Western",
+   "where": "Pinnacle Peak Patio or Mastro's",
+   "cost_usd": 50
+  }
+ ],
+ "getting_around": "From PHX, the free Sky Train connects to the Valley Metro light rail; a rideshare to Old Town Scottsdale is about $25-35. Light rail goes through downtown and Tempe, but Scottsdale needs rideshare or a car.",
+ "airport_transfer_usd": 30,
+ "safety": "Heat is the real danger: summer hikes without enough water cause rescues every year. Watch for rattlesnakes on trails in warm months and avoid hiking midday.",
+ "traveler_digest": {
+  "loved": [
+   "Reliable winter sunshine and resort pools",
+   "Sedona red rocks",
+   "Great Mexican food"
+  ],
+  "complaints": [
+   "Scorching summer heat",
+   "Sprawl and long drives",
+   "High resort fees"
+  ],
+  "tips": [
+   "Hike before 8 am",
+   "Budget for resort fees ($30-60 a night)",
+   "Book Sedona parking or shuttles"
+  ],
+  "skip": [
+   "Summer visits unless poolside only",
+   "Busy Old Town bars on spring break nights",
+   "Midday hikes"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Old Town Scottsdale walk, dinner and drinks",
+  "Day 2: Sunrise Camelback hike, Desert Botanical Garden, spring training game or pool",
+  "Day 3: Sedona day trip with hikes and lunch",
+  "Day 4: Heard Museum, Tempe Mill Avenue, sunset at Papago Park"
+ ]
+}

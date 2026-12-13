@@ -1,0 +1,418 @@
+{
+ "slug": "fiji",
+ "updated": "2026-12",
+ "wiki_title": "Fiji",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, humid, cyclone season"
+  },
+  {
+   "m": 2,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 1,
+   "note": "Wettest; deals but storm risk"
+  },
+  {
+   "m": 3,
+   "hi_f": 87,
+   "lo_f": 75,
+   "rain_days": 19,
+   "crowds": 2,
+   "price": 1,
+   "note": "Humid, still wet, low prices"
+  },
+  {
+   "m": 4,
+   "hi_f": 86,
+   "lo_f": 74,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easing rain, school holidays"
+  },
+  {
+   "m": 5,
+   "hi_f": 84,
+   "lo_f": 72,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Drier season begins"
+  },
+  {
+   "m": 6,
+   "hi_f": 82,
+   "lo_f": 70,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, cooler, getting busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 81,
+   "lo_f": 69,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry season peak, Aussie holidays"
+  },
+  {
+   "m": 8,
+   "hi_f": 81,
+   "lo_f": 69,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and busy, best weather"
+  },
+  {
+   "m": 9,
+   "hi_f": 82,
+   "lo_f": 70,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Sunny, calm seas, strong demand"
+  },
+  {
+   "m": 10,
+   "hi_f": 83,
+   "lo_f": 71,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, fewer crowds, good value"
+  },
+  {
+   "m": 11,
+   "hi_f": 85,
+   "lo_f": 73,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and building toward summer"
+  },
+  {
+   "m": 12,
+   "hi_f": 86,
+   "lo_f": 75,
+   "rain_days": 16,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas peak, sudden showers"
+  }
+ ],
+ "when_to_go": "May to October is the dry, cooler season with the best weather for the islands, and it is also the busier time. Nov to Apr is hot, humid and wet with cyclone risk, but resorts discount heavily. Fiji is a long haul from Chicago, so build in extra days.",
+ "events": [
+  {
+   "name": "Fiji Day",
+   "month": 10,
+   "note": "National holiday; some closures, village events"
+  },
+  {
+   "name": "Hibiscus Festival (Suva)",
+   "month": 8,
+   "note": "Week of parades and a pageant in the capital"
+  },
+  {
+   "name": "Diwali",
+   "month": 11,
+   "note": "Festival of lights celebrated by Fiji's large Indian community"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Smugglers Cove Beach Resort",
+   "area": "Nadi",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    70,
+    160
+   ],
+   "known_for": "Budget beachfront stay and dorm option in Nadi with a bar and pool.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Tokatoka Resort Hotel",
+   "area": "Nadi",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    150
+   ],
+   "known_for": "Simple resort-style rooms near the airport with a pool.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Sheraton Fiji Golf & Beach Resort",
+   "area": "Denarau",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Long-time Denarau resort with several pools and an easy-going vibe.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Hilton Fiji Beach Resort and Spa",
+   "area": "Denarau",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    280,
+    450
+   ],
+   "known_for": "Family-friendly resort on Denarau with a big pool and kids' club.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Musket Cove Island Resort",
+   "area": "Mamanuca",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    220,
+    400
+   ],
+   "known_for": "Easygoing island resort with bures and a marina, a short boat ride from Denarau.",
+   "good_for": [
+    "couples",
+    "beach",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Six Senses Fiji",
+   "area": "Malolo Island",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    950,
+    1800
+   ],
+   "known_for": "High-end villa resort known for sustainability and a strong spa.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Likuliku Lagoon Resort",
+   "area": "Malolo Island",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    1100,
+    2200
+   ],
+   "known_for": "Fiji's first overwater bures, adults-focused and romantic.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Fiji Airways via Los Angeles or San Francisco",
+   "Delta via Los Angeles (Fiji Airways codeshare)",
+   "United via San Francisco or Los Angeles"
+  ],
+  "typical_duration_h": 22,
+  "cheapest_months": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "priciest_months": [
+   7,
+   8,
+   12,
+   1
+  ],
+  "booking_tip": "Fiji has no direct service from Chicago, so build the trip through LAX or SFO, where Fiji Airways flies nonstop to Nadi. Fiji Airways stopovers are common on Australia or New Zealand trips."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Resorts and transfers handle most trips; a car helps only for Viti Levu's Coral Coast and sights.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 60,
+   "suv": 85,
+   "minivan": 120
+  },
+  "notes": "Drive on the left. A US license is accepted for tourist visits. Roads outside Nadi can be rough, with speed bumps and animals, and night driving is not recommended. Island resorts have no cars.",
+  "alternatives": "Resort shuttles, taxis (agree fare first), local buses, boat transfers like South Sea Cruises to the Mamanucas and Yasawas."
+ },
+ "things_to_do": [
+  {
+   "name": "Mamanuca island hopping",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 7,
+   "tip": "Day cruises from Denarau Marina; compare operators and bring reef-safe sunscreen."
+  },
+  {
+   "name": "Cloud 9 floating bar",
+   "type": "nightlife",
+   "cost_usd": 120,
+   "time_h": 4,
+   "tip": "Pontoon bar and pizza in the lagoon; day packages include the boat."
+  },
+  {
+   "name": "Snorkel with manta rays in the Yasawas (seasonal)",
+   "type": "tour",
+   "cost_usd": 120,
+   "time_h": 6,
+   "tip": "Manta season is roughly May to October; a few resorts there run trips."
+  },
+  {
+   "name": "Sabeto Mud Pool and hot springs",
+   "type": "family",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Muddy fun with a hot spring soak; combine with Garden of the Sleeping Giant."
+  },
+  {
+   "name": "Garden of the Sleeping Giant",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Large orchid garden near Nadi; quick stop in the morning."
+  },
+  {
+   "name": "Kava ceremony in a village",
+   "type": "tour",
+   "cost_usd": 40,
+   "time_h": 3,
+   "tip": "Go with a guided village visit and bring a gift of kava root."
+  },
+  {
+   "name": "Sri Siva Subramaniya Swami Temple",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "Largest Hindu temple in the southern hemisphere; dress modestly."
+  },
+  {
+   "name": "Snorkel at Castaway Island or Malolo",
+   "type": "beach",
+   "cost_usd": 50,
+   "time_h": 5,
+   "tip": "Excellent reef snorkelling on a day trip."
+  },
+  {
+   "name": "Coral Coast Sigatoka Sand Dunes",
+   "type": "outdoors",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Guided walk on ancient dunes; combine with Coral Coast beaches."
+  },
+  {
+   "name": "Denarau Island shops and marina",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Easy evening dinner and shopping near the resorts."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Kokoda (Fijian ceviche)",
+   "where": "Most resorts and restaurants",
+   "cost_usd": 12
+  },
+  {
+   "name": "Lovo feast",
+   "where": "Resort night or village",
+   "cost_usd": 50
+  },
+  {
+   "name": "Nadi Town Indian curries",
+   "where": "Local cafes",
+   "cost_usd": 8
+  },
+  {
+   "name": "Seafood at Port Denarau",
+   "where": "Marina restaurants",
+   "cost_usd": 30
+  },
+  {
+   "name": "Grilled fish at a roadside stand",
+   "where": "Coral Coast",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "Nadi Airport is about 20 minutes from Denarau. Resort transfers typically cost $20 to $40 per vehicle and taxis are similar if you agree the fare first. Boat transfers run from Denarau Marina to the island resorts.",
+ "airport_transfer_usd": 30,
+ "safety": "Generally safe for tourists; petty theft from beaches and unattended bags happens, so use your room safe. Watch for aggressive sellers in Nadi and settle taxi fares up front. Cyclone season is Nov to Apr, so check forecasts.",
+ "traveler_digest": {
+  "loved": [
+   "Genuinely friendly locals and the Bula spirit",
+   "Easy resort holiday with good snorkelling",
+   "Great value compared with Tahiti or the Maldives",
+   "Kid-friendly resorts"
+  ],
+  "complaints": [
+   "Long, expensive flights from the Midwest",
+   "Mainland Nadi is not scenic",
+   "Rainy season can wipe out beach days",
+   "Island transfers can be rough in wet weather"
+  ],
+  "tips": [
+   "Pick an island resort for the best beaches",
+   "Book boat transfers ahead",
+   "Bring reef-safe sunscreen and cash for villages",
+   "Consider a stopover on an Australia trip"
+  ],
+  "skip": [
+   "Spending more than a night on the Nadi mainland",
+   "Cheap overcrowded day cruises"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive Nadi, transfer to Denarau, relax by the pool.",
+  "Day 2: Mamanuca day cruise with snorkelling and lunch.",
+  "Day 3: Sabeto mud pools and Sleeping Giant gardens.",
+  "Day 4: Village visit and kava ceremony, Coral Coast beach.",
+  "Day 5: Transfer to an island resort for beach days, then snorkel, sunset sail, farewell dinner."
+ ]
+}

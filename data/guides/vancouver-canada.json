@@ -1,0 +1,430 @@
+{
+ "slug": "vancouver-canada",
+ "updated": "2026-12",
+ "wiki_title": "Vancouver",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 47,
+   "lo_f": 37,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Grey, wet; cheap rooms, Whistler ski season"
+  },
+  {
+   "m": 2,
+   "hi_f": 50,
+   "lo_f": 38,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Drizzly; early cherry blossoms start"
+  },
+  {
+   "m": 3,
+   "hi_f": 54,
+   "lo_f": 40,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 2,
+   "note": "Showery, quiet, blossoms peaking late"
+  },
+  {
+   "m": 4,
+   "hi_f": 59,
+   "lo_f": 43,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring flowers; shoulder-season rates"
+  },
+  {
+   "m": 5,
+   "hi_f": 65,
+   "lo_f": 48,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Longer days, fewer rain days"
+  },
+  {
+   "m": 6,
+   "hi_f": 69,
+   "lo_f": 53,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak season begins; sunny"
+  },
+  {
+   "m": 7,
+   "hi_f": 74,
+   "lo_f": 56,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Driest, warmest; book early"
+  },
+  {
+   "m": 8,
+   "hi_f": 74,
+   "lo_f": 56,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and busy; wildfire smoke possible"
+  },
+  {
+   "m": 9,
+   "hi_f": 68,
+   "lo_f": 52,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, fewer crowds, great light"
+  },
+  {
+   "m": 10,
+   "hi_f": 59,
+   "lo_f": 46,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rain returns; fall colours in parks"
+  },
+  {
+   "m": 11,
+   "hi_f": 51,
+   "lo_f": 41,
+   "rain_days": 20,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet and dark; best hotel deals"
+  },
+  {
+   "m": 12,
+   "hi_f": 46,
+   "lo_f": 37,
+   "rain_days": 20,
+   "crowds": 2,
+   "price": 2,
+   "note": "Festive lights; ski crowds, pricey"
+  }
+ ],
+ "when_to_go": "Late June through September is the sweet spot: dry, long days, mountains clear. May and early October are cheaper and still pleasant, if you pack a rain jacket. November to February is grey and wet, though that is when Whistler skiing and the best hotel deals happen.",
+ "events": [
+  {
+   "name": "Vancouver Cherry Blossom Festival",
+   "month": 4,
+   "note": "Blossoms along streets and Stanley Park; dates shift with the weather"
+  },
+  {
+   "name": "Celebration of Light fireworks",
+   "month": 7,
+   "note": "Multi-night fireworks over English Bay; hotels sell out"
+  },
+  {
+   "name": "Vancouver International Film Festival",
+   "month": 10,
+   "note": "Ten days of screenings downtown"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "YWCA Hotel Vancouver",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    130,
+    200
+   ],
+   "known_for": "Clean, simple private rooms near Library Square with a city-centre location that beats most budget options.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Sandman Hotel Vancouver City Centre",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    210
+   ],
+   "known_for": "No-frills Canadian chain with a rooftop-ish bar scene and easy access to Granville Street.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Listel Hotel Vancouver",
+   "area": "West End / Robson",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    200,
+    320
+   ],
+   "known_for": "Boutique hotel with art-filled rooms between Robson Street and Davie Village, a short walk to English Bay.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Moxy Vancouver Downtown",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    200,
+    300
+   ],
+   "known_for": "Playful, modern and social, good for younger travelers wanting a central base without a hefty bill.",
+   "good_for": [
+    "nightlife",
+    "value"
+   ]
+  },
+  {
+   "name": "Sheraton Vancouver Wall Centre",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    230,
+    340
+   ],
+   "known_for": "Two tall towers with big rooms and harbour or mountain views, close to shopping and the Seawall.",
+   "good_for": [
+    "views",
+    "business"
+   ]
+  },
+  {
+   "name": "Fairmont Hotel Vancouver",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    560
+   ],
+   "known_for": "The copper-roofed 1939 landmark; classic service and a central location.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Fairmont Pacific Rim",
+   "area": "Coal Harbour",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    450,
+    720
+   ],
+   "known_for": "Waterfront luxury tower with a spa and views of the harbour and the North Shore mountains.",
+   "good_for": [
+    "luxury",
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Rosewood Hotel Georgia",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    700
+   ],
+   "known_for": "Restored 1927 hotel with an elegant, calm feel and the Hawksworth restaurant.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Air Canada",
+    "United"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air Canada via Toronto",
+   "United via Denver or San Francisco",
+   "Delta via Minneapolis or Seattle"
+  ],
+  "typical_duration_h": 4.5,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "Fares from Chicago are usually cheapest in winter and shoulder months; aim for midweek flying. Nonstops run about 4 hours; connections from Indianapolis typically add 2-3 hours."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Downtown and the Seawall are walkable and transit is good, but a car helps for Whistler, Squamish and the Fraser Valley.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 70,
+   "suv": 100,
+   "minivan": 140
+  },
+  "notes": "Drive on the right; US licenses are fine. Downtown parking is $3-7 an hour and hotels charge $35-60 a night. Sea-to-Sky Highway can need winter tires or chains in cold months. Check your insurance for Canada.",
+  "alternatives": "SkyTrain, buses, SeaBus, Compass Card, bike-share, and Whistler shuttle buses (about $40-65 each way)."
+ },
+ "things_to_do": [
+  {
+   "name": "Stanley Park Seawall",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Rent a bike at Denman St (about $10 an hour) and ride the 6 mile loop counter-clockwise."
+  },
+  {
+   "name": "Granville Island Public Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Arrive before noon on weekdays to avoid the crowds; take the False Creek ferry across."
+  },
+  {
+   "name": "Capilano Suspension Bridge Park",
+   "type": "sight",
+   "cost_usd": 70,
+   "time_h": 2.5,
+   "tip": "Pricey but scenic; Lynn Canyon Park nearby has a free suspension bridge."
+  },
+  {
+   "name": "Grouse Mountain Skyride",
+   "type": "outdoors",
+   "cost_usd": 70,
+   "time_h": 3,
+   "tip": "Go on a clear day; ski or snowshoe in winter, hike the Grouse Grind in summer."
+  },
+  {
+   "name": "Gastown and the Steam Clock",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Wander the cobbled streets and cafes; quiet in the mornings."
+  },
+  {
+   "name": "Museum of Anthropology (UBC)",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Superb Indigenous art collection; combine with Wreck Beach or Pacific Spirit Park."
+  },
+  {
+   "name": "Whistler day trip",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 10,
+   "tip": "About 2 hours each way by bus; the Peak 2 Peak gondola is $80+ in summer."
+  },
+  {
+   "name": "Kitsilano and Jericho Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Locals' beach day with mountain views; Kits pool is a heated saltwater pool."
+  },
+  {
+   "name": "Lynn Canyon and Deep Cove",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Hike in Lynn Canyon then kayak or get ice cream in Deep Cove."
+  },
+  {
+   "name": "Vancouver Aquarium",
+   "type": "family",
+   "cost_usd": 42,
+   "time_h": 2,
+   "tip": "Stanley Park attraction; buy timed tickets online."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Sushi",
+   "where": "Miku, Tojo's, or casual spots on Robson and Alma Streets",
+   "cost_usd": 35
+  },
+  {
+   "name": "Dim sum",
+   "where": "Richmond restaurants (Skytrain Canada Line) or Chinatown",
+   "cost_usd": 20
+  },
+  {
+   "name": "Seafood chowder or salmon",
+   "where": "Granville Island Market stalls and Fish Shack",
+   "cost_usd": 18
+  },
+  {
+   "name": "Japadog",
+   "where": "Food carts around Burrard and Robson",
+   "cost_usd": 8
+  },
+  {
+   "name": "Craft beer",
+   "where": "Brewery District around Main St",
+   "cost_usd": 9
+  }
+ ],
+ "getting_around": "The Canada Line SkyTrain runs from the airport to downtown in about 25 minutes for roughly C$9-11 including the airport add-on. Downtown, the West End, Gastown, Kitsilano and Granville Island are walkable or a short bus ride. Taxis from YVR to downtown cost about $35-45.",
+ "airport_transfer_usd": 35,
+ "safety": "Generally very safe; the Downtown Eastside around Hastings and Main has visible homelessness and drug use, so avoid wandering there at night. Car break-ins are common, so never leave bags visible in a parked car, including at trailheads.",
+ "traveler_digest": {
+  "loved": [
+   "Mountains, ocean and city all within reach in one day",
+   "Seawall cycling and a walkable downtown",
+   "Superb Asian food, especially sushi and dim sum",
+   "Easy access to hiking and Whistler"
+  ],
+  "complaints": [
+   "Hotels and food are expensive",
+   "Rain and grey skies from late fall through spring",
+   "Visible homelessness downtown, especially on East Hastings",
+   "Car break-ins at parking lots"
+  ],
+  "tips": [
+   "Book summer stays months ahead",
+   "Bring a rain jacket even in shoulder season",
+   "Use transit and Compass Card instead of renting downtown",
+   "Add Victoria or Whistler for a longer trip"
+  ],
+  "skip": [
+   "Hotel parking rates in downtown if you do not need a car",
+   "Overpriced Capilano if you can use Lynn Canyon"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Gastown, Waterfront and Canada Place; dinner in Yaletown or Gastown.",
+  "Day 2: Rent bikes for the Stanley Park Seawall, then Granville Island Market and sunset at English Bay.",
+  "Day 3: Grouse Mountain or Capilano plus Lynn Canyon; craft beer on Main Street.",
+  "Day 4: Whistler day trip or Museum of Anthropology and Kitsilano beach."
+ ]
+}

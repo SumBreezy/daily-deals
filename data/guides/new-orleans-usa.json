@@ -1,0 +1,446 @@
+{
+ "slug": "new-orleans-usa",
+ "updated": "2026-12",
+ "wiki_title": "New Orleans",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 62,
+   "lo_f": 45,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, Carnival season ramping up"
+  },
+  {
+   "m": 2,
+   "hi_f": 66,
+   "lo_f": 48,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mardi Gras crowds and top prices"
+  },
+  {
+   "m": 3,
+   "hi_f": 73,
+   "lo_f": 54,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, festival season starts"
+  },
+  {
+   "m": 4,
+   "hi_f": 79,
+   "lo_f": 60,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Ideal weather, festivals everywhere"
+  },
+  {
+   "m": 5,
+   "hi_f": 86,
+   "lo_f": 68,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and humid begins"
+  },
+  {
+   "m": 6,
+   "hi_f": 90,
+   "lo_f": 74,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, stormy, cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 91,
+   "lo_f": 76,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Brutal heat, lowest prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 76,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, hurricane season"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 72,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Still hot, hurricane risk"
+  },
+  {
+   "m": 10,
+   "hi_f": 80,
+   "lo_f": 62,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Lovely, dry, festival season"
+  },
+  {
+   "m": 11,
+   "hi_f": 72,
+   "lo_f": 54,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, comfortable, good value"
+  },
+  {
+   "m": 12,
+   "hi_f": 64,
+   "lo_f": 47,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 3,
+   "note": "Cool, festive, holiday lights"
+  }
+ ],
+ "when_to_go": "Late fall through spring is the sweet spot: October to November and March to May bring mild weather and a packed festival calendar. Mardi Gras (Feb-ish) and Jazz Fest (late April/early May) are fun but triple hotel prices. July and August are hot, sticky and storm-prone; go only for the deals.",
+ "events": [
+  {
+   "name": "Mardi Gras",
+   "month": 2,
+   "note": "Parades start two weeks earlier; hotels book out months ahead"
+  },
+  {
+   "name": "New Orleans Jazz & Heritage Festival",
+   "month": 4,
+   "note": "Late April into early May at the Fair Grounds; book early"
+  },
+  {
+   "name": "French Quarter Festival",
+   "month": 4,
+   "note": "Free music across the Quarter, mid-April"
+  },
+  {
+   "name": "Christmas New Orleans Style",
+   "month": 12,
+   "note": "Lights at City Park, Reveillon dinners"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Monteleone",
+   "area": "French Quarter",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Family-run 1886 landmark with the rotating Carousel Bar.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Ritz-Carlton, New Orleans",
+   "area": "French Quarter",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Grand building on Canal Street with a spa, steps from the Quarter.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Provincial",
+   "area": "French Quarter",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Quiet courtyards and pools inside the Quarter, away from Bourbon noise.",
+   "good_for": [
+    "quiet",
+    "couples",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Peter and Paul",
+   "area": "Marigny",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Converted church complex in the Marigny, close to Frenchmen Street.",
+   "good_for": [
+    "couples",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Maison Dupuy Hotel",
+   "area": "French Quarter",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    160,
+    280
+   ],
+   "known_for": "Courtyard hotel with a pool on the quiet edge of the Quarter.",
+   "good_for": [
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Eliza Jane",
+   "area": "Warehouse District",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Boutique hotel in a former newspaper building, near the museums.",
+   "good_for": [
+    "foodies",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hampton Inn & Suites New Orleans Downtown",
+   "area": "Warehouse District",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Reliable chain with free breakfast and a short streetcar ride to the Quarter.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Hotel St. Pierre",
+   "area": "French Quarter",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    100,
+    180
+   ],
+   "known_for": "Small courtyard hotel on the edge of the Quarter.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Dallas",
+   "Southwest via Houston or Nashville"
+  ],
+  "typical_duration_h": 2.5,
+  "cheapest_months": [
+   1,
+   6,
+   9
+  ],
+  "priciest_months": [
+   2,
+   3,
+   4,
+   10
+  ],
+  "booking_tip": "Mardi Gras and Jazz Fest fares jump. Southwest from Midway is often the best price; check IND nonstops, which I could not confirm."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The French Quarter, Marigny and Garden District are walkable or streetcar-friendly, but a car helps for swamp tours and plantations.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 120
+  },
+  "notes": "Parking in the Quarter is scarce ($30-45/night at hotels). Many streets are one-way and potholed. Don't leave valuables in the car.",
+  "alternatives": "Streetcars, rideshare, walking, tour buses to plantations and swamps."
+ },
+ "things_to_do": [
+  {
+   "name": "French Quarter and Jackson Square",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Go early, before the Bourbon Street crowds, then walk Royal Street for art and antiques."
+  },
+  {
+   "name": "Frenchmen Street live jazz",
+   "type": "nightlife",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Music clubs like The Spotted Cat, small cover or drink minimum."
+  },
+  {
+   "name": "St. Charles streetcar and Garden District",
+   "type": "sight",
+   "cost_usd": 1.25,
+   "time_h": 3,
+   "tip": "Ride to the Garden District and walk the oaks and mansions; bring exact fare or use the app."
+  },
+  {
+   "name": "National WWII Museum",
+   "type": "museum",
+   "cost_usd": 35,
+   "time_h": 4,
+   "tip": "Allow most of a day; book timed tickets online."
+  },
+  {
+   "name": "Swamp tour",
+   "type": "tour",
+   "cost_usd": 40,
+   "time_h": 3,
+   "tip": "Airboat or pontoon tours leave from the Westbank or Jean Lafitte; gators and herons."
+  },
+  {
+   "name": "Oak Alley or Whitney Plantation",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "Whitney focuses on slavery and is powerful; Oak Alley is the classic photo."
+  },
+  {
+   "name": "City Park and Sydney and Walda Besthoff Sculpture Garden",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free sculpture garden next to the New Orleans Museum of Art."
+  },
+  {
+   "name": "Preservation Hall",
+   "type": "show",
+   "cost_usd": 25,
+   "time_h": 1,
+   "tip": "Short traditional jazz sets in a small hall; buy tickets ahead."
+  },
+  {
+   "name": "Mardi Gras World",
+   "type": "family",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "See parade floats being built; open year-round."
+  },
+  {
+   "name": "Magazine Street shopping and cafes",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Six miles of shops and restaurants; take the bus or a rideshare."
+  },
+  {
+   "name": "Cemetery tour at St. Louis No. 1",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Entry only through a licensed guide or tour."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Beignets and cafe au lait",
+   "where": "Cafe du Monde or Cafe Beignet",
+   "cost_usd": 6
+  },
+  {
+   "name": "Po'boy",
+   "where": "Domilise's or Parkway Bakery & Tavern",
+   "cost_usd": 15
+  },
+  {
+   "name": "Gumbo and Creole classics",
+   "where": "Dooky Chase's or Commander's Palace lunch",
+   "cost_usd": 25
+  },
+  {
+   "name": "Muffuletta",
+   "where": "Central Grocery",
+   "cost_usd": 16
+  },
+  {
+   "name": "Charbroiled oysters",
+   "where": "Drago's or Acme Oyster House",
+   "cost_usd": 20
+  },
+  {
+   "name": "Cochon de lait",
+   "where": "Cochon",
+   "cost_usd": 20
+  }
+ ],
+ "getting_around": "From MSY, the airport shuttle or a taxi to downtown is a flat $40; rideshare is about $35-50 and the E2 bus is about $2. In the Quarter you can walk; streetcars cost $1.25 (a day pass is about $3). Use rideshare at night away from busy streets.",
+ "airport_transfer_usd": 40,
+ "safety": "Petty crime and pickpocketing are common, and walking alone late at night outside the Quarter, Marigny and Warehouse District is not smart. Bourbon Street has aggressive hustlers and drink-spiking stories; keep your cup in hand and decline street bets.",
+ "traveler_digest": {
+  "loved": [
+   "Food, music and atmosphere unlike anywhere else",
+   "Walkable French Quarter and fun streetcar rides",
+   "Cheap live music most nights"
+  ],
+  "complaints": [
+   "Bourbon Street is loud and grimy",
+   "Humid heat in summer",
+   "Some streets are rough, smelly and potholed"
+  ],
+  "tips": [
+   "Stay off Bourbon Street for dinner; eat in the Marigny, Magazine Street or Warehouse District",
+   "Book popular restaurants a week ahead",
+   "Use rideshare at night"
+  ],
+  "skip": [
+   "Overpriced tourist bars on Bourbon",
+   "Hurricane drinks as a meal",
+   "Visiting in July and August unless it's very cheap"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: French Quarter, Jackson Square, beignets, evening on Frenchmen Street",
+  "Day 2: Streetcar to the Garden District, Magazine Street, dinner uptown",
+  "Day 3: Swamp tour or plantation day trip, Preservation Hall that night",
+  "Day 4: WWII Museum, Warehouse District lunch, walk the riverfront"
+ ]
+}

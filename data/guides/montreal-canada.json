@@ -1,0 +1,435 @@
+{
+ "slug": "montreal-canada",
+ "updated": "2026-12",
+ "wiki_title": "Montreal",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 23,
+   "lo_f": 9,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very cold, cheap, ski trips"
+  },
+  {
+   "m": 2,
+   "hi_f": 26,
+   "lo_f": 11,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, cheap, Igloofest"
+  },
+  {
+   "m": 3,
+   "hi_f": 36,
+   "lo_f": 21,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 2,
+   "note": "Cold, mud, quiet"
+  },
+  {
+   "m": 4,
+   "hi_f": 50,
+   "lo_f": 33,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, thaw, shoulder"
+  },
+  {
+   "m": 5,
+   "hi_f": 64,
+   "lo_f": 45,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring blooms, patios"
+  },
+  {
+   "m": 6,
+   "hi_f": 73,
+   "lo_f": 54,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, festivals"
+  },
+  {
+   "m": 7,
+   "hi_f": 78,
+   "lo_f": 59,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, jazz and comedy"
+  },
+  {
+   "m": 8,
+   "hi_f": 76,
+   "lo_f": 58,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 68,
+   "lo_f": 50,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, great weather"
+  },
+  {
+   "m": 10,
+   "hi_f": 54,
+   "lo_f": 39,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fall colors, cool"
+  },
+  {
+   "m": 11,
+   "hi_f": 40,
+   "lo_f": 29,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Gray, chilly, cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 28,
+   "lo_f": 16,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Holiday markets, cold"
+  }
+ ],
+ "when_to_go": "June to September is the best for festivals and patios; September and early October are lovely and less crowded. Winter is cold but festive and cheap, with a strong indoor scene. Avoid late March as a muddy shoulder month.",
+ "events": [
+  {
+   "name": "Montreal International Jazz Festival",
+   "month": 6,
+   "note": "Late June to early July; free outdoor concerts"
+  },
+  {
+   "name": "Just For Laughs",
+   "month": 7,
+   "note": "Comedy festival with many shows"
+  },
+  {
+   "name": "Osheaga",
+   "month": 8,
+   "note": "Big music festival at Parc Jean-Drapeau"
+  },
+  {
+   "name": "Montreal en Lumière",
+   "month": 2,
+   "note": "Winter festival with light shows and food"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Le Dauphin Montréal-Centre-ville",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Simple downtown hotel close to the Gay Village and metro.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "HI Montreal Hostel",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Private rooms and dorms in a historic hostel; very central.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Bonaparte",
+   "area": "Old Montreal",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    170,
+    290
+   ],
+   "known_for": "Charming French-style hotel with a restaurant near Notre-Dame.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Le Petit Hôtel",
+   "area": "Old Montreal",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Small, friendly Old Montreal hotel in a heritage building.",
+   "good_for": [
+    "couples",
+    "quiet",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hôtel Le Cantlie Suites",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    280
+   ],
+   "known_for": "Suite-style hotel with kitchens near the McGill campus.",
+   "good_for": [
+    "families",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Nelligan",
+   "area": "Old Montreal",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    230,
+    420
+   ],
+   "known_for": "Elegant boutique with a rooftop bar and a Old Montreal location.",
+   "good_for": [
+    "couples",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Hotel Le Germain Montréal",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    430
+   ],
+   "known_for": "Design-forward downtown hotel with a lively lobby.",
+   "good_for": [
+    "couples",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Fairmont The Queen Elizabeth",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    240,
+    420
+   ],
+   "known_for": "Grand historic hotel above Central Station, famous for the 1969 John Lennon Bed-In.",
+   "good_for": [
+    "luxury",
+    "business"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Air Canada",
+    "United"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air Canada via Toronto",
+   "United via Newark",
+   "Delta via Detroit"
+  ],
+  "typical_duration_h": 2.7,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "ORD-YUL is a regular nonstop; fares are lowest in winter. Remember to bring a passport. Check MDW and IND connections."
+ },
+ "car": {
+  "needed": "no",
+  "why": "The metro and walking cover downtown and the Plateau; parking is hard.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Drive on the right; speeds are in km/h and signs are in French. Right on red is not allowed on Montreal island. Winter tires are mandatory in Quebec from December 1 to March 15. Parking is $25-40/day; US licenses are valid.",
+  "alternatives": "STM metro and buses, Bixi bike share, train and bus day trips."
+ },
+ "things_to_do": [
+  {
+   "name": "Old Montreal and Notre-Dame Basilica",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Cobblestone streets; book the basilica light show."
+  },
+  {
+   "name": "Mount Royal Park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Climb for city views; sunset is best."
+  },
+  {
+   "name": "Jean-Talon Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Great for produce, cheese and snacks."
+  },
+  {
+   "name": "Montreal Museum of Fine Arts",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Large collection and special exhibits."
+  },
+  {
+   "name": "Underground City",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Winter-friendly indoor network of shops."
+  },
+  {
+   "name": "Plateau Mont-Royal and Mile End",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Cafes, murals, bagel shops."
+  },
+  {
+   "name": "Biodome and Olympic Park",
+   "type": "family",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Four ecosystems under one roof."
+  },
+  {
+   "name": "Lachine Canal bike ride",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Flat path with Bixi bikes."
+  },
+  {
+   "name": "Quebec City day trip",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 10,
+   "tip": "Three hours by train or car; better overnight."
+  },
+  {
+   "name": "Jazz and comedy clubs",
+   "type": "nightlife",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Check festival schedules and small club lineups."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Montreal bagels",
+   "where": "St-Viateur Bagel or Fairmount Bagel",
+   "cost_usd": 8
+  },
+  {
+   "name": "Smoked meat",
+   "where": "Schwartz's Deli",
+   "cost_usd": 16
+  },
+  {
+   "name": "Poutine",
+   "where": "La Banquise",
+   "cost_usd": 12
+  },
+  {
+   "name": "Croissants and pastries",
+   "where": "Patisserie Au Kouign Amann or Hof Kelsten",
+   "cost_usd": 6
+  },
+  {
+   "name": "Bistro dinner",
+   "where": "Au Pied de Cochon (splurge)",
+   "cost_usd": 70
+  }
+ ],
+ "getting_around": "From YUL, the 747 bus to downtown costs about $11 CAD and takes 45 minutes; taxis are a flat $50 CAD. The metro and buses are good, and downtown and the Plateau are walkable.",
+ "airport_transfer_usd": 38,
+ "safety": "Montreal is very safe, but pickpockets operate in crowds and on the metro. Winter sidewalks are icy, and cycling near cars requires caution.",
+ "traveler_digest": {
+  "loved": [
+   "Food and bagels",
+   "European feel",
+   "Festivals",
+   "Walkable and safe"
+  ],
+  "complaints": [
+   "Winter cold",
+   "Construction and potholes",
+   "Some English limits outside tourist areas",
+   "Crowds in summer"
+  ],
+  "tips": [
+   "Learn a few French greetings",
+   "Use the metro",
+   "Book summer festival hotels early",
+   "Bring a passport"
+  ],
+  "skip": [
+   "Skip winter driving",
+   "Avoid mid-July weekends if you dislike crowds"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Old Montreal, Notre-Dame, Vieux-Port",
+  "Day 2: Mount Royal, Plateau, Mile End bagels",
+  "Day 3: Jean-Talon Market, Biodome, Olympic Park",
+  "Day 4: Lachine Canal or day trip to Quebec City"
+ ]
+}

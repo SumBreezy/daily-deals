@@ -1,0 +1,436 @@
+{
+ "slug": "portland-oregon-usa",
+ "updated": "2026-12",
+ "wiki_title": "Portland, Oregon",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 47,
+   "lo_f": 37,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet and gray, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 52,
+   "lo_f": 38,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Still gray, cheap rooms"
+  },
+  {
+   "m": 3,
+   "hi_f": 57,
+   "lo_f": 40,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy, early blooms"
+  },
+  {
+   "m": 4,
+   "hi_f": 62,
+   "lo_f": 43,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, tulips, changeable"
+  },
+  {
+   "m": 5,
+   "hi_f": 69,
+   "lo_f": 48,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, lush, pleasant"
+  },
+  {
+   "m": 6,
+   "hi_f": 74,
+   "lo_f": 52,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rose season, long days"
+  },
+  {
+   "m": 7,
+   "hi_f": 81,
+   "lo_f": 56,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny, busiest"
+  },
+  {
+   "m": 8,
+   "hi_f": 81,
+   "lo_f": 56,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Sunny and warm, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 76,
+   "lo_f": 52,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Best weather, harvest season"
+  },
+  {
+   "m": 10,
+   "hi_f": 64,
+   "lo_f": 46,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fall colors, rain returns"
+  },
+  {
+   "m": 11,
+   "hi_f": 53,
+   "lo_f": 41,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet and gray, cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 46,
+   "lo_f": 36,
+   "rain_days": 19,
+   "crowds": 2,
+   "price": 2,
+   "note": "Holiday lights, rainy"
+  }
+ ],
+ "when_to_go": "July through September are dry and glorious, and the Columbia Gorge, coast and Mt. Hood are all open; expect higher prices. May, June and early October are a good compromise with fewer crowds. November to February is rainy and overcast but cheap and good for food and bookstores.",
+ "events": [
+  {
+   "name": "Portland Rose Festival",
+   "month": 6,
+   "note": "Parades and a waterfront carnival, early June"
+  },
+  {
+   "name": "Portland Jazz Festival",
+   "month": 2,
+   "note": "Concerts around the city in February"
+  },
+  {
+   "name": "Pickathon",
+   "month": 8,
+   "note": "Music festival in the woods outside town"
+  },
+  {
+   "name": "Portland Winter Light Festival",
+   "month": 2,
+   "note": "Illuminated art installations, usually February"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Kimpton Hotel Monaco Portland",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    190,
+    320
+   ],
+   "known_for": "Friendly Kimpton with free evening wine and pet-friendly stays, near Pioneer Square.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Ace Hotel Portland",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Hip Ace brand with a great lobby cafe and room perks.",
+   "good_for": [
+    "couples",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hotel Zags",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    170,
+    280
+   ],
+   "known_for": "Stylish hotel with a good bar close to the shops and food carts.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Eastlund",
+   "area": "Lloyd District",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    130,
+    210
+   ],
+   "known_for": "Eastside value near the convention center and Max rail.",
+   "good_for": [
+    "value",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Jupiter Hotel",
+   "area": "Central Eastside",
+   "tier": "budget",
+   "style": "design",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Retro motor-lodge-turned-design hotel near bars and breweries.",
+   "good_for": [
+    "nightlife",
+    "value"
+   ]
+  },
+  {
+   "name": "The Nines, a Luxury Collection Hotel",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    290,
+    460
+   ],
+   "known_for": "Upper floors of the old Meier & Frank building with a rooftop bar and city views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "The Heathman Hotel",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    240,
+    400
+   ],
+   "known_for": "Classic 1927 hotel with a library and a strong restaurant culture.",
+   "good_for": [
+    "couples",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Hotel Lucia",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    170,
+    290
+   ],
+   "known_for": "Compact boutique hotel with a notable photography collection.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "Alaska"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Minneapolis or Seattle",
+   "American via Dallas",
+   "United via Denver"
+  ],
+  "typical_duration_h": 4.7,
+  "cheapest_months": [
+   1,
+   2,
+   10,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "ORD has several daily PDX nonstops; IND connects via Denver, Minneapolis or Salt Lake. Summer and the long weekend around July 4 are the priciest."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Downtown, Pearl and the inner east side are walkable with MAX, but the Gorge, coast and Mt. Hood need a car.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 60,
+   "suv": 85,
+   "minivan": 115
+  },
+  "notes": "Drive on the right; Oregon does not allow self-serve gas, so an attendant fills your tank. Parking downtown is $15-35/day; no sales tax. Mountain roads in winter may require chains.",
+  "alternatives": "MAX light rail from PDX is easy; TriMet buses and streetcar; day tours to the Gorge."
+ },
+ "things_to_do": [
+  {
+   "name": "Powell's City of Books",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Giant independent bookstore; allow time, and use the color-coded rooms map."
+  },
+  {
+   "name": "Food cart pods",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Cartopia and the Hawthorne pods; lunch is cheaper than dinner."
+  },
+  {
+   "name": "Multnomah Falls and the Gorge",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "30 minutes east; check timed-entry permits in summer. Combine with Latourell and Bridal Veil falls."
+  },
+  {
+   "name": "Washington Park (Japanese Garden, Rose Garden)",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "The Japanese Garden is ticketed; the Rose Garden is free and peaks in June."
+  },
+  {
+   "name": "Forest Park Wildwood Trail",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Huge urban forest with trailheads off Lower Macleay Park."
+  },
+  {
+   "name": "Oregon Coast day trip (Cannon Beach)",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 8,
+   "tip": "About 90 minutes west; Haystack Rock and tide pools. Long day."
+  },
+  {
+   "name": "Mt. Hood and Timberline Lodge",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 6,
+   "tip": "Two hours away; summer wildflowers and winter skiing."
+  },
+  {
+   "name": "Brewery crawl",
+   "type": "nightlife",
+   "cost_usd": 40,
+   "time_h": 3,
+   "tip": "The inner eastside has dozens of taprooms within walking distance."
+  },
+  {
+   "name": "Willamette Valley wine tasting",
+   "type": "tour",
+   "cost_usd": 30,
+   "time_h": 5,
+   "tip": "Pinot noir wineries 45 minutes southwest; book tastings ahead and have a designated driver."
+  },
+  {
+   "name": "Portland Saturday Market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Handmade crafts under the Burnside Bridge, March to December."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Food carts",
+   "where": "Cartopia or Hawthorne Asylum",
+   "cost_usd": 12
+  },
+  {
+   "name": "Donuts",
+   "where": "Voodoo Doughnut or Blue Star Donuts",
+   "cost_usd": 5
+  },
+  {
+   "name": "Pacific Northwest seafood",
+   "where": "Jacqueline or Bamboo Sushi",
+   "cost_usd": 40
+  },
+  {
+   "name": "Brunch",
+   "where": "Screen Door or Mother's Bistro",
+   "cost_usd": 20
+  },
+  {
+   "name": "Craft beer",
+   "where": "Cascade Brewing or Breakside",
+   "cost_usd": 7
+  }
+ ],
+ "getting_around": "MAX Red Line from PDX to downtown takes about 40 minutes and costs under $3. Within the city, buses, streetcar and MAX are an easy, cheap network; Biketown bikes are common too.",
+ "airport_transfer_usd": 10,
+ "safety": "Portland is generally safe for visitors, but car break-ins are common and downtown has visible homelessness and open drug use in a few blocks, so stay aware at night. Watch for sudden wet-road changes and cyclists in bike lanes.",
+ "traveler_digest": {
+  "loved": [
+   "Food carts, coffee and craft beer",
+   "Walkable, bikeable neighborhoods",
+   "Day trips to waterfalls, coast and mountain",
+   "No sales tax"
+  ],
+  "complaints": [
+   "Rain and gray from October to May",
+   "Downtown has visible homelessness",
+   "Car break-ins",
+   "Popular Gorge sites require timed permits in summer"
+  ],
+  "tips": [
+   "Visit July to September for the dry weather",
+   "Reserve restaurants on weekends",
+   "Bring a rain jacket year-round",
+   "Use MAX from the airport"
+  ],
+  "skip": [
+   "Do not leave anything in a parked car at trailheads",
+   "Skip downtown at night alone in rough pockets"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Powell's, Pearl District walk, food carts",
+  "Day 2: Washington Park and Japanese Garden, Alberta Arts dinner",
+  "Day 3: Columbia Gorge waterfalls loop",
+  "Day 4: Coast day trip to Cannon Beach or Willamette Valley wine"
+ ]
+}

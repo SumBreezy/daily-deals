@@ -1,0 +1,397 @@
+{
+ "slug": "rome-italy",
+ "wiki_title": "Rome",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 55,
+   "lo_f": 38,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, quiet, cheapest"
+  },
+  {
+   "m": 2,
+   "hi_f": 57,
+   "lo_f": 39,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, short lines"
+  },
+  {
+   "m": 3,
+   "hi_f": 61,
+   "lo_f": 42,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring starts, Easter bump"
+  },
+  {
+   "m": 4,
+   "hi_f": 66,
+   "lo_f": 47,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring blooms, Easter crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 74,
+   "lo_f": 54,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 82,
+   "lo_f": 61,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 65,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and peak"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 65,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, many locals away"
+  },
+  {
+   "m": 9,
+   "hi_f": 80,
+   "lo_f": 59,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, still busy"
+  },
+  {
+   "m": 10,
+   "hi_f": 72,
+   "lo_f": 52,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, popular, wetter"
+  },
+  {
+   "m": 11,
+   "hi_f": 62,
+   "lo_f": 45,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy, quieter"
+  },
+  {
+   "m": 12,
+   "hi_f": 56,
+   "lo_f": 40,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Christmas bump, mild"
+  }
+ ],
+ "when_to_go": "April-June and September-October offer pleasant weather but the biggest crowds. November-March are cooler and cheaper with shorter lines. July-August are very hot; midday sightseeing is hard.",
+ "events": [
+  {
+   "name": "Easter Mass at the Vatican",
+   "month": 4,
+   "note": "Huge crowds; book early"
+  },
+  {
+   "name": "Notte Bianca / Estate Romana",
+   "month": 7,
+   "note": "Summer cultural events"
+  },
+  {
+   "name": "Christmas and New Year at St. Peter's Square",
+   "month": 12,
+   "note": "Nativity displays and crowds; book early"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Nerva",
+   "area": "Monti/Colosseum",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    95,
+    160
+   ],
+   "known_for": "Small hotel steps from the Forum and Colosseum.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Beehive",
+   "area": "Termini",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    180
+   ],
+   "known_for": "Boutique hostel with private rooms near Termini station.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Santa Maria",
+   "area": "Trastevere",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Former convent hotel with a courtyard orange garden in Trastevere.",
+   "good_for": [
+    "couples",
+    "quiet",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Artemide",
+   "area": "Via Nazionale",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    160,
+    300
+   ],
+   "known_for": "Elegant hotel with a rooftop restaurant, near Termini and Trevi.",
+   "good_for": [
+    "views",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel de Russie",
+   "area": "Piazza del Popolo",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    800,
+    1500
+   ],
+   "known_for": "Luxury hotel with secret garden near the Spanish Steps.",
+   "good_for": [
+    "luxury",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hotel Hassler Roma",
+   "area": "Spanish Steps",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    800,
+    1500
+   ],
+   "known_for": "Iconic hotel atop the Spanish Steps with a rooftop restaurant.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "ITA Airways",
+    "United Airlines",
+    "American Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta/JFK/Paris",
+   "United via Newark",
+   "Lufthansa via Frankfurt",
+   "Air France via Paris"
+  ],
+  "typical_duration_h": 10,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "Nonstops from O'Hare are typically seasonal for some carriers (spring to fall); verify your dates. Consider open-jaw tickets such as Rome in, Venice or Milan out."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Rome's center has restricted traffic zones (ZTL) and chaotic traffic; transit and walking are better.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. ZTL fines are automatic and large; avoid driving in the center. Rent only for countryside days (Tuscany, Umbria).",
+  "alternatives": "Metro, buses, trams, taxis, and Trenitalia/Italo trains to Florence, Naples and Orvieto."
+ },
+ "things_to_do": [
+  {
+   "name": "Colosseum, Forum and Palatine",
+   "type": "sight",
+   "cost_usd": 24,
+   "time_h": 4,
+   "tip": "Book timed tickets online; combo ticket."
+  },
+  {
+   "name": "Vatican Museums and Sistine Chapel",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Book first-entry slot; closed Sundays except last Sunday."
+  },
+  {
+   "name": "St. Peter's Basilica and dome",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 2,
+   "tip": "Free entry; dome climb costs; dress code applies."
+  },
+  {
+   "name": "Pantheon",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 0.75,
+   "tip": "Entry now has a small fee; free first Sunday."
+  },
+  {
+   "name": "Trevi Fountain at dawn",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Visit early or late; crowds can be intense."
+  },
+  {
+   "name": "Borghese Gallery",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Timed entry only; book weeks ahead."
+  },
+  {
+   "name": "Trastevere evening",
+   "type": "food",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Wander and eat dinner away from main squares."
+  },
+  {
+   "name": "Appian Way by bike",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Rent a bike on Sundays when traffic is limited."
+  },
+  {
+   "name": "Capitoline Museums",
+   "type": "museum",
+   "cost_usd": 16,
+   "time_h": 2,
+   "tip": "Great terrace view of the Forum."
+  },
+  {
+   "name": "Ostia Antica day trip",
+   "type": "daytrip",
+   "cost_usd": 10,
+   "time_h": 4,
+   "tip": "Roman port city by train; less crowded than Pompeii."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Cacio e pepe or carbonara",
+   "where": "Trattorias in Trastevere and Testaccio",
+   "cost_usd": 16
+  },
+  {
+   "name": "Supplì",
+   "where": "Supplizio or Trastevere pizzerias",
+   "cost_usd": 4
+  },
+  {
+   "name": "Roman pizza al taglio",
+   "where": "Bonci or Forno Campo de' Fiori",
+   "cost_usd": 5
+  },
+  {
+   "name": "Gelato",
+   "where": "Fatamorgana or Giolitti",
+   "cost_usd": 4
+  },
+  {
+   "name": "Espresso at the bar",
+   "where": "Sant'Eustachio",
+   "cost_usd": 1.5
+  }
+ ],
+ "getting_around": "The center is walkable; metro lines are limited. From Fiumicino, the Leonardo Express train goes to Termini in 32 minutes for 14 EUR; taxis charge a fixed 55 EUR to inside the Aurelian Walls.",
+ "airport_transfer_usd": 60,
+ "safety": "Rome has heavy pickpocketing around Termini, buses, and major sights. Watch for fake petition scams, restaurant overcharging and unlicensed taxis.",
+ "traveler_digest": {
+  "loved": [
+   "History everywhere you look and wonderful pasta",
+   "Walkable center and gelato",
+   "Day trips"
+  ],
+  "complaints": [
+   "Crowds and heat",
+   "Pickpockets",
+   "Tourist-trap restaurants"
+  ],
+  "tips": [
+   "Book Colosseum, Vatican and Borghese ahead",
+   "Use official taxis",
+   "Walk early or late"
+  ],
+  "skip": [
+   "Skip restaurants with picture menus near the Pantheon",
+   "Do not try to do the Vatican and Colosseum on the same day"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Colosseum, Forum, Palatine; Monti dinner",
+  "Day 2: Vatican Museums, St. Peter's, Castel Sant'Angelo",
+  "Day 3: Pantheon, Navona, Trevi, Spanish Steps",
+  "Day 4: Borghese Gallery, Trastevere",
+  "Day 5: Appian Way or Ostia Antica"
+ ],
+ "updated": "2026-12"
+}

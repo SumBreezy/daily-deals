@@ -1,0 +1,442 @@
+{
+ "wiki_title": "Las Vegas",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 58,
+   "lo_f": 39,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 1,
+   "note": "Cool, deals mid-month"
+  },
+  {
+   "m": 2,
+   "hi_f": 63,
+   "lo_f": 43,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 1,
+   "note": "Cool, sunny, Super Bowl crowds"
+  },
+  {
+   "m": 3,
+   "hi_f": 69,
+   "lo_f": 48,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, spring break, busy"
+  },
+  {
+   "m": 4,
+   "hi_f": 77,
+   "lo_f": 55,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, high demand"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 64,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, comfortable at night"
+  },
+  {
+   "m": 6,
+   "hi_f": 98,
+   "lo_f": 73,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, deep discounts"
+  },
+  {
+   "m": 7,
+   "hi_f": 104,
+   "lo_f": 80,
+   "rain_days": 2,
+   "crowds": 1,
+   "price": 1,
+   "note": "Brutal heat, cheapest rooms"
+  },
+  {
+   "m": 8,
+   "hi_f": 102,
+   "lo_f": 78,
+   "rain_days": 3,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, monsoon storms"
+  },
+  {
+   "m": 9,
+   "hi_f": 94,
+   "lo_f": 70,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Heat easing, Sept conventions"
+  },
+  {
+   "m": 10,
+   "hi_f": 81,
+   "lo_f": 58,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Ideal weather, high prices"
+  },
+  {
+   "m": 11,
+   "hi_f": 67,
+   "lo_f": 46,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, Thanksgiving crowds"
+  },
+  {
+   "m": 12,
+   "hi_f": 57,
+   "lo_f": 38,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, holidays, NYE spike"
+  }
+ ],
+ "when_to_go": "March to May and October to November are the best: warm days and cool nights, but rates run higher. Summer is hot (100+°F) and hotels are cheap if you enjoy pool time. Winter is cool and comfortable with deals except around holidays and big conventions.",
+ "events": [
+  {
+   "name": "CES Convention",
+   "month": 1,
+   "note": "Early January; hotels triple in price"
+  },
+  {
+   "name": "NASCAR / F1 Las Vegas Grand Prix",
+   "month": 11,
+   "note": "Late November; prices soar"
+  },
+  {
+   "name": "New Year's Eve on the Strip",
+   "month": 12,
+   "note": "Massive crowds and fireworks; book very early"
+  },
+  {
+   "name": "March Madness and spring break",
+   "month": 3,
+   "note": "Sports books are packed; hotels busy"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Excalibur Hotel & Casino",
+   "area": "Center Strip (south)",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    40,
+    120
+   ],
+   "known_for": "Castle-themed budget resort next to Luxor and Mandalay Bay with tram access.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Flamingo Las Vegas",
+   "area": "Center Strip",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    50,
+    150
+   ],
+   "known_for": "Classic mid-Strip property with a pool and wildlife habitat, close to the Linq.",
+   "good_for": [
+    "value",
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Park MGM",
+   "area": "Center Strip",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    230
+   ],
+   "known_for": "Modern, no-gimmick hotel with a quiet pool and Dolby Live theater.",
+   "good_for": [
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The LINQ Hotel",
+   "area": "Center Strip",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    200
+   ],
+   "known_for": "Hotel at the end of the Linq Promenade with the High Roller observation wheel.",
+   "good_for": [
+    "walkable",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Golden Nugget Las Vegas",
+   "area": "Downtown (Fremont)",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    80,
+    180
+   ],
+   "known_for": "Classic downtown resort with a shark tank pool slide.",
+   "good_for": [
+    "pool",
+    "value"
+   ]
+  },
+  {
+   "name": "Aria Resort & Casino",
+   "area": "CityCenter",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    160,
+    380
+   ],
+   "known_for": "Sleek modern resort with large rooms and strong dining.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Bellagio",
+   "area": "Center Strip",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    160,
+    400
+   ],
+   "known_for": "Iconic resort with the fountains, conservatory and fine dining.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Wynn Las Vegas",
+   "area": "North Strip",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    230,
+    500
+   ],
+   "known_for": "High-end resort with a lush pool area, a golf course and restaurants.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Spirit",
+    "Frontier"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "Southwest",
+    "Frontier",
+    "Allegiant"
+   ]
+  },
+  "common_connections": [
+   "Southwest via Denver",
+   "United via Denver",
+   "American via Phoenix"
+  ],
+  "typical_duration_h": 4.25,
+  "cheapest_months": [
+   1,
+   6,
+   8
+  ],
+  "priciest_months": [
+   3,
+   10,
+   12
+  ],
+  "booking_tip": "Midweek flights are cheapest, and low-cost carriers run frequently. Compare rates for weekends and conventions; hotels and flights both spike for major events."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The Strip is walkable and rideshare is cheap, but day trips to Red Rock or the Hoover Dam need a car.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Hotel parking is free at some properties but many charge $15 to $30 per day. Daily resort fees are $40 to $55 and not included in teaser prices.",
+  "alternatives": "Walking, monorail, Deuce bus, rideshare and tours."
+ },
+ "things_to_do": [
+  {
+   "name": "A Cirque du Soleil show",
+   "type": "show",
+   "cost_usd": 100,
+   "time_h": 2,
+   "tip": "Try O, Mystère or Ka; tickets via official sites."
+  },
+  {
+   "name": "The Sphere",
+   "type": "show",
+   "cost_usd": 100,
+   "time_h": 2,
+   "tip": "Immersive film or concert; check schedules."
+  },
+  {
+   "name": "Red Rock Canyon scenic drive",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Reserve timed entry in busy months; arrive early."
+  },
+  {
+   "name": "Hoover Dam tour",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "30 minutes from the Strip; powerplant tour adds about $15."
+  },
+  {
+   "name": "Grand Canyon West",
+   "type": "daytrip",
+   "cost_usd": 120,
+   "time_h": 10,
+   "tip": "Long day; consider a helicopter combo or a tour."
+  },
+  {
+   "name": "Fremont Street Experience",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free canopy light shows nightly."
+  },
+  {
+   "name": "Bellagio Fountains and Conservatory",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Free; fountain shows every 15-30 minutes in the evening."
+  },
+  {
+   "name": "High Roller observation wheel",
+   "type": "sight",
+   "cost_usd": 30,
+   "time_h": 0.5,
+   "tip": "Day or night; sunset is nice."
+  },
+  {
+   "name": "Pool day at a Strip resort",
+   "type": "family",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Cabana rentals and day passes add up."
+  },
+  {
+   "name": "Neon Museum",
+   "type": "museum",
+   "cost_usd": 28,
+   "time_h": 1.5,
+   "tip": "Evening tours are best."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Buffet",
+   "where": "Bacchanal Buffet at Caesars Palace",
+   "cost_usd": 85
+  },
+  {
+   "name": "Steakhouse dinner",
+   "where": "Strip steakhouses",
+   "cost_usd": 100
+  },
+  {
+   "name": "Tacos",
+   "where": "Tacos El Gordo",
+   "cost_usd": 5
+  },
+  {
+   "name": "Late-night diner",
+   "where": "Peppermill Restaurant",
+   "cost_usd": 25
+  },
+  {
+   "name": "Ramen or dim sum",
+   "where": "Chinatown (Spring Mountain Road)",
+   "cost_usd": 20
+  }
+ ],
+ "getting_around": "From LAS, a taxi or rideshare to the Strip is 10 to 15 minutes and costs $15 to $30. The monorail is $5 and runs along the east side of the Strip. Distances are longer than they look, so allow time for walking in the heat.",
+ "airport_transfer_usd": 25,
+ "safety": "Stick to well-lit areas, watch for pickpockets in crowds and don't leave belongings in cars. Beware of timeshare pitches and club promoters, and drink plenty of water in the summer heat.",
+ "traveler_digest": {
+  "loved": [
+   "Shows and spectacle",
+   "Cheap flights and deals midweek",
+   "Great restaurants",
+   "Easy day trips"
+  ],
+  "complaints": [
+   "Resort fees and parking charges",
+   "Smoke in casinos",
+   "Crowds and noise on the Strip",
+   "Extreme summer heat"
+  ],
+  "tips": [
+   "Check resort fees before booking",
+   "Go midweek for lower rates",
+   "Use rideshare for Strip distances",
+   "Book shows in advance"
+  ],
+  "skip": [
+   "Walking the Strip in July afternoons",
+   "Overpaying for cabanas"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, walk the Strip, Bellagio fountains and dinner.",
+  "Day 2: Pool morning, Cirque show at night.",
+  "Day 3: Red Rock Canyon, Fremont Street at night.",
+  "Day 4: Hoover Dam or Grand Canyon West.",
+  "Day 5: Brunch and depart."
+ ],
+ "slug": "las-vegas-usa",
+ "updated": "2026-12"
+}

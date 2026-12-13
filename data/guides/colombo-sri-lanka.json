@@ -1,0 +1,432 @@
+{
+ "slug": "colombo-sri-lanka",
+ "updated": "2026-12",
+ "wiki_title": "Colombo",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 87,
+   "lo_f": 72,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and sunny, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 88,
+   "lo_f": 73,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, hot, great"
+  },
+  {
+   "m": 3,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, pre-monsoon showers"
+  },
+  {
+   "m": 4,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, Sinhala New Year"
+  },
+  {
+   "m": 5,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Southwest monsoon starts"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 78,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, rough seas on south"
+  },
+  {
+   "m": 7,
+   "hi_f": 86,
+   "lo_f": 77,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wet, humid"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 77,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wet, Kandy Perahera"
+  },
+  {
+   "m": 9,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mixed, shoulder"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Inter-monsoon rains, cheap"
+  },
+  {
+   "m": 11,
+   "hi_f": 86,
+   "lo_f": 74,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rains, thundery"
+  },
+  {
+   "m": 12,
+   "hi_f": 86,
+   "lo_f": 73,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry returns, Christmas peak"
+  }
+ ],
+ "when_to_go": "December-March is best for the west and south coasts, including Colombo, Galle and the hill country. April-September is the southwest monsoon, so head to the east coast (Trincomalee, Arugam Bay) instead. October-November are inter-monsoon rains.",
+ "events": [
+  {
+   "name": "Sinhala and Tamil New Year",
+   "month": 4,
+   "note": "Mid-April; many places close"
+  },
+  {
+   "name": "Vesak",
+   "month": 5,
+   "note": "Lanterns across Colombo and Kandy"
+  },
+  {
+   "name": "Esala Perahera (Kandy)",
+   "month": 8,
+   "note": "Famous elephant procession, July/August"
+  },
+  {
+   "name": "Galle Literary Festival",
+   "month": 1,
+   "note": "Usually January, in Galle Fort"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Clock Inn Colombo",
+   "area": "Colombo 3",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    25,
+    55
+   ],
+   "known_for": "Hostel/guesthouse style stay close to Galle Face Green.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Colombo Court Hotel",
+   "area": "Colombo 3",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    35,
+    70
+   ],
+   "known_for": "Simple, clean hotel in a quiet area near the sea.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Jetwing Colombo Seven",
+   "area": "Colombo 7",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Modern boutique hotel in leafy Colombo 7.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Fort Bazaar",
+   "area": "Galle Fort",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    120,
+    200
+   ],
+   "known_for": "Boutique hotel in a restored Dutch building in Galle Fort.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Galle Face Hotel",
+   "area": "Colombo 3",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    110,
+    220
+   ],
+   "known_for": "Historic seafront hotel (1864) with sunset lawn and afternoon tea.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Shangri-La Colombo",
+   "area": "Colombo 2",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    170,
+    300
+   ],
+   "known_for": "High-rise luxury hotel on Galle Face Green with pools and spa.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "views"
+   ]
+  },
+  {
+   "name": "Cinnamon Grand Colombo",
+   "area": "Colombo 3",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Large central hotel with many restaurants and a pool.",
+   "good_for": [
+    "business",
+    "families"
+   ]
+  },
+  {
+   "name": "Amangalla",
+   "area": "Galle Fort",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    500,
+    800
+   ],
+   "known_for": "Elegant 17th-century Dutch building turned luxury hotel.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Qatar Airways via Doha",
+   "Emirates via Dubai",
+   "Turkish Airlines via Istanbul",
+   "Etihad via Abu Dhabi"
+  ],
+  "typical_duration_h": 23,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   7
+  ],
+  "booking_tip": "No nonstops from Chicago; Gulf connections are typical. Apply for the ETA online before departing; US citizens normally pay the standard tourist fee. Book 4-5 months out for December-February."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Hire a car with driver; self-driving is stressful.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 50,
+   "suv": 70,
+   "minivan": 90
+  },
+  "notes": "Driving is on the left; roads are winding and busy. A car with driver costs $60-100 a day and is the standard way to tour.",
+  "alternatives": "Trains (Colombo-Kandy-Ella), tuk-tuks, PickMe/Uber, private drivers."
+ },
+ "things_to_do": [
+  {
+   "name": "Galle Face Green sunset",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Evening street food stalls and kites."
+  },
+  {
+   "name": "Gangaramaya Temple",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Eclectic Buddhist temple; dress modestly."
+  },
+  {
+   "name": "Pettah Market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Chaotic bazaar; go with a local if you can."
+  },
+  {
+   "name": "National Museum",
+   "type": "museum",
+   "cost_usd": 8,
+   "time_h": 1.5,
+   "tip": "Good overview of Sri Lankan history."
+  },
+  {
+   "name": "Galle Fort day trip",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Take the coastal train or expressway from Colombo."
+  },
+  {
+   "name": "Kandy Temple of the Tooth",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Pair with Peradeniya botanical gardens."
+  },
+  {
+   "name": "Kandy to Ella scenic train",
+   "type": "tour",
+   "cost_usd": 15,
+   "time_h": 7,
+   "tip": "Book reserved seats well ahead."
+  },
+  {
+   "name": "Sigiriya Lion Rock",
+   "type": "daytrip",
+   "cost_usd": 35,
+   "time_h": 4,
+   "tip": "Climb early before heat and crowds."
+  },
+  {
+   "name": "Yala safari for leopards",
+   "type": "tour",
+   "cost_usd": 70,
+   "time_h": 5,
+   "tip": "Book a half-day jeep with a reputable operator."
+  },
+  {
+   "name": "Mirissa whale watching",
+   "type": "tour",
+   "cost_usd": 50,
+   "time_h": 4,
+   "tip": "Best December-April; ethical boats only."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Rice and curry",
+   "where": "Ministry of Crab or local lunch spots",
+   "cost_usd": 5
+  },
+  {
+   "name": "Kottu roti",
+   "where": "Street stalls",
+   "cost_usd": 3
+  },
+  {
+   "name": "Hoppers (appa)",
+   "where": "Hotel breakfasts or small cafes",
+   "cost_usd": 3
+  },
+  {
+   "name": "Crab curry",
+   "where": "Ministry of Crab",
+   "cost_usd": 30
+  },
+  {
+   "name": "Ceylon tea",
+   "where": "Any tea shop",
+   "cost_usd": 2
+  }
+ ],
+ "getting_around": "Tuk-tuks are cheap but agree prices or use apps like PickMe and Uber. Trains are scenic and cheap, but book reserved seats for popular routes. From CMB airport, a taxi or Uber to Colombo costs $15-25 and takes 45-75 minutes; the expressway is faster.",
+ "airport_transfer_usd": 20,
+ "safety": "Be careful with tuk-tuk scams and fake gem shops; use apps for fares. Watch for traffic and stray dogs; avoid swimming in rough seas and obey monsoon warnings.",
+ "traveler_digest": {
+  "loved": [
+   "Compact island with tea hills, beaches and ruins",
+   "Kandy-Ella train",
+   "Warm people and cheap food",
+   "Wildlife and whale watching"
+  ],
+  "complaints": [
+   "Traffic and slow roads",
+   "Tuk-tuk touts",
+   "Monsoon coast mismatch",
+   "Train seats sell out"
+  ],
+  "tips": [
+   "Book trains early",
+   "Pick coast by season",
+   "Use a driver for long loops",
+   "Apply for ETA online before flying"
+  ],
+  "skip": [
+   "Colombo for more than 1-2 nights",
+   "Rushing the whole island in under 7 days",
+   "Swimming in rough seas"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, Galle Face Green sunset",
+  "Day 2: Colombo sights, Pettah, temple",
+  "Day 3: Day trip to Galle Fort",
+  "Day 4: Drive to Kandy or Sigiriya"
+ ]
+}

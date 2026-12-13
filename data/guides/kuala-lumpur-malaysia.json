@@ -1,0 +1,411 @@
+{
+ "slug": "kuala-lumpur-malaysia",
+ "updated": "2026-12",
+ "wiki_title": "Kuala Lumpur",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 90,
+   "lo_f": 73,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, a bit drier; Thaipusam"
+  },
+  {
+   "m": 2,
+   "hi_f": 91,
+   "lo_f": 74,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Chinese New Year; driest"
+  },
+  {
+   "m": 3,
+   "hi_f": 91,
+   "lo_f": 74,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, afternoon storms"
+  },
+  {
+   "m": 4,
+   "hi_f": 91,
+   "lo_f": 75,
+   "rain_days": 19,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, thunderstorms"
+  },
+  {
+   "m": 5,
+   "hi_f": 91,
+   "lo_f": 75,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot; Wesak"
+  },
+  {
+   "m": 6,
+   "hi_f": 90,
+   "lo_f": 75,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry-ish; school holidays"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 74,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Slightly drier, hot"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 74,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot; Merdeka late August"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 74,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot; haze from fires sometimes"
+  },
+  {
+   "m": 10,
+   "hi_f": 89,
+   "lo_f": 74,
+   "rain_days": 20,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet; heavy afternoon rain"
+  },
+  {
+   "m": 11,
+   "hi_f": 89,
+   "lo_f": 74,
+   "rain_days": 21,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet monsoon; low prices"
+  },
+  {
+   "m": 12,
+   "hi_f": 89,
+   "lo_f": 73,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wet; Christmas lights"
+  }
+ ],
+ "when_to_go": "KL is hot and humid all year with afternoon thunderstorms, so there is no bad time. May to July is a bit drier; October to November is wettest but cheapest. Plan outdoor activity for mornings, and check haze (air quality) from August to October.",
+ "events": [
+  {
+   "name": "Thaipusam",
+   "month": 1,
+   "note": "Hindu festival at Batu Caves; huge crowds"
+  },
+  {
+   "name": "Chinese New Year",
+   "month": 2,
+   "note": "Lion dances and lanterns around Petaling Street"
+  },
+  {
+   "name": "Merdeka (Independence Day)",
+   "month": 8,
+   "note": "August 31; parades and fireworks"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Reggae Mansion",
+   "area": "Chinatown",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    20,
+    55
+   ],
+   "known_for": "Stylish hostel with private rooms near Petaling Street.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Citin Hotel Masjid Jamek",
+   "area": "Masjid Jamek",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    30,
+    60
+   ],
+   "known_for": "Simple, affordable hotel by the train station.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Stripes Kuala Lumpur",
+   "area": "Jalan Sultan Ismail",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Cheerful hotel connected to a mall.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Traders Hotel Kuala Lumpur",
+   "area": "KLCC",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    140
+   ],
+   "known_for": "Well-located hotel with a rooftop pool view of the Petronas Towers.",
+   "good_for": [
+    "pool",
+    "views"
+   ]
+  },
+  {
+   "name": "The Majestic Hotel Kuala Lumpur",
+   "area": "Near KL Sentral",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Colonial-style hotel with afternoon tea.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Shangri-La Kuala Lumpur",
+   "area": "KLCC",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Large luxury hotel near the Petronas Towers.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Mandarin Oriental Kuala Lumpur",
+   "area": "KLCC",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Luxury hotel with views of KLCC Park.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Qatar Airways via Doha",
+   "Emirates via Dubai",
+   "Singapore Airlines via Singapore",
+   "Turkish via Istanbul"
+  ],
+  "typical_duration_h": 24,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstop from Chicago; Middle East hubs and Asia hubs both work. Book 3+ months out; fares are lowest in autumn."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Grab, LRT, MRT and monorail make driving unnecessary; the traffic is heavy.",
+  "per_day_usd": {
+   "economy": 25,
+   "midsize": 35,
+   "suv": 55,
+   "minivan": 80
+  },
+  "notes": "Drive on the left; an International Driving Permit is required. Tolls and parking are costly.",
+  "alternatives": "Grab, LRT/MRT/Monorail, KLIA Ekspres, GoKL bus."
+ },
+ "things_to_do": [
+  {
+   "name": "Petronas Twin Towers",
+   "type": "sight",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Book skybridge tickets in advance; sunset is popular."
+  },
+  {
+   "name": "Batu Caves",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "272 rainbow steps; beware monkeys."
+  },
+  {
+   "name": "Jalan Alor night food street",
+   "type": "food",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Go hungry."
+  },
+  {
+   "name": "KL Tower and Bukit Bintang",
+   "type": "sight",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Observation deck; shopping streets."
+  },
+  {
+   "name": "Petaling Street and Chinatown",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Bargain for souvenirs."
+  },
+  {
+   "name": "Islamic Arts Museum Malaysia",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Excellent collection."
+  },
+  {
+   "name": "Perdana Botanical Gardens",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Bird Park and orchid garden nearby."
+  },
+  {
+   "name": "Merdeka Square and Sultan Abdul Samad",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Colonial architecture."
+  },
+  {
+   "name": "Putrajaya day trip",
+   "type": "daytrip",
+   "cost_usd": 10,
+   "time_h": 5,
+   "tip": "Modern government city with mosques and lake."
+  },
+  {
+   "name": "Genting Highlands",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 8,
+   "tip": "Cable car and cooler hill resort."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Nasi lemak",
+   "where": "Village Park or Madam Kwan's",
+   "cost_usd": 5
+  },
+  {
+   "name": "Char kway teow",
+   "where": "Hawker stalls on Jalan Alor",
+   "cost_usd": 4
+  },
+  {
+   "name": "Roti canai",
+   "where": "Mamak restaurants",
+   "cost_usd": 2
+  },
+  {
+   "name": "Satay",
+   "where": "Kajang Satay Haji Samuri or Jalan Alor",
+   "cost_usd": 7
+  },
+  {
+   "name": "Teh tarik",
+   "where": "Mamak stalls",
+   "cost_usd": 1
+  }
+ ],
+ "getting_around": "From KLIA, the KLIA Ekspres takes 28 minutes to KL Sentral for about $13, and Grab costs $15-25. Use Grab for most trips, along with MRT, LRT and Monorail.",
+ "airport_transfer_usd": 15,
+ "safety": "Generally safe but petty crime like bag snatching by motorbike is real; hold bags on the street side opposite traffic. Avoid unlicensed taxis and watch for sidewalk holes.",
+ "traveler_digest": {
+  "loved": [
+   "Amazing cheap food",
+   "Cheap luxury hotels",
+   "Multicultural city",
+   "Easy hub for Asia"
+  ],
+  "complaints": [
+   "Heat and humidity",
+   "Haze season",
+   "Traffic and uneven sidewalks",
+   "Few classic sights beyond a few days"
+  ],
+  "tips": [
+   "Use Grab, not taxis",
+   "Visit Batu Caves early",
+   "Dress modestly at mosques",
+   "Combine with Penang or Langkawi"
+  ],
+  "skip": [
+   "Overpriced tourist cafes"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Petronas Towers, KLCC Park, Bukit Bintang, Jalan Alor.",
+  "Day 2: Batu Caves, Islamic Arts Museum, Chinatown.",
+  "Day 3: Putrajaya or Merdeka Square.",
+  "Day 4: Genting or day trip to Malacca."
+ ]
+}

@@ -1,0 +1,436 @@
+{
+ "slug": "antigua",
+ "updated": "2026-12",
+ "wiki_title": "Antigua and Barbuda",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 82,
+   "lo_f": 73,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, breezy, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 82,
+   "lo_f": 73,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak season, driest"
+  },
+  {
+   "m": 3,
+   "hi_f": 83,
+   "lo_f": 73,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and sunny, spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 84,
+   "lo_f": 75,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 2,
+   "note": "Easter crowds, still dry"
+  },
+  {
+   "m": 5,
+   "hi_f": 86,
+   "lo_f": 77,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Quieter, prices drop"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 78,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Start of hurricane season, cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, some showers, low prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot and humid, cheap"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak hurricane risk, many closures"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak hurricane risk, cheapest"
+  },
+  {
+   "m": 11,
+   "hi_f": 85,
+   "lo_f": 76,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rain easing, shoulder season"
+  },
+  {
+   "m": 12,
+   "hi_f": 83,
+   "lo_f": 74,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak, book early"
+  }
+ ],
+ "when_to_go": "December to April is dry, breezy and the most expensive. May and June are a good compromise: still mostly dry with lower rates. September and October are peak hurricane season and some small hotels and restaurants close.",
+ "events": [
+  {
+   "name": "Antigua Sailing Week",
+   "month": 4,
+   "note": "Late April/early May; regatta parties around English Harbour, book early"
+  },
+  {
+   "name": "Antigua Carnival",
+   "month": 8,
+   "note": "Late July to early August; steel pan, J'ouvert, costumed parade"
+  },
+  {
+   "name": "Nelson's Dockyard Classic Yacht Regatta",
+   "month": 4,
+   "note": "Classic wooden yachts at English Harbour"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Siboney Beach Club",
+   "area": "Dickenson Bay",
+   "tier": "budget",
+   "style": "apartment",
+   "typical_usd": [
+    140,
+    230
+   ],
+   "known_for": "Small, friendly beachside suites with kitchenettes on a good swimming beach.",
+   "good_for": [
+    "value",
+    "beach",
+    "couples"
+   ]
+  },
+  {
+   "name": "Admiral's Inn",
+   "area": "English Harbour",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Georgian-era brick inn right at Nelson's Dockyard, popular with sailors and history fans.",
+   "good_for": [
+    "couples",
+    "walkable",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Jolly Beach Antigua",
+   "area": "Jolly Harbour area",
+   "tier": "budget",
+   "style": "all-inclusive",
+   "typical_usd": [
+    200,
+    340
+   ],
+   "known_for": "Large all-inclusive on a long beach, one of the lower-priced ways to do an all-inclusive here.",
+   "good_for": [
+    "families",
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Blue Waters Resort & Spa",
+   "area": "Soldier Bay, north-west",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Long-running beach resort with two bays and a quiet, upmarket-casual feel.",
+   "good_for": [
+    "couples",
+    "beach",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hawksbill by Rex Resorts",
+   "area": "Five Islands",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Four small beaches on one property, a clothing-optional beach, and a relaxed vibe.",
+   "good_for": [
+    "couples",
+    "beach",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Sandals Grande Antigua",
+   "area": "Dickenson Bay/Five Islands area",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    650,
+    1100
+   ],
+   "known_for": "Adults-only couples all-inclusive with several restaurants, pools and a private beach.",
+   "good_for": [
+    "couples",
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Carlisle Bay",
+   "area": "Old Road, south",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    650,
+    1200
+   ],
+   "known_for": "Design-led beachfront resort on a calm south-coast bay with a spa and sailing.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Curtain Bluff",
+   "area": "Old Road, south",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    1000,
+    1900
+   ],
+   "known_for": "Old-school luxury, all-inclusive, on a narrow peninsula with two beaches; very quiet.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Charlotte",
+   "Delta via Atlanta or JFK",
+   "JetBlue via JFK",
+   "United via Newark"
+  ],
+  "typical_duration_h": 9.5,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "booking_tip": "No Chicago nonstops that I could confirm; service changes by season so check Google Flights. Connect through Miami, Charlotte, Atlanta or New York, and avoid tight connections on the way out."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Taxis are pricey and the island has many beaches spread out; a rental or a driver for a day gives freedom.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 65,
+   "suv": 85,
+   "minivan": 110
+  },
+  "notes": "Drive on the left. A temporary local driving permit (about US$20) is required from the rental agency or police; roads are narrow, potholed and steep with few signs. Roundabouts and goats are common.",
+  "alternatives": "Fixed-rate taxis (agree the fare first), shared minibuses, and day tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Nelson's Dockyard National Park",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 2.5,
+   "tip": "Georgian naval dockyard in English Harbour; entry ticket also covers Shirley Heights lookout in some options, ask at the gate."
+  },
+  {
+   "name": "Shirley Heights Sunday party",
+   "type": "nightlife",
+   "cost_usd": 25,
+   "time_h": 4,
+   "tip": "Sunset lookout, steel band and BBQ every Sunday; go early for a seat and take cash."
+  },
+  {
+   "name": "Half-day catamaran or snorkel sail",
+   "type": "tour",
+   "cost_usd": 110,
+   "time_h": 5,
+   "tip": "Compare operators; small-group boats are a better experience than big party boats."
+  },
+  {
+   "name": "Half Moon Bay",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Quiet crescent beach on the east side with decent bodysurfing; limited facilities."
+  },
+  {
+   "name": "Dickenson Bay",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Easy resort-side beach with water sports and lunch spots."
+  },
+  {
+   "name": "Betty's Hope sugar plantation",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "Ruins of the island's first big sugar estate with two restored windmills."
+  },
+  {
+   "name": "Stingray City Antigua",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 2.5,
+   "tip": "Feed and swim with southern stingrays in a sandbar lagoon."
+  },
+  {
+   "name": "Fig Tree Drive and rainforest",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "Scenic drive through the rainforest to the south-west coast with fruit stalls."
+  },
+  {
+   "name": "Day trip to Barbuda",
+   "type": "daytrip",
+   "cost_usd": 250,
+   "time_h": 10,
+   "tip": "Pink-sand beaches and frigate bird sanctuary by ferry or plane; book ahead and check sea conditions."
+  },
+  {
+   "name": "Devil's Bridge",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.75,
+   "tip": "Wave-carved limestone arch on the east coast; stay back from the edge, blowholes are strong."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Ducana and saltfish",
+   "where": "Local bars and roadside stands",
+   "cost_usd": 8
+  },
+  {
+   "name": "Antiguan black pineapple",
+   "where": "Fruit stands on Fig Tree Drive",
+   "cost_usd": 4
+  },
+  {
+   "name": "Grilled lobster or fish",
+   "where": "Beach bars at Dickenson Bay and Jolly Harbour",
+   "cost_usd": 35
+  },
+  {
+   "name": "Pepperpot and fungi",
+   "where": "Local restaurants in St. John's",
+   "cost_usd": 12
+  },
+  {
+   "name": "Rum punch",
+   "where": "Beach bars everywhere",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "From V.C. Bird airport it is about 15-30 minutes by taxi to most resorts at fixed rates (roughly US$25-60). Taxis are plentiful but unmetered, so confirm the fare before you get in; buses to the beaches are cheap but slow and infrequent.",
+ "airport_transfer_usd": 40,
+ "safety": "Antigua is generally safe for visitors; take normal precautions with valuables on beaches and avoid walking dark roads at night. Common hassles are rental-car damage claims and overpriced unlicensed taxis.",
+ "traveler_digest": {
+  "loved": [
+   "Beaches are plentiful and a lot of them are quiet",
+   "English Harbour and Shirley Heights Sunday are a standout",
+   "Sailing and snorkel days out are easy to book",
+   "Friendly locals and good local food"
+  ],
+  "complaints": [
+   "Hotels and taxis are expensive",
+   "Roads are rough and driving on the left is stressful",
+   "Peak-season prices and some resort fees add up",
+   "Sargassum seaweed some years on Atlantic-side beaches"
+  ],
+  "tips": [
+   "Rent a car for a couple of days only, take taxis otherwise",
+   "Book Shirley Heights seating times and bring cash",
+   "Go late April or May for lower rates and good weather",
+   "Check all-inclusive vs. separate dining costs, restaurant bills add up quickly"
+  ],
+  "skip": [
+   "Peak hurricane season (Sept-Oct) unless you have flexible plans",
+   "Large package resorts if you want a local feel"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, settle in, sunset drink on the beach.",
+  "Day 2: English Harbour, Nelson's Dockyard, lunch at the Admiral's area, Shirley Heights if it is Sunday.",
+  "Day 3: Catamaran or snorkel sail, lunch on board.",
+  "Day 4: Half Moon Bay and Fig Tree Drive in a hired car.",
+  "Day 5: Slow beach day or Barbuda day trip."
+ ]
+}

@@ -1,0 +1,414 @@
+{
+ "slug": "singapore",
+ "updated": "2026-12",
+ "wiki_title": "Singapore",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, wet monsoon; CNY"
+  },
+  {
+   "m": 2,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Driest month; Chinese New Year"
+  },
+  {
+   "m": 3,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, drier; Easter"
+  },
+  {
+   "m": 4,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot; occasional storms"
+  },
+  {
+   "m": 5,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid; Vesak"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot; Great Singapore Sale"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "School holidays; busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "National Day; busy; haze risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Grand Prix; humid"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot; Grand Prix often early"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 75,
+   "rain_days": 19,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rain increases"
+  },
+  {
+   "m": 12,
+   "hi_f": 86,
+   "lo_f": 75,
+   "rain_days": 19,
+   "crowds": 3,
+   "price": 3,
+   "note": "Wet, festive; Christmas lights"
+  }
+ ],
+ "when_to_go": "February to April is drier and the best for outdoor sightseeing, though Chinese New Year can raise prices. June to August is crowded with summer holidays, and November to January is the wet monsoon. Singapore is hot and humid year-round, so plan indoor breaks.",
+ "events": [
+  {
+   "name": "Chinese New Year",
+   "month": 2,
+   "note": "Lights in Chinatown and street markets"
+  },
+  {
+   "name": "Singapore Grand Prix",
+   "month": 9,
+   "note": "Night race around Marina Bay; hotels triple"
+  },
+  {
+   "name": "Great Singapore Sale",
+   "month": 6,
+   "note": "Citywide shopping promotions"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Pod Boutique Capsule Hotel",
+   "area": "Beach Road",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    45,
+    100
+   ],
+   "known_for": "Stylish capsule-style hotel near Bugis.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Boss",
+   "area": "Lavender",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    160
+   ],
+   "known_for": "Large budget hotel with a rooftop pool.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Moxy Singapore Clarke Quay",
+   "area": "Clarke Quay",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    180,
+    270
+   ],
+   "known_for": "Lively, design-forward hotel near the river nightlife.",
+   "good_for": [
+    "nightlife",
+    "couples"
+   ]
+  },
+  {
+   "name": "Village Hotel Albert Court",
+   "area": "Rochor",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    230
+   ],
+   "known_for": "Heritage-style hotel with a good location near Bugis.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "PARKROYAL COLLECTION Pickering",
+   "area": "Chinatown",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    300,
+    480
+   ],
+   "known_for": "Garden-covered hotel with a sky garden pool.",
+   "good_for": [
+    "pool",
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Marina Bay Sands",
+   "area": "Marina Bay",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    950
+   ],
+   "known_for": "Rooftop infinity pool, casino and malls.",
+   "good_for": [
+    "pool",
+    "views",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Raffles Singapore",
+   "area": "Civic District",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    900,
+    1500
+   ],
+   "known_for": "Colonial icon and birthplace of the Singapore Sling.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Singapore Airlines via Frankfurt or Seoul",
+   "United via Tokyo or San Francisco",
+   "Cathay via Hong Kong"
+  ],
+  "typical_duration_h": 24,
+  "cheapest_months": [
+   2,
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "There is no nonstop from Chicago that I am confident about, so connect in Asia, Europe or the US West Coast. Singapore is a great hub to extend to Bali, Bangkok or Malaysia."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Efficient MRT, buses and taxis; owning a car is heavily taxed and visitors seldom rent.",
+  "per_day_usd": {
+   "economy": 80,
+   "midsize": 100,
+   "suv": 130,
+   "minivan": 170
+  },
+  "notes": "Drive on the left; rental needs a valid foreign license and a 1-year minimum in some cases. Expect electronic road pricing (ERP) charges.",
+  "alternatives": "MRT, Grab taxis, buses and walking. A Singapore Tourist Pass is available."
+ },
+ "things_to_do": [
+  {
+   "name": "Gardens by the Bay and Supertree Grove",
+   "type": "sight",
+   "cost_usd": 12,
+   "time_h": 3,
+   "tip": "The evening light show is free; the domes cost extra."
+  },
+  {
+   "name": "Marina Bay Sands SkyPark",
+   "type": "sight",
+   "cost_usd": 30,
+   "time_h": 1,
+   "tip": "Observation deck; the infinity pool is hotel guests only."
+  },
+  {
+   "name": "Hawker centres (Maxwell, Lau Pa Sat)",
+   "type": "food",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Cheap; Michelin-listed stalls sell chicken rice for about $3."
+  },
+  {
+   "name": "Singapore Zoo and River Wonders",
+   "type": "family",
+   "cost_usd": 45,
+   "time_h": 4,
+   "tip": "Night Safari also popular."
+  },
+  {
+   "name": "Sentosa Island",
+   "type": "family",
+   "cost_usd": 20,
+   "time_h": 5,
+   "tip": "Beaches, Universal Studios, and cable car."
+  },
+  {
+   "name": "Chinatown and Buddha Tooth Relic Temple",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Temple is free; markets nearby."
+  },
+  {
+   "name": "Little India and Kampong Glam",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Colourful streets and Sultan Mosque."
+  },
+  {
+   "name": "Singapore Botanic Gardens",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "UNESCO site; orchid garden is a small fee."
+  },
+  {
+   "name": "Clarke Quay and boat quay nightlife",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Bars and river cruises."
+  },
+  {
+   "name": "Pulau Ubin",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 4,
+   "tip": "Rural island with bike trails; take a bumboat."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Hainanese chicken rice",
+   "where": "Maxwell Food Centre Tian Tian",
+   "cost_usd": 4
+  },
+  {
+   "name": "Laksa",
+   "where": "328 Katong Laksa",
+   "cost_usd": 5
+  },
+  {
+   "name": "Chilli crab",
+   "where": "Jumbo or No Signboard Seafood",
+   "cost_usd": 45
+  },
+  {
+   "name": "Kaya toast breakfast",
+   "where": "Ya Kun or Toast Box",
+   "cost_usd": 4
+  },
+  {
+   "name": "Satay",
+   "where": "Lau Pa Sat satay street",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "From Changi Airport, the MRT takes about 30-40 minutes to the city for about $2. A taxi or Grab costs $18-30. Use the MRT and an EZ-Link or contactless card.",
+ "airport_transfer_usd": 20,
+ "safety": "Extremely safe with strict laws: fines for littering, chewing gum import, and vaping. Watch for credit card skimming and pick-pocketing in crowded areas, though rare.",
+ "traveler_digest": {
+  "loved": [
+   "World class hawker food",
+   "Clean and safe",
+   "Gardens by the Bay",
+   "Easy transit"
+  ],
+  "complaints": [
+   "Expensive hotels",
+   "Hot and humid",
+   "Strict rules",
+   "Alcohol is pricey"
+  ],
+  "tips": [
+   "Eat at hawker centres",
+   "Carry tissues for seat reservation",
+   "Book Marina Bay Sands early",
+   "Use contactless payment"
+  ],
+  "skip": [
+   "Marina Bay Sands casino if not interested",
+   "Sentosa if short on time"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Gardens by the Bay, Marina Bay, light show.",
+  "Day 2: Chinatown, Maxwell Hawker Centre, Little India.",
+  "Day 3: Singapore Zoo or Sentosa.",
+  "Day 4: Botanic Gardens, Kampong Glam, Clarke Quay."
+ ]
+}

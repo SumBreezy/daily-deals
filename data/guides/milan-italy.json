@@ -1,0 +1,390 @@
+{
+ "slug": "milan-italy",
+ "wiki_title": "Milan",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 43,
+   "lo_f": 31,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet, sales"
+  },
+  {
+   "m": 2,
+   "hi_f": 49,
+   "lo_f": 34,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, Fashion Week"
+  },
+  {
+   "m": 3,
+   "hi_f": 58,
+   "lo_f": 41,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild spring, trade shows"
+  },
+  {
+   "m": 4,
+   "hi_f": 65,
+   "lo_f": 48,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, Design Week"
+  },
+  {
+   "m": 5,
+   "hi_f": 73,
+   "lo_f": 55,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 80,
+   "lo_f": 62,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, calm"
+  },
+  {
+   "m": 7,
+   "hi_f": 85,
+   "lo_f": 66,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and humid"
+  },
+  {
+   "m": 8,
+   "hi_f": 83,
+   "lo_f": 65,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Many closures, quiet"
+  },
+  {
+   "m": 9,
+   "hi_f": 76,
+   "lo_f": 59,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Fashion Week, trade fairs"
+  },
+  {
+   "m": 10,
+   "hi_f": 64,
+   "lo_f": 50,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, fairs, busy"
+  },
+  {
+   "m": 11,
+   "hi_f": 52,
+   "lo_f": 40,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Gray and cool"
+  },
+  {
+   "m": 12,
+   "hi_f": 44,
+   "lo_f": 33,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 2,
+   "note": "Christmas lights, La Scala opening"
+  }
+ ],
+ "when_to_go": "April-June and September-October have good weather but hotel prices spike during fashion and design weeks (April and September). July-August is hot and the city empties. Winter is cold and foggy but good for Christmas markets.",
+ "events": [
+  {
+   "name": "Salone del Mobile / Design Week",
+   "month": 4,
+   "note": "Hotels triple; book early"
+  },
+  {
+   "name": "Milan Fashion Week",
+   "month": 9,
+   "note": "Prices spike"
+  },
+  {
+   "name": "Opening of the La Scala season (Dec 7)",
+   "month": 12,
+   "note": "Gala night; city is festive"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Ostello Bello",
+   "area": "Duomo area",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    160
+   ],
+   "known_for": "Popular hostel with private rooms and a lively bar near the Duomo.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hotel Berna",
+   "area": "Centrale",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    180
+   ],
+   "known_for": "Modern hotel near Milano Centrale.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Spadari al Duomo",
+   "area": "Duomo",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Design boutique hotel steps from the Duomo.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Milano Scala",
+   "area": "Brera",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    150,
+    280
+   ],
+   "known_for": "Small hotel near La Scala and Brera.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Park Hyatt Milan",
+   "area": "Galleria",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    800,
+    1500
+   ],
+   "known_for": "Luxury hotel inside Galleria Vittorio Emanuele II.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Bulgari Hotel Milano",
+   "area": "Brera",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    1000,
+    2000
+   ],
+   "known_for": "Luxury hotel with a private garden in Brera.",
+   "good_for": [
+    "luxury",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt",
+   "Air France/KLM via Paris/Amsterdam",
+   "United via Newark",
+   "Delta via Atlanta/JFK"
+  ],
+  "typical_duration_h": 11,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   9
+  ],
+  "booking_tip": "I could not confirm a year-round nonstop from Chicago; check for seasonal options. Rome nonstops plus a fast train are another route."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Milan has an excellent metro and trains; the city has a congestion charge (Area C).",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. Area C congestion charge and ZTL fines are common; avoid the center. Rent for Lake Como only if needed.",
+  "alternatives": "Metro, trams, Trenord trains to Lake Como, Bergamo and Verona."
+ },
+ "things_to_do": [
+  {
+   "name": "Duomo and rooftop terraces",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Buy rooftop tickets; sunset is lovely."
+  },
+  {
+   "name": "The Last Supper",
+   "type": "museum",
+   "cost_usd": 18,
+   "time_h": 0.5,
+   "tip": "Timed tickets sell out months ahead; a guided tour is the backup."
+  },
+  {
+   "name": "Galleria Vittorio Emanuele II",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Spin on the bull mosaic."
+  },
+  {
+   "name": "Sforza Castle and Sempione Park",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 2.5,
+   "tip": "Michelangelo's Rondanini Pieta is inside."
+  },
+  {
+   "name": "Navigli canals aperitivo",
+   "type": "nightlife",
+   "cost_usd": 15,
+   "time_h": 2.5,
+   "tip": "Evening drinks with snacks."
+  },
+  {
+   "name": "Pinacoteca di Brera",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Excellent Renaissance collection."
+  },
+  {
+   "name": "Lake Como day trip",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 9,
+   "tip": "Train to Varenna; ferry to Bellagio."
+  },
+  {
+   "name": "Teatro alla Scala museum",
+   "type": "museum",
+   "cost_usd": 12,
+   "time_h": 1,
+   "tip": "Visit the museum and peek into the theatre."
+  },
+  {
+   "name": "Quadrilatero della Moda",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Window-shop designer streets."
+  },
+  {
+   "name": "Bosco Verticale and Porta Nuova",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Modern skyline walk."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Risotto alla milanese",
+   "where": "Traditional trattorias",
+   "cost_usd": 20
+  },
+  {
+   "name": "Cotoletta alla milanese",
+   "where": "Trattorias",
+   "cost_usd": 22
+  },
+  {
+   "name": "Panzerotti at Luini",
+   "where": "Luini near the Duomo",
+   "cost_usd": 3
+  },
+  {
+   "name": "Aperitivo spritz",
+   "where": "Navigli bars",
+   "cost_usd": 10
+  },
+  {
+   "name": "Panettone",
+   "where": "Pasticcerie",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "Milan's metro is fast and cheap; use contactless. From Malpensa, the Malpensa Express reaches Centrale or Cadorna in about 40-50 minutes for around 13 EUR; from Linate, metro M4 and buses are easy. Taxis from Malpensa are a fixed 110 EUR.",
+ "airport_transfer_usd": 15,
+ "safety": "Milan is generally safe; pickpockets work the metro, Duomo and Centrale. Beware the fake bracelet scam near the Duomo.",
+ "traveler_digest": {
+  "loved": [
+   "Design, food and fashion",
+   "Easy access to Lake Como",
+   "Good transit"
+  ],
+  "complaints": [
+   "Less charming than other Italian cities",
+   "Pricey during fashion/design weeks",
+   "August closures"
+  ],
+  "tips": [
+   "Book the Last Supper early",
+   "Use the metro",
+   "Aperitivo is a meal for less"
+  ],
+  "skip": [
+   "Skip crowded rooftop restaurants with a Duomo view for lunch"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Duomo, Galleria, Brera",
+  "Day 2: Last Supper, Sforza Castle, Navigli aperitivo",
+  "Day 3: Lake Como day trip",
+  "Day 4: Porta Nuova and shopping"
+ ],
+ "updated": "2026-12"
+}

@@ -1,0 +1,418 @@
+{
+ "slug": "st-croix-usvi",
+ "updated": "2026-12",
+ "wiki_title": "Saint Croix, U.S. Virgin Islands",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 83,
+   "lo_f": 72,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, breezy, high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 83,
+   "lo_f": 72,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Driest month; peak rates"
+  },
+  {
+   "m": 3,
+   "hi_f": 84,
+   "lo_f": 73,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, quiet spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 85,
+   "lo_f": 74,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Easter bump; warm and dry"
+  },
+  {
+   "m": 5,
+   "hi_f": 86,
+   "lo_f": 76,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid; triathlon in May"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane season starts; cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, showery; quiet"
+  },
+  {
+   "m": 8,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hottest; storm risk rising"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; closures"
+  },
+  {
+   "m": 11,
+   "hi_f": 86,
+   "lo_f": 76,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wetter, storm risk fading"
+  },
+  {
+   "m": 12,
+   "hi_f": 84,
+   "lo_f": 74,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Crucian Christmas Festival"
+  }
+ ],
+ "when_to_go": "December to April is dry and breezy and the best time, with the Crucian Christmas Festival running from mid-December to Three Kings Day. St. Croix is quieter and cheaper than St. Thomas, so crowds are lower year round. June to November is hot, wetter and in hurricane season, peaking in September and October.",
+ "events": [
+  {
+   "name": "Crucian Christmas Festival",
+   "month": 12,
+   "note": "Parades, music and food from mid-December to early January"
+  },
+  {
+   "name": "Agriculture and Food Fair",
+   "month": 2,
+   "note": "Big local fair in Frederiksted with food and crafts"
+  },
+  {
+   "name": "St. Croix International Triathlon",
+   "month": 5,
+   "note": "Race through Christiansted and Buck Island area"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Caravelle",
+   "area": "Christiansted",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    210
+   ],
+   "known_for": "Simple waterfront hotel steps from Christiansted's boardwalk and restaurants.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Tamarind Reef Resort",
+   "area": "East End",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Casual beachfront resort with kitchens and a pool near Buck Island departures.",
+   "good_for": [
+    "value",
+    "beach",
+    "families"
+   ]
+  },
+  {
+   "name": "Hotel on the Cay",
+   "area": "Christiansted harbor",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    210,
+    360
+   ],
+   "known_for": "Private island hotel in Christiansted harbour reached by a short shuttle boat.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Company House Hotel",
+   "area": "Christiansted",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    190,
+    320
+   ],
+   "known_for": "Colourful, small hotel in a restored building a block from the waterfront.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Club St. Croix Beach & Tennis Resort",
+   "area": "Christiansted",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Beachfront condos with pool and tennis near town.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "The Buccaneer",
+   "area": "Christiansted",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    380,
+    650
+   ],
+   "known_for": "Historic hilltop resort with several beaches, golf and spa.",
+   "good_for": [
+    "luxury",
+    "families",
+    "beach"
+   ]
+  },
+  {
+   "name": "Villa Madeleine",
+   "area": "Teague Bay",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    400,
+    700
+   ],
+   "known_for": "Private villa hotel with pool and ocean views on the east end.",
+   "good_for": [
+    "luxury",
+    "quiet",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "Delta via Atlanta",
+   "United via Newark",
+   "JetBlue via San Juan"
+  ],
+  "typical_duration_h": 7,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "No nonstops from Chicago; connections via Miami, Atlanta or Charlotte are common, and flights are limited. US territory: no passport needed (REAL ID works). Compare flying into St. Thomas and taking a seaplane or ferry."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Attractions are spread across the island and taxis are expensive, so a rental car is the practical option.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 65,
+   "suv": 85,
+   "minivan": 115
+  },
+  "notes": "Drive on the left in left-hand-drive vehicles. Roads are narrow, hilly and potholed; avoid driving at night. Rental fleets are small, so book ahead; Jeeps are common for the rougher roads.",
+  "alternatives": "Taxis (expensive), scooters, boat tours, and the island's open-air taxis for short trips."
+ },
+ "things_to_do": [
+  {
+   "name": "Buck Island Reef National Monument",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 5,
+   "tip": "Snorkel trail around a protected island; book with a licensed operator."
+  },
+  {
+   "name": "Cruzan Rum Distillery tour",
+   "type": "tour",
+   "cost_usd": 12,
+   "time_h": 1.5,
+   "tip": "Visit the distillery with tastings."
+  },
+  {
+   "name": "Captain Morgan Rum Distillery",
+   "type": "tour",
+   "cost_usd": 12,
+   "time_h": 1.5,
+   "tip": "Large visitor centre with tastings, on the south coast."
+  },
+  {
+   "name": "Christiansted boardwalk and National Historic Site",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Danish colonial buildings, fort and waterfront stroll."
+  },
+  {
+   "name": "Frederiksted Pier snorkel or dive",
+   "type": "tour",
+   "cost_usd": 50,
+   "time_h": 2,
+   "tip": "Popular shore dive with seahorses and tropical fish."
+  },
+  {
+   "name": "Point Udall sunrise",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Easternmost point of the US, reached by a short drive."
+  },
+  {
+   "name": "Cane Bay Wall dive",
+   "type": "tour",
+   "cost_usd": 110,
+   "time_h": 3,
+   "tip": "Famous wall dive just off Cane Bay beach."
+  },
+  {
+   "name": "Sandy Point National Wildlife Refuge",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Nesting beach for sea turtles; seasonal restrictions apply."
+  },
+  {
+   "name": "St. George Village Botanical Garden",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Quiet gardens with tropical plants and ruins."
+  },
+  {
+   "name": "Sunset at Rainbow Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Laid-back west-side beach with sunset drinks."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Johnny cakes and fresh fish",
+   "where": "Local cafés in Christiansted",
+   "cost_usd": 12
+  },
+  {
+   "name": "Stewed goat or chicken with fungi",
+   "where": "West Indian restaurants",
+   "cost_usd": 14
+  },
+  {
+   "name": "Pate (fried pastry)",
+   "where": "Roadside stalls",
+   "cost_usd": 4
+  },
+  {
+   "name": "Rum cocktails",
+   "where": "Beach bars in Frederiksted",
+   "cost_usd": 9
+  },
+  {
+   "name": "Seafood on the waterfront",
+   "where": "Christiansted restaurants",
+   "cost_usd": 28
+  },
+  {
+   "name": "Coffee and baked goods",
+   "where": "Local bakeries",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "From Henry E. Rohlsen Airport, a taxi to Christiansted is about $20-25 and to Frederiksted about $20-25 per person. Taxis are shared and fixed-rate; the island is spread out, so a rental car is the easiest way to see everything. No ferry connects to St. Thomas (seaplane or boat tours only).",
+ "airport_transfer_usd": 30,
+ "safety": "Tourist areas are mostly safe but petty theft and some violent crime occur, so avoid walking at night and don't leave belongings in cars. Beware of strong currents and sea urchins, and follow guidance in the national monument areas.",
+ "traveler_digest": {
+  "loved": [
+   "Quieter, more local feel than St. Thomas",
+   "Excellent snorkelling at Buck Island and diving",
+   "Rum distilleries and Danish colonial towns",
+   "No passport required"
+  ],
+  "complaints": [
+   "Taxis and food are expensive",
+   "Some roads and facilities in rough shape",
+   "Limited nightlife and dining after dark",
+   "Flights are limited"
+  ],
+  "tips": [
+   "Rent a car and book it ahead",
+   "Book Buck Island tours early",
+   "Stay in Christiansted for restaurants and walkability",
+   "Pack bug spray and reef-safe sunscreen"
+  ],
+  "skip": [
+   "Skip driving at night on rural roads",
+   "Skip leaving valuables in parked cars"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Christiansted boardwalk and dinner",
+  "Day 2: Buck Island Reef snorkel trip",
+  "Day 3: Cruzan and Captain Morgan distilleries, Point Udall sunrise",
+  "Day 4: Cane Bay dive or Frederiksted Pier, sunset at Rainbow Beach"
+ ]
+}

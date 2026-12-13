@@ -1,0 +1,393 @@
+{
+ "slug": "malaga-spain",
+ "wiki_title": "Málaga",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 62,
+   "lo_f": 47,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild winter sun, quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 63,
+   "lo_f": 48,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Almond blossom, cheap"
+  },
+  {
+   "m": 3,
+   "hi_f": 66,
+   "lo_f": 50,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring warmth, Semana Santa risk"
+  },
+  {
+   "m": 4,
+   "hi_f": 69,
+   "lo_f": 53,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 2,
+   "note": "Easter and spring bump"
+  },
+  {
+   "m": 5,
+   "hi_f": 74,
+   "lo_f": 58,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, great all round"
+  },
+  {
+   "m": 6,
+   "hi_f": 80,
+   "lo_f": 64,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, beaches busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 85,
+   "lo_f": 68,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and peak priced"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 69,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak heat and crowds"
+  },
+  {
+   "m": 9,
+   "hi_f": 80,
+   "lo_f": 65,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, easing crowds"
+  },
+  {
+   "m": 10,
+   "hi_f": 73,
+   "lo_f": 59,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, good value"
+  },
+  {
+   "m": 11,
+   "hi_f": 67,
+   "lo_f": 52,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, fairly quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 63,
+   "lo_f": 48,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, festive, low crowds"
+  }
+ ],
+ "when_to_go": "March-June and September-October have warm, beach-friendly weather. Winters are mild enough for walking; swimming is chilly. July-August is hot and crowded.",
+ "events": [
+  {
+   "name": "Semana Santa",
+   "month": 4,
+   "note": "Big processions; hotels fill"
+  },
+  {
+   "name": "Feria de Malaga",
+   "month": 8,
+   "note": "Mid-August city fair"
+  },
+  {
+   "name": "Malaga Film Festival",
+   "month": 3,
+   "note": "Spanish-language cinema"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Carlos V",
+   "area": "Centro Historico",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    65,
+    120
+   ],
+   "known_for": "Basic, clean hotel near the cathedral.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Albergue Inturjoven Malaga",
+   "area": "Centro",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    85
+   ],
+   "known_for": "Large hostel with private rooms close to the old town.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Room Mate Larios",
+   "area": "Centro",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Stylish hotel on Calle Larios with a rooftop pool and bar.",
+   "good_for": [
+    "walkable",
+    "nightlife",
+    "pool"
+   ]
+  },
+  {
+   "name": "AC Hotel Malaga Palacio",
+   "area": "Centro",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    220
+   ],
+   "known_for": "Modern hotel facing the cathedral with a rooftop terrace and pool.",
+   "good_for": [
+    "views",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Molina Lario",
+   "area": "Centro",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    160,
+    320
+   ],
+   "known_for": "Elegant hotel beside the cathedral with a rooftop pool.",
+   "good_for": [
+    "couples",
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Gran Hotel Miramar Malaga",
+   "area": "Paseo de Reding",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    600
+   ],
+   "known_for": "Luxurious 1926 hotel with gardens and a spa near the beach.",
+   "good_for": [
+    "luxury",
+    "quiet",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Iberia via Madrid",
+   "Air France/KLM via Paris/Amsterdam",
+   "United via Newark/Frankfurt",
+   "Delta via JFK/Atlanta"
+  ],
+  "typical_duration_h": 12,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstop from Chicago; connecting through Madrid or Paris is common. Consider flying to Madrid and taking the AVE train (about 2.5 hours)."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Great for Nerja, Ronda and white villages, though the city itself is walkable.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 65,
+   "minivan": 90
+  },
+  "notes": "Drive on the right. AP-7 coastal toll sections can be skipped; check insurance exclusions and rental desk upsells. City parking is limited.",
+  "alternatives": "Cercanias C1 airport train, coastal buses, AVE train to Granada via Antequera (or bus), and tours to the Alhambra."
+ },
+ "things_to_do": [
+  {
+   "name": "Alcazaba and Gibralfaro castle",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 3,
+   "tip": "Combined ticket; start at the Alcazaba early."
+  },
+  {
+   "name": "Picasso Museum",
+   "type": "museum",
+   "cost_usd": 12,
+   "time_h": 1.5,
+   "tip": "Free in the last two hours Sundays."
+  },
+  {
+   "name": "Alhambra day trip (Granada)",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 10,
+   "tip": "Book Alhambra tickets weeks ahead; bus about 1.5-2 hours."
+  },
+  {
+   "name": "Caminito del Rey",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Book timed tickets well in advance; helmet provided."
+  },
+  {
+   "name": "Malaga Cathedral rooftop",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 1,
+   "tip": "Views of the port from the roof."
+  },
+  {
+   "name": "Soho district street art and Muelle Uno",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Evening stroll and tapas."
+  },
+  {
+   "name": "Nerja caves and beaches",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 6,
+   "tip": "Bus or drive; Balcon de Europa is lovely."
+  },
+  {
+   "name": "Ronda day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 9,
+   "tip": "Dramatic gorge; best with a car or tour."
+  },
+  {
+   "name": "La Malagueta beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "City beach; espetos (grilled sardines) at chiringuitos."
+  },
+  {
+   "name": "Atarazanas market",
+   "type": "food",
+   "cost_usd": 10,
+   "time_h": 1,
+   "tip": "Local produce and tapas stalls."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Espetos de sardinas",
+   "where": "Chiringuitos at Pedregalejo",
+   "cost_usd": 12
+  },
+  {
+   "name": "Fritura malaguena (fried fish)",
+   "where": "El Pimpi or Pedregalejo",
+   "cost_usd": 18
+  },
+  {
+   "name": "Porra antequerana",
+   "where": "Taverns",
+   "cost_usd": 6
+  },
+  {
+   "name": "Churros",
+   "where": "Casa Aranda",
+   "cost_usd": 4
+  },
+  {
+   "name": "Sweet Malaga wine",
+   "where": "El Pimpi",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "Central Malaga is walkable. The Cercanias C1 train takes 12 minutes from the airport to Centro-Alameda for about 2 EUR; a taxi costs about 20-25 EUR. Coastal buses and trains connect beaches.",
+ "airport_transfer_usd": 25,
+ "safety": "Malaga is generally safe; watch for pickpockets near Calle Larios and the port. Rental-car break-ins and 'free rosemary' scams occur on the coast.",
+ "traveler_digest": {
+  "loved": [
+   "Beaches, culture and food in one compact city",
+   "Mild winters and long season",
+   "Good base for Granada, Ronda and Nerja"
+  ],
+  "complaints": [
+   "Costa del Sol resorts can feel overbuilt",
+   "Summer heat and crowds",
+   "Alhambra tickets sell out"
+  ],
+  "tips": [
+   "Book Alhambra tickets first",
+   "Stay in the Centro",
+   "Eat at chiringuitos in Pedregalejo"
+  ],
+  "skip": [
+   "Skip heavily developed Torremolinos and Benalmadena strips if you want character"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Alcazaba, Gibralfaro, cathedral and tapas",
+  "Day 2: Picasso Museum, Soho, La Malagueta beach",
+  "Day 3: Alhambra day trip to Granada",
+  "Day 4: Nerja or Ronda day trip"
+ ],
+ "updated": "2026-12"
+}

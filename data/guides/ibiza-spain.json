@@ -1,0 +1,394 @@
+{
+ "slug": "ibiza-spain",
+ "wiki_title": "Ibiza",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 59,
+   "lo_f": 47,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet, many places closed"
+  },
+  {
+   "m": 2,
+   "hi_f": 60,
+   "lo_f": 47,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet, almond blossom"
+  },
+  {
+   "m": 3,
+   "hi_f": 62,
+   "lo_f": 49,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Opening up, mild"
+  },
+  {
+   "m": 4,
+   "hi_f": 66,
+   "lo_f": 53,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easter, venues open"
+  },
+  {
+   "m": 5,
+   "hi_f": 72,
+   "lo_f": 59,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Beaches warm, season starts"
+  },
+  {
+   "m": 6,
+   "hi_f": 79,
+   "lo_f": 66,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak starts, clubs open"
+  },
+  {
+   "m": 7,
+   "hi_f": 84,
+   "lo_f": 70,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak party season"
+  },
+  {
+   "m": 8,
+   "hi_f": 85,
+   "lo_f": 71,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak party and prices"
+  },
+  {
+   "m": 9,
+   "hi_f": 79,
+   "lo_f": 67,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Season finale, great weather"
+  },
+  {
+   "m": 10,
+   "hi_f": 73,
+   "lo_f": 61,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Closing parties, quieter"
+  },
+  {
+   "m": 11,
+   "hi_f": 65,
+   "lo_f": 54,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Most clubs closed"
+  },
+  {
+   "m": 12,
+   "hi_f": 60,
+   "lo_f": 49,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very quiet"
+  }
+ ],
+ "when_to_go": "June and September are best for beaches and clubs without the peak crush. July-August is hot, packed and very expensive. Winter is quiet and many venues close.",
+ "events": [
+  {
+   "name": "Club season opening parties",
+   "month": 5,
+   "note": "Hi, Ushuaia, Pacha open"
+  },
+  {
+   "name": "Ibiza Medieval Fair",
+   "month": 5,
+   "note": "Dalt Vila festival"
+  },
+  {
+   "name": "Closing parties",
+   "month": 10,
+   "note": "Season wrap-up events"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hostal Parque",
+   "area": "Ibiza Town",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    150
+   ],
+   "known_for": "Modest hostal close to the port and old town.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hostal La Marina",
+   "area": "Ibiza Town",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    85,
+    160
+   ],
+   "known_for": "Small hostal on the port at the foot of Dalt Vila.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Montesol Ibiza",
+   "area": "Ibiza Town",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    150,
+    300
+   ],
+   "known_for": "Classic hotel on Vara de Rey with a rooftop terrace.",
+   "good_for": [
+    "walkable",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Ibiza Rocks Hotel",
+   "area": "San Antonio",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    140,
+    300
+   ],
+   "known_for": "Party hotel with pool and concerts.",
+   "good_for": [
+    "nightlife",
+    "pool"
+   ]
+  },
+  {
+   "name": "Pikes Ibiza",
+   "area": "Santa Gertrudis area",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Famous rock-and-roll country-house hotel.",
+   "good_for": [
+    "nightlife",
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Nobu Hotel Ibiza Bay",
+   "area": "Talamanca",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    900
+   ],
+   "known_for": "Beachfront resort in Talamanca Bay with Nobu restaurant.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "foodies"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Iberia via Madrid",
+   "Vueling via Barcelona",
+   "Air France/KLM via Paris/Amsterdam",
+   "Lufthansa via Frankfurt"
+  ],
+  "typical_duration_h": 14,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstop from Chicago. Fly to Madrid or Barcelona and book a short inter-island flight; book early for summer."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Beaches, markets and coves are spread out; summer taxis and buses are limited.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 90,
+   "minivan": 120
+  },
+  "notes": "Drive on the right. High-season rental prices skyrocket and sell out. Parking at beaches fills early; some roads are narrow. Consider a scooter only if experienced.",
+  "alternatives": "Buses between main towns, taxis (expensive), ferry to Formentera."
+ },
+ "things_to_do": [
+  {
+   "name": "Dalt Vila old town",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Cathedral and castle walls; steep climb."
+  },
+  {
+   "name": "Formentera day trip (Ses Illetes)",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 8,
+   "tip": "Ferry from Ibiza Town about 30 minutes."
+  },
+  {
+   "name": "Sunset at Cala Comte or Benirras",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Drummers at Benirras on Sundays."
+  },
+  {
+   "name": "Es Vedra viewpoint",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Cala d'Hort and Torre des Savinar."
+  },
+  {
+   "name": "Las Dalias hippie market",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Saturday and Sunday; go early."
+  },
+  {
+   "name": "Ushuaia or Hi Ibiza",
+   "type": "nightlife",
+   "cost_usd": 70,
+   "time_h": 6,
+   "tip": "Buy tickets online; prices rise at the door."
+  },
+  {
+   "name": "Cala Salada and Cala Conta",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Arrive early; parking is limited."
+  },
+  {
+   "name": "Santa Eulalia and Es Canar",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Quieter side with a Saturday market."
+  },
+  {
+   "name": "Ibiza boat day",
+   "type": "tour",
+   "cost_usd": 75,
+   "time_h": 6,
+   "tip": "Small boat to coves; cheaper off-peak."
+  },
+  {
+   "name": "Sant Antoni sunset strip",
+   "type": "nightlife",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Cafe del Mar and Cafe Mambo."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Bullit de peix",
+   "where": "Es Torrent or Formentera restaurants",
+   "cost_usd": 45
+  },
+  {
+   "name": "Tortilla and bocadillos",
+   "where": "Local bars",
+   "cost_usd": 8
+  },
+  {
+   "name": "Flaó cheesecake",
+   "where": "Bakeries",
+   "cost_usd": 4
+  },
+  {
+   "name": "Paella at beach chiringuito",
+   "where": "Cala Jondal",
+   "cost_usd": 35
+  },
+  {
+   "name": "Herbs liqueur",
+   "where": "Bars",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "Rental car or taxi/bus; in summer buses run frequently between Ibiza Town, San Antonio, and beaches. The airport is 15 minutes from Ibiza Town; taxi is about 25-30 EUR and bus 3.60 EUR.",
+ "airport_transfer_usd": 30,
+ "safety": "Ibiza is safe but party areas see drink spiking and petty theft; mind your belongings at clubs and beaches. Do not buy drugs from street sellers.",
+ "traveler_digest": {
+  "loved": [
+   "Beautiful coves and sunsets",
+   "Great nightlife and quiet corners",
+   "Formentera is stunning"
+  ],
+  "complaints": [
+   "Prices are extremely high in summer",
+   "Crowded beaches and traffic",
+   "Beach clubs are costly"
+  ],
+  "tips": [
+   "Go in June or September",
+   "Book clubs online",
+   "Rent a car early"
+  ],
+  "skip": [
+   "Skip July-August if you want value",
+   "Skip Sant Antoni if you want quiet"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Dalt Vila, port, sunset in Ibiza Town",
+  "Day 2: Formentera day trip",
+  "Day 3: Cala Comte and Es Vedra viewpoint",
+  "Day 4: Las Dalias market and club night"
+ ],
+ "updated": "2026-12"
+}

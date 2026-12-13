@@ -1,0 +1,421 @@
+{
+ "slug": "fort-myers-usa",
+ "updated": "2026-12",
+ "wiki_title": "Fort Myers",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 75,
+   "lo_f": 54,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak season, dry and mild"
+  },
+  {
+   "m": 2,
+   "hi_f": 77,
+   "lo_f": 56,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak season, sunny"
+  },
+  {
+   "m": 3,
+   "hi_f": 80,
+   "lo_f": 59,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break, busy"
+  },
+  {
+   "m": 4,
+   "hi_f": 84,
+   "lo_f": 63,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 3,
+   "note": "Warm, last of high season"
+  },
+  {
+   "m": 5,
+   "hi_f": 89,
+   "lo_f": 69,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, afternoon storms start"
+  },
+  {
+   "m": 6,
+   "hi_f": 91,
+   "lo_f": 73,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet season, hot, cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 92,
+   "lo_f": 74,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, stormy, cheap"
+  },
+  {
+   "m": 8,
+   "hi_f": 92,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, storms, hurricane risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 74,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak hurricane risk, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 86,
+   "lo_f": 69,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Storms ease, warm"
+  },
+  {
+   "m": 11,
+   "hi_f": 80,
+   "lo_f": 62,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry and lovely"
+  },
+  {
+   "m": 12,
+   "hi_f": 76,
+   "lo_f": 56,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holidays, high demand"
+  }
+ ],
+ "when_to_go": "December to April is dry, sunny and the nicest for the beach, but it is high season, so rooms are pricey and Sanibel gets busy. May and November are a good compromise. Summer is hot and rainy with hurricane risk, but rooms are cheapest.",
+ "events": [
+  {
+   "name": "Edison Festival of Light",
+   "month": 2,
+   "note": "Parade and events honoring Thomas Edison; mid-February"
+  },
+  {
+   "name": "Sanibel Shell Festival",
+   "month": 3,
+   "note": "Annual shell show on Sanibel"
+  },
+  {
+   "name": "Naples Winter Wine Festival",
+   "month": 1,
+   "note": "Charity gala in January"
+  },
+  {
+   "name": "Fort Myers Beach Lighted Boat Parade",
+   "month": 12,
+   "note": "Holiday boat parade at Fort Myers Beach"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Best Western Plus Beach Resort",
+   "area": "Fort Myers Beach",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    300
+   ],
+   "known_for": "Basic oceanfront rooms with pool, a budget way to be on the sand.",
+   "good_for": [
+    "beach",
+    "value"
+   ]
+  },
+  {
+   "name": "Hampton Inn & Suites Fort Myers Beach/Sanibel Gateway",
+   "area": "Fort Myers Beach",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    260
+   ],
+   "known_for": "Newer chain hotel just off the island road; free breakfast.",
+   "good_for": [
+    "families",
+    "value"
+   ]
+  },
+  {
+   "name": "Pink Shell Beach Resort & Marina",
+   "area": "Fort Myers Beach",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    220,
+    420
+   ],
+   "known_for": "Beachfront resort rebuilt after Hurricane Ian; pools, bay and Gulf views.",
+   "good_for": [
+    "beach",
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Luminary Hotel & Co.",
+   "area": "Downtown Fort Myers",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    190,
+    320
+   ],
+   "known_for": "Modern riverfront hotel with a rooftop pool and bar in the downtown historic district.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Casa Ybel Resort",
+   "area": "Sanibel Island",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    520
+   ],
+   "known_for": "Quiet Sanibel resort with beachfront cottages and shelling steps away.",
+   "good_for": [
+    "beach",
+    "quiet",
+    "families"
+   ]
+  },
+  {
+   "name": "Hyatt Regency Coconut Point Resort & Spa",
+   "area": "Bonita Springs",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    260,
+    500
+   ],
+   "known_for": "Large resort with a lagoon pool, spa and a private beach island.",
+   "good_for": [
+    "pool",
+    "families",
+    "luxury"
+   ]
+  },
+  {
+   "name": "The Ritz-Carlton, Naples",
+   "area": "Naples",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    900
+   ],
+   "known_for": "Classic luxury on Vanderbilt Beach with a spa and fine dining.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Spirit"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Charlotte",
+   "Southwest via Orlando"
+  ],
+  "typical_duration_h": 3.5,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   1,
+   2,
+   3,
+   12
+  ],
+  "booking_tip": "RSW is a big Florida airport with multiple ORD options; MDW has Southwest. IND service varies by season, so check. March and the week between Christmas and New Year are the most expensive."
+ },
+ "car": {
+  "needed": "essential",
+  "why": "Beaches, Sanibel, downtown and Naples are spread out and public transit is thin.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 60,
+   "suv": 85,
+   "minivan": 120
+  },
+  "notes": "Drive on the right; Sanibel causeway toll is about $6-7; parking at beaches costs $5-10/hour or $25-35/day. Traffic to the islands backs up in winter; leave early.",
+  "alternatives": "Rideshare on the islands is pricey; Lee Tran buses are limited; Trolley on Fort Myers Beach."
+ },
+ "things_to_do": [
+  {
+   "name": "Sanibel Island shelling",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Do the 'Sanibel Stoop' at low tide; Lighthouse Beach and Bowman's Beach are favorites. Live shell collecting is illegal."
+  },
+  {
+   "name": "J.N. 'Ding' Darling National Wildlife Refuge",
+   "type": "outdoors",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Drive-through wildlife loop; closed Fridays. Go early for birds."
+  },
+  {
+   "name": "Edison and Ford Winter Estates",
+   "type": "sight",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Thomas Edison and Henry Ford's winter homes and gardens in Fort Myers."
+  },
+  {
+   "name": "Fort Myers Beach pier and beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Calm Gulf beach with shallow water for families; parking is the challenge."
+  },
+  {
+   "name": "Naples Pier and Fifth Avenue South",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Upscale shopping and dining; sunsets from the pier."
+  },
+  {
+   "name": "Everglades airboat tour",
+   "type": "tour",
+   "cost_usd": 45,
+   "time_h": 3,
+   "tip": "Day trip from Naples or Marco Island; shorter tours are enough."
+  },
+  {
+   "name": "Cayo Costa State Park",
+   "type": "outdoors",
+   "cost_usd": 35,
+   "time_h": 6,
+   "tip": "Ferry-only barrier island with empty beaches; pack everything in."
+  },
+  {
+   "name": "Dolphin cruise",
+   "type": "tour",
+   "cost_usd": 40,
+   "time_h": 2,
+   "tip": "Boat trips from Fort Myers Beach, Captiva or Naples; sunset cruises are popular."
+  },
+  {
+   "name": "Captiva Island and Tween Waters",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Quieter than Sanibel, with sunsets at Alison Hagerup Beach."
+  },
+  {
+   "name": "Lovers Key State Park",
+   "type": "outdoors",
+   "cost_usd": 8,
+   "time_h": 3,
+   "tip": "Kayak, hike and see manatees; a short drive from Fort Myers Beach."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh grouper sandwich",
+   "where": "The Mucky Duck on Captiva or Doc Ford's",
+   "cost_usd": 18
+  },
+  {
+   "name": "Stone crab claws",
+   "where": "Sanibel's Gramma Dot's or Doc Ford's",
+   "cost_usd": 40
+  },
+  {
+   "name": "Casual Gulf seafood",
+   "where": "The Parrot Key or Beached Whale",
+   "cost_usd": 25
+  },
+  {
+   "name": "Ice cream and fudge",
+   "where": "Sanibel's Pinocchio's",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "From RSW, a rideshare to Fort Myers Beach or downtown is $30-55 and 25-45 minutes; Naples is about $70-90. Rental cars are the norm; drive early to beat beach traffic.",
+ "airport_transfer_usd": 45,
+ "safety": "Beach sun and rip currents are the main hazards; check flag colors. Petty theft from cars and rental scams exist, and storm surge during hurricanes is serious, so follow local advice.",
+ "traveler_digest": {
+  "loved": [
+   "Sunsets and shelling on Sanibel",
+   "Warm winters, easy relaxing beach time",
+   "Great wildlife viewing",
+   "Good value compared with Naples or Miami"
+  ],
+  "complaints": [
+   "Traffic on island roads in winter",
+   "Hurricane damage still visible in places",
+   "Red tide can close beaches",
+   "Parking at beaches is expensive and limited"
+  ],
+  "tips": [
+   "Check red tide reports before booking",
+   "Go early to Sanibel and Captiva",
+   "Book high-season rooms months ahead",
+   "Bring bug spray in summer"
+  ],
+  "skip": [
+   "Skip summer if you dislike heat",
+   "Do not buy overpriced airboat packages from roadside stands"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Fort Myers Beach morning, sunset at the pier",
+  "Day 2: Sanibel shelling and Ding Darling, lunch on Captiva",
+  "Day 3: Edison and Ford Estates, downtown River District dinner",
+  "Day 4: Day trip to Naples and the Everglades"
+ ]
+}

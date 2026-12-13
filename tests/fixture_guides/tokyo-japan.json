@@ -1,0 +1,372 @@
+{
+ "slug": "tokyo-japan",
+ "updated": "2026-12",
+ "wiki_title": "Tokyo",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 50,
+   "lo_f": 35,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 2,
+   "note": "Cold, clear and dry"
+  },
+  {
+   "m": 2,
+   "hi_f": 51,
+   "lo_f": 36,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Plum blossoms; quietest month"
+  },
+  {
+   "m": 3,
+   "hi_f": 57,
+   "lo_f": 41,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cherry blossoms late month"
+  },
+  {
+   "m": 4,
+   "hi_f": 66,
+   "lo_f": 50,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Sakura and Golden Week crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 73,
+   "lo_f": 59,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant; Golden Week early"
+  },
+  {
+   "m": 6,
+   "hi_f": 78,
+   "lo_f": 66,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 2,
+   "note": "Rainy season"
+  },
+  {
+   "m": 7,
+   "hi_f": 85,
+   "lo_f": 73,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and humid"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hottest; Obon holidays"
+  },
+  {
+   "m": 9,
+   "hi_f": 81,
+   "lo_f": 70,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Typhoon risk"
+  },
+  {
+   "m": 10,
+   "hi_f": 72,
+   "lo_f": 59,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Comfortable and clear"
+  },
+  {
+   "m": 11,
+   "hi_f": 63,
+   "lo_f": 49,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Autumn leaves; busy"
+  },
+  {
+   "m": 12,
+   "hi_f": 55,
+   "lo_f": 40,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Crisp, illuminations"
+  }
+ ],
+ "when_to_go": "Late March to early April for cherry blossoms and mid-October to November for autumn color and comfortable weather. July and August are hot and humid; June is the rainy season.",
+ "events": [
+  {
+   "name": "Cherry blossom season",
+   "month": 4,
+   "note": "Ueno and Shinjuku Gyoen; book hotels months out"
+  },
+  {
+   "name": "Sumida River Fireworks",
+   "month": 7,
+   "note": "Huge crowds along the river"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Khaosan World Asakusa",
+   "area": "Asakusa",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    60,
+    120
+   ],
+   "known_for": "Hostel with private rooms near Sensō-ji.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Sotetsu Fresa Inn Ginza-Nanachome",
+   "area": "Ginza",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Compact business-hotel rooms in Ginza.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Gracery Shinjuku",
+   "area": "Shinjuku",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    260
+   ],
+   "known_for": "The Godzilla-head hotel, steps from Shinjuku nightlife.",
+   "good_for": [
+    "nightlife",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Mitsui Garden Hotel Ginza Premier",
+   "area": "Ginza",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    320
+   ],
+   "known_for": "High-floor rooms with skyline views over Ginza.",
+   "good_for": [
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Peninsula Tokyo",
+   "area": "Marunouchi",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    800,
+    1300
+   ],
+   "known_for": "Luxury across from the Imperial Palace gardens.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Aman Tokyo",
+   "area": "Otemachi",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    1500,
+    2600
+   ],
+   "known_for": "Serene top-floor sanctuary with a big spa pool.",
+   "good_for": [
+    "luxury",
+    "quiet",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "ANA",
+    "Japan Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Seattle",
+   "American via Dallas"
+  ],
+  "typical_duration_h": 13.5,
+  "cheapest_months": [
+   1,
+   2,
+   6
+  ],
+  "priciest_months": [
+   3,
+   4,
+   7,
+   8
+  ],
+  "booking_tip": "Fixture data. Haneda is closer to the city than Narita; compare both."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Trains are faster than driving and parking is expensive.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 80,
+   "suv": 110,
+   "minivan": 130
+  },
+  "notes": "Drive on the left; an International Driving Permit is required. Expressway tolls add up.",
+  "alternatives": "JR and metro with a Suica card; Shinkansen for day trips."
+ },
+ "things_to_do": [
+  {
+   "name": "Sensō-ji",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Go early or after dark."
+  },
+  {
+   "name": "teamLab Planets",
+   "type": "museum",
+   "cost_usd": 28,
+   "time_h": 2,
+   "tip": "Book timed tickets ahead."
+  },
+  {
+   "name": "Tsukiji Outer Market",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Go hungry, before 10am."
+  },
+  {
+   "name": "Shibuya Sky",
+   "type": "sight",
+   "cost_usd": 18,
+   "time_h": 1.5,
+   "tip": "Sunset slots sell out."
+  },
+  {
+   "name": "Meiji Jingu",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Combine with Harajuku."
+  },
+  {
+   "name": "Golden Gai bars",
+   "type": "nightlife",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Some bars charge a seat fee."
+  },
+  {
+   "name": "Nikko day trip",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 10,
+   "tip": "Tobu railway pass saves money."
+  },
+  {
+   "name": "Ghibli Museum",
+   "type": "family",
+   "cost_usd": 8,
+   "time_h": 2.5,
+   "tip": "Tickets release monthly and sell out."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Ramen",
+   "where": "Fuunji, Shinjuku",
+   "cost_usd": 10
+  },
+  {
+   "name": "Sushi breakfast",
+   "where": "Tsukiji Outer Market",
+   "cost_usd": 30
+  },
+  {
+   "name": "Conbini snacks",
+   "where": "Any 7-Eleven or Lawson",
+   "cost_usd": 5
+  },
+  {
+   "name": "Yakitori",
+   "where": "Omoide Yokocho",
+   "cost_usd": 25
+  }
+ ],
+ "getting_around": "From Haneda the Keikyu line or monorail reaches the city in 20-30 minutes for about $5. A Suica card covers trains, metro and convenience stores.",
+ "airport_transfer_usd": 10,
+ "safety": "Extremely safe. The main hazards are touts in Kabukichō and Roppongi bars that overcharge.",
+ "traveler_digest": {
+  "loved": [
+   "Food at every price level",
+   "Spotless, punctual trains",
+   "Neighborhoods that each feel different"
+  ],
+  "complaints": [
+   "Rush-hour crowds",
+   "Hotel rooms are small",
+   "Summer heat"
+  ],
+  "tips": [
+   "Load Suica on your phone",
+   "Send luggage ahead with takkyubin",
+   "Reserve popular restaurants and teamLab ahead"
+  ],
+  "skip": [
+   "Robot Restaurant-style tourist shows",
+   "Taxis for long distances"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Asakusa and Ueno",
+  "Day 2: Harajuku, Meiji Jingu and Shibuya",
+  "Day 3: Tsukiji, Ginza and teamLab",
+  "Day 4: Nikko day trip",
+  "Day 5: Shinjuku and Golden Gai"
+ ]
+}

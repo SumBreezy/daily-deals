@@ -1,0 +1,432 @@
+{
+ "slug": "beijing-china",
+ "updated": "2026-12",
+ "wiki_title": "Beijing",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 35,
+   "lo_f": 18,
+   "rain_days": 2,
+   "crowds": 1,
+   "price": 1,
+   "note": "Freezing, dry, cheap, quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 41,
+   "lo_f": 22,
+   "rain_days": 2,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, Lunar New Year bump"
+  },
+  {
+   "m": 3,
+   "hi_f": 53,
+   "lo_f": 32,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dust and wind, warming up"
+  },
+  {
+   "m": 4,
+   "hi_f": 68,
+   "lo_f": 46,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring blossoms, great hiking"
+  },
+  {
+   "m": 5,
+   "hi_f": 79,
+   "lo_f": 56,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, dry, busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 65,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, getting humid"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 71,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid, summer holidays"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 69,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, thunderstorms"
+  },
+  {
+   "m": 9,
+   "hi_f": 78,
+   "lo_f": 58,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Best weather, clear skies"
+  },
+  {
+   "m": 10,
+   "hi_f": 65,
+   "lo_f": 45,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Golden Week crush then crisp"
+  },
+  {
+   "m": 11,
+   "hi_f": 48,
+   "lo_f": 30,
+   "rain_days": 2,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold snap starts, good value"
+  },
+  {
+   "m": 12,
+   "hi_f": 37,
+   "lo_f": 20,
+   "rain_days": 1,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold and dry, very quiet"
+  }
+ ],
+ "when_to_go": "Autumn (September-October) is the best time: clear skies and crisp air for the Great Wall, but avoid the first week of October. April-May is the second best. Winters are bitterly cold but cheap and quiet, and summer is hot with big domestic crowds.",
+ "events": [
+  {
+   "name": "Lunar New Year",
+   "month": 2,
+   "note": "Temple fairs at Ditan and Longtan parks; many shops closed"
+  },
+  {
+   "name": "Beijing International Film Festival",
+   "month": 4,
+   "note": "Mid-late April screenings"
+  },
+  {
+   "name": "Golden Week",
+   "month": 10,
+   "note": "Oct 1-7 massive crowds at the Forbidden City"
+  },
+  {
+   "name": "Beijing Marathon",
+   "month": 9,
+   "note": "Late Sept; closes some central roads"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Beijing Downtown Backpackers",
+   "area": "Dongcheng hutongs",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    15,
+    45
+   ],
+   "known_for": "Long-standing hostel near Nanluoguxiang with private rooms and tours.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Leo Hostel",
+   "area": "Qianmen",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    15,
+    50
+   ],
+   "known_for": "Backpacker favourite near Tiananmen with a rooftop bar.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Orchid Hotel",
+   "area": "Dongcheng hutongs",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Courtyard-style boutique in a Dongcheng hutong, a short walk to the Lama Temple.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Courtyard by Marriott Beijing Northeast",
+   "area": "Chaoyang",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    140
+   ],
+   "known_for": "Reliable business-style hotel with easy subway access to central sites.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "The Opposite House",
+   "area": "Sanlitun",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    260,
+    420
+   ],
+   "known_for": "Design hotel in Sanlitun with large rooms and strong dining.",
+   "good_for": [
+    "couples",
+    "foodies",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Grand Hyatt Beijing",
+   "area": "Wangfujing",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    320
+   ],
+   "known_for": "Big hotel at Oriental Plaza within walking distance of Forbidden City.",
+   "good_for": [
+    "walkable",
+    "luxury",
+    "business"
+   ]
+  },
+  {
+   "name": "The Peninsula Beijing",
+   "area": "Wangfujing",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Polished five-star next to Wangfujing with spacious rooms.",
+   "good_for": [
+    "luxury"
+   ]
+  },
+  {
+   "name": "Waldorf Astoria Beijing",
+   "area": "Wangfujing",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    330,
+    520
+   ],
+   "known_for": "Opulent hotel with a signature Peking duck restaurant.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via SFO, LAX or Newark",
+   "Air Canada via Toronto/Vancouver",
+   "Korean Air via Seoul",
+   "Delta via Seattle or Detroit"
+  ],
+  "typical_duration_h": 15.5,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   7,
+   8,
+   10
+  ],
+  "booking_tip": "Nonstops from Chicago to Beijing are not reliably available in 2026; check for any carrier first, but most itineraries connect via a West Coast hub or Seoul. Book 3-4 months out."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Beijing traffic and the Chinese licence requirement make driving impractical; use metro and DiDi.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 75,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Foreign visitors generally cannot self-drive without a Chinese licence. Rates shown are for a car with driver (chauffeur), the practical option.",
+  "alternatives": "Metro, DiDi, taxis, pre-booked driver for the Great Wall."
+ },
+ "things_to_do": [
+  {
+   "name": "Forbidden City",
+   "type": "sight",
+   "cost_usd": 9,
+   "time_h": 4,
+   "tip": "Book tickets online with your passport days ahead; closed Mondays."
+  },
+  {
+   "name": "Great Wall at Mutianyu",
+   "type": "daytrip",
+   "cost_usd": 12,
+   "time_h": 6,
+   "tip": "Fewer crowds than Badaling; cable car and toboggan back are fun; go early."
+  },
+  {
+   "name": "Temple of Heaven",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Go early to see locals dancing and playing cards in the park."
+  },
+  {
+   "name": "Hutong tour and Nanluoguxiang",
+   "type": "tour",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Rickshaw tours are touristy; walking Dongcheng hutongs is nicer."
+  },
+  {
+   "name": "Summer Palace",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 3,
+   "tip": "Rent a paddle boat on Kunming Lake in warm months."
+  },
+  {
+   "name": "Lama Temple",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1.5,
+   "tip": "Active Tibetan Buddhist temple; incense in the courtyard."
+  },
+  {
+   "name": "798 Art District",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "Galleries and cafes; many shops open late morning."
+  },
+  {
+   "name": "Peking duck dinner",
+   "type": "food",
+   "cost_usd": 30,
+   "time_h": 1.5,
+   "tip": "Book ahead at Da Dong or Siji Minfu."
+  },
+  {
+   "name": "Tiananmen Square and Jingshan Park",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Bring passport for security; climb Jingshan for a Forbidden City panorama."
+  },
+  {
+   "name": "Temple of Heaven to Qianmen walk",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Pair with Dashilan alley shops and street snacks."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Peking duck",
+   "where": "Siji Minfu or Da Dong",
+   "cost_usd": 35
+  },
+  {
+   "name": "Zhajiangmian noodles",
+   "where": "Haiwan Ju or any local noodle house",
+   "cost_usd": 4
+  },
+  {
+   "name": "Jianbing crepe",
+   "where": "Street carts mornings",
+   "cost_usd": 2
+  },
+  {
+   "name": "Hot pot",
+   "where": "Haidilao",
+   "cost_usd": 25
+  },
+  {
+   "name": "Xinjiang lamb skewers",
+   "where": "Local barbecue spots",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "Metro is the way: fast, cheap (about $0.40-1) and signed in English. DiDi and taxis are cheap; bring your hotel address in Chinese. From Capital Airport take the Airport Express (about $4) to central stations; Daxing airport has its own express line (about $5-10).",
+ "airport_transfer_usd": 25,
+ "safety": "Beijing is very safe for tourists; watch out for tea-house scams and 'art students' near Wangfujing and Tiananmen, and unlicensed taxis at the airport. Winter and spring can bring bad air quality or dust; carry an N95 on bad days and use a VPN for Google and Western apps.",
+ "traveler_digest": {
+  "loved": [
+   "Forbidden City and Great Wall are world-class",
+   "Cheap, efficient metro",
+   "Peking duck and hutong dining",
+   "Clean, safe streets"
+  ],
+  "complaints": [
+   "Crowds at big sights, especially holidays",
+   "Pollution/dust some days",
+   "VPN and payment setup hassles",
+   "Tiananmen security lines"
+  ],
+  "tips": [
+   "Book Forbidden City tickets as early as possible",
+   "Visit the Wall at Mutianyu or Jinshanling, not Badaling",
+   "Use Alipay/WeChat Pay with a foreign card",
+   "Plan 3-4 days; add Xi'an by bullet train"
+  ],
+  "skip": [
+   "Golden Week in early October",
+   "Badaling in peak hours",
+   "Tea-house invites from strangers"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, hutong stroll, Peking duck dinner",
+  "Day 2: Tiananmen, Forbidden City, Jingshan Park",
+  "Day 3: Mutianyu Great Wall day trip",
+  "Day 4: Temple of Heaven, Lama Temple, 798 evening"
+ ]
+}

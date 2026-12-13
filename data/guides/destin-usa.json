@@ -1,0 +1,426 @@
+{
+ "slug": "destin-usa",
+ "updated": "2026-12",
+ "wiki_title": "Destin, Florida",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 61,
+   "lo_f": 44,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, quiet, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 64,
+   "lo_f": 47,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, off-season deals"
+  },
+  {
+   "m": 3,
+   "hi_f": 70,
+   "lo_f": 53,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring break crowds start"
+  },
+  {
+   "m": 4,
+   "hi_f": 77,
+   "lo_f": 59,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, spring break ends"
+  },
+  {
+   "m": 5,
+   "hi_f": 84,
+   "lo_f": 68,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm water, nice weather"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 74,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak beach season"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 75,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, crowded, pricey"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 75,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and stormy, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 87,
+   "lo_f": 72,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm water, hurricane risk"
+  },
+  {
+   "m": 10,
+   "hi_f": 79,
+   "lo_f": 62,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Best weather, quieter"
+  },
+  {
+   "m": 11,
+   "hi_f": 69,
+   "lo_f": 52,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, quiet, cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 63,
+   "lo_f": 46,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, holiday lights"
+  }
+ ],
+ "when_to_go": "May, June and September-October have warm water and manageable crowds. July is peak, hot and crowded; March has spring-break chaos. Winter is cool and quiet, good for a cheap, walk-the-beach trip but not swimming.",
+ "events": [
+  {
+   "name": "Destin Fishing Rodeo",
+   "month": 10,
+   "note": "Month-long fishing contest in October"
+  },
+  {
+   "name": "Seafood Festival",
+   "month": 10,
+   "note": "Large festival in Destin Harbor, usually October"
+  },
+  {
+   "name": "Sandestin Wine Festival",
+   "month": 4,
+   "note": "Wine tastings at Baytowne Wharf"
+  },
+  {
+   "name": "Spring break weeks",
+   "month": 3,
+   "note": "March is rowdy and expensive"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Holiday Inn Resort Panama City Beach",
+   "area": "Panama City Beach",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    140,
+    330
+   ],
+   "known_for": "Gulf-front resort with lazy river and kids' activities; a value pick on a busy strip.",
+   "good_for": [
+    "families",
+    "pool",
+    "value"
+   ]
+  },
+  {
+   "name": "Hampton Inn Pensacola Beach",
+   "area": "Pensacola Beach",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    320
+   ],
+   "known_for": "Chain hotel on the gulf, free breakfast, short walk to the beach.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Margaritaville Beach Hotel Pensacola Beach",
+   "area": "Pensacola Beach",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    220,
+    450
+   ],
+   "known_for": "Fun, beachfront stay with Landshark Landing and a pool deck.",
+   "good_for": [
+    "families",
+    "pool",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hilton Pensacola Beach",
+   "area": "Pensacola Beach",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    420
+   ],
+   "known_for": "Large beachfront hotel with a pool and a reliable breakfast.",
+   "good_for": [
+    "families",
+    "beach"
+   ]
+  },
+  {
+   "name": "Henderson Beach Resort",
+   "area": "Destin",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    600
+   ],
+   "known_for": "Destin's polished beachfront resort set within a state park, with a spa and pools.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hilton Sandestin Beach Golf Resort & Spa",
+   "area": "Miramar Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    280,
+    550
+   ],
+   "known_for": "Big resort with multiple pools, golf and a spa near Baytowne Wharf.",
+   "good_for": [
+    "families",
+    "pool",
+    "luxury"
+   ]
+  },
+  {
+   "name": "WaterColor Inn",
+   "area": "30A",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Upscale 30A beachfront inn on a lake in a walkable, pastel-colored community.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American",
+    "United"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Charlotte",
+   "Southwest via Houston"
+  ],
+  "typical_duration_h": 4.0,
+  "cheapest_months": [
+   1,
+   2,
+   11,
+   12
+  ],
+  "priciest_months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "Pensacola (PNS), Destin-Fort Walton Beach (VPS) and Panama City (ECP) each have limited Chicago nonstops, some seasonal. Compare all three plus Atlanta connections. IND typically connects."
+ },
+ "car": {
+  "needed": "essential",
+  "why": "Beaches, 30A towns and Destin are spread along a coastal highway with no real public transit.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 130
+  },
+  "notes": "Drive on the right; US-98 and 30A back up on summer weekends. Beach parking is $15-30/day or free at some county accesses. Gas is cheaper than Chicago.",
+  "alternatives": "Rideshare is possible but expensive; 30A has free bikes and ride-share golf carts."
+ },
+ "things_to_do": [
+  {
+   "name": "Henderson Beach State Park",
+   "type": "beach",
+   "cost_usd": 6,
+   "time_h": 3,
+   "tip": "Quiet, sugary dunes and boardwalks; arrive early for parking."
+  },
+  {
+   "name": "Crab Island",
+   "type": "beach",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "Floating party in the sandbar; take a pontoon rental or tour."
+  },
+  {
+   "name": "Destin Harbor dolphin cruise",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Evening boat trips with snacks; kids love it."
+  },
+  {
+   "name": "30A beaches (Seaside, Rosemary Beach)",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Walkable pastel towns with boutiques; bike along the 30A path."
+  },
+  {
+   "name": "Grayton Beach State Park",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 3,
+   "tip": "Dunes, lake and kayaking; one of Florida's best beaches."
+  },
+  {
+   "name": "Baytowne Wharf at Sandestin",
+   "type": "family",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Village with shops, music and evening fireworks."
+  },
+  {
+   "name": "Gulf Islands National Seashore",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 4,
+   "tip": "Pensacola Beach side; undeveloped beaches and Fort Pickens."
+  },
+  {
+   "name": "National Naval Aviation Museum",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Pensacola; free, with Blue Angels exhibits."
+  },
+  {
+   "name": "Deep-sea fishing charter",
+   "type": "tour",
+   "cost_usd": 120,
+   "time_h": 5,
+   "tip": "Destin is the 'world's luckiest fishing village'; half-day trips are popular."
+  },
+  {
+   "name": "Big Kahuna's Water & Adventure Park",
+   "type": "family",
+   "cost_usd": 45,
+   "time_h": 4,
+   "tip": "Water park and rides popular with families."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh Gulf grouper",
+   "where": "Dewey Destin's or Crab Trap",
+   "cost_usd": 28
+  },
+  {
+   "name": "Oysters and po'boys",
+   "where": "Boshamps or Pompano Joe's",
+   "cost_usd": 24
+  },
+  {
+   "name": "Casual beach bar",
+   "where": "Back Porch Seafood or Stinky's Fish Camp",
+   "cost_usd": 22
+  },
+  {
+   "name": "Southern breakfast",
+   "where": "Another Broken Egg or Cafe Thirty-A",
+   "cost_usd": 16
+  },
+  {
+   "name": "Local donuts",
+   "where": "Donut Hole bakery in Destin",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "There's no public transit to speak of; a rental car is the standard way to move. From VPS to Destin it is about 15 minutes and $20-30 by rideshare; from PNS to Pensacola Beach about 25 minutes and $30-40.",
+ "airport_transfer_usd": 35,
+ "safety": "Rip currents and double-red flags are the big danger; obey the beach flags. Jellyfish and sunburn are common, and storm surge in hurricane season can be serious.",
+ "traveler_digest": {
+  "loved": [
+   "Emerald water and sugar-white sand",
+   "Family-friendly beaches",
+   "30A towns and bike paths",
+   "Good seafood"
+  ],
+  "complaints": [
+   "Summer traffic and beach parking",
+   "Rental prices spike on holiday weekends",
+   "Crowds at Crab Island",
+   "Spring break noise"
+  ],
+  "tips": [
+   "Visit in May or October for the best value",
+   "Book beach rentals 3-6 months ahead",
+   "Arrive at state parks early",
+   "Check the flag colors daily"
+  ],
+  "skip": [
+   "Skip March spring break if you want peace",
+   "Avoid driving US-98 on summer Saturdays"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Henderson Beach State Park, dolphin cruise at sunset",
+  "Day 2: 30A bike ride and Seaside lunch",
+  "Day 3: Crab Island by pontoon, Baytowne Wharf dinner",
+  "Day 4: Day trip to Pensacola Beach or Naval Aviation Museum"
+ ]
+}

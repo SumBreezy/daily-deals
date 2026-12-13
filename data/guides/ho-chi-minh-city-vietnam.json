@@ -1,0 +1,434 @@
+{
+ "slug": "ho-chi-minh-city-vietnam",
+ "updated": "2026-12",
+ "wiki_title": "Ho Chi Minh City",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 90,
+   "lo_f": 72,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, warm, high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 92,
+   "lo_f": 73,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Tet holiday, high prices"
+  },
+  {
+   "m": 3,
+   "hi_f": 94,
+   "lo_f": 76,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and dry"
+  },
+  {
+   "m": 4,
+   "hi_f": 95,
+   "lo_f": 79,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hottest month, humid"
+  },
+  {
+   "m": 5,
+   "hi_f": 93,
+   "lo_f": 78,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rains begin"
+  },
+  {
+   "m": 6,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet season, short showers"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 21,
+   "crowds": 1,
+   "price": 1,
+   "note": "Daily afternoon downpours"
+  },
+  {
+   "m": 8,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 21,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, cheap rates"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 20,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, flooding risk"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "Heavy rains"
+  },
+  {
+   "m": 11,
+   "hi_f": 88,
+   "lo_f": 74,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rains easing"
+  },
+  {
+   "m": 12,
+   "hi_f": 89,
+   "lo_f": 72,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, festive, pricey"
+  }
+ ],
+ "when_to_go": "December-March is the dry season: hot, sunny and best for walking. April is the hottest; May-November brings daily afternoon showers, often short and manageable. Tet (Lunar New Year) closes many places, and Christmas week is busy and pricey.",
+ "events": [
+  {
+   "name": "Tet (Lunar New Year)",
+   "month": 2,
+   "note": "Flower streets on Nguyen Hue; many shops closed for days"
+  },
+  {
+   "name": "Ho Chi Minh City Marathon",
+   "month": 1,
+   "note": "Early-Jan races through the centre"
+  },
+  {
+   "name": "Reunification Day",
+   "month": 4,
+   "note": "Apr 30 national holiday, lots of local travel"
+  },
+  {
+   "name": "Mid-Autumn Festival",
+   "month": 9,
+   "note": "Lanterns and lion dances in Cholon"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Common Room Project",
+   "area": "District 1",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    10,
+    35
+   ],
+   "known_for": "Design-forward hostel with private rooms near Ben Thanh.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Cochin Zen Hotel",
+   "area": "District 1",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    35,
+    60
+   ],
+   "known_for": "Small hotel in a quiet alley within walking distance of Bui Vien.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Liberty Central Saigon Citypoint",
+   "area": "District 1",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    100
+   ],
+   "known_for": "Reliable mid-range hotel near Ben Thanh Market with a rooftop pool.",
+   "good_for": [
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel des Arts Saigon",
+   "area": "District 3",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    90,
+    160
+   ],
+   "known_for": "Stylish MGallery hotel with a pool and rooftop bar in District 3.",
+   "good_for": [
+    "couples",
+    "views",
+    "pool"
+   ]
+  },
+  {
+   "name": "Park Hyatt Saigon",
+   "area": "District 1",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Luxury hotel by the Opera House with colonial-style design.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Nikko Saigon",
+   "area": "District 1",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Japanese-run hotel with reliable service and good gym.",
+   "good_for": [
+    "business",
+    "value"
+   ]
+  },
+  {
+   "name": "Caravelle Saigon",
+   "area": "District 1",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Historic hotel on Lam Son Square with a famous rooftop bar.",
+   "good_for": [
+    "views",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Rex Hotel Saigon",
+   "area": "District 1",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Historic hotel with a rooftop garden and central location.",
+   "good_for": [
+    "walkable",
+    "luxury"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Korean Air via Seoul",
+   "EVA Air via Taipei",
+   "Japan Airlines or ANA via Tokyo",
+   "United via SFO then Vietnam Airlines"
+  ],
+  "typical_duration_h": 21,
+  "cheapest_months": [
+   1,
+   2,
+   5,
+   6,
+   9
+  ],
+  "priciest_months": [
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "No Chicago nonstops. Seoul and Taipei connections are most common; mix cities (Hanoi in, Saigon out) to save backtracking. Domestic flights between Hanoi and Saigon cost $40-80 and are frequent."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Traffic is dense and driving is chaotic; use Grab and tours.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 75,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Foreigners generally need an International Driving Permit plus Vietnamese validation; avoid driving. Cars with a driver for day trips cost $60-90. Rates shown are for a car with driver (chauffeur), the practical option.",
+  "alternatives": "Grab bikes/cars, taxis, metro line 1, tours to Cu Chi and the Mekong."
+ },
+ "things_to_do": [
+  {
+   "name": "War Remnants Museum",
+   "type": "museum",
+   "cost_usd": 1,
+   "time_h": 2,
+   "tip": "Powerful but graphic; allow 2 hours."
+  },
+  {
+   "name": "Cu Chi Tunnels",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 5,
+   "tip": "Go early to avoid heat and crowds; tunnels are tight."
+  },
+  {
+   "name": "Mekong Delta day trip",
+   "type": "daytrip",
+   "cost_usd": 35,
+   "time_h": 9,
+   "tip": "Choose small-group tours with boat rides and fruit stops."
+  },
+  {
+   "name": "Ben Thanh Market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Haggle; evenings has night market and food stalls."
+  },
+  {
+   "name": "Reunification Palace",
+   "type": "sight",
+   "cost_usd": 2,
+   "time_h": 1.5,
+   "tip": "1970s time capsule with underground war rooms."
+  },
+  {
+   "name": "Notre-Dame Cathedral and Central Post Office",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Photogenic French colonial buildings."
+  },
+  {
+   "name": "Cholon (Chinatown) and Binh Tay Market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Quieter, great for street food."
+  },
+  {
+   "name": "Rooftop bar evening",
+   "type": "nightlife",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Chill Skybar or Saigon Saigon; dress smart."
+  },
+  {
+   "name": "Street food by motorbike tour",
+   "type": "food",
+   "cost_usd": 45,
+   "time_h": 4,
+   "tip": "Ride with a guide on a scooter; very popular and safe."
+  },
+  {
+   "name": "Phu Quoc add-on",
+   "type": "daytrip",
+   "cost_usd": 80,
+   "time_h": 48,
+   "tip": "1-hour flight; beach rest after city time."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Banh mi",
+   "where": "Banh Mi Huynh Hoa or Banh Mi Hoa Ma",
+   "cost_usd": 2
+  },
+  {
+   "name": "Pho",
+   "where": "Pho Le or Pho Hoa Pasteur",
+   "cost_usd": 3
+  },
+  {
+   "name": "Com tam (broken rice)",
+   "where": "Com Tam Ba Ghien",
+   "cost_usd": 3
+  },
+  {
+   "name": "Hu tieu noodle soup",
+   "where": "Local cart vendors",
+   "cost_usd": 2
+  },
+  {
+   "name": "Vietnamese coffee",
+   "where": "Cong Caphe or The Workshop",
+   "cost_usd": 2
+  }
+ ],
+ "getting_around": "Grab bikes and cars are cheap and everywhere; metro line 1 is limited but handy. From Tan Son Nhat airport, Grab or taxi to District 1 costs about $6-10 and takes 20-40 minutes; bus 109 is about $1. Walking is fine in District 1 if you tolerate heat and crossing traffic.",
+ "airport_transfer_usd": 8,
+ "safety": "Snatch-and-run phone thefts from passing motorbikes are the biggest risk, so keep bags on the building side and avoid phone use at curbs. Taxis occasionally overcharge; use Grab and agree prices for xe om rides.",
+ "traveler_digest": {
+  "loved": [
+   "Lively street food and coffee culture",
+   "Great rooftop bars and nightlife",
+   "Easy day trips to Mekong and Cu Chi",
+   "Cheap rides with Grab"
+  ],
+  "complaints": [
+   "Heat and humidity",
+   "Motorbike snatch thefts",
+   "Noise and pollution",
+   "Hard bargaining at markets"
+  ],
+  "tips": [
+   "Use Grab, not street taxis",
+   "Visit Cu Chi and Mekong with a small-group tour",
+   "Stay in District 1 or 3 for walkability",
+   "Carry small bills for street vendors"
+  ],
+  "skip": [
+   "Bui Vien at night if you want quiet",
+   "April heat if possible",
+   "Tourist-trap market shops"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, Ben Thanh, evening street food tour",
+  "Day 2: War Remnants Museum, Reunification Palace, rooftop sunset",
+  "Day 3: Cu Chi Tunnels morning, Cholon afternoon",
+  "Day 4: Mekong Delta day trip"
+ ]
+}

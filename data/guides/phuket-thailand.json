@@ -1,0 +1,411 @@
+{
+ "slug": "phuket-thailand",
+ "updated": "2026-12",
+ "wiki_title": "Phuket",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 90,
+   "lo_f": 76,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 91,
+   "lo_f": 76,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Driest, hot, peak prices"
+  },
+  {
+   "m": 3,
+   "hi_f": 92,
+   "lo_f": 77,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, calm seas"
+  },
+  {
+   "m": 4,
+   "hi_f": 92,
+   "lo_f": 77,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Very hot, last dry month"
+  },
+  {
+   "m": 5,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rain and rough seas start"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, rough seas; cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy; low season"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 19,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy; Chinese holiday peak"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 21,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wettest month"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 21,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet; vegetarian festival"
+  },
+  {
+   "m": 11,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rain easing; season starts"
+  },
+  {
+   "m": 12,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry; Christmas and NYE peak"
+  }
+ ],
+ "when_to_go": "November to April is the dry high season with calm seas and best beaches, with December to February the priciest. May to October is the monsoon with rough seas, red flags on west coast beaches, and cheap hotels.",
+ "events": [
+  {
+   "name": "Phuket Vegetarian Festival",
+   "month": 10,
+   "note": "Nine days of street processions and extreme rituals"
+  },
+  {
+   "name": "Songkran",
+   "month": 4,
+   "note": "Mid-April water festival"
+  },
+  {
+   "name": "Old Phuket Town Sunday Walking Street",
+   "month": 1,
+   "note": "Weekly market on Thalang Road"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Lub d Phuket Patong",
+   "area": "Patong",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    15,
+    45
+   ],
+   "known_for": "Hostel with private rooms near Patong beach.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Casa Blanca Boutique Hotel",
+   "area": "Old Town",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    40,
+    75
+   ],
+   "known_for": "Charming Sino-Portuguese style hotel in Phuket Town.",
+   "good_for": [
+    "value",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Novotel Phuket Vintage Park Resort",
+   "area": "Patong",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Resort hotel with a pool 10 minutes from Patong.",
+   "good_for": [
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "Hotel Indigo Phuket Patong",
+   "area": "Patong",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Design hotel near Patong Beach with a pool.",
+   "good_for": [
+    "pool",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Centara Grand Beach Resort Phuket",
+   "area": "Karon",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    160,
+    280
+   ],
+   "known_for": "Beachfront resort with a lagoon pool and kids' club.",
+   "good_for": [
+    "beach",
+    "families"
+   ]
+  },
+  {
+   "name": "Katathani Phuket Beach Resort",
+   "area": "Kata Noi",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Resort on quiet Kata Noi beach.",
+   "good_for": [
+    "beach",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Amanpuri",
+   "area": "Pansea Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    1100,
+    1900
+   ],
+   "known_for": "Ultra-luxury pavilions above a private beach.",
+   "good_for": [
+    "luxury",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Qatar Airways via Doha",
+   "Emirates via Dubai",
+   "Singapore Airlines via Singapore",
+   "EVA Air or Cathay via Taipei or Hong Kong then Bangkok"
+  ],
+  "typical_duration_h": 25,
+  "cheapest_months": [
+   6,
+   7,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2
+  ],
+  "booking_tip": "No nonstop from Chicago; most use two flights: one long haul to an Asian hub, then a short flight to Phuket. Nonstop flights to Bangkok on one ticket make it simpler."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Beaches are spread out, and taxis are pricey and sometimes overcharge; a car or scooter gives freedom.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 55,
+   "minivan": 80
+  },
+  "notes": "Drive on the left; an International Driving Permit is required. Roads are steep and winding. Scooter accidents are common and travel insurance often excludes them. Rental scams over damage exist; photograph the car at pickup.",
+  "alternatives": "Grab (not always available), Bolt, taxis, songthaews and tours. Island hopping uses speedboats and ferries."
+ },
+ "things_to_do": [
+  {
+   "name": "Phi Phi Islands day trip",
+   "type": "tour",
+   "cost_usd": 60,
+   "time_h": 9,
+   "tip": "Go early, avoid Maya Bay on weekends; book a speedboat or a bigger boat."
+  },
+  {
+   "name": "Phang Nga Bay (James Bond Island)",
+   "type": "tour",
+   "cost_usd": 65,
+   "time_h": 9,
+   "tip": "Kayak among limestone cliffs."
+  },
+  {
+   "name": "Big Buddha",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Hilltop statue with views."
+  },
+  {
+   "name": "Old Phuket Town",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Sino-Portuguese shophouses; Sunday market."
+  },
+  {
+   "name": "Karon and Kata beaches",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Swim between the flags; red flags in monsoon."
+  },
+  {
+   "name": "Patong nightlife",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Bangla Road; busy and rowdy."
+  },
+  {
+   "name": "Wat Chalong",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Phuket's largest temple."
+  },
+  {
+   "name": "Promthep Cape sunset",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Sunset viewpoint."
+  },
+  {
+   "name": "Phuket Fantasea or Simon Cabaret",
+   "type": "show",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Cabaret or cultural show."
+  },
+  {
+   "name": "Similan Islands (seasonal)",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 12,
+   "tip": "Diving and snorkeling; closed May to October."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Pad kra pao and fried rice",
+   "where": "Local restaurants on Soi",
+   "cost_usd": 4
+  },
+  {
+   "name": "Seafood grill",
+   "where": "Rawai Beach restaurants",
+   "cost_usd": 25
+  },
+  {
+   "name": "Southern Thai curries",
+   "where": "Old Town restaurants like Raya",
+   "cost_usd": 12
+  },
+  {
+   "name": "Mee Hokkien",
+   "where": "Phuket Town noodle shops",
+   "cost_usd": 4
+  },
+  {
+   "name": "Fresh coconut ice cream",
+   "where": "Beach vendors",
+   "cost_usd": 2
+  }
+ ],
+ "getting_around": "From Phuket Airport, taxis to Patong cost about $20-30, and the minibus is about $7-10 per person. Songthaew buses run to Phuket Town. A scooter is the common transport but riskier.",
+ "airport_transfer_usd": 25,
+ "safety": "Be careful with jet skis (scams over damage), tuk-tuk overcharging, and strong currents at west-coast beaches in monsoon season (drownings happen). Scooter crashes are a leading cause of tourist injuries.",
+ "traveler_digest": {
+  "loved": [
+   "Beaches and islands",
+   "Value for resort stays",
+   "Good food",
+   "Easy to combine with Krabi"
+  ],
+  "complaints": [
+   "Patong is crowded and tacky",
+   "Rough seas in monsoon",
+   "Taxi prices",
+   "Scooter hazards"
+  ],
+  "tips": [
+   "Stay in Kata, Karon, Old Town or Kamala, not only Patong",
+   "Use licensed boat tours",
+   "Check beach flags",
+   "Visit November to April"
+  ],
+  "skip": [
+   "Patong if you want calm",
+   "Jet ski rentals"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive; Kata Beach sunset.",
+  "Day 2: Phi Phi Islands tour.",
+  "Day 3: Old Town walk, Big Buddha.",
+  "Day 4: Phang Nga Bay."
+ ]
+}

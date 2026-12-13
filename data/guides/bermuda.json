@@ -1,0 +1,429 @@
+{
+ "slug": "bermuda",
+ "updated": "2026-12",
+ "wiki_title": "Bermuda",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 68,
+   "lo_f": 58,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, windy, off-season"
+  },
+  {
+   "m": 2,
+   "hi_f": 67,
+   "lo_f": 57,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, many places closed"
+  },
+  {
+   "m": 3,
+   "hi_f": 68,
+   "lo_f": 57,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, season warming up"
+  },
+  {
+   "m": 4,
+   "hi_f": 71,
+   "lo_f": 60,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring warmth, Easter crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 76,
+   "lo_f": 65,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, pleasant, good value"
+  },
+  {
+   "m": 6,
+   "hi_f": 81,
+   "lo_f": 71,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Beach weather, high season"
+  },
+  {
+   "m": 7,
+   "hi_f": 85,
+   "lo_f": 75,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, busy, peak rates"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 76,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid, hurricane watch"
+  },
+  {
+   "m": 9,
+   "hi_f": 84,
+   "lo_f": 74,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm sea, shoulder prices"
+  },
+  {
+   "m": 10,
+   "hi_f": 79,
+   "lo_f": 69,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, fewer crowds"
+  },
+  {
+   "m": 11,
+   "hi_f": 74,
+   "lo_f": 64,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cooler, quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 70,
+   "lo_f": 60,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, holiday lights, quiet"
+  }
+ ],
+ "when_to_go": "May to October is when the island is at its best for swimming and beaches, peaking June to August. April and May are good shoulder months with comfortable temps. Winter is cool, many places close, and it is not a beach destination.",
+ "events": [
+  {
+   "name": "Bermuda Day",
+   "month": 5,
+   "note": "National holiday with parade and half marathon"
+  },
+  {
+   "name": "Cup Match",
+   "month": 8,
+   "note": "Cricket festival with island-wide holiday"
+  },
+  {
+   "name": "Bermuda Festival of the Performing Arts",
+   "month": 1,
+   "note": "Jan-Mar concerts and theatre"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Oxford House",
+   "area": "Hamilton",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    200,
+    320
+   ],
+   "known_for": "Small guesthouse-style hotel on Hamilton's main street, handy for the ferry and restaurants.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Rosedon Hotel",
+   "area": "Pembroke, Hamilton",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    250,
+    380
+   ],
+   "known_for": "Colonial-style hotel with pool within walking distance of Hamilton.",
+   "good_for": [
+    "walkable",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Grotto Bay Beach Resort",
+   "area": "Hamilton Parish",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Resort with beach, caves and pools near the airport on the east side.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Royal Palms Hotel",
+   "area": "Hamilton",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    300,
+    450
+   ],
+   "known_for": "Historic villa hotel with a garden pool; walk to Front Street.",
+   "good_for": [
+    "couples",
+    "walkable",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Pompano Beach Club",
+   "area": "Southampton",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    550
+   ],
+   "known_for": "Long-standing resort on the west side with a pink-sand beach.",
+   "good_for": [
+    "beach",
+    "pool",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hamilton Princess & Beach Club",
+   "area": "Hamilton",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Landmark pink hotel on Hamilton Harbour with a private ferry and beach club.",
+   "good_for": [
+    "luxury",
+    "walkable",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Rosewood Bermuda",
+   "area": "Tucker's Town",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    650,
+    1200
+   ],
+   "known_for": "Luxury resort with golf and a private cove on the east end.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "The Reefs Resort & Club",
+   "area": "Southampton",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    400,
+    750
+   ],
+   "known_for": "Clifftop resort with a private cove and spa, west end.",
+   "good_for": [
+    "couples",
+    "beach",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Charlotte, Philadelphia or Miami",
+   "Delta via Atlanta or JFK",
+   "United via Newark",
+   "JetBlue via Boston or JFK"
+  ],
+  "typical_duration_h": 5.5,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "There are no Chicago nonstops I know of; most trips connect via the East Coast. Flights are 2 hours from NYC so connect through New York or Charlotte for easiest timing."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Visitors cannot rent standard cars; the island uses buses, ferries, taxis and electric scooters.",
+  "per_day_usd": {
+   "economy": 90,
+   "midsize": 90,
+   "suv": 90,
+   "minivan": 90
+  },
+  "notes": "Tourists are not allowed to rent cars; use rental mopeds or Twizy electric two-seaters (about US$80-100/day). Drive on the left, speed limit is 20 mph (35 km/h).",
+  "alternatives": "Pink public buses and ferries (day pass about US$19), taxis, and scooters."
+ },
+ "things_to_do": [
+  {
+   "name": "Horseshoe Bay Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Bermuda's most famous pink-sand beach; arrive early in summer."
+  },
+  {
+   "name": "Crystal Caves and Fantasy Cave",
+   "type": "sight",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Limestone caves with lit underground lake."
+  },
+  {
+   "name": "Royal Naval Dockyard",
+   "type": "sight",
+   "cost_usd": 12,
+   "time_h": 3,
+   "tip": "Museum, shops and restaurants; ferry from Hamilton."
+  },
+  {
+   "name": "Church Bay snorkeling",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Calm cove with good fish, free access."
+  },
+  {
+   "name": "Bermuda Railway Trail",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Walk or bike old railway line through coastal scenery."
+  },
+  {
+   "name": "St. George's",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "UNESCO-listed old town with St. Peter's Church and Unfinished Church."
+  },
+  {
+   "name": "Gibbs Hill Lighthouse",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1,
+   "tip": "Cast-iron lighthouse with harbor views."
+  },
+  {
+   "name": "Glass-bottom boat or snorkel cruise",
+   "type": "tour",
+   "cost_usd": 65,
+   "time_h": 3,
+   "tip": "Visit shipwreck reefs."
+  },
+  {
+   "name": "Hamilton Front Street and Bermudiana Road",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Shops, cafes, and Bermuda Perfumery in nearby St. George's."
+  },
+  {
+   "name": "Spittal Pond Nature Reserve",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Birdlife and walking trails along the south shore."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Bermuda fish chowder (with sherry peppers)",
+   "where": "Hog Penny or Art Mel's Spicy Dicy",
+   "cost_usd": 9
+  },
+  {
+   "name": "Fish sandwich on raisin bread",
+   "where": "Art Mel's or Woody's Restaurant",
+   "cost_usd": 12
+  },
+  {
+   "name": "Dark 'n Stormy",
+   "where": "Swizzle Inn or any bar",
+   "cost_usd": 14
+  },
+  {
+   "name": "Rum cake",
+   "where": "Gombey/Chocolate and rum shops",
+   "cost_usd": 18
+  }
+ ],
+ "getting_around": "From L.F. Wade International Airport, taxis to Hamilton are about US$45-55 and to the west end around US$65-80. Pink public buses and ferries cover most of the island and a Transport Pass makes them cost-effective.",
+ "airport_transfer_usd": 50,
+ "safety": "Bermuda is low crime but expensive; scooter accidents involving tourists are the main hazard, so be cautious on wet roads. Ocean currents can be strong on south shore beaches.",
+ "traveler_digest": {
+  "loved": [
+   "Pink-sand beaches and clear water",
+   "Safe, clean and polite",
+   "Short flight from the East Coast",
+   "Ferries and buses are a nice way to see the island"
+  ],
+  "complaints": [
+   "Very expensive, restaurants and drinks included",
+   "Cool and quiet in winter",
+   "No car rentals",
+   "Resorts can feel dated"
+  ],
+  "tips": [
+   "Visit May or October for value and weather",
+   "Buy a transport pass",
+   "Book scooter early in peak months",
+   "Bring reef shoes"
+  ],
+  "skip": [
+   "Winter if you want beaches",
+   "Staying only in one resort if you want to see the island"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Hamilton stroll and dinner.",
+  "Day 2: Horseshoe Bay beach and Church Bay snorkeling.",
+  "Day 3: Royal Naval Dockyard by ferry, Crystal Caves.",
+  "Day 4: St. George's day trip, rail trail.",
+  "Day 5: Spittal Pond and final beach time."
+ ]
+}

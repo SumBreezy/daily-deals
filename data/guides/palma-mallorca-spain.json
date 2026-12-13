@@ -1,0 +1,392 @@
+{
+ "slug": "palma-mallorca-spain",
+ "wiki_title": "Palma de Mallorca",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 58,
+   "lo_f": 44,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet, mild, many closures"
+  },
+  {
+   "m": 2,
+   "hi_f": 59,
+   "lo_f": 44,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Almond blossom, cheap"
+  },
+  {
+   "m": 3,
+   "hi_f": 62,
+   "lo_f": 47,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, spring flowers"
+  },
+  {
+   "m": 4,
+   "hi_f": 66,
+   "lo_f": 50,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easter bump, warm days"
+  },
+  {
+   "m": 5,
+   "hi_f": 72,
+   "lo_f": 56,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 2,
+   "note": "Great weather, busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 80,
+   "lo_f": 63,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, beaches busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 85,
+   "lo_f": 67,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and peak priced"
+  },
+  {
+   "m": 8,
+   "hi_f": 85,
+   "lo_f": 68,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak heat and crowds"
+  },
+  {
+   "m": 9,
+   "hi_f": 79,
+   "lo_f": 63,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, easing"
+  },
+  {
+   "m": 10,
+   "hi_f": 72,
+   "lo_f": 57,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, wet spells, cheaper"
+  },
+  {
+   "m": 11,
+   "hi_f": 64,
+   "lo_f": 50,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wetter and quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 59,
+   "lo_f": 46,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, festive, quiet"
+  }
+ ],
+ "when_to_go": "May-June and September-October have warm weather with lighter crowds. July-August is hot, crowded and pricey. Winter is mild for hiking and cycling but many resort areas close.",
+ "events": [
+  {
+   "name": "Festes de Sant Sebastia (Palma)",
+   "month": 1,
+   "note": "Bonfires and street parties"
+  },
+  {
+   "name": "Mallorca Sail Racing / Copa del Rey",
+   "month": 7,
+   "note": "Sailing regattas"
+  },
+  {
+   "name": "Almond blossom season",
+   "month": 2,
+   "note": "Pink-white blooms across the island"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hostal Apuntadores",
+   "area": "Palma Old Town",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Simple, well-located hostal near La Llotja and the port.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hostal Cuba",
+   "area": "Palma center",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    65,
+    110
+   ],
+   "known_for": "Basic, central hostal.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Born",
+   "area": "Palma Old Town",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Small hotel in a restored 16th-century palace near the Born.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Saratoga",
+   "area": "Palma center",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    220
+   ],
+   "known_for": "Palma hotel with a rooftop terrace and pool close to the Old Town.",
+   "good_for": [
+    "pool",
+    "views"
+   ]
+  },
+  {
+   "name": "Sant Francesc Hotel Singular",
+   "area": "Palma Old Town",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Elegant palace hotel with a rooftop pool and tapas bar.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Castillo Hotel Son Vida, a Luxury Collection Hotel",
+   "area": "Son Vida",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    600
+   ],
+   "known_for": "Medieval-castle hotel with golf and views over Palma.",
+   "good_for": [
+    "luxury",
+    "quiet",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Iberia via Madrid",
+   "Air France/KLM via Paris/Amsterdam",
+   "Lufthansa via Frankfurt",
+   "United/Delta via Barcelona or Madrid"
+  ],
+  "typical_duration_h": 13.5,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstop from Chicago. Fly to Barcelona or Madrid and add a cheap Vueling/Iberia/Ryanair flight (about 1 hour)."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Beaches, mountain villages and coves are hard to reach without a car.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 50,
+   "suv": 80,
+   "minivan": 100
+  },
+  "notes": "Drive on the right. Mountain roads are narrow; choose a small car. Summer rentals sell out; book early. Check coverage; bus alternatives exist.",
+  "alternatives": "Buses (TIB), Sóller train (vintage), taxis, and boat tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Palma Cathedral (La Seu)",
+   "type": "sight",
+   "cost_usd": 12,
+   "time_h": 1.5,
+   "tip": "Book online; Gaudi and Barcelo touches inside."
+  },
+  {
+   "name": "Bellver Castle",
+   "type": "sight",
+   "cost_usd": 4,
+   "time_h": 1.5,
+   "tip": "Round castle with views over the bay."
+  },
+  {
+   "name": "Serra de Tramuntana drive",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 6,
+   "tip": "Valldemossa, Deia and Soller; start early."
+  },
+  {
+   "name": "Valldemossa and Deia villages",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 3,
+   "tip": "Chopin's cell and Cala Deia."
+  },
+  {
+   "name": "Soller train and tram",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Vintage wooden train to Soller; tram to Port de Soller."
+  },
+  {
+   "name": "Caves of Drach",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Underground lakes and a concert."
+  },
+  {
+   "name": "Caló des Moro or Cala Mondragó",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Arrive before 10am; parking fills."
+  },
+  {
+   "name": "Alcúdia old town",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Roman ruins and weekly market."
+  },
+  {
+   "name": "Formentor lighthouse",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Dramatic cliff drive; busy at sunset."
+  },
+  {
+   "name": "Palma Old Town tapas",
+   "type": "food",
+   "cost_usd": 30,
+   "time_h": 2.5,
+   "tip": "Santa Catalina market and Plaza Mercat."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Ensaimada",
+   "where": "Can Joan de s'Aigo",
+   "cost_usd": 3
+  },
+  {
+   "name": "Sobrassada and pa amb oli",
+   "where": "Local taverns",
+   "cost_usd": 8
+  },
+  {
+   "name": "Tumbet",
+   "where": "Traditional restaurants",
+   "cost_usd": 12
+  },
+  {
+   "name": "Caldereta de langosta",
+   "where": "Coastal restaurants",
+   "cost_usd": 55
+  },
+  {
+   "name": "Hierbas liqueur",
+   "where": "Bars",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "Palma is walkable; buses and taxis serve the airport and beaches. A taxi from the airport to the center is about 25 EUR and takes 15 minutes; bus A1 is about 5 EUR.",
+ "airport_transfer_usd": 27,
+ "safety": "Mallorca is very safe; pickpocketing happens in Palma center and beaches. Watch for sun exposure and jellyfish occasionally.",
+ "traveler_digest": {
+  "loved": [
+   "Turquoise coves and mountain drives",
+   "Stylish Palma old town",
+   "Good for both beach and hiking"
+  ],
+  "complaints": [
+   "Overcrowded beaches in July-August",
+   "Parking is hard",
+   "Overpriced restaurants in beach towns"
+  ],
+  "tips": [
+   "Visit in May-June or September",
+   "Book a car early",
+   "Arrive at beaches early"
+  ],
+  "skip": [
+   "Skip the Magaluf party strip unless you want it"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Palma Old Town, cathedral, Bellver Castle",
+  "Day 2: Tramuntana drive: Valldemossa, Deia, Soller",
+  "Day 3: Beach day at Caló des Moro and Cala Mondragó",
+  "Day 4: Alcudia and Formentor",
+  "Day 5: Caves of Drach and Santanyi"
+ ],
+ "updated": "2026-12"
+}

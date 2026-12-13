@@ -1,0 +1,417 @@
+{
+ "slug": "tahiti-french-polynesia",
+ "updated": "2026-12",
+ "wiki_title": "Tahiti",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, wet, cyclone possible"
+  },
+  {
+   "m": 2,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot and humid; low rates"
+  },
+  {
+   "m": 3,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easing rain, calm shoulder"
+  },
+  {
+   "m": 4,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Drier, warm, good value"
+  },
+  {
+   "m": 5,
+   "hi_f": 88,
+   "lo_f": 74,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooler, dry, lovely"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 73,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry season, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 86,
+   "lo_f": 72,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak dry, Heiva festival nearby"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 72,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, busy, best weather"
+  },
+  {
+   "m": 9,
+   "hi_f": 87,
+   "lo_f": 73,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, fewer crowds, value"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and bright, shoulder"
+  },
+  {
+   "m": 11,
+   "hi_f": 88,
+   "lo_f": 74,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy season returns"
+  },
+  {
+   "m": 12,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 16,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak, showers likely"
+  }
+ ],
+ "when_to_go": "May to October is the drier, slightly cooler season and the best weather, with the busiest bookings in Jul and Aug. Nov to Apr is hotter and wetter, with better prices and a small cyclone risk. Tahiti is expensive year-round, so go in shoulder months to save a little.",
+ "events": [
+  {
+   "name": "Heiva i Tahiti",
+   "month": 7,
+   "note": "Month-long Polynesian dance and sports festival in Papeete"
+  },
+  {
+   "name": "Tahiti Pearl Regatta",
+   "month": 5,
+   "note": "Sailing event around the islands"
+  },
+  {
+   "name": "Billabong Pro Tahiti",
+   "month": 8,
+   "note": "Surf event at Teahupo'o (dates vary)"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Sunset Beach Motel",
+   "area": "Punaauia",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Simple beachfront motel near the airport with kitchens in some rooms.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Residence Linareva Moorea",
+   "area": "Moorea",
+   "tier": "budget",
+   "style": "apartment",
+   "typical_usd": [
+    170,
+    280
+   ],
+   "known_for": "Small beachfront bungalows with kitchenettes on Moorea.",
+   "good_for": [
+    "value",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hotel Tahiti Nui",
+   "area": "Papeete",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    170,
+    290
+   ],
+   "known_for": "Central Papeete hotel convenient for ferries and the market.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Moorea Pearl Resort & Spa",
+   "area": "Moorea",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    280,
+    500
+   ],
+   "known_for": "Resort with overwater and garden bungalows on Moorea's north coast.",
+   "good_for": [
+    "couples",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Le Tahiti by Pearl Resorts",
+   "area": "Pirae",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    230,
+    400
+   ],
+   "known_for": "Resort-style hotel with views toward Moorea and a pool.",
+   "good_for": [
+    "pool",
+    "views"
+   ]
+  },
+  {
+   "name": "InterContinental Tahiti Resort & Spa",
+   "area": "Faa'a",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    650
+   ],
+   "known_for": "Resort next to the airport with a lagoon pool and overwater bungalows.",
+   "good_for": [
+    "pool",
+    "beach",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Hilton Moorea Lagoon Resort & Spa",
+   "area": "Moorea",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    600,
+    1300
+   ],
+   "known_for": "Moorea resort with overwater bungalows and a lagoon.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air Tahiti Nui via Los Angeles or San Francisco",
+   "United via San Francisco",
+   "French Bee via San Francisco"
+  ],
+  "typical_duration_h": 18,
+  "cheapest_months": [
+   2,
+   3,
+   4,
+   5,
+   10
+  ],
+  "priciest_months": [
+   7,
+   8,
+   12,
+   1
+  ],
+  "booking_tip": "Tahiti is reached via Los Angeles or San Francisco, with flights usually overnight. Air Tahiti connects Papeete to Moorea and Bora Bora, and ferries cover Moorea."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Tahiti's main road circles the island; Moorea is small, so a car or scooter is useful for a day.",
+  "per_day_usd": {
+   "economy": 70,
+   "midsize": 85,
+   "suv": 120,
+   "minivan": 160
+  },
+  "notes": "Drive on the right. A US license is generally accepted; rentals are pricey. On Moorea, scooters and bikes are common. Traffic in Papeete can be slow.",
+  "alternatives": "Le Truck buses on Tahiti, Aremiti and Terevau ferries to Moorea, taxis (expensive), tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Ferry to Moorea",
+   "type": "tour",
+   "cost_usd": 20,
+   "time_h": 1,
+   "tip": "The ferry is 30 to 60 minutes; sit on the sunset side for views."
+  },
+  {
+   "name": "Papeete Municipal Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Fruit, flowers, pareos and local crafts."
+  },
+  {
+   "name": "Lagoonarium and snorkel with rays",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 4,
+   "tip": "Boat day with rays and blacktip sharks in the lagoon."
+  },
+  {
+   "name": "Teahupo'o viewing",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Surf spot on the south coast; watch from a boat or the village."
+  },
+  {
+   "name": "Circle-island tour of Tahiti",
+   "type": "tour",
+   "cost_usd": 60,
+   "time_h": 5,
+   "tip": "Waterfalls, black sand beaches and the Venus Point lighthouse."
+  },
+  {
+   "name": "Mount Aorai hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 8,
+   "tip": "Long, challenging overnight or day hike."
+  },
+  {
+   "name": "Belvedere viewpoint on Moorea",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Panoramic view of Cook's and Opunohu Bays."
+  },
+  {
+   "name": "Moorea pineapple and juice tour",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Visit plantations and taste local juice."
+  },
+  {
+   "name": "Museum of Tahiti and Islands",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Good overview of Polynesian history and culture."
+  },
+  {
+   "name": "Point Venus",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Black sand beach and lighthouse north of Papeete."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Poisson cru",
+   "where": "Roulottes or restaurants",
+   "cost_usd": 15
+  },
+  {
+   "name": "Roulottes at Place Vaiete",
+   "where": "Papeete evenings",
+   "cost_usd": 15
+  },
+  {
+   "name": "Crepes and French bakery",
+   "where": "Papeete bakeries",
+   "cost_usd": 6
+  },
+  {
+   "name": "Fresh fruit and pineapple",
+   "where": "Moorea roadside",
+   "cost_usd": 5
+  },
+  {
+   "name": "Seafood at a lagoon restaurant",
+   "where": "Moorea",
+   "cost_usd": 45
+  }
+ ],
+ "getting_around": "From Faa'a airport, taxis to Papeete are about $15 to $25 and shuttles from hotels are common. Le Truck buses run on Tahiti but are slow; ferries and short flights link the islands. Taxis are expensive, so rent a car for the circle-island road.",
+ "airport_transfer_usd": 25,
+ "safety": "Very safe for tourists; the main hazards are sun, reef cuts and swimming outside protected lagoons. Leave valuables out of rental cars and watch for strong currents at passes.",
+ "traveler_digest": {
+  "loved": [
+   "Gorgeous lagoons and scenery",
+   "Moorea is more relaxed and better value",
+   "Friendly locals",
+   "Excellent food on roulottes"
+  ],
+  "complaints": [
+   "Everything is expensive, especially food",
+   "Papeete is not especially pretty",
+   "Flights are long and expensive",
+   "Some resorts feel dated"
+  ],
+  "tips": [
+   "Use roulottes for dinner",
+   "Split time between Tahiti and Moorea",
+   "Use pensions to save money",
+   "Book ferries and inter-island flights early"
+  ],
+  "skip": [
+   "Spending more than a day in Papeete",
+   "Over-planned tours"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive Papeete, stroll the market and waterfront, roulotte dinner.",
+  "Day 2: Circle-island tour of Tahiti with waterfalls and beaches.",
+  "Day 3: Ferry to Moorea, check in, beach time.",
+  "Day 4: Moorea lagoon tour with rays and snorkelling.",
+  "Day 5: Belvedere viewpoint, pineapple tour, return to Tahiti."
+ ]
+}

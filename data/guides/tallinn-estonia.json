@@ -1,0 +1,428 @@
+{
+ "slug": "tallinn-estonia",
+ "updated": "2026-12",
+ "wiki_title": "Tallinn",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 28,
+   "lo_f": 21,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark, snowy, very cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 28,
+   "lo_f": 19,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet, ski-ish winter"
+  },
+  {
+   "m": 3,
+   "hi_f": 37,
+   "lo_f": 26,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Slush and thaw; low prices"
+  },
+  {
+   "m": 4,
+   "hi_f": 49,
+   "lo_f": 33,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, budding, shoulder season"
+  },
+  {
+   "m": 5,
+   "hi_f": 61,
+   "lo_f": 43,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Long days, comfortable, busy up"
+  },
+  {
+   "m": 6,
+   "hi_f": 68,
+   "lo_f": 51,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "White nights, Old Town buzzing"
+  },
+  {
+   "m": 7,
+   "hi_f": 72,
+   "lo_f": 56,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warmest and busiest"
+  },
+  {
+   "m": 8,
+   "hi_f": 70,
+   "lo_f": 55,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, cruise-ship crowds"
+  },
+  {
+   "m": 9,
+   "hi_f": 61,
+   "lo_f": 48,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Crisp autumn colour, calmer"
+  },
+  {
+   "m": 10,
+   "hi_f": 50,
+   "lo_f": 40,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Gloomy, damp, cheap"
+  },
+  {
+   "m": 11,
+   "hi_f": 39,
+   "lo_f": 32,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Dark but festive start"
+  },
+  {
+   "m": 12,
+   "hi_f": 32,
+   "lo_f": 25,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Christmas market, snowy charm"
+  }
+ ],
+ "when_to_go": "June to August has long, nearly dark-free nights and outdoor terraces, but also the most cruise-ship day-trippers in the Old Town. December is the sweet spot for atmosphere: a famous Christmas market, snow if you are lucky and mid-priced hotels. May and September are good shoulder months with fewer people and fair weather.",
+ "events": [
+  {
+   "name": "Tallinn Christmas Market",
+   "month": 12,
+   "note": "Town Hall Square from late November; book early for weekends"
+  },
+  {
+   "name": "Old Town Days",
+   "month": 6,
+   "note": "Medieval festival with crafts, music and costumes"
+  },
+  {
+   "name": "Midsummer (Jaanipäev)",
+   "month": 6,
+   "note": "June 23-24 bonfires; many locals leave the city"
+  },
+  {
+   "name": "Tallinn Black Nights Film Festival",
+   "month": 11,
+   "note": "Large international film festival"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Tallinn Backpackers",
+   "area": "Old Town",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    20,
+    70
+   ],
+   "known_for": "Long-running hostel in the Old Town with private rooms and a social common area.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hestia Hotel Ilmarine",
+   "area": "Near Old Town",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    65,
+    115
+   ],
+   "known_for": "Simple, well-kept hotel a short walk from the Old Town and the port.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Savoy Boutique Hotel",
+   "area": "Old Town edge",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    120,
+    200
+   ],
+   "known_for": "Small art-deco-style hotel just outside the walls with a good restaurant.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Sokos Hotel Viru",
+   "area": "Viru Square",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Central landmark hotel beside the Old Town gate with a rooftop observation floor.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "Nordic Hotel Forum",
+   "area": "City centre",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Reliable modern hotel next to the Viru Keskus shopping centre and a short walk from the Old Town.",
+   "good_for": [
+    "business",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Telegraaf",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    340
+   ],
+   "known_for": "Restored 19th-century telegraph building in the Old Town with a spa and courtyard.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Schlössle Hotel",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Boutique luxury in a 13th-century merchant's building, among the best hotels in the Old Town.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Finnair via Helsinki",
+   "LOT via Warsaw",
+   "Lufthansa or United via Frankfurt or Munich",
+   "SAS via Copenhagen"
+  ],
+  "typical_duration_h": 13,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstops from Chicago. Finnair via Helsinki is usually quickest, and Helsinki is a 2-hour ferry from Tallinn if flights into Helsinki are cheaper. Check one-way combinations if flying into one city and out of another."
+ },
+ "car": {
+  "needed": "no",
+  "why": "The Old Town is compact and pedestrian, and trams, buses and Bolt rides cover the rest.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 48,
+   "suv": 75,
+   "minivan": 95
+  },
+  "notes": "Drive on the right. Winter tyres are required in winter (roughly December to March); rental companies supply them. Old Town parking is expensive and limited. Only rent for a Lahemaa National Park or countryside day trip.",
+  "alternatives": "Trams to the airport and city, Bolt taxis, buses and trains to Tartu or Pärnu, and the 2-hour ferry to Helsinki."
+ },
+ "things_to_do": [
+  {
+   "name": "Old Town walls, Viru Gate and Town Hall Square",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Spend an hour just wandering the cobbled lanes, then climb a tower for views."
+  },
+  {
+   "name": "Toompea viewpoints (Kohtuotsa and Patkuli)",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Free panoramic views over the red roofs; go at golden hour."
+  },
+  {
+   "name": "Alexander Nevsky Cathedral",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Free Russian Orthodox cathedral on Toompea; dress modestly and keep photos discreet."
+  },
+  {
+   "name": "St Olaf's Church tower",
+   "type": "sight",
+   "cost_usd": 6,
+   "time_h": 0.5,
+   "tip": "Steep climb to a classic skyline view of the Old Town."
+  },
+  {
+   "name": "Telliskivi Creative City",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Street art, flea markets, cafés and bars in old factory buildings."
+  },
+  {
+   "name": "Kadriorg Park, Palace and Kumu art museum",
+   "type": "museum",
+   "cost_usd": 14,
+   "time_h": 3,
+   "tip": "Baroque palace and park plus Estonia's main art museum."
+  },
+  {
+   "name": "Seaplane Harbour museum",
+   "type": "museum",
+   "cost_usd": 19,
+   "time_h": 2.5,
+   "tip": "Real submarine Lembit and hangars of maritime history, good in rain."
+  },
+  {
+   "name": "Estonian Open Air Museum",
+   "type": "museum",
+   "cost_usd": 14,
+   "time_h": 3,
+   "tip": "Old farmsteads and a wooden church in a forested park; good for families."
+  },
+  {
+   "name": "Sauna evening (Kalma Saun)",
+   "type": "nightlife",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Traditional Estonian sauna culture in Kalamaja; bring a swimsuit and towel if required."
+  },
+  {
+   "name": "Day trip to Helsinki by ferry",
+   "type": "daytrip",
+   "cost_usd": 70,
+   "time_h": 10,
+   "tip": "Frequent 2-hour crossings with Tallink, Viking Line or Eckerö; book early for weekends."
+  },
+  {
+   "name": "Lahemaa National Park day trip",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 8,
+   "tip": "Coastal forests, manor houses and bog boardwalks; easiest with a car or tour."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Black bread, herring and Estonian classics",
+   "where": "Rataskaevu 16 or Vanaema Juures in the Old Town",
+   "cost_usd": 20
+  },
+  {
+   "name": "Hip café lunch and craft beer",
+   "where": "F-hoone in Telliskivi Creative City",
+   "cost_usd": 14
+  },
+  {
+   "name": "Market lunch of local produce and smoked fish",
+   "where": "Balti Jaama Turg (Baltic Station Market)",
+   "cost_usd": 10
+  },
+  {
+   "name": "Marzipan and local chocolate",
+   "where": "Kalev or Pierre Chocolaterie shops",
+   "cost_usd": 5
+  },
+  {
+   "name": "Sauna and snack evening",
+   "where": "Kalamaja venues near the water",
+   "cost_usd": 12
+  },
+  {
+   "name": "Seasonal mulled wine and gingerbread",
+   "where": "Christmas market, Town Hall Square",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "From Tallinn airport, tram line 4 runs to the centre in about 15 minutes for roughly $2, and a taxi or Bolt costs around $10. The Old Town is walkable, and trams and buses cover the rest. Get a ticket card or pay by contactless where supported.",
+ "airport_transfer_usd": 10,
+ "safety": "Tallinn is very safe with low violent crime; the main hazards are pickpockets in the Old Town crowds and tourist-trap restaurants with costume-wearing touts. Winter ice makes cobblestones slippery, so wear proper shoes.",
+ "traveler_digest": {
+  "loved": [
+   "Fairy-tale medieval Old Town that is walkable in a day",
+   "Great value food and drink for northern Europe",
+   "Modern, digital, easy to pay for everything by card",
+   "Easy add-on to Helsinki or the Baltics"
+  ],
+  "complaints": [
+   "Cruise-ship crowds in summer around the main square",
+   "Some tourist-trap restaurants in the centre are overpriced",
+   "Weather is cold and dark from November to March",
+   "A little samey if you stay more than 3 days"
+  ],
+  "tips": [
+   "Eat a street or two off Town Hall Square for better prices",
+   "Visit the Old Town early morning or evening to avoid cruise crowds",
+   "Use Bolt instead of street taxis",
+   "Combine with Helsinki or Riga for a longer trip"
+  ],
+  "skip": [
+   "Skip restaurants with costumed staff and menus on the square",
+   "Skip renting a car if you are only staying in Tallinn"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, walk Old Town, Town Hall Square, dinner at Rataskaevu 16",
+  "Day 2: Toompea viewpoints, Alexander Nevsky, St Olaf's tower, Telliskivi in the afternoon",
+  "Day 3: Kadriorg Park and Kumu, Seaplane Harbour, evening sauna",
+  "Day 4: Day trip to Helsinki by ferry, or Lahemaa National Park by tour"
+ ]
+}

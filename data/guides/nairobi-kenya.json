@@ -1,0 +1,412 @@
+{
+ "slug": "nairobi-kenya",
+ "updated": "2026-12",
+ "wiki_title": "Nairobi",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 77,
+   "lo_f": 57,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, dry, good game viewing"
+  },
+  {
+   "m": 2,
+   "hi_f": 79,
+   "lo_f": 57,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and dry, great weather"
+  },
+  {
+   "m": 3,
+   "hi_f": 78,
+   "lo_f": 59,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warmer, rains start"
+  },
+  {
+   "m": 4,
+   "hi_f": 75,
+   "lo_f": 60,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Long rains, cheap"
+  },
+  {
+   "m": 5,
+   "hi_f": 72,
+   "lo_f": 58,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Long rains, lush, cheap"
+  },
+  {
+   "m": 6,
+   "hi_f": 70,
+   "lo_f": 55,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool and dry, migration starts"
+  },
+  {
+   "m": 7,
+   "hi_f": 69,
+   "lo_f": 53,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Migration season, high prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 70,
+   "lo_f": 54,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Migration peak, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 75,
+   "lo_f": 55,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Migration winds down, still busy"
+  },
+  {
+   "m": 10,
+   "hi_f": 77,
+   "lo_f": 58,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Short rains start"
+  },
+  {
+   "m": 11,
+   "hi_f": 74,
+   "lo_f": 59,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Short rains, quieter"
+  },
+  {
+   "m": 12,
+   "hi_f": 75,
+   "lo_f": 58,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, festive, some showers"
+  }
+ ],
+ "when_to_go": "Jul to Oct is the Great Migration in the Maasai Mara, the busiest and priciest period. Jan to Feb is dry and warm with good wildlife and fewer crowds. Apr and May are long rains and cheap but some camps close.",
+ "events": [
+  {
+   "name": "Nairobi Restaurant Week",
+   "month": 5,
+   "note": "Dining specials"
+  },
+  {
+   "name": "Rhino Charge",
+   "month": 5,
+   "note": "Off-road charity competition"
+  },
+  {
+   "name": "Mashujaa Day",
+   "month": 10,
+   "note": "National holiday"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Wildebeest Eco Camp",
+   "area": "Langata",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    120
+   ],
+   "known_for": "Eco camp with tents and rooms and a lively restaurant.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Fairview Hotel",
+   "area": "Nairobi Hill",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Hotel with gardens and a pool close to the city centre.",
+   "good_for": [
+    "value",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Trademark Hotel",
+   "area": "Gigiri",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    200
+   ],
+   "known_for": "Hotel near Village Market with a pool.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Sarova Stanley",
+   "area": "Central Business District",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    120,
+    220
+   ],
+   "known_for": "Historic hotel in the city centre with Thorn Tree Cafe.",
+   "good_for": [
+    "walkable"
+   ]
+  },
+  {
+   "name": "Giraffe Manor",
+   "area": "Karen",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    800,
+    1500
+   ],
+   "known_for": "Famous hotel where giraffes poke heads through windows.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hemingways Nairobi",
+   "area": "Karen",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    450,
+    900
+   ],
+   "known_for": "Colonial-style luxury hotel near Karen with a spa.",
+   "good_for": [
+    "luxury",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Villa Rosa Kempinski",
+   "area": "Westlands",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    400
+   ],
+   "known_for": "Modern luxury hotel in Westlands with a pool.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "KLM via Amsterdam",
+   "Turkish Airlines via Istanbul",
+   "Qatar Airways via Doha",
+   "Emirates via Dubai"
+  ],
+  "typical_duration_h": 19,
+  "cheapest_months": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "priciest_months": [
+   7,
+   8,
+   12,
+   1
+  ],
+  "booking_tip": "No nonstop from Chicago. Common routes connect via Amsterdam, Istanbul, or Gulf hubs. Allow a long layover buffer if you are combining with a safari flight."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Nairobi traffic is heavy; for Nairobi National Park a driver helps. Safari trips need a guide.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 65,
+   "suv": 110,
+   "minivan": 150
+  },
+  "notes": "Drive on the left. An IDP is recommended; roads can be poor and traffic is chaotic. Using a driver is safer.",
+  "alternatives": "Uber and Bolt, taxi, safari operators."
+ },
+ "things_to_do": [
+  {
+   "name": "Maasai Mara safari",
+   "type": "tour",
+   "cost_usd": 300,
+   "time_h": 24,
+   "tip": "Book a 2 to 3 night package; flights cut travel time."
+  },
+  {
+   "name": "Giraffe Centre",
+   "type": "family",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Feed giraffes from a platform."
+  },
+  {
+   "name": "David Sheldrick Wildlife Trust",
+   "type": "family",
+   "cost_usd": 10,
+   "time_h": 1,
+   "tip": "Elephant orphanage; visits at 11am."
+  },
+  {
+   "name": "Nairobi National Park",
+   "type": "tour",
+   "cost_usd": 60,
+   "time_h": 4,
+   "tip": "Wildlife with the skyline behind."
+  },
+  {
+   "name": "Karen Blixen Museum",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Out of Africa house."
+  },
+  {
+   "name": "Amboseli National Park",
+   "type": "daytrip",
+   "cost_usd": 200,
+   "time_h": 24,
+   "tip": "Elephants with Kilimanjaro views."
+  },
+  {
+   "name": "Nairobi National Museum",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Natural history and cultural exhibits."
+  },
+  {
+   "name": "Maasai Market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Crafts; bargain hard."
+  },
+  {
+   "name": "Bomas of Kenya",
+   "type": "show",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Traditional dance shows."
+  },
+  {
+   "name": "Hell's Gate National Park",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 5,
+   "tip": "Cycling and walking among wildlife."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Nyama choma",
+   "where": "Local grills",
+   "cost_usd": 8
+  },
+  {
+   "name": "Ugali and sukuma wiki",
+   "where": "Local cafes",
+   "cost_usd": 3
+  },
+  {
+   "name": "Chapati and beans",
+   "where": "Street stands",
+   "cost_usd": 2
+  },
+  {
+   "name": "Coffee",
+   "where": "Cafes",
+   "cost_usd": 3
+  },
+  {
+   "name": "Samosas",
+   "where": "Local shops",
+   "cost_usd": 1
+  }
+ ],
+ "getting_around": "From NBO, Uber or a taxi to town costs about $15 to $25 and a bus runs cheaper. Use Uber or Bolt in town. Traffic can double travel times so allow buffer for flights and tours.",
+ "airport_transfer_usd": 20,
+ "safety": "Nairobi has petty crime and carjackings in some areas; avoid walking at night and use Uber. Keep phones and valuables hidden and use secure taxis.",
+ "traveler_digest": {
+  "loved": [
+   "Incredible wildlife",
+   "Friendly locals",
+   "Great coffee",
+   "Easy to combine city and safari"
+  ],
+  "complaints": [
+   "Traffic",
+   "Safety concerns at night",
+   "Safari prices",
+   "Long flights"
+  ],
+  "tips": [
+   "Book safari early",
+   "Use Uber",
+   "Mix Nairobi with Mara",
+   "Carry small bills"
+  ],
+  "skip": [
+   "Rushing safari days",
+   "Unlicensed tour operators"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, rest in Karen.",
+  "Day 2: Giraffe Centre, Sheldrick, Karen Blixen.",
+  "Day 3: Nairobi National Park.",
+  "Day 4: Fly to Maasai Mara.",
+  "Day 5: Mara game drives, then return to Nairobi."
+ ]
+}

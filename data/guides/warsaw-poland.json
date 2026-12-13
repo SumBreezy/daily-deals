@@ -1,0 +1,404 @@
+{
+ "slug": "warsaw-poland",
+ "updated": "2026-12",
+ "wiki_title": "Warsaw",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 32,
+   "lo_f": 23,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 36,
+   "lo_f": 24,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, off-season"
+  },
+  {
+   "m": 3,
+   "hi_f": 45,
+   "lo_f": 30,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Chilly, spring starts"
+  },
+  {
+   "m": 4,
+   "hi_f": 57,
+   "lo_f": 38,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild spring, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 67,
+   "lo_f": 47,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and green"
+  },
+  {
+   "m": 6,
+   "hi_f": 72,
+   "lo_f": 53,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, long days"
+  },
+  {
+   "m": 7,
+   "hi_f": 76,
+   "lo_f": 57,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy, festivals"
+  },
+  {
+   "m": 8,
+   "hi_f": 75,
+   "lo_f": 56,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 66,
+   "lo_f": 48,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, golden light"
+  },
+  {
+   "m": 10,
+   "hi_f": 55,
+   "lo_f": 40,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, quieter"
+  },
+  {
+   "m": 11,
+   "hi_f": 42,
+   "lo_f": 33,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Gray and cold"
+  },
+  {
+   "m": 12,
+   "hi_f": 34,
+   "lo_f": 27,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Christmas markets"
+  }
+ ],
+ "when_to_go": "May through September are the best months, with long days and outdoor events. July is warm with festivals and open-air Chopin concerts in Lazienki Park. Winter is cold and gray but cheap, and the Christmas markets are charming.",
+ "events": [
+  {
+   "name": "Chopin Concerts in Lazienki Park",
+   "month": 5,
+   "note": "Sunday recitals, mid-May to September; free"
+  },
+  {
+   "name": "Warsaw Uprising Anniversary",
+   "month": 8,
+   "note": "Sirens at 5pm on Aug 1; solemn and moving"
+  },
+  {
+   "name": "Christmas Markets",
+   "month": 12,
+   "note": "Old Town and Royal Castle Square"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Oki Doki Old Town",
+   "area": "Old Town",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    30,
+    80
+   ],
+   "known_for": "Colorful hostel with private rooms in the Old Town.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "ibis Warszawa Centrum",
+   "area": "Srodmiescie",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Reliable budget chain close to the Palace of Culture.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Moxy Warsaw Praga",
+   "area": "Praga",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    80,
+    140
+   ],
+   "known_for": "Fun hotel in the hip Praga district with a rooftop bar.",
+   "good_for": [
+    "nightlife",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Polonia Palace",
+   "area": "Srodmiescie",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    100,
+    180
+   ],
+   "known_for": "Historic hotel near the central station dating from 1913.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Raffles Europejski Warsaw",
+   "area": "Old Town edge",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Grand 19th-century hotel on Krakowskie Przedmiescie reopened as Raffles.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Bristol, a Luxury Collection Hotel",
+   "area": "Old Town edge",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Art Nouveau landmark with a famed spa and cafe near the Presidential Palace.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "LOT Polish Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "KLM via Amsterdam",
+   "United via Frankfurt or Newark",
+   "SAS via Copenhagen"
+  ],
+  "typical_duration_h": 9.5,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "LOT has year-round nonstop service between Chicago O'Hare and Warsaw; fares are often among Europe's cheapest. Book 2-4 months out, especially for summer."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Warsaw has a fast tram/metro system and the old town is walkable.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 65,
+   "minivan": 90
+  },
+  "notes": "Right-hand traffic. Headlights must be on at all times. Paid parking zones downtown. Motorway tolls on some highways.",
+  "alternatives": "Metro lines M1-M2, trams, buses, SKM trains; Bolt/Uber are cheap."
+ },
+ "things_to_do": [
+  {
+   "name": "Old Town and Royal Castle",
+   "type": "sight",
+   "cost_usd": 12,
+   "time_h": 2.5,
+   "tip": "Rebuilt after WWII; the story is as interesting as the buildings."
+  },
+  {
+   "name": "Warsaw Uprising Museum",
+   "type": "museum",
+   "cost_usd": 8,
+   "time_h": 3,
+   "tip": "Immersive; book timed entry and allow 3 hours."
+  },
+  {
+   "name": "POLIN Museum of the History of Polish Jews",
+   "type": "museum",
+   "cost_usd": 12,
+   "time_h": 3,
+   "tip": "Excellent narrative; closed Tuesdays."
+  },
+  {
+   "name": "Lazienki Park and Chopin concerts",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "Free Sunday Chopin recitals under the statue from May-September."
+  },
+  {
+   "name": "Palace of Culture and Science viewing terrace",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 1,
+   "tip": "Observation deck; good for city overview."
+  },
+  {
+   "name": "Royal Route stroll and Wilanow Palace",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 3,
+   "tip": "Wilanow is the Polish Versailles; take bus 116 or 180."
+  },
+  {
+   "name": "Praga district street art and cafes",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Cross the Vistula; Soho Factory and Koneser Centre."
+  },
+  {
+   "name": "Copernicus Science Centre",
+   "type": "family",
+   "cost_usd": 13,
+   "time_h": 3,
+   "tip": "Hands-on exhibits; popular with families."
+  },
+  {
+   "name": "Day trip to Zelazowa Wola (Chopin birthplace)",
+   "type": "daytrip",
+   "cost_usd": 10,
+   "time_h": 4,
+   "tip": "Park and house; piano concerts on weekends."
+  },
+  {
+   "name": "Vistula boulevards bars",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Summer riverside bars and beach."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Pierogi",
+   "where": "Zapiecek or Bar Mleczny Pod Barbakanem",
+   "cost_usd": 7
+  },
+  {
+   "name": "Zurek soup",
+   "where": "Restauracja Polka or traditional",
+   "cost_usd": 6
+  },
+  {
+   "name": "Bigos (hunter's stew)",
+   "where": "Polka or old-town restaurants",
+   "cost_usd": 8
+  },
+  {
+   "name": "Milk bar lunch",
+   "where": "Bar Mleczny Prasowy",
+   "cost_usd": 5
+  },
+  {
+   "name": "Paczki (donut)",
+   "where": "Blikle",
+   "cost_usd": 2
+  },
+  {
+   "name": "Craft beer",
+   "where": "Kufle i Kapsle",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "Metro, trams and buses are efficient; a 24-hour pass is about 4.50 USD and 72-hour about 10 USD. From WAW, take train SKM S2/S3 or bus 175 to the center (about 1.50 USD, 25 minutes), or Bolt (10-15 USD). Warsaw Modlin and Chopin airports differ; check which one your flight uses.",
+ "airport_transfer_usd": 12,
+ "safety": "Warsaw is generally safe; watch for pickpockets in crowded trams and on the central station platforms. Only use licensed taxis or Bolt/Uber.",
+ "traveler_digest": {
+  "loved": [
+   "Great history museums",
+   "Resilient story of rebuilding",
+   "Cheap, hearty food",
+   "Easy transit"
+  ],
+  "complaints": [
+   "Gray, communist-era buildings outside the center",
+   "Winters are cold and dark",
+   "Less 'postcard-pretty' than Krakow",
+   "Some areas feel quiet at night"
+  ],
+  "tips": [
+   "Use milk bars for lunch",
+   "Pre-book Uprising Museum",
+   "Take the express train to Krakow",
+   "Walk the Royal Route"
+  ],
+  "skip": [
+   "Over-touristy Old Town restaurants",
+   "Skipping the Praga district"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Old Town, Royal Castle, Barbican, pierogi dinner.",
+  "Day 2: Warsaw Uprising Museum, POLIN, Palace of Culture view.",
+  "Day 3: Lazienki Park (Chopin concert on Sunday), Wilanow Palace.",
+  "Day 4: Praga and Koneser Centre; evening on the Vistula boulevards."
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "slug": "bangkok-thailand",
+ "updated": "2026-12",
+ "wiki_title": "Bangkok",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 90,
+   "lo_f": 70,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool-dry season; busiest"
+  },
+  {
+   "m": 2,
+   "hi_f": 92,
+   "lo_f": 73,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 2,
+   "note": "Dry, warm; Chinese New Year"
+  },
+  {
+   "m": 3,
+   "hi_f": 94,
+   "lo_f": 76,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Getting hot"
+  },
+  {
+   "m": 4,
+   "hi_f": 96,
+   "lo_f": 78,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot; Songkran water festival"
+  },
+  {
+   "m": 5,
+   "hi_f": 94,
+   "lo_f": 78,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, humid, rains start"
+  },
+  {
+   "m": 6,
+   "hi_f": 92,
+   "lo_f": 77,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy season; low season"
+  },
+  {
+   "m": 7,
+   "hi_f": 91,
+   "lo_f": 77,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 1,
+   "note": "Rainy; fewer tourists"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 77,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy; Chinese tourist peak"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Heaviest rains; flooding possible"
+  },
+  {
+   "m": 10,
+   "hi_f": 90,
+   "lo_f": 75,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rain easing; Loy Krathong soon"
+  },
+  {
+   "m": 11,
+   "hi_f": 90,
+   "lo_f": 73,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 2,
+   "note": "Cooler, dry; high season"
+  },
+  {
+   "m": 12,
+   "hi_f": 89,
+   "lo_f": 70,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Best weather; Christmas peak"
+  }
+ ],
+ "when_to_go": "November to February is cooler and drier and the best time, though also busiest and priciest. March to May is brutally hot, with Songkran water fights in mid-April. June to October is rainy but cheap, with sunny mornings and downpours in the afternoon.",
+ "events": [
+  {
+   "name": "Songkran (Thai New Year)",
+   "month": 4,
+   "note": "April 13-15; city-wide water fights, hot and wet"
+  },
+  {
+   "name": "Loy Krathong",
+   "month": 11,
+   "note": "Lantern and floating basket festival on the full moon"
+  },
+  {
+   "name": "Chinese New Year in Yaowarat",
+   "month": 2,
+   "note": "Street parties and lion dances in Chinatown"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Lub d Bangkok Siam",
+   "area": "Siam Square",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    20,
+    55
+   ],
+   "known_for": "Social, modern hostel near the BTS with private rooms.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "ibis Bangkok Siam",
+   "area": "Siam",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    45,
+    75
+   ],
+   "known_for": "Reliable, clean hotel beside the BTS and malls.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Siam@Siam Design Hotel",
+   "area": "Siam",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Quirky rooftop-pool hotel in Siam near MBK.",
+   "good_for": [
+    "pool",
+    "views"
+   ]
+  },
+  {
+   "name": "Chatrium Hotel Riverside Bangkok",
+   "area": "Riverside",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Huge riverside hotel with a pool and a free ferry.",
+   "good_for": [
+    "pool",
+    "families",
+    "views"
+   ]
+  },
+  {
+   "name": "Centara Grand at CentralWorld",
+   "area": "Ratchaprasong",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    230
+   ],
+   "known_for": "Connected to malls with a sky-high pool.",
+   "good_for": [
+    "pool",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Anantara Riverside Bangkok Resort",
+   "area": "Thonburi",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Garden resort across the river with shuttle boats.",
+   "good_for": [
+    "quiet",
+    "couples"
+   ]
+  },
+  {
+   "name": "Mandarin Oriental Bangkok",
+   "area": "Riverside",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    750
+   ],
+   "known_for": "Legendary 1876 hotel with a river terrace and spa.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Qatar Airways via Doha",
+   "Emirates via Dubai",
+   "Turkish Airlines via Istanbul",
+   "EVA Air via Taipei or Cathay via Hong Kong"
+  ],
+  "typical_duration_h": 22,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2
+  ],
+  "booking_tip": "No nonstop from Chicago; most routes use one stop in Asia or the Middle East. Compare via Tokyo, Seoul, Taipei or Doha and book 3-4 months out for peak season."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Traffic is terrible and the BTS/MRT, taxis and Grab are cheap.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 60,
+   "minivan": 85
+  },
+  "notes": "Drive on the left; an International Driving Permit is required. Only rent for trips outside the city. Insurance coverage for scooters is limited.",
+  "alternatives": "BTS Skytrain, MRT, Chao Phraya boats, Grab taxis, and trains to Ayutthaya."
+ },
+ "things_to_do": [
+  {
+   "name": "Grand Palace and Wat Phra Kaew",
+   "type": "sight",
+   "cost_usd": 16,
+   "time_h": 2.5,
+   "tip": "Dress code: shoulders and knees covered; go at opening."
+  },
+  {
+   "name": "Wat Pho",
+   "type": "sight",
+   "cost_usd": 6,
+   "time_h": 1.5,
+   "tip": "Reclining Buddha, with the Thai massage school next door."
+  },
+  {
+   "name": "Wat Arun",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1,
+   "tip": "Cross by ferry; best at sunset."
+  },
+  {
+   "name": "Chatuchak Weekend Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Open weekends; go in the morning."
+  },
+  {
+   "name": "Chinatown (Yaowarat) street food",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Go after dark; try Khun Chuan or Nai Ek roll noodles."
+  },
+  {
+   "name": "Jim Thompson House",
+   "type": "museum",
+   "cost_usd": 8,
+   "time_h": 1.5,
+   "tip": "Silk merchant's teak house museum."
+  },
+  {
+   "name": "Chao Phraya river boat",
+   "type": "tour",
+   "cost_usd": 1,
+   "time_h": 1,
+   "tip": "The orange flag boat is cheap and scenic."
+  },
+  {
+   "name": "Ayutthaya day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 9,
+   "tip": "By train from Hua Lamphong or Bang Sue, or by tour."
+  },
+  {
+   "name": "Damnoen Saduak or Maeklong market",
+   "type": "daytrip",
+   "cost_usd": 35,
+   "time_h": 6,
+   "tip": "Floating market and train market tour; touristy but popular."
+  },
+  {
+   "name": "Thai massage",
+   "type": "tour",
+   "cost_usd": 15,
+   "time_h": 1,
+   "tip": "Excellent value: about $10-20 per hour."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Pad thai and noodle soups",
+   "where": "Thip Samai or street stalls",
+   "cost_usd": 3
+  },
+  {
+   "name": "Mango sticky rice",
+   "where": "Street stalls or Mae Varee",
+   "cost_usd": 4
+  },
+  {
+   "name": "Boat noodles",
+   "where": "Victory Monument area",
+   "cost_usd": 2
+  },
+  {
+   "name": "Tom yum goong",
+   "where": "Restaurants and street stalls",
+   "cost_usd": 5
+  },
+  {
+   "name": "Michelin street food",
+   "where": "Raan Jay Fai (book months ahead)",
+   "cost_usd": 50
+  }
+ ],
+ "getting_around": "From Suvarnabhumi Airport, the Airport Rail Link takes about 30 minutes to the city for about $1.50; taxis cost about $12-20 plus tolls. Use the BTS and MRT for most trips, Grab for others, and the river boat for temples.",
+ "airport_transfer_usd": 15,
+ "safety": "Common scams include tuk-tuk drivers offering cheap gem tours, 'the Grand Palace is closed' lies, and taxi drivers who refuse the meter. Mind the heat and bag snatchers on motorbikes.",
+ "traveler_digest": {
+  "loved": [
+   "Food at every price",
+   "Temples and river life",
+   "Amazing value for nice hotels",
+   "Easy day trips"
+  ],
+  "complaints": [
+   "Heat and humidity",
+   "Traffic and air pollution",
+   "Scams around tourist sites",
+   "Soi dogs and noise"
+  ],
+  "tips": [
+   "Use the BTS and Grab",
+   "Dress modestly for temples",
+   "Carry small bills",
+   "Book Grand Palace tours early"
+  ],
+  "skip": [
+   "Gem shop tuk-tuk tours",
+   "Ping pong shows"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Grand Palace, Wat Pho, Wat Arun at sunset, Chinatown dinner.",
+  "Day 2: Jim Thompson House, Siam malls, rooftop bar.",
+  "Day 3: Chatuchak (weekend) or Ayutthaya day trip.",
+  "Day 4: Floating market, Thai massage, river boat."
+ ]
+}

@@ -1,0 +1,425 @@
+{
+ "slug": "san-antonio-usa",
+ "updated": "2026-12",
+ "wiki_title": "San Antonio",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 63,
+   "lo_f": 42,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 1,
+   "note": "Cool, quiet, good value"
+  },
+  {
+   "m": 2,
+   "hi_f": 67,
+   "lo_f": 45,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 1,
+   "note": "Mild days, cheap rooms"
+  },
+  {
+   "m": 3,
+   "hi_f": 74,
+   "lo_f": 52,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 2,
+   "note": "Spring break crowds, great weather"
+  },
+  {
+   "m": 4,
+   "hi_f": 80,
+   "lo_f": 60,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Fiesta week, wildflowers"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 68,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warming up, afternoon storms"
+  },
+  {
+   "m": 6,
+   "hi_f": 93,
+   "lo_f": 74,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, pool weather"
+  },
+  {
+   "m": 7,
+   "hi_f": 96,
+   "lo_f": 76,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, cheap"
+  },
+  {
+   "m": 8,
+   "hi_f": 97,
+   "lo_f": 76,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hottest, quietest"
+  },
+  {
+   "m": 9,
+   "hi_f": 91,
+   "lo_f": 71,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, still cheap"
+  },
+  {
+   "m": 10,
+   "hi_f": 83,
+   "lo_f": 62,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Lovely, patio season"
+  },
+  {
+   "m": 11,
+   "hi_f": 72,
+   "lo_f": 51,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Perfect weather, Thanksgiving crowds"
+  },
+  {
+   "m": 12,
+   "hi_f": 64,
+   "lo_f": 43,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "River Walk lights, busy"
+  }
+ ],
+ "when_to_go": "March to May and October to November have the best weather and River Walk patios. Summer is hot and heavy with crowds at theme parks, while December is festive but busier and pricier near the River Walk. Spring break and Fiesta in April spike prices.",
+ "events": [
+  {
+   "name": "Fiesta San Antonio",
+   "month": 4,
+   "note": "Ten days of parades and food; book months ahead"
+  },
+  {
+   "name": "Holiday River Parade and lights",
+   "month": 11,
+   "note": "Lights usually switch on around Thanksgiving"
+  },
+  {
+   "name": "Dia de los Muertos",
+   "month": 11,
+   "note": "Altars and events around Market Square and the Alamo area"
+  },
+  {
+   "name": "San Antonio Stock Show & Rodeo",
+   "month": 2,
+   "note": "Large rodeo and cook-off at the Freeman Coliseum"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Indigo San Antonio Riverwalk",
+   "area": "River Walk",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    160,
+    260
+   ],
+   "known_for": "Chic, riverfront Indigo near the Pearl Brewery trail, a good boutique-for-the-price pick.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hampton Inn & Suites San Antonio-Riverwalk",
+   "area": "River Walk",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    210
+   ],
+   "known_for": "Basic but well-located chain near the Alamo and Riverwalk.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Holiday Inn Express San Antonio Downtown Market Square",
+   "area": "Market Square",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Cheap, clean base within walking distance of the Alamo and Market Square.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "La Cantera Resort & Spa",
+   "area": "Hill Country edge",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    260,
+    450
+   ],
+   "known_for": "Hilltop resort with a large pool complex and golf north of the city.",
+   "good_for": [
+    "pool",
+    "families",
+    "luxury"
+   ]
+  },
+  {
+   "name": "The Emily Morgan Hotel",
+   "area": "Alamo",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    170,
+    280
+   ],
+   "known_for": "Historic hotel steps from the Alamo with rooftop pool; known as one of the most haunted in town.",
+   "good_for": [
+    "couples",
+    "walkable",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Emma",
+   "area": "Pearl",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    350,
+    550
+   ],
+   "known_for": "Stunning converted brewery in the Pearl district with great restaurants and a famous library bar.",
+   "good_for": [
+    "luxury",
+    "foodies",
+    "couples"
+   ]
+  },
+  {
+   "name": "Omni La Mansión del Rio",
+   "area": "River Walk",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    240,
+    400
+   ],
+   "known_for": "Spanish colonial riverside classic with a pool and good River Walk views.",
+   "good_for": [
+    "couples",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Dallas",
+   "Southwest via Houston or Dallas"
+  ],
+  "typical_duration_h": 3.3,
+  "cheapest_months": [
+   1,
+   2,
+   8,
+   9
+  ],
+  "priciest_months": [
+   3,
+   4,
+   6,
+   11,
+   12
+  ],
+  "booking_tip": "San Antonio is an easy nonstop from Chicago; IND typically connects through a hub. Spring break and Fiesta weeks cost the most."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "The River Walk, Alamo and Pearl are walkable, but missions, Hill Country and day trips need wheels.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Drive on the right; downtown parking is $10-30/day; hotels often charge extra. Traffic on I-35 and Loop 410 is heavy at rush hour. Toll roads exist north of the city.",
+  "alternatives": "VIA buses and streetcars are okay; rideshare works for a downtown-only trip."
+ },
+ "things_to_do": [
+  {
+   "name": "The Alamo",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free entry with timed tickets recommended; arrive early before the crowds. The new museum has a $15-20 fee."
+  },
+  {
+   "name": "River Walk boat ride",
+   "type": "tour",
+   "cost_usd": 16,
+   "time_h": 0.5,
+   "tip": "A 35-minute loop; walk the Museum Reach and Mission Reach for quieter stretches."
+  },
+  {
+   "name": "San Antonio Missions National Historical Park",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Four 18th-century missions, a UNESCO site; ride bikes on the Mission Reach trail between them."
+  },
+  {
+   "name": "Pearl District",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Former brewery turned dining, shops and Saturday farmers' market."
+  },
+  {
+   "name": "San Antonio Museum of Art",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Good Latin American collection; add the McNay Art Museum for the gardens."
+  },
+  {
+   "name": "Natural Bridge Caverns",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Large cave about 30 minutes north; combine with Hill Country wineries."
+  },
+  {
+   "name": "Hill Country day trip to Fredericksburg",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 8,
+   "tip": "German shops, wineries and peaches in summer; about 70 miles. Skip on a busy weekend."
+  },
+  {
+   "name": "Market Square",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Mexican market stalls and food; kitschy but fun, with live mariachi on weekends."
+  },
+  {
+   "name": "Tower of the Americas",
+   "type": "sight",
+   "cost_usd": 14,
+   "time_h": 1,
+   "tip": "Observation deck views of the city; a short, easy stop."
+  },
+  {
+   "name": "Six Flags Fiesta Texas",
+   "type": "family",
+   "cost_usd": 60,
+   "time_h": 8,
+   "tip": "Large coaster park; buy tickets online ahead for a discount."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Breakfast tacos and puffy tacos",
+   "where": "Taco Cabana or Henry's Puffy Tacos",
+   "cost_usd": 10
+  },
+  {
+   "name": "Barbecue",
+   "where": "2M Smokehouse or Smoke Shack",
+   "cost_usd": 20
+  },
+  {
+   "name": "Tex-Mex",
+   "where": "Mi Tierra Cafe, open 24 hours at Market Square",
+   "cost_usd": 18
+  },
+  {
+   "name": "Craft cocktails",
+   "where": "Bar 1919 or Pearl's Hotel Emma bar",
+   "cost_usd": 14
+  },
+  {
+   "name": "Pan dulce",
+   "where": "Pearl Farmers Market or Mi Tierra Bakery",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "From SAT, a rideshare downtown is $20-30 and takes about 20 minutes. Downtown is walkable; VIA buses and the streetcar help, and rideshare fills the gaps.",
+ "airport_transfer_usd": 25,
+ "safety": "Downtown is generally tourist-friendly, but panhandling is common and car break-ins happen, so never leave bags visible. Summer heat is a real hazard; carry water and plan outdoor activities for mornings.",
+ "traveler_digest": {
+  "loved": [
+   "The River Walk at night, especially at holiday lights",
+   "Walkable downtown with big historic sights",
+   "Tex-Mex and barbecue value",
+   "Missions are a surprisingly lovely half day"
+  ],
+  "complaints": [
+   "River Walk is touristy and pricey",
+   "Summer heat",
+   "The Alamo is smaller than people imagine",
+   "Parking costs"
+  ],
+  "tips": [
+   "Visit the Alamo first thing",
+   "Eat off the River Walk for better value",
+   "Rent bikes for the missions trail",
+   "Consider a hotel at the Pearl for a quieter stay"
+  ],
+  "skip": [
+   "Do not pay for the dinner boats; walk the River Walk instead",
+   "Skip Six Flags unless you love coasters"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Alamo, River Walk walk and boat ride, Market Square dinner",
+  "Day 2: Missions bike ride, Pearl District brunch and farmers' market",
+  "Day 3: Art museums, Tower of the Americas at sunset",
+  "Day 4: Hill Country day trip to Fredericksburg"
+ ]
+}

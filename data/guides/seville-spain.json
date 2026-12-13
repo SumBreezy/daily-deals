@@ -1,0 +1,394 @@
+{
+ "slug": "seville-spain",
+ "wiki_title": "Seville",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 61,
+   "lo_f": 42,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild days, chilly nights"
+  },
+  {
+   "m": 2,
+   "hi_f": 65,
+   "lo_f": 44,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, quiet, good deals"
+  },
+  {
+   "m": 3,
+   "hi_f": 70,
+   "lo_f": 48,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, Semana Santa can start"
+  },
+  {
+   "m": 4,
+   "hi_f": 74,
+   "lo_f": 51,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak: Easter and Feria"
+  },
+  {
+   "m": 5,
+   "hi_f": 82,
+   "lo_f": 57,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, lovely, busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 91,
+   "lo_f": 64,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, quieter"
+  },
+  {
+   "m": 7,
+   "hi_f": 97,
+   "lo_f": 68,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, locals escape"
+  },
+  {
+   "m": 8,
+   "hi_f": 97,
+   "lo_f": 68,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Brutally hot"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 63,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, much easier"
+  },
+  {
+   "m": 10,
+   "hi_f": 79,
+   "lo_f": 56,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, fairly busy"
+  },
+  {
+   "m": 11,
+   "hi_f": 68,
+   "lo_f": 48,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 1,
+   "note": "Cool, good value"
+  },
+  {
+   "m": 12,
+   "hi_f": 62,
+   "lo_f": 43,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, festive, cheaper"
+  }
+ ],
+ "when_to_go": "March-May and October-November are best. April is peak with Semana Santa and the Feria de Abril, when prices spike. July-August often reach 100-105F; sightseeing becomes miserable.",
+ "events": [
+  {
+   "name": "Semana Santa (Holy Week)",
+   "month": 4,
+   "note": "Processions; hotels triple, book early"
+  },
+  {
+   "name": "Feria de Abril",
+   "month": 4,
+   "note": "Two weeks after Easter; caseta parties"
+  },
+  {
+   "name": "Bienal de Flamenco (even years)",
+   "month": 9,
+   "note": "Check dates"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Simon",
+   "area": "Santa Cruz area",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Small hotel in an 18th-century house near the Cathedral.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Oasis Backpackers' Hostel Sevilla",
+   "area": "Centro",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    90
+   ],
+   "known_for": "Social hostel with rooftop and private rooms.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hotel Dona Maria",
+   "area": "Santa Cruz",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    110,
+    220
+   ],
+   "known_for": "Elegant hotel facing the Cathedral with a rooftop pool.",
+   "good_for": [
+    "couples",
+    "pool",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Fernando III",
+   "area": "Santa Cruz/Arenal",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    180
+   ],
+   "known_for": "Comfortable, central hotel near the Alcazar with a rooftop pool.",
+   "good_for": [
+    "walkable",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Alfonso XIII, a Luxury Collection Hotel",
+   "area": "Alcazar",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    800
+   ],
+   "known_for": "Grand 1929 hotel with courtyard and pool next to the Alcazar.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Casa 1800 Sevilla",
+   "area": "Santa Cruz",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    200,
+    400
+   ],
+   "known_for": "Boutique hotel in a restored Andalusian house in the old quarter.",
+   "good_for": [
+    "couples",
+    "luxury"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Iberia via Madrid",
+   "Delta/Air France via Paris",
+   "United via Newark/Madrid",
+   "Lufthansa via Frankfurt"
+  ],
+  "typical_duration_h": 12,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   4,
+   5,
+   7
+  ],
+  "booking_tip": "No nonstop from Chicago; the easiest route is a nonstop to Madrid then a short Iberia/Vueling flight or the AVE train (2.5 hours)."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Seville is walkable; a car only helps for Andalusian day trips.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 65,
+   "minivan": 90
+  },
+  "notes": "Drive on the right. The old center is a maze of narrow streets with restricted access; use public garages. Many highways are free; some toll roads exist.",
+  "alternatives": "Tram, buses, taxis, and AVE/Alvia trains to Cordoba, Granada, Cadiz."
+ },
+ "things_to_do": [
+  {
+   "name": "Real Alcazar",
+   "type": "sight",
+   "cost_usd": 16,
+   "time_h": 2.5,
+   "tip": "Book timed tickets online days ahead; gardens are lovely."
+  },
+  {
+   "name": "Seville Cathedral and Giralda",
+   "type": "sight",
+   "cost_usd": 14,
+   "time_h": 1.5,
+   "tip": "Climb the Giralda; buy ahead to skip queues."
+  },
+  {
+   "name": "Plaza de Espana and Maria Luisa Park",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Go in the evening for cooler air and photos."
+  },
+  {
+   "name": "Flamenco show in Triana",
+   "type": "show",
+   "cost_usd": 35,
+   "time_h": 1.5,
+   "tip": "Casa de la Memoria and Museo del Baile are good intimate options."
+  },
+  {
+   "name": "Tapas in Triana and Alameda",
+   "type": "food",
+   "cost_usd": 30,
+   "time_h": 2.5,
+   "tip": "Order a couple of items per bar."
+  },
+  {
+   "name": "Metropol Parasol (Setas)",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 0.75,
+   "tip": "Rooftop view at sunset."
+  },
+  {
+   "name": "Cordoba day trip (Mezquita)",
+   "type": "daytrip",
+   "cost_usd": 40,
+   "time_h": 8,
+   "tip": "Train about 45 minutes."
+  },
+  {
+   "name": "Jewish Quarter (Santa Cruz) stroll",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Quiet in the early morning."
+  },
+  {
+   "name": "Museo de Bellas Artes",
+   "type": "museum",
+   "cost_usd": 2,
+   "time_h": 1.5,
+   "tip": "Excellent and cheap; EU citizens free."
+  },
+  {
+   "name": "Guadalquivir river walk and Torre del Oro",
+   "type": "outdoors",
+   "cost_usd": 3,
+   "time_h": 1,
+   "tip": "Torre del Oro has a small maritime museum."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Salmorejo and gazpacho",
+   "where": "Casa Morales or traditional bars",
+   "cost_usd": 6
+  },
+  {
+   "name": "Pringa and montaditos",
+   "where": "Bodegas near the Cathedral",
+   "cost_usd": 3
+  },
+  {
+   "name": "Spinach with chickpeas (espinacas con garbanzos)",
+   "where": "El Rinconcillo",
+   "cost_usd": 6
+  },
+  {
+   "name": "Jamon iberico",
+   "where": "Local taverns",
+   "cost_usd": 12
+  },
+  {
+   "name": "Torrijas (in Holy Week)",
+   "where": "Bakeries",
+   "cost_usd": 3
+  }
+ ],
+ "getting_around": "The center is walkable. From Seville airport the EA bus costs about 5 EUR and takes 35 minutes to Santa Justa/Plaza de Armas; a taxi is about 25 EUR flat. The AVE train links Seville to Madrid in under 3 hours.",
+ "airport_transfer_usd": 27,
+ "safety": "Seville is safe, with pickpockets around the Cathedral and crowded events. Watch for rosemary-sprig 'gypsy' scams near the Cathedral and bag snatchers on terraces.",
+ "traveler_digest": {
+  "loved": [
+   "Beautiful architecture, orange trees and cheap tapas",
+   "Compact and walkable",
+   "Great flamenco and atmosphere in spring"
+  ],
+  "complaints": [
+   "Extreme summer heat",
+   "Feria and Semana Santa crowds and prices",
+   "Crowded Alcazar queues"
+  ],
+  "tips": [
+   "Visit in spring or fall",
+   "Book Alcazar tickets online",
+   "Walk early or late and siesta midday"
+  ],
+  "skip": [
+   "Skip July-August",
+   "Avoid tourist restaurants facing the Cathedral"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Cathedral, Giralda, Santa Cruz and tapas",
+  "Day 2: Real Alcazar, Maria Luisa Park, Plaza de Espana",
+  "Day 3: Cordoba day trip",
+  "Day 4: Triana, Bellas Artes, flamenco"
+ ],
+ "updated": "2026-12"
+}

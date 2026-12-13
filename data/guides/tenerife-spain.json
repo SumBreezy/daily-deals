@@ -1,0 +1,396 @@
+{
+ "slug": "tenerife-spain",
+ "wiki_title": "Tenerife",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 70,
+   "lo_f": 62,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak winter-sun season"
+  },
+  {
+   "m": 2,
+   "hi_f": 70,
+   "lo_f": 61,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak winter sun, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 72,
+   "lo_f": 62,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, Easter bump"
+  },
+  {
+   "m": 4,
+   "hi_f": 73,
+   "lo_f": 63,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easter, great weather"
+  },
+  {
+   "m": 5,
+   "hi_f": 76,
+   "lo_f": 66,
+   "rain_days": 1,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet, sunny, good value"
+  },
+  {
+   "m": 6,
+   "hi_f": 79,
+   "lo_f": 69,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 1,
+   "note": "Dry, sunny, calmer"
+  },
+  {
+   "m": 7,
+   "hi_f": 82,
+   "lo_f": 72,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 2,
+   "note": "Hot, summer holiday crowds"
+  },
+  {
+   "m": 8,
+   "hi_f": 83,
+   "lo_f": 73,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spanish holiday peak"
+  },
+  {
+   "m": 9,
+   "hi_f": 82,
+   "lo_f": 72,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm sea, easing"
+  },
+  {
+   "m": 10,
+   "hi_f": 79,
+   "lo_f": 70,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, fairly quiet"
+  },
+  {
+   "m": 11,
+   "hi_f": 75,
+   "lo_f": 66,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, more people arrive"
+  },
+  {
+   "m": 12,
+   "hi_f": 72,
+   "lo_f": 63,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas peak prices"
+  }
+ ],
+ "when_to_go": "The island is a year-round destination. Winter (December-March) is the busiest and priciest for northern Europeans; May-June and October give warm weather and fewer crowds. The north is cloudier and greener; the south is sunnier.",
+ "events": [
+  {
+   "name": "Carnival of Santa Cruz",
+   "month": 2,
+   "note": "One of the world's biggest carnivals; book early"
+  },
+  {
+   "name": "Corpus Christi flower carpets, La Orotava",
+   "month": 6,
+   "note": "Elaborate flower and sand carpets"
+  },
+  {
+   "name": "Three Kings parade",
+   "month": 1,
+   "note": "Jan 5 parades"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Playa Sur Tenerife",
+   "area": "El Medano",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    65,
+    120
+   ],
+   "known_for": "Beachfront hotel in the windsurfing town of El Medano.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Hotel Marquesa",
+   "area": "Puerto de la Cruz",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    65,
+    120
+   ],
+   "known_for": "Historic hotel in Puerto de la Cruz close to the main square.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Jardin Tropical",
+   "area": "Costa Adeje",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    150,
+    280
+   ],
+   "known_for": "Moorish-style resort with gardens and pools near Playa del Duque.",
+   "good_for": [
+    "pool",
+    "families",
+    "beach"
+   ]
+  },
+  {
+   "name": "H10 Costa Adeje Palace",
+   "area": "Costa Adeje",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    160,
+    300
+   ],
+   "known_for": "Large beachfront resort with pools and half-board options.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Gran Hotel Bahia del Duque",
+   "area": "Costa Adeje",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Elegant resort with gardens and beach at Playa del Duque.",
+   "good_for": [
+    "luxury",
+    "families",
+    "beach"
+   ]
+  },
+  {
+   "name": "Hotel Botanico and The Oriental Spa Garden",
+   "area": "Puerto de la Cruz",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    200,
+    400
+   ],
+   "known_for": "Garden hotel with spa in Puerto de la Cruz.",
+   "good_for": [
+    "quiet",
+    "luxury",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Iberia via Madrid",
+   "Binter/Air Europa via Madrid",
+   "United/Delta via Madrid or Lisbon",
+   "TAP via Lisbon"
+  ],
+  "typical_duration_h": 15,
+  "cheapest_months": [
+   5,
+   6,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2
+  ],
+  "booking_tip": "No nonstop from Chicago. Connect via Madrid, Lisbon or Barcelona; prices spike over Christmas and winter."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Teide, Masca, and the northern villages are far apart.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 65,
+   "minivan": 90
+  },
+  "notes": "Drive on the right. Mountain roads are winding; Masca is narrow. Many rental firms are local; check fuel and insurance. Autopistas are free.",
+  "alternatives": "TITSA buses, taxis, organized Teide and Masca tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Mount Teide cable car",
+   "type": "outdoors",
+   "cost_usd": 40,
+   "time_h": 3,
+   "tip": "Summit permit needed beyond the cable car; book permits well ahead."
+  },
+  {
+   "name": "Teide National Park drive and hikes",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Roques de Garcia trail is easy."
+  },
+  {
+   "name": "Whale and dolphin watching",
+   "type": "tour",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Boats from Los Cristianos or Los Gigantes."
+  },
+  {
+   "name": "Masca Gorge",
+   "type": "outdoors",
+   "cost_usd": 35,
+   "time_h": 5,
+   "tip": "Reservation required for the hike; check access."
+  },
+  {
+   "name": "La Laguna old town",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "UNESCO site with cafes."
+  },
+  {
+   "name": "Loro Parque",
+   "type": "family",
+   "cost_usd": 50,
+   "time_h": 5,
+   "tip": "Large animal park in Puerto de la Cruz."
+  },
+  {
+   "name": "Costa Adeje beaches",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Playa del Duque and Playa de la Pinta."
+  },
+  {
+   "name": "Los Gigantes cliffs boat trip",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Dramatic 600m cliffs."
+  },
+  {
+   "name": "Siam Park",
+   "type": "family",
+   "cost_usd": 45,
+   "time_h": 6,
+   "tip": "Water park; consistently highly rated."
+  },
+  {
+   "name": "Anaga rainforest hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Lush northeast mountains."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Papas arrugadas with mojo",
+   "where": "Local guachinches",
+   "cost_usd": 6
+  },
+  {
+   "name": "Grilled fish",
+   "where": "Harbor restaurants",
+   "cost_usd": 18
+  },
+  {
+   "name": "Gofio",
+   "where": "Local markets",
+   "cost_usd": 3
+  },
+  {
+   "name": "Barraquito coffee",
+   "where": "Cafes",
+   "cost_usd": 3
+  },
+  {
+   "name": "Canarian wine",
+   "where": "Wineries in Tacoronte",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "Rental car or TITSA buses; the Tenerife South airport (TFS) is 20-30 minutes from Costa Adeje by taxi (about 30-40 EUR). Tenerife North (TFN) serves Puerto de la Cruz and La Laguna.",
+ "airport_transfer_usd": 38,
+ "safety": "The island is safe; pickpocketing in tourist areas and rental-car break-ins at hiking trailheads. Respect trail permits and weather warnings on Teide; altitude sickness is possible.",
+ "traveler_digest": {
+  "loved": [
+   "Year-round warm weather and dramatic volcanic scenery",
+   "Whale watching and Teide",
+   "Easy resort stays"
+  ],
+  "complaints": [
+   "South coast resorts can feel touristy",
+   "Cloudy north in winter",
+   "Teide permits and Masca reservations are a hassle"
+  ],
+  "tips": [
+   "Book Teide permits early",
+   "Stay in the south for sun",
+   "Rent a car"
+  ],
+  "skip": [
+   "Skip Playa de las Americas strip if you want quiet"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Costa Adeje beach and sunset",
+  "Day 2: Teide National Park and cable car",
+  "Day 3: Whale watching and Los Gigantes",
+  "Day 4: La Laguna and Anaga forest",
+  "Day 5: Masca or Siam Park"
+ ],
+ "updated": "2026-12"
+}

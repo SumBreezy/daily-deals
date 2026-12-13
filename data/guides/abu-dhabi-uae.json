@@ -1,0 +1,415 @@
+{
+ "slug": "abu-dhabi-uae",
+ "updated": "2026-12",
+ "wiki_title": "Abu Dhabi",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 75,
+   "lo_f": 59,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Ideal weather, high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 77,
+   "lo_f": 61,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Sunny and busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 84,
+   "lo_f": 66,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and pleasant"
+  },
+  {
+   "m": 4,
+   "hi_f": 92,
+   "lo_f": 71,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, shoulder rates"
+  },
+  {
+   "m": 5,
+   "hi_f": 100,
+   "lo_f": 77,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, cheap"
+  },
+  {
+   "m": 6,
+   "hi_f": 103,
+   "lo_f": 81,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Extreme heat, indoor trips"
+  },
+  {
+   "m": 7,
+   "hi_f": 105,
+   "lo_f": 85,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hottest, lowest prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 105,
+   "lo_f": 86,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot and humid, cheap"
+  },
+  {
+   "m": 9,
+   "hi_f": 101,
+   "lo_f": 82,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, prices begin to rise"
+  },
+  {
+   "m": 10,
+   "hi_f": 94,
+   "lo_f": 76,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, rates rise"
+  },
+  {
+   "m": 11,
+   "hi_f": 85,
+   "lo_f": 68,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Best weather, high demand"
+  },
+  {
+   "m": 12,
+   "hi_f": 78,
+   "lo_f": 62,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak, top prices"
+  }
+ ],
+ "when_to_go": "Nov to Mar is the pleasant season, with Abu Dhabi Grand Prix weekend (Dec) being the busiest and most expensive. Apr and Oct are shoulder months, while Jun to Sep is extremely hot. Indoor attractions such as Louvre Abu Dhabi and theme parks work year-round.",
+ "events": [
+  {
+   "name": "Abu Dhabi Grand Prix",
+   "month": 12,
+   "note": "F1 weekend at Yas Marina; hotels fill up"
+  },
+  {
+   "name": "Abu Dhabi Art",
+   "month": 11,
+   "note": "Contemporary art fair on Saadiyat Island"
+  },
+  {
+   "name": "Qasr Al Hosn Festival",
+   "month": 2,
+   "note": "Heritage festival with music and food"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Centro Capital Centre",
+   "area": "Capital Centre",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Simple, modern hotel near ADNEC with an easy taxi hop to the Corniche.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Premier Inn Abu Dhabi Capital Centre",
+   "area": "Capital Centre",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Budget chain hotel near ADNEC and the Capital Gate.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Radisson Blu Hotel & Resort Abu Dhabi Corniche",
+   "area": "Corniche",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Corniche-front hotel with a pool and city views.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hilton Abu Dhabi Yas Island",
+   "area": "Yas Island",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    300
+   ],
+   "known_for": "Yas Island hotel close to Ferrari World and the circuit.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Jumeirah at Etihad Towers",
+   "area": "Corniche",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    550
+   ],
+   "known_for": "High-rise hotel with a beach club and sweeping Corniche views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Emirates Palace Mandarin Oriental",
+   "area": "Corniche",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    800
+   ],
+   "known_for": "Grand palace-style hotel with private beach and gold-trimmed halls.",
+   "good_for": [
+    "luxury",
+    "beach"
+   ]
+  },
+  {
+   "name": "St. Regis Saadiyat Island Resort",
+   "area": "Saadiyat",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    800
+   ],
+   "known_for": "Beach resort near the Louvre and other museums.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Etihad Airways"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Emirates via Dubai",
+   "Qatar Airways via Doha",
+   "Turkish Airlines via Istanbul"
+  ],
+  "typical_duration_h": 14.5,
+  "cheapest_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "booking_tip": "Etihad flies nonstop from ORD. Because US preclearance is available at AUH, plan a little extra airport time on the way home."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The city is spread out, but taxis and rideshare are cheap; a car helps for Al Ain and other day trips.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 50,
+   "suv": 75,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. An IDP is recommended; strict traffic enforcement and cameras. Salik tolls apply in Dubai. Zero tolerance for drinking and driving.",
+  "alternatives": "Taxis, Uber and Careem, public buses, Yas Express shuttles."
+ },
+ "things_to_do": [
+  {
+   "name": "Sheikh Zayed Grand Mosque",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free; dress modestly, women borrow an abaya if needed."
+  },
+  {
+   "name": "Louvre Abu Dhabi",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Striking building and strong collection."
+  },
+  {
+   "name": "Ferrari World and Yas Waterworld",
+   "type": "family",
+   "cost_usd": 70,
+   "time_h": 6,
+   "tip": "Buy combo tickets; go on weekdays."
+  },
+  {
+   "name": "Warner Bros. World Abu Dhabi",
+   "type": "family",
+   "cost_usd": 70,
+   "time_h": 6,
+   "tip": "Indoor theme park, good in hot weather."
+  },
+  {
+   "name": "Corniche beach",
+   "type": "beach",
+   "cost_usd": 5,
+   "time_h": 3,
+   "tip": "Free to walk; paid beach entry."
+  },
+  {
+   "name": "Desert safari from Abu Dhabi",
+   "type": "tour",
+   "cost_usd": 70,
+   "time_h": 6,
+   "tip": "Dune bashing, camel rides and camp dinner."
+  },
+  {
+   "name": "Qasr Al Watan",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Presidential palace open to visitors."
+  },
+  {
+   "name": "Emirates Palace afternoon tea",
+   "type": "food",
+   "cost_usd": 50,
+   "time_h": 1.5,
+   "tip": "Splurge treat in a lavish setting."
+  },
+  {
+   "name": "Mangrove kayaking at Jubail",
+   "type": "outdoors",
+   "cost_usd": 45,
+   "time_h": 2,
+   "tip": "Paddle through mangroves; book ahead."
+  },
+  {
+   "name": "Qasr Al Hosn",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Oldest stone building in Abu Dhabi."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Lebanese mezze",
+   "where": "Local restaurants on the Corniche",
+   "cost_usd": 25
+  },
+  {
+   "name": "Emirati breakfast",
+   "where": "Al Fanar or similar",
+   "cost_usd": 20
+  },
+  {
+   "name": "Shawarma",
+   "where": "Street stands",
+   "cost_usd": 3
+  },
+  {
+   "name": "Karak chai",
+   "where": "Cafeterias",
+   "cost_usd": 2
+  },
+  {
+   "name": "Brunch",
+   "where": "Hotel brunch",
+   "cost_usd": 80
+  }
+ ],
+ "getting_around": "From AUH, taxis to downtown are about $20 to $30 and buses are cheaper. Taxis and apps are the easiest way to get around, and Dubai is a 90 minute drive. Plan to use cabs between districts.",
+ "airport_transfer_usd": 25,
+ "safety": "Abu Dhabi is very safe with low crime, but laws on drugs, alcohol and public behavior are strict. Avoid photographing government buildings and be careful with unlicensed taxis.",
+ "traveler_digest": {
+  "loved": [
+   "Grand Mosque is a highlight",
+   "Cleaner and calmer than Dubai",
+   "Great museums and beaches",
+   "Easy to visit with kids"
+  ],
+  "complaints": [
+   "Hot in summer",
+   "Spread out, taxis needed",
+   "Less nightlife than Dubai",
+   "Expensive in peak season"
+  ],
+  "tips": [
+   "Visit Nov to Mar",
+   "Book theme park tickets online",
+   "Dress modestly at the mosque",
+   "Combine with Dubai"
+  ],
+  "skip": [
+   "Overnight stays if only visiting the mosque",
+   "Rushing through museums"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Corniche walk, dinner downtown.",
+  "Day 2: Sheikh Zayed Grand Mosque, Qasr Al Watan.",
+  "Day 3: Louvre Abu Dhabi and Saadiyat beach.",
+  "Day 4: Yas Island theme park.",
+  "Day 5: Desert safari or mangrove kayaking, depart."
+ ]
+}

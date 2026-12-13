@@ -1,0 +1,415 @@
+{
+ "slug": "taipei-taiwan",
+ "updated": "2026-12",
+ "wiki_title": "Taipei",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 66,
+   "lo_f": 56,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, drizzly; hot springs weather"
+  },
+  {
+   "m": 2,
+   "hi_f": 67,
+   "lo_f": 57,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Lunar New Year and Lantern Festival"
+  },
+  {
+   "m": 3,
+   "hi_f": 70,
+   "lo_f": 60,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, damp; spring begins"
+  },
+  {
+   "m": 4,
+   "hi_f": 76,
+   "lo_f": 65,
+   "rain_days": 15,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant; Tomb Sweeping long weekend"
+  },
+  {
+   "m": 5,
+   "hi_f": 82,
+   "lo_f": 70,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Plum rains; warm and humid"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid; rain showers"
+  },
+  {
+   "m": 7,
+   "hi_f": 93,
+   "lo_f": 77,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Very hot; typhoon risk"
+  },
+  {
+   "m": 8,
+   "hi_f": 92,
+   "lo_f": 77,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Very hot; typhoon risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot; typhoon season tails off"
+  },
+  {
+   "m": 10,
+   "hi_f": 81,
+   "lo_f": 70,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Best weather; Double Ten crowds"
+  },
+  {
+   "m": 11,
+   "hi_f": 75,
+   "lo_f": 64,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, pleasant; fewer crowds"
+  },
+  {
+   "m": 12,
+   "hi_f": 69,
+   "lo_f": 59,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, nice; Christmas lights, NYE fireworks"
+  }
+ ],
+ "when_to_go": "October to December and March to April are the best for comfortable weather; November is especially good. Summer is very hot and humid with typhoon risk, and winter is cool and drizzly. Lunar New Year (Jan or Feb) has closures and high prices.",
+ "events": [
+  {
+   "name": "Lunar New Year and Lantern Festival",
+   "month": 2,
+   "note": "Dates vary; many shops close, lantern displays follow two weeks later"
+  },
+  {
+   "name": "Taipei 101 New Year's Eve fireworks",
+   "month": 12,
+   "note": "Big crowds; watch from Xiangshan or the Elephant Mountain trail"
+  },
+  {
+   "name": "Dragon Boat Festival",
+   "month": 6,
+   "note": "Boat races and zongzi rice dumplings"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Meander Taipei",
+   "area": "Ximending",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    90
+   ],
+   "known_for": "Quiet, design-forward hostel with dorms and private rooms.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "CityInn Hotel Taipei Station",
+   "area": "Taipei Main Station",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    50,
+    95
+   ],
+   "known_for": "Affordable business hotel near the main station and airport MRT.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Amba Taipei Zhongshan",
+   "area": "Zhongshan",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Modern boutique hotel in a hip district near the MRT.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Proverbs Taipei",
+   "area": "Zhongxiao Fuxing",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Minimalist hotel near Da'an and Zhongxiao Fuxing; airy rooms.",
+   "good_for": [
+    "couples",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Grand Hyatt Taipei",
+   "area": "Xinyi",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Next to Taipei 101 with an excellent buffet and pool.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Regent Taipei",
+   "area": "Zhongshan",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Luxury hotel with a large pool and good service.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Mandarin Oriental Taipei",
+   "area": "Dunhua",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    450,
+    750
+   ],
+   "known_for": "High-end hotel with a calm, polished feel.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "EVA Air"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via San Francisco or Tokyo",
+   "Delta via Seattle or Tokyo",
+   "Japan Airlines or ANA via Tokyo"
+  ],
+  "typical_duration_h": 17,
+  "cheapest_months": [
+   1,
+   2,
+   5,
+   6,
+   11
+  ],
+  "priciest_months": [
+   2,
+   7,
+   8,
+   10,
+   12
+  ],
+  "booking_tip": "EVA Air flies Chicago to Taipei nonstop; book months ahead for peak times. Fares are lower in late spring and autumn shoulder periods."
+ },
+ "car": {
+  "needed": "no",
+  "why": "MRT and buses cover the city; a car is only handy for Taroko Gorge and the east coast.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 120
+  },
+  "notes": "Drive on the right; US license holders need an International Driving Permit plus a translation. Traffic is heavy with many scooters; parking is difficult.",
+  "alternatives": "MRT, Taiwan High Speed Rail, EasyCard, YouBike, and Kkday or Klook day tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Taipei 101 Observatory",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 1.5,
+   "tip": "Go at sunset; buy tickets online to skip queues."
+  },
+  {
+   "name": "National Palace Museum",
+   "type": "museum",
+   "cost_usd": 11,
+   "time_h": 3,
+   "tip": "Huge imperial art collection; the Jadeite Cabbage is the famous piece."
+  },
+  {
+   "name": "Shilin and Raohe night markets",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Go hungry; try oyster omelet and stinky tofu."
+  },
+  {
+   "name": "Elephant Mountain hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Short stair climb with skyline views at sunset."
+  },
+  {
+   "name": "Longshan Temple",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Active temple; be respectful."
+  },
+  {
+   "name": "Jiufen and Shifen day trip",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 7,
+   "tip": "Bus or train from Ruifang; avoid weekends."
+  },
+  {
+   "name": "Beitou hot springs",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 3,
+   "tip": "Public pools and ryokan-style baths; MRT from Taipei."
+  },
+  {
+   "name": "Maokong Gondola",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 3,
+   "tip": "Cable car above tea gardens."
+  },
+  {
+   "name": "Dihua Street and Dadaocheng",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Old shop houses and tea shops."
+  },
+  {
+   "name": "Taroko Gorge",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 12,
+   "tip": "Take the HSR and train to Hualien; overnight if possible."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Beef noodle soup",
+   "where": "Lin Dong Fang or Yongkang Beef Noodle",
+   "cost_usd": 7
+  },
+  {
+   "name": "Xiaolongbao",
+   "where": "Din Tai Fung, Hangzhou Xiaolongbao",
+   "cost_usd": 10
+  },
+  {
+   "name": "Bubble tea",
+   "where": "Many chains and independent shops",
+   "cost_usd": 3
+  },
+  {
+   "name": "Gua bao and oyster omelette",
+   "where": "Night markets",
+   "cost_usd": 5
+  },
+  {
+   "name": "Mango shaved ice",
+   "where": "Ice Monster, Smoothie House",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "From Taoyuan Airport, the Airport MRT takes about 35-40 minutes to Taipei Main Station for about $4. Taxis cost $40-55. Within the city, use the MRT and an EasyCard or a mobile payment.",
+ "airport_transfer_usd": 5,
+ "safety": "Taiwan is one of the safest places in Asia. Watch for scooters on sidewalks and crossings, and pickpockets in very crowded night markets.",
+ "traveler_digest": {
+  "loved": [
+   "Food is incredible and cheap",
+   "Friendly and safe",
+   "Hot springs, hiking and temples",
+   "MRT is easy"
+  ],
+  "complaints": [
+   "Summer heat and humidity",
+   "Typhoons",
+   "Rain in winter",
+   "Smoking in some places"
+  ],
+  "tips": [
+   "Get an EasyCard",
+   "Use Google Maps for transit",
+   "Book Taroko trips ahead",
+   "Carry some cash for night markets"
+  ],
+  "skip": [
+   "Jiufen midday on weekends",
+   "Tourist-trap Ximending stores"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Taipei 101, Xinyi, Elephant Mountain sunset, Raohe Night Market.",
+  "Day 2: National Palace Museum, Longshan Temple, Dihua Street.",
+  "Day 3: Beitou hot springs, Shilin Night Market.",
+  "Day 4: Jiufen and Shifen day trip."
+ ]
+}

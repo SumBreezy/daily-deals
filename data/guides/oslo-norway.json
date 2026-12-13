@@ -1,0 +1,401 @@
+{
+ "slug": "oslo-norway",
+ "updated": "2026-12",
+ "wiki_title": "Oslo",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 31,
+   "lo_f": 22,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, snowy, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 34,
+   "lo_f": 23,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, ski season"
+  },
+  {
+   "m": 3,
+   "hi_f": 43,
+   "lo_f": 29,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Thawing, lengthening days"
+  },
+  {
+   "m": 4,
+   "hi_f": 54,
+   "lo_f": 36,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 64,
+   "lo_f": 44,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Bright, long light"
+  },
+  {
+   "m": 6,
+   "hi_f": 69,
+   "lo_f": 50,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Midnight twilight, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 73,
+   "lo_f": 55,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warmest, peak prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 70,
+   "lo_f": 53,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy, festivals"
+  },
+  {
+   "m": 9,
+   "hi_f": 61,
+   "lo_f": 45,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Crisp, golden"
+  },
+  {
+   "m": 10,
+   "hi_f": 49,
+   "lo_f": 38,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, dark early"
+  },
+  {
+   "m": 11,
+   "hi_f": 38,
+   "lo_f": 30,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Gray, cold"
+  },
+  {
+   "m": 12,
+   "hi_f": 32,
+   "lo_f": 24,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Christmas markets, snow chance"
+  }
+ ],
+ "when_to_go": "May through August has the warmest weather and nearly endless light, with fjord cruises and outdoor cafes. June and September are good compromise months. Winter offers cross-country skiing and cheaper rooms but short days.",
+ "events": [
+  {
+   "name": "Constitution Day (17 May)",
+   "month": 5,
+   "note": "Parades and bunads across the city"
+  },
+  {
+   "name": "Oslo Jazz Festival",
+   "month": 8,
+   "note": "Mid-August concerts"
+  },
+  {
+   "name": "Christmas Markets",
+   "month": 12,
+   "note": "Spikersuppa and Norwegian Folk Museum"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Anker Hotel",
+   "area": "Grünerløkka edge",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    160
+   ],
+   "known_for": "Budget-friendly hotel on the Akerselva river, near the Grunerlokka scene.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Citybox Oslo",
+   "area": "Sentrum",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    75,
+    140
+   ],
+   "known_for": "No-frills basic rooms near Central Station.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Thon Hotel Opera",
+   "area": "Sentrum",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    250
+   ],
+   "known_for": "Modern hotel steps from the Central Station and Opera House.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "Amerikalinjen",
+   "area": "Sentrum",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    170,
+    300
+   ],
+   "known_for": "Stylish hotel in the former American Line headquarters near the station.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Thief",
+   "area": "Tjuvholmen",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    400,
+    700
+   ],
+   "known_for": "Art-filled waterfront luxury hotel beside the Astrup Fearnley Museum.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Grand Hotel Oslo",
+   "area": "Sentrum",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Oslo's classic grand hotel on Karl Johans gate.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "SAS via Copenhagen",
+   "Norwegian via Copenhagen or Stockholm",
+   "Lufthansa via Frankfurt",
+   "KLM via Amsterdam"
+  ],
+  "typical_duration_h": 11,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "I could not confirm a Chicago-Oslo nonstop for 2026-27; check Norwegian and SAS seasonal schedules. Connections via Copenhagen, Amsterdam or Frankfurt are typical."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Oslo's tram, metro and ferry system is excellent and parking is costly; toll rings charge cars.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 70,
+   "suv": 105,
+   "minivan": 140
+  },
+  "notes": "Right-hand traffic. Headlights on at all times. Automatic toll ring (AutoPASS) charges added to rental invoices. Parking is expensive and strictly enforced.",
+  "alternatives": "Oslo Pass includes transit; trams, metro (T-bane), ferries; trains to Bergen and Flåm."
+ },
+ "things_to_do": [
+  {
+   "name": "Oslo Opera House roof",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Walk up the sloping marble roof for harbor views."
+  },
+  {
+   "name": "Fram Museum and Kon-Tiki Museum",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Bygdøy peninsula; take bus 30 or the ferry in summer."
+  },
+  {
+   "name": "Viking Ship Museum (Bygdøy)",
+   "type": "museum",
+   "cost_usd": 22,
+   "time_h": 1.5,
+   "tip": "Check closure/reopening status (the new Museum of the Viking Age is under construction)."
+  },
+  {
+   "name": "Vigeland Sculpture Park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free, open 24/7 in Frogner Park; best in golden hour."
+  },
+  {
+   "name": "Munch Museum",
+   "type": "museum",
+   "cost_usd": 24,
+   "time_h": 2,
+   "tip": "The Scream and other works in a waterfront building; book timed entry."
+  },
+  {
+   "name": "Akershus Fortress",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free grounds with harbor views."
+  },
+  {
+   "name": "Holmenkollen ski jump",
+   "type": "sight",
+   "cost_usd": 18,
+   "time_h": 2,
+   "tip": "Ski museum, tower and zip line; take T-bane line 1."
+  },
+  {
+   "name": "Norway in a Nutshell (day trip)",
+   "type": "daytrip",
+   "cost_usd": 230,
+   "time_h": 14,
+   "tip": "Long day via train and ferry to Flåm; better as an overnight."
+  },
+  {
+   "name": "Fjord cruise from Oslo",
+   "type": "tour",
+   "cost_usd": 45,
+   "time_h": 2,
+   "tip": "Short sightseeing cruise on the Oslofjord."
+  },
+  {
+   "name": "Mathallen food hall",
+   "type": "food",
+   "cost_usd": 20,
+   "time_h": 1.5,
+   "tip": "Casual Norwegian bites in Vulkan."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Brunost (brown cheese) and waffles",
+   "where": "Café Kaffistova",
+   "cost_usd": 10
+  },
+  {
+   "name": "Reindeer or elk stew",
+   "where": "Fjells or Gamle Raadhus Restaurant",
+   "cost_usd": 30
+  },
+  {
+   "name": "Fish soup",
+   "where": "Fiskeriet or Mathallen",
+   "cost_usd": 14
+  },
+  {
+   "name": "Kanelbolle (cinnamon bun)",
+   "where": "Baker Hansen or Åpent Bakeri",
+   "cost_usd": 5
+  },
+  {
+   "name": "Seafood platter",
+   "where": "Aker Brygge restaurants",
+   "cost_usd": 40
+  },
+  {
+   "name": "Craft beer",
+   "where": "Crow Bar or Cervisiam",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "The Oslo Pass includes transit; a single 24-hour pass is about 12 USD. From OSL, take the Flytoget express (20 minutes, about 15 USD) or the regional train (about 9 USD); taxis cost 70-100 USD. Ruter app handles tickets for trams, metro and ferries.",
+ "airport_transfer_usd": 15,
+ "safety": "Oslo is safe; watch for pickpockets at Central Station and on tourist trains. Weather can change quickly in the mountains and fjords.",
+ "traveler_digest": {
+  "loved": [
+   "Compact, green capital",
+   "Great design and museums",
+   "Easy access to nature",
+   "Safe and clean"
+  ],
+  "complaints": [
+   "Extremely high prices",
+   "Alcohol is very expensive",
+   "Short winter days",
+   "Some museums are being renovated"
+  ],
+  "tips": [
+   "Buy the Oslo Pass for transit plus museums",
+   "Bring a refillable water bottle",
+   "Buy groceries at Rema 1000",
+   "Book fjord trips in advance"
+  ],
+  "skip": [
+   "Expensive restaurant dinners",
+   "Planning too many fjord activities in a short stay"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Opera House, Akershus Fortress, Karl Johans gate, Aker Brygge dinner.",
+  "Day 2: Bygdøy museums (Fram, Kon-Tiki), Vigeland Park.",
+  "Day 3: Munch Museum, Mathallen, Holmenkollen.",
+  "Day 4: Norway in a Nutshell or an Oslofjord cruise."
+ ]
+}

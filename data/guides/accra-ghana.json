@@ -1,0 +1,415 @@
+{
+ "slug": "accra-ghana",
+ "updated": "2026-12",
+ "wiki_title": "Accra",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry harmattan, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and dry"
+  },
+  {
+   "m": 3,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, rains begin"
+  },
+  {
+   "m": 4,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, quiet"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wettest, cheaper"
+  },
+  {
+   "m": 6,
+   "hi_f": 84,
+   "lo_f": 75,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Heavy rain, low season"
+  },
+  {
+   "m": 7,
+   "hi_f": 82,
+   "lo_f": 74,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooler, drier"
+  },
+  {
+   "m": 8,
+   "hi_f": 82,
+   "lo_f": 73,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool and cloudy"
+  },
+  {
+   "m": 9,
+   "hi_f": 83,
+   "lo_f": 75,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Light rain"
+  },
+  {
+   "m": 10,
+   "hi_f": 85,
+   "lo_f": 76,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Short rains"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 2,
+   "note": "Pleasant, getting busy"
+  },
+  {
+   "m": 12,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas peak, diaspora visits"
+  }
+ ],
+ "when_to_go": "Nov to Mar is the dry season and best for beaches and sightseeing, with Dec the busiest because of diaspora visitors. May to Jul is rainy with fewer visitors and lower rates.",
+ "events": [
+  {
+   "name": "Detty December",
+   "month": 12,
+   "note": "Month of parties and concerts"
+  },
+  {
+   "name": "Chale Wote Street Art Festival",
+   "month": 8,
+   "note": "Jamestown art festival"
+  },
+  {
+   "name": "Independence Day",
+   "month": 3,
+   "note": "March 6 celebrations"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Pink Hostel Accra",
+   "area": "Osu",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    60
+   ],
+   "known_for": "Social hostel in Osu with private rooms.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Alisa Hotel North Ridge",
+   "area": "North Ridge",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    140
+   ],
+   "known_for": "Reliable hotel with pool and restaurant.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Labadi Beach Hotel",
+   "area": "Labadi",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    120,
+    220
+   ],
+   "known_for": "Beachfront hotel with pool and events.",
+   "good_for": [
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Holiday Inn Accra Airport",
+   "area": "Airport City",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    180
+   ],
+   "known_for": "Chain hotel near the airport with a pool.",
+   "good_for": [
+    "business",
+    "pool"
+   ]
+  },
+  {
+   "name": "Kempinski Hotel Gold Coast City",
+   "area": "Ridge",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    350
+   ],
+   "known_for": "Luxury hotel with pool and spa.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Mövenpick Ambassador Hotel Accra",
+   "area": "Ridge",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    300
+   ],
+   "known_for": "Central hotel with rooftop pool.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Accra Marriott Hotel",
+   "area": "Airport City",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    300
+   ],
+   "known_for": "Modern hotel near the airport.",
+   "good_for": [
+    "luxury",
+    "business"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta then nonstop to Accra",
+   "United via Washington then nonstop",
+   "Air Peace or Brussels Airlines via Brussels",
+   "Turkish Airlines via Istanbul"
+  ],
+  "typical_duration_h": 17,
+  "cheapest_months": [
+   2,
+   3,
+   4,
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   7,
+   8,
+   12,
+   1
+  ],
+  "booking_tip": "No nonstops from Chicago. Delta (Atlanta) and United (Washington Dulles) have flown nonstop to Accra at times, so connect via those US hubs or Europe. Check current schedules."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Traffic is heavy and driving is chaotic, so most visitors use Uber or hired drivers.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 90,
+   "minivan": 120
+  },
+  "notes": "Drive on the right. A local license or IDP is needed; roads are congested. Hiring a driver is easier.",
+  "alternatives": "Uber, Bolt, taxis, tro-tro minibuses."
+ },
+ "things_to_do": [
+  {
+   "name": "Cape Coast and Elmina castles",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 10,
+   "tip": "Important slave-trade history; take a guided tour."
+  },
+  {
+   "name": "Kakum National Park canopy walk",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Rope walkway in the rainforest."
+  },
+  {
+   "name": "Makola Market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Huge market; keep valuables safe."
+  },
+  {
+   "name": "Jamestown lighthouse and fishing harbor",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Colorful old district."
+  },
+  {
+   "name": "Labadi Beach",
+   "type": "beach",
+   "cost_usd": 5,
+   "time_h": 3,
+   "tip": "Beachfront with live music."
+  },
+  {
+   "name": "Kwame Nkrumah Memorial Park",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Ghana's first president."
+  },
+  {
+   "name": "W.E.B. Du Bois Centre",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Home of Pan-African thought."
+  },
+  {
+   "name": "Artists Alliance Gallery",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Local art and crafts."
+  },
+  {
+   "name": "Aburi Botanical Gardens",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 3,
+   "tip": "Cool hillside escape."
+  },
+  {
+   "name": "Osu nightlife",
+   "type": "nightlife",
+   "cost_usd": 20,
+   "time_h": 4,
+   "tip": "Bars and clubs."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Jollof rice",
+   "where": "Local restaurants",
+   "cost_usd": 6
+  },
+  {
+   "name": "Waakye",
+   "where": "Street stands",
+   "cost_usd": 3
+  },
+  {
+   "name": "Banku and tilapia",
+   "where": "Local grills",
+   "cost_usd": 8
+  },
+  {
+   "name": "Kelewele",
+   "where": "Street snacks",
+   "cost_usd": 2
+  },
+  {
+   "name": "Fufu with light soup",
+   "where": "Local restaurants",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "From ACC, taxis and Uber to the city cost about $10 to $20. Use Uber or Bolt, as traffic can be heavy. Intercity trips to Cape Coast need a driver or bus.",
+ "airport_transfer_usd": 15,
+ "safety": "Accra is generally friendly but petty theft and scams occur. Avoid isolated areas at night and use registered rides. Yellow fever vaccination proof is required.",
+ "traveler_digest": {
+  "loved": [
+   "Warm welcome",
+   "Rich history",
+   "Great food and music",
+   "Vibrant nightlife"
+  ],
+  "complaints": [
+   "Traffic",
+   "Heat and humidity",
+   "Power cuts",
+   "Visa process"
+  ],
+  "tips": [
+   "Apply for visa early",
+   "Bring yellow fever card",
+   "Use Uber",
+   "Carry cash"
+  ],
+  "skip": [
+   "Visiting without a visa plan",
+   "Unregistered taxis"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Osu dinner.",
+  "Day 2: Makola Market, Jamestown, Du Bois Centre.",
+  "Day 3: Cape Coast and Elmina castles.",
+  "Day 4: Kakum canopy walk, beach.",
+  "Day 5: Aburi gardens, depart."
+ ]
+}

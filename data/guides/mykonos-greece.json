@@ -1,0 +1,421 @@
+{
+ "wiki_title": "Mykonos",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 58,
+   "lo_f": 51,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Windy, almost all closed"
+  },
+  {
+   "m": 2,
+   "hi_f": 58,
+   "lo_f": 50,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet and shut"
+  },
+  {
+   "m": 3,
+   "hi_f": 61,
+   "lo_f": 52,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mostly closed"
+  },
+  {
+   "m": 4,
+   "hi_f": 67,
+   "lo_f": 56,
+   "rain_days": 4,
+   "crowds": 1,
+   "price": 1,
+   "note": "Opening, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 74,
+   "lo_f": 62,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, hotels reopen"
+  },
+  {
+   "m": 6,
+   "hi_f": 81,
+   "lo_f": 69,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Beach clubs busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 85,
+   "lo_f": 73,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak party season"
+  },
+  {
+   "m": 8,
+   "hi_f": 85,
+   "lo_f": 73,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak, extremely busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 80,
+   "lo_f": 69,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, high prices"
+  },
+  {
+   "m": 10,
+   "hi_f": 73,
+   "lo_f": 64,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Winding down"
+  },
+  {
+   "m": 11,
+   "hi_f": 66,
+   "lo_f": 58,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Closed, windy"
+  },
+  {
+   "m": 12,
+   "hi_f": 60,
+   "lo_f": 54,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Closed, quiet"
+  }
+ ],
+ "when_to_go": "Late May-June and September are the sweet spot: beach clubs open, sea warm and prices below July-August peak. Most businesses close from November to April, and the meltemi wind in July-August can disrupt ferries. If you want quiet, avoid mid-July through August.",
+ "events": [
+  {
+   "name": "Orthodox Easter",
+   "month": 4,
+   "note": "Local traditions; first businesses reopen"
+  },
+  {
+   "name": "Beach club season opens",
+   "month": 5,
+   "note": "Clubs and hotels reopen; good-value shoulder season"
+  },
+  {
+   "name": "Assumption of Mary",
+   "month": 8,
+   "note": "Aug 15 holiday; island at its busiest"
+  },
+  {
+   "name": "Season winds down",
+   "month": 10,
+   "note": "Most hotels and clubs close by late October"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Philippi",
+   "area": "Mykonos Town",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    120,
+    230
+   ],
+   "known_for": "Small garden hotel in the heart of Chora, a few lanes from the Old Port.",
+   "good_for": [
+    "walkable",
+    "value",
+    "couples"
+   ]
+  },
+  {
+   "name": "Mykonos Camping",
+   "area": "Paradise Beach",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    30,
+    120
+   ],
+   "known_for": "Budget bungalows and camping near Paradise Beach with beach-club access.",
+   "good_for": [
+    "value",
+    "nightlife",
+    "beach"
+   ]
+  },
+  {
+   "name": "Rochari Hotel",
+   "area": "Mykonos Town",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    180,
+    380
+   ],
+   "known_for": "Whitewashed boutique hotel with a pool in Chora's upper lanes.",
+   "good_for": [
+    "couples",
+    "walkable",
+    "pool"
+   ]
+  },
+  {
+   "name": "Kouros Hotel & Suites",
+   "area": "Mykonos Town",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    190,
+    400
+   ],
+   "known_for": "Quiet boutique hotel with a pool, 5 minutes from Little Venice.",
+   "good_for": [
+    "quiet",
+    "couples",
+    "pool"
+   ]
+  },
+  {
+   "name": "Belvedere Hotel",
+   "area": "Mykonos Town",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    1100
+   ],
+   "known_for": "Upscale hotel overlooking Chora with a pool and sunset views; popular for Matsuhisa.",
+   "good_for": [
+    "luxury",
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Cavo Tagoo Mykonos",
+   "area": "Tagoo",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    550,
+    1400
+   ],
+   "known_for": "Cycladic design hotel with cliff pools and views over the Aegean.",
+   "good_for": [
+    "luxury",
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Santa Marina Resort & Villas",
+   "area": "Ornos Bay",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    500,
+    1300
+   ],
+   "known_for": "Beachfront luxury resort on Ornos Bay with a private beach.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "families"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich to Athens, then Aegean/Olympic to Mykonos",
+   "Delta via Amsterdam or Paris to Athens and onward",
+   "United via Newark or Frankfurt, then Athens"
+  ],
+  "typical_duration_h": 17,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstops from Chicago. Most itineraries connect in Athens or a European hub, then take a short Aegean/Olympic flight (about 45 minutes) or an overnight/long ferry. Check cheap seasonal flights from Athens in summer."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The island is small; taxis are scarce but buses and water taxis serve most beaches. Rent an ATV or small car to reach quieter beaches.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 115
+  },
+  "notes": "Greece requires an International Driving Permit with your US license; they drive on the right. Roads are narrow; Chora is largely traffic-restricted and parking is limited. ATV accidents are a known hazard.",
+  "alternatives": "KTEL buses from Fabrika and Old Port stations, water taxis from Platis Gialos to nearby beaches, and ride-hailing taxis (limited)."
+ },
+ "things_to_do": [
+  {
+   "name": "Little Venice at sunset",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Reserve a table at a waterfront bar by early afternoon in summer."
+  },
+  {
+   "name": "Chora lanes and windmills",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Morning is quiet; the Kato Mili windmills are best at sunset."
+  },
+  {
+   "name": "Delos day trip",
+   "type": "daytrip",
+   "cost_usd": 45,
+   "time_h": 5,
+   "tip": "Boats from Old Port; one of Greece's top archaeological sites. Take a hat."
+  },
+  {
+   "name": "Paradise or Psarou beach club day",
+   "type": "beach",
+   "cost_usd": 80,
+   "time_h": 5,
+   "tip": "Sunbeds are pricey; weekdays are calmer."
+  },
+  {
+   "name": "Elia and Agrari beaches",
+   "type": "beach",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Wider, quieter sandy beaches; good for families."
+  },
+  {
+   "name": "Armenistis lighthouse and Fokos beach",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Wild, windy and less crowded on the north coast."
+  },
+  {
+   "name": "Aegean Maritime Museum",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "Small museum with maritime history near the Old Port."
+  },
+  {
+   "name": "Panagia Paraportiani church",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Iconic whitewashed church near Little Venice."
+  },
+  {
+   "name": "Boat charter or snorkeling trip",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 6,
+   "tip": "Small-group boats visit Rhenia and hidden coves; book ahead."
+  },
+  {
+   "name": "Nightlife in Chora",
+   "type": "nightlife",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "Bars start late; clubs open around midnight and go to dawn."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh fish and lobster pasta",
+   "where": "Kounelas or waterfront tavernas in Chora",
+   "cost_usd": 35
+  },
+  {
+   "name": "Kopanisti cheese and local appetizers",
+   "where": "Kalo Livadi and Chora tavernas",
+   "cost_usd": 12
+  },
+  {
+   "name": "Souvlaki",
+   "where": "Souvlaki Time or Giro-Giro stalls in Chora",
+   "cost_usd": 6
+  },
+  {
+   "name": "Seafood at the Old Port",
+   "where": "Niko's Taverna",
+   "cost_usd": 30
+  },
+  {
+   "name": "Loukoumades and dessert",
+   "where": "Local cafes in Chora",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "Mykonos Town is a pedestrian maze, so leave the car outside. Buses from Fabrika and Old Port stations run to the main beaches for 2 to 3 euro, and taxis are costly and scarce. A taxi from JMK airport to Chora is roughly 25 to 30 euro; the fast ferry from Athens takes about 2.5 hours.",
+ "airport_transfer_usd": 30,
+ "safety": "Mykonos is safe but party-heavy; watch drinks and belongings in clubs and beaches, and take care with ATVs. Beach-club and bar tabs can be shockingly high, and taxis are scarce and often overpriced.",
+ "traveler_digest": {
+  "loved": [
+   "The whitewashed lanes and Little Venice sunsets",
+   "Beaches and beach-club energy in summer",
+   "Delos day trip",
+   "Great dining and nightlife"
+  ],
+  "complaints": [
+   "Very expensive, especially July-August",
+   "Crowded beaches and cruise passengers",
+   "Taxi scarcity and long lines",
+   "Strong winds and cancelled ferries"
+  ],
+  "tips": [
+   "Go in June or September for lower prices",
+   "Stay in Chora or Ornos depending on how much you want to party",
+   "Book dinner reservations early",
+   "Take a small-boat tour to quieter beaches"
+  ],
+  "skip": [
+   "August for budget travelers",
+   "Booking Delos with a big group tour"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive, Chora lanes, windmills and Little Venice sunset.",
+  "Day 2: Beach day at Elia or Paradise, dinner in Chora.",
+  "Day 3: Delos morning trip, afternoon Panagia Paraportiani and shopping.",
+  "Day 4: Boat charter or north-coast drive, last-night bars."
+ ],
+ "slug": "mykonos-greece",
+ "updated": "2026-12",
+ "threads": []
+}

@@ -1,0 +1,432 @@
+{
+ "slug": "los-cabos-mexico",
+ "updated": "2026-12",
+ "wiki_title": "Los Cabos Municipality",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 79,
+   "lo_f": 56,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool, whales, busy"
+  },
+  {
+   "m": 2,
+   "hi_f": 80,
+   "lo_f": 57,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Whales, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 82,
+   "lo_f": 59,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break, sunny"
+  },
+  {
+   "m": 4,
+   "hi_f": 85,
+   "lo_f": 62,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Easter, warm"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 66,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, quieter"
+  },
+  {
+   "m": 6,
+   "hi_f": 90,
+   "lo_f": 70,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, low season"
+  },
+  {
+   "m": 7,
+   "hi_f": 93,
+   "lo_f": 75,
+   "rain_days": 2,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, humid, cheap"
+  },
+  {
+   "m": 8,
+   "hi_f": 94,
+   "lo_f": 76,
+   "rain_days": 3,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, hurricane risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 93,
+   "lo_f": 75,
+   "rain_days": 4,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, hurricane peak"
+  },
+  {
+   "m": 10,
+   "hi_f": 90,
+   "lo_f": 70,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, hurricane risk, quiet"
+  },
+  {
+   "m": 11,
+   "hi_f": 85,
+   "lo_f": 63,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm, dry, great"
+  },
+  {
+   "m": 12,
+   "hi_f": 80,
+   "lo_f": 58,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool nights, holiday peak"
+  }
+ ],
+ "when_to_go": "November to May is dry and warm with fewer storms; December to March adds whale watching. June to September is very hot with hurricane risk (Aug-Oct). The Sea of Cortez water is warmest in September-October.",
+ "events": [
+  {
+   "name": "Cabo Whale Watching Season",
+   "month": 1,
+   "note": "December to April"
+  },
+  {
+   "name": "Los Cabos Open of Golf / Billfish tournaments",
+   "month": 10,
+   "note": "Check dates; fishing tournaments are big in Oct-Nov"
+  },
+  {
+   "name": "Los Cabos Film Festival",
+   "month": 11,
+   "note": "Usually November"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Tropicana Inn",
+   "area": "Cabo San Lucas",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Long-running hotel close to the marina and nightlife.",
+   "good_for": [
+    "value",
+    "nightlife",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Mar de Cortez",
+   "area": "Cabo San Lucas",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Old-school hotel in the heart of town.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Riu Palace Cabo San Lucas",
+   "area": "Cabo San Lucas",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "All-inclusive near Medano Beach.",
+   "good_for": [
+    "beach",
+    "pool",
+    "value"
+   ]
+  },
+  {
+   "name": "Holiday Inn Resort Los Cabos All-Inclusive",
+   "area": "San José del Cabo corridor",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Family-friendly all-inclusive on calm water.",
+   "good_for": [
+    "families",
+    "pool",
+    "value"
+   ]
+  },
+  {
+   "name": "Casa Natalia",
+   "area": "San José del Cabo",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Boutique hotel by the plaza with good restaurant.",
+   "good_for": [
+    "couples",
+    "foodies",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hilton Los Cabos Beach & Golf Resort",
+   "area": "Tourist Corridor",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Large resort along the corridor.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Waldorf Astoria Los Cabos Pedregal",
+   "area": "Cabo San Lucas",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    900,
+    2000
+   ],
+   "known_for": "Dramatic cliffside luxury with private beach.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel El Ganzo",
+   "area": "San José del Cabo",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Design hotel with recording studio and rooftop bars.",
+   "good_for": [
+    "couples",
+    "nightlife",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United (seasonal)",
+    "American (seasonal)"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Dallas",
+   "United via Houston"
+  ],
+  "typical_duration_h": 5.0,
+  "cheapest_months": [
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   3
+  ],
+  "booking_tip": "Nonstops from Chicago are mostly seasonal (winter and spring), so check dates. Southwest MDW service varies; verify. IND typically connects."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Hotels, beaches and towns are spread along a 20-mile corridor.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 50,
+   "suv": 75,
+   "minivan": 95
+  },
+  "notes": "Mandatory liability insurance; the toll-free Highway 1 corridor is straightforward, but local roads to beaches are rough. Avoid driving at night outside town.",
+  "alternatives": "Taxis are expensive; Uber is restricted in some zones; local buses between Cabo San Lucas and San José."
+ },
+ "things_to_do": [
+  {
+   "name": "El Arco boat tour",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Water taxi from the marina; pass sea lions and Lover's Beach."
+  },
+  {
+   "name": "Medano Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Busiest beach with water sports."
+  },
+  {
+   "name": "Snorkel at Santa Maria Bay",
+   "type": "outdoors",
+   "cost_usd": 80,
+   "time_h": 3,
+   "tip": "Calm protected bay; boat trips available."
+  },
+  {
+   "name": "San José del Cabo art district",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Galleries and Thursday art walk in winter."
+  },
+  {
+   "name": "Whale watching",
+   "type": "tour",
+   "cost_usd": 75,
+   "time_h": 3,
+   "tip": "December to April."
+  },
+  {
+   "name": "Todos Santos day trip",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 6,
+   "tip": "Artsy town 1 hour north; Hotel California."
+  },
+  {
+   "name": "Sportfishing",
+   "type": "tour",
+   "cost_usd": 300,
+   "time_h": 5,
+   "tip": "Charters from the marina."
+  },
+  {
+   "name": "Cabo Pulmo",
+   "type": "daytrip",
+   "cost_usd": 100,
+   "time_h": 8,
+   "tip": "Coral reef national park; snorkeling."
+  },
+  {
+   "name": "Sunset cruise",
+   "type": "tour",
+   "cost_usd": 65,
+   "time_h": 2,
+   "tip": "Common but good in clear weather."
+  },
+  {
+   "name": "Cabo San Lucas nightlife",
+   "type": "nightlife",
+   "cost_usd": 40,
+   "time_h": 4,
+   "tip": "Cabo Wabo and Mango Deck."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fish tacos",
+   "where": "Tacos Gardenias or street stands",
+   "cost_usd": 5
+  },
+  {
+   "name": "Baja ceviche",
+   "where": "Local seafood spots",
+   "cost_usd": 14
+  },
+  {
+   "name": "Grilled lobster",
+   "where": "Puerto Paraiso area",
+   "cost_usd": 35
+  },
+  {
+   "name": "Craft margaritas",
+   "where": "Marina bars",
+   "cost_usd": 10
+  }
+ ],
+ "getting_around": "From SJD airport it is about 30-40 minutes to Cabo San Lucas and 20-30 to San José. Taxis to the corridor are US$50-100; shuttles cost less if pre-booked.",
+ "airport_transfer_usd": 60,
+ "safety": "Los Cabos tourist areas are generally safe; use official taxis and avoid pushy timeshare reps. Strong rip currents at many beaches, especially on the Pacific side, make most unsafe for swimming.",
+ "traveler_digest": {
+  "loved": [
+   "Desert-meets-ocean scenery",
+   "Great resorts and fishing",
+   "Whale season",
+   "Excellent restaurants"
+  ],
+  "complaints": [
+   "Pricey compared to rest of Mexico",
+   "Timeshare pitches",
+   "Rough beaches",
+   "Party scene in Cabo San Lucas"
+  ],
+  "tips": [
+   "Choose San José for quieter",
+   "Book airport transfers",
+   "Swim only on marked beaches",
+   "Rent a car for flexibility"
+  ],
+  "skip": [
+   "Summer heat",
+   "Medano Beach if you want quiet"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, marina.",
+  "Day 2: El Arco and Medano.",
+  "Day 3: San José and art district.",
+  "Day 4: Todos Santos.",
+  "Day 5: Fishing or snorkel."
+ ]
+}

@@ -1,0 +1,470 @@
+{
+ "slug": "san-diego-usa",
+ "updated": "2026-12",
+ "wiki_title": "San Diego",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 66,
+   "lo_f": 49,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, whale season"
+  },
+  {
+   "m": 2,
+   "hi_f": 67,
+   "lo_f": 51,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild and a bit rainy"
+  },
+  {
+   "m": 3,
+   "hi_f": 67,
+   "lo_f": 54,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, spring breakers"
+  },
+  {
+   "m": 4,
+   "hi_f": 69,
+   "lo_f": 56,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, dry"
+  },
+  {
+   "m": 5,
+   "hi_f": 70,
+   "lo_f": 60,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "May Gray mornings"
+  },
+  {
+   "m": 6,
+   "hi_f": 72,
+   "lo_f": 63,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "June Gloom, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 76,
+   "lo_f": 66,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, peak summer"
+  },
+  {
+   "m": 8,
+   "hi_f": 78,
+   "lo_f": 68,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and crowded"
+  },
+  {
+   "m": 9,
+   "hi_f": 77,
+   "lo_f": 66,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, great beaches"
+  },
+  {
+   "m": 10,
+   "hi_f": 74,
+   "lo_f": 61,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, calmer"
+  },
+  {
+   "m": 11,
+   "hi_f": 70,
+   "lo_f": 53,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, good value"
+  },
+  {
+   "m": 12,
+   "hi_f": 66,
+   "lo_f": 49,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 3,
+   "note": "Cool, holiday lights"
+  }
+ ],
+ "when_to_go": "San Diego is pleasant all year. September and October are warmest for the beach with fewer families; spring is lovely but has morning clouds (May Gray, June Gloom). Summer is crowded and pricey; winter has mild days and whale watching.",
+ "events": [
+  {
+   "name": "San Diego Comic-Con",
+   "month": 7,
+   "note": "Late July; hotels are crazy"
+  },
+  {
+   "name": "Fleet Week and Miramar Air Show",
+   "month": 9,
+   "note": "Military events draw crowds"
+  },
+  {
+   "name": "Christmas on the Prado at Balboa Park",
+   "month": 12,
+   "note": "Free festival in early December"
+  },
+  {
+   "name": "San Diego Pride",
+   "month": 7,
+   "note": "Large festival and parade, mid-July"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel del Coronado",
+   "area": "Coronado",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Iconic 1888 beachfront Victorian resort.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "couples"
+   ]
+  },
+  {
+   "name": "Lodge at Torrey Pines",
+   "area": "La Jolla",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    500,
+    850
+   ],
+   "known_for": "Craftsman-style lodge beside the golf course and cliffs.",
+   "good_for": [
+    "luxury",
+    "quiet",
+    "foodies"
+   ]
+  },
+  {
+   "name": "La Valencia Hotel",
+   "area": "La Jolla",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    380,
+    650
+   ],
+   "known_for": "Pink landmark overlooking La Jolla Cove.",
+   "good_for": [
+    "luxury",
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Indigo San Diego Gaslamp Quarter",
+   "area": "Gaslamp",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    330
+   ],
+   "known_for": "Stylish hotel with a rooftop, a block from the ballpark.",
+   "good_for": [
+    "nightlife",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Pendry San Diego",
+   "area": "Gaslamp",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Modern luxury hotel with pool and rooftop.",
+   "good_for": [
+    "nightlife",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Pacific Terrace Hotel",
+   "area": "Pacific Beach",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Beachfront hotel in Pacific Beach with ocean-view rooms.",
+   "good_for": [
+    "beach",
+    "couples"
+   ]
+  },
+  {
+   "name": "Residence Inn San Diego Downtown/Bayfront",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    320
+   ],
+   "known_for": "Suites with kitchens near the Convention Center.",
+   "good_for": [
+    "families",
+    "value"
+   ]
+  },
+  {
+   "name": "Hostelling International San Diego",
+   "area": "Gaslamp",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    140
+   ],
+   "known_for": "Social hostel with private rooms in the Gaslamp.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "The Pearl Hotel",
+   "area": "Point Loma",
+   "tier": "budget",
+   "style": "design",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Retro motor-lodge hotel with a pool near Liberty Station.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Southwest",
+    "Alaska"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "Southwest"
+   ]
+  },
+  "common_connections": [
+   "Delta via Minneapolis or Salt Lake",
+   "United via Denver",
+   "American via Dallas"
+  ],
+  "typical_duration_h": 4.5,
+  "cheapest_months": [
+   1,
+   2,
+   9,
+   10,
+   11
+  ],
+  "priciest_months": [
+   3,
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "San Diego's airport is tiny and close to downtown; shop Midway Southwest sales. Not certain about every IND nonstop."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Downtown, Coronado and La Jolla are doable without a car, but beaches, Torrey Pines and breweries are easier with one.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 60,
+   "suv": 85,
+   "minivan": 115
+  },
+  "notes": "Hotels charge $30-60 a day for parking downtown. Watch coastal fog and traffic on I-5 and I-805. Coastal parking in La Jolla fills early.",
+  "alternatives": "Trolley, buses, ferry to Coronado ($5), scooters, rideshare."
+ },
+ "things_to_do": [
+  {
+   "name": "La Jolla Cove and sea lions",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Walk the cliff path; kayak and snorkel rentals available."
+  },
+  {
+   "name": "Balboa Park",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Pick one or two museums; the Botanical Building is free."
+  },
+  {
+   "name": "San Diego Zoo",
+   "type": "family",
+   "cost_usd": 70,
+   "time_h": 5,
+   "tip": "Huge; arrive at opening and use the bus tour."
+  },
+  {
+   "name": "Coronado Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Ferry from downtown ($5) and rent bikes."
+  },
+  {
+   "name": "USS Midway Museum",
+   "type": "museum",
+   "cost_usd": 32,
+   "time_h": 3,
+   "tip": "Aircraft carrier museum; volunteers are veterans."
+  },
+  {
+   "name": "Torrey Pines State Reserve",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 2.5,
+   "tip": "Cliff trails, parking $25 or park on the road."
+  },
+  {
+   "name": "Old Town San Diego",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "State park with free museums and Mexican food."
+  },
+  {
+   "name": "Gaslamp Quarter",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Busy bars and restaurants; best Thursday-Saturday."
+  },
+  {
+   "name": "Craft breweries in North Park and Miramar",
+   "type": "food",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "San Diego has 150+ breweries; go for flights."
+  },
+  {
+   "name": "Tijuana day trip",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 6,
+   "tip": "Trolley to the border; cross on foot; bring passport."
+  },
+  {
+   "name": "Point Loma Cabrillo National Monument",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Tide pools and harbor views."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fish tacos",
+   "where": "Oscar's Mexican Seafood or Tacos El Gordo",
+   "cost_usd": 10
+  },
+  {
+   "name": "Carne asada burrito",
+   "where": "Lucha Libre Taco Shop",
+   "cost_usd": 11
+  },
+  {
+   "name": "California burrito",
+   "where": "Rigoberto's or Lolita's",
+   "cost_usd": 10
+  },
+  {
+   "name": "Fresh seafood",
+   "where": "Crab Hut or Point Loma Seafoods",
+   "cost_usd": 25
+  },
+  {
+   "name": "Craft beer flight",
+   "where": "Modern Times or Stone Brewing",
+   "cost_usd": 14
+  },
+  {
+   "name": "Mexican seafood in Barrio Logan",
+   "where": "Mariscos German",
+   "cost_usd": 15
+  }
+ ],
+ "getting_around": "From SAN, the airport is 3 miles from downtown; rideshare is about $15-25 and the 992 bus is about $2.50. The Trolley (Blue, Orange, Green lines) is cheap; day passes are about $6. The ferry to Coronado is about $5.",
+ "airport_transfer_usd": 22,
+ "safety": "Downtown is generally safe but has visible homelessness and some unsafe blocks near East Village after dark. Don't leave anything in cars; break-ins are common at beach lots.",
+ "traveler_digest": {
+  "loved": [
+   "Perfect weather and beaches",
+   "Tacos and craft beer",
+   "Zoo, Balboa Park and La Jolla scenery"
+  ],
+  "complaints": [
+   "Expensive hotels and resort fees",
+   "Cloudy May and June mornings",
+   "Traffic and parking"
+  ],
+  "tips": [
+   "Stay near the coast for beach days",
+   "Check Comic-Con dates before booking",
+   "Go to La Jolla early for parking"
+  ],
+  "skip": [
+   "Weekend traffic on I-5",
+   "Tourist traps on Harbor Drive",
+   "Peak July hotels"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Coronado ferry, Hotel del beach, Gaslamp dinner",
+  "Day 2: San Diego Zoo or Balboa Park, North Park beer",
+  "Day 3: La Jolla Cove, Torrey Pines hike, tacos",
+  "Day 4: Old Town and Point Loma, sunset at Sunset Cliffs"
+ ]
+}

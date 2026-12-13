@@ -1,0 +1,432 @@
+{
+ "wiki_title": "Muscat",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 77,
+   "lo_f": 62,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Perfect weather, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 76,
+   "lo_f": 61,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool, dry, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 82,
+   "lo_f": 66,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm and sunny, great"
+  },
+  {
+   "m": 4,
+   "hi_f": 90,
+   "lo_f": 73,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Heating up, good deals"
+  },
+  {
+   "m": 5,
+   "hi_f": 98,
+   "lo_f": 80,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, low season starts"
+  },
+  {
+   "m": 6,
+   "hi_f": 101,
+   "lo_f": 84,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, cheapest"
+  },
+  {
+   "m": 7,
+   "hi_f": 98,
+   "lo_f": 84,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot and humid, empty"
+  },
+  {
+   "m": 8,
+   "hi_f": 96,
+   "lo_f": 82,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot and humid, empty"
+  },
+  {
+   "m": 9,
+   "hi_f": 96,
+   "lo_f": 80,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Still hot, quiet"
+  },
+  {
+   "m": 10,
+   "hi_f": 93,
+   "lo_f": 76,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easing, shoulder season"
+  },
+  {
+   "m": 11,
+   "hi_f": 86,
+   "lo_f": 69,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 2,
+   "note": "Pleasant, season returns"
+  },
+  {
+   "m": 12,
+   "hi_f": 80,
+   "lo_f": 64,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Lovely, holiday premium"
+  }
+ ],
+ "when_to_go": "November through March is the sweet spot: sunny, low 70s to 80s, good for hiking, wadis and the beach. June to August is brutally hot and humid, though hotels are cheap and Salalah in the south has its monsoon-green khareef then. Ramadan shifts each year and slows daytime dining and sightseeing.",
+ "events": [
+  {
+   "name": "Muscat Festival",
+   "month": 1,
+   "note": "Cultural fair with crafts and shows; dates vary by year"
+  },
+  {
+   "name": "Oman National Day",
+   "month": 11,
+   "note": "Nov 18-19; flags, lights and holiday crowds"
+  },
+  {
+   "name": "Ramadan and Eid",
+   "month": 3,
+   "note": "Moves about 11 days earlier each year; check dates before booking"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Ibis Muscat",
+   "area": "Al Khuwair",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    95
+   ],
+   "known_for": "Reliable no-frills chain hotel in a business district with easy taxi access.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Riyam Hotel",
+   "area": "Mutrah",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    55,
+    90
+   ],
+   "known_for": "Older, simple hotel on the Mutrah Corniche, a short walk to the souq.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Crowne Plaza Muscat",
+   "area": "Qurum",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    170
+   ],
+   "known_for": "Large hotel near the OCEC with pool and a quick drive to Qurum beach.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Grand Millennium Muscat",
+   "area": "Al Ghubra",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Modern tower hotel with big rooms and pools, close to malls and the Grand Mosque.",
+   "good_for": [
+    "families",
+    "pool",
+    "value"
+   ]
+  },
+  {
+   "name": "Grand Hyatt Muscat",
+   "area": "Shatti Al Qurum",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    190,
+    300
+   ],
+   "known_for": "Polished beachside-area hotel with good restaurants and spa.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "The Chedi Muscat",
+   "area": "Ghubra",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Minimalist Asian-influenced luxury hotel on a long private beach.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Al Bustan Palace, a Ritz-Carlton Hotel",
+   "area": "Al Bustan",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    320,
+    550
+   ],
+   "known_for": "Grand palace-style resort in a mountain-ringed bay south of the city.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Shangri-La Barr Al Jissah Resort",
+   "area": "Barr Al Jissah",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Three-hotel beach resort complex with pools and family facilities, 30 minutes from the center.",
+   "good_for": [
+    "families",
+    "beach",
+    "luxury"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Qatar Airways via Doha",
+   "Emirates via Dubai",
+   "Etihad via Abu Dhabi",
+   "Oman Air via a Gulf hub or Europe"
+  ],
+  "typical_duration_h": 17.5,
+  "cheapest_months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "priciest_months": [
+   12,
+   1,
+   3,
+   11
+  ],
+  "booking_tip": "No nonstop I could confirm from Chicago or Indianapolis; you connect in the Gulf or Europe. Flights are cheapest in the summer heat and pricey around December-January and Eid. Compare Qatar and Emirates, both of which fly nonstop to Chicago."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Sights are spread along the coast and in the mountains, and public transport is thin.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 65,
+   "minivan": 90
+  },
+  "notes": "Drive on the right. Many rental firms accept a US license plus an International Driving Permit; get the IDP to be safe. Fuel is cheap, speed cameras are everywhere and fines are real. Wadi roads and flash floods after rain need care; a 4x4 is needed for rough tracks such as Jebel Shams.",
+  "alternatives": "Taxis and the Mwasalat app/ride-hailing (Otaxi, Careem-style apps) inside Muscat; guided day tours for the mountains and wadis."
+ },
+ "things_to_do": [
+  {
+   "name": "Sultan Qaboos Grand Mosque",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Open to non-Muslims on set morning hours, closed Fridays; cover arms and legs, women cover hair."
+  },
+  {
+   "name": "Mutrah Souq and Corniche",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Go late afternoon when it cools; bargain for frankincense, silver and textiles."
+  },
+  {
+   "name": "Royal Opera House Muscat",
+   "type": "show",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Daytime guided visits or evening performances; dress code applies."
+  },
+  {
+   "name": "Muscat Gate Museum / Bait Al Zubair",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Small, good intro to Omani heritage and silverwork."
+  },
+  {
+   "name": "Wadi Shab",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 4,
+   "tip": "Hike and swim into a gorge; go early, wear water shoes, about 1.5 hours' drive from Muscat."
+  },
+  {
+   "name": "Bimmah Sinkhole",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Easy swim stop on the road to Sur or Wadi Shab."
+  },
+  {
+   "name": "Nizwa Fort and goat market",
+   "type": "daytrip",
+   "cost_usd": 10,
+   "time_h": 5,
+   "tip": "Friday morning goat auction is the draw; about 1.5 hours' drive."
+  },
+  {
+   "name": "Dolphin or snorkel boat trip",
+   "type": "tour",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Departs from Marina Bani Bahr or Qurum; best in the morning."
+  },
+  {
+   "name": "Jebel Akhdar",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 7,
+   "tip": "Cool mountain villages and terraced orchards; 4x4 checkpoint rules apply on the upper road."
+  },
+  {
+   "name": "Qurum Beach and Shatti Al Qurum",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free public beach, sunsets and cafés; best in the cooler months."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Shuwa (slow-cooked marinated lamb)",
+   "where": "Bait Al Luban or local Omani restaurants",
+   "cost_usd": 18
+  },
+  {
+   "name": "Mashuai (spit-roast kingfish)",
+   "where": "Local seafood places in Mutrah",
+   "cost_usd": 10
+  },
+  {
+   "name": "Halwa and kahwa coffee",
+   "where": "Souq stalls and hotel majlis",
+   "cost_usd": 4
+  },
+  {
+   "name": "Omani breakfast of khubz and karak",
+   "where": "Cafes in Qurum and Mutrah",
+   "cost_usd": 4
+  },
+  {
+   "name": "Fresh dates and ice cream",
+   "where": "Mutrah Souq",
+   "cost_usd": 3
+  }
+ ],
+ "getting_around": "Taxis and ride-hailing apps are the practical option in town since Muscat is spread out; agree on a fare for unmetered taxis. Buses are cheap but limited. Airport to center by taxi is about 8-12 OMR.",
+ "airport_transfer_usd": 28,
+ "safety": "Oman is one of the safest and most polite places to travel in the region; petty crime is low. Main hazards are heat, flash floods in wadis, strong sea currents, and dress and behavior norms around alcohol, public displays of affection and photographing people.",
+ "traveler_digest": {
+  "loved": [
+   "Clean, safe and friendly with very little hassle",
+   "Dramatic mountains, wadis and empty beaches within a couple of hours",
+   "The Grand Mosque and Mutrah Souq feel authentic, not touristy"
+  ],
+  "complaints": [
+   "Muscat is spread out and not walkable",
+   "Summer heat makes much of the year hard",
+   "Alcohol is only in hotels and licensed restaurants and expensive",
+   "Evening dining options can feel limited outside hotels"
+  ],
+  "tips": [
+   "Rent a car for at least some days",
+   "Visit Nizwa on a Friday for the market",
+   "Pack modest clothing; swimwear is for beaches and hotels only"
+  ],
+  "skip": [
+   "Mid-summer outdoor plans",
+   "Overpacking the schedule in Muscat itself; it has a few days of sights"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive, Mutrah Corniche and souq at sunset, dinner of shuwa.",
+  "Day 2: Grand Mosque in the morning, Royal Opera House, Qurum beach.",
+  "Day 3: Drive to Bimmah Sinkhole and Wadi Shab, lunch in Tiwi or Qurayyat.",
+  "Day 4: Nizwa fort, souq and Jebel Akhdar or Bahla.",
+  "Day 5: Dolphin boat trip, spend the afternoon at the beach, depart."
+ ],
+ "slug": "muscat-oman",
+ "updated": "2026-12",
+ "threads": []
+}

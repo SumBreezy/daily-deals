@@ -1,0 +1,424 @@
+{
+ "slug": "palm-springs-usa",
+ "updated": "2026-12",
+ "wiki_title": "Palm Springs, California",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 71,
+   "lo_f": 45,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Sunny and mild, high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 75,
+   "lo_f": 48,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Perfect weather, Modernism Week"
+  },
+  {
+   "m": 3,
+   "hi_f": 82,
+   "lo_f": 53,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break, Coachella nearby"
+  },
+  {
+   "m": 4,
+   "hi_f": 89,
+   "lo_f": 59,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, Coachella weekends spike"
+  },
+  {
+   "m": 5,
+   "hi_f": 97,
+   "lo_f": 67,
+   "rain_days": 1,
+   "crowds": 1,
+   "price": 2,
+   "note": "Getting hot, bargains begin"
+  },
+  {
+   "m": 6,
+   "hi_f": 105,
+   "lo_f": 74,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, cheapest"
+  },
+  {
+   "m": 7,
+   "hi_f": 108,
+   "lo_f": 81,
+   "rain_days": 2,
+   "crowds": 1,
+   "price": 1,
+   "note": "Extreme heat, monsoon storms"
+  },
+  {
+   "m": 8,
+   "hi_f": 107,
+   "lo_f": 80,
+   "rain_days": 3,
+   "crowds": 1,
+   "price": 1,
+   "note": "Extreme heat, cheap rooms"
+  },
+  {
+   "m": 9,
+   "hi_f": 102,
+   "lo_f": 73,
+   "rain_days": 2,
+   "crowds": 1,
+   "price": 1,
+   "note": "Still hot, values"
+  },
+  {
+   "m": 10,
+   "hi_f": 92,
+   "lo_f": 63,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, prices return"
+  },
+  {
+   "m": 11,
+   "hi_f": 79,
+   "lo_f": 52,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 3,
+   "note": "Beautiful weather, busy"
+  },
+  {
+   "m": 12,
+   "hi_f": 70,
+   "lo_f": 44,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool, holiday high season"
+  }
+ ],
+ "when_to_go": "October to April is the time to go: warm days and cool desert nights. June to September is dangerously hot but very cheap if you stay at a pool resort. February and April are the most expensive due to Modernism Week and Coachella.",
+ "events": [
+  {
+   "name": "Palm Springs International Film Festival",
+   "month": 1,
+   "note": "Red-carpet film event in early January"
+  },
+  {
+   "name": "Modernism Week",
+   "month": 2,
+   "note": "Mid-century architecture tours; book tours early"
+  },
+  {
+   "name": "Coachella Valley Music and Arts Festival",
+   "month": 4,
+   "note": "Held in Indio; hotels across the valley spike"
+  },
+  {
+   "name": "Palm Springs Pride",
+   "month": 11,
+   "note": "Large LGBTQ+ weekend with parade and parties"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Best Western Plus Las Brisas Hotel",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    200
+   ],
+   "known_for": "Value hotel with a pool a short drive from downtown.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Alcazar Palm Springs",
+   "area": "Movie Colony",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    130,
+    260
+   ],
+   "known_for": "Updated retro hotel with a pool, near Palm Canyon Drive.",
+   "good_for": [
+    "couples",
+    "value"
+   ]
+  },
+  {
+   "name": "Saguaro Palm Springs",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    150,
+    280
+   ],
+   "known_for": "Colorful, playful pool hotel in the Warm Sands area.",
+   "good_for": [
+    "pool",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Orbit In",
+   "area": "Movie Colony",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    180,
+    330
+   ],
+   "known_for": "Mid-century boutique with a fun poolside vibe and free happy hour.",
+   "good_for": [
+    "couples",
+    "quiet",
+    "pool"
+   ]
+  },
+  {
+   "name": "The Parker Palm Springs",
+   "area": "Movie Colony",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Jonathan Adler-designed resort with a spa, gardens and a celebrity-spotting bar.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "pool"
+   ]
+  },
+  {
+   "name": "The Rowan Palm Springs",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    260,
+    500
+   ],
+   "known_for": "Modern hotel with a rooftop bar and pool in the downtown core.",
+   "good_for": [
+    "couples",
+    "walkable",
+    "views"
+   ]
+  },
+  {
+   "name": "Miramonte Indian Wells Resort & Spa",
+   "area": "Indian Wells",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    280,
+    550
+   ],
+   "known_for": "Tuscan-style resort with a spa and golf nearby.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "families"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via Denver",
+   "Delta via Salt Lake City",
+   "American via Phoenix or Dallas"
+  ],
+  "typical_duration_h": 5.0,
+  "cheapest_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "priciest_months": [
+   1,
+   2,
+   3,
+   4,
+   12
+  ],
+  "booking_tip": "PSP is small and nonstops from Chicago run in winter season only. LAX or Ontario can be cheaper but add 2-hour drives. Prices spike for Coachella weekends and Modernism Week."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Attractions like Joshua Tree, the tram and desert hikes are spread out; downtown is walkable.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 60,
+   "suv": 85,
+   "minivan": 115
+  },
+  "notes": "Drive on the right; roads are wide and easy. Summer heat can overheat cars; check tires and never leave kids or pets inside. Joshua Tree National Park has a $30 per vehicle entry fee and no fuel inside.",
+  "alternatives": "Rideshare and taxis downtown; hotels often have shuttles; tours to Joshua Tree."
+ },
+ "things_to_do": [
+  {
+   "name": "Palm Springs Aerial Tramway",
+   "type": "sight",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Rotating tram up to 8,500 feet; bring a jacket and go early for sunrise light."
+  },
+  {
+   "name": "Joshua Tree National Park",
+   "type": "outdoors",
+   "cost_usd": 35,
+   "time_h": 6,
+   "tip": "About 45 minutes away; Cap Rock, Hidden Valley and Skull Rock are easy stops."
+  },
+  {
+   "name": "Indian Canyons",
+   "type": "outdoors",
+   "cost_usd": 12,
+   "time_h": 3,
+   "tip": "Palm oases on Agua Caliente land; hike Andreas Canyon in the morning."
+  },
+  {
+   "name": "Palm Canyon Drive and Uptown Design District",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Galleries, vintage shops and mid-century architecture."
+  },
+  {
+   "name": "Mid-century modern architecture tour",
+   "type": "tour",
+   "cost_usd": 50,
+   "time_h": 3,
+   "tip": "Visit Kaufmann House and Twin Palms neighborhoods."
+  },
+  {
+   "name": "Moorten Botanical Garden",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "Small, charming desert garden in Palm Springs."
+  },
+  {
+   "name": "Palm Springs Art Museum",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Strong modern and contemporary collection."
+  },
+  {
+   "name": "The Living Desert Zoo and Gardens",
+   "type": "family",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Desert wildlife in Palm Desert; plan morning visits."
+  },
+  {
+   "name": "Salton Sea and Bombay Beach day trip",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Eerie landscape and art; bring water."
+  },
+  {
+   "name": "Hot spring spas in Desert Hot Springs",
+   "type": "tour",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Soak in mineral pools; boutique spas offer day passes."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Breakfast",
+   "where": "Cheeky's or Sherman's Deli & Bakery",
+   "cost_usd": 18
+  },
+  {
+   "name": "Mid-century cocktails",
+   "where": "Seymour's or Bootlegger Tiki",
+   "cost_usd": 14
+  },
+  {
+   "name": "Mexican food",
+   "where": "Las Casuelas Nuevas or Tac/Quila",
+   "cost_usd": 18
+  },
+  {
+   "name": "Steak and classic dinner",
+   "where": "Spencer's or Workshop Kitchen + Bar",
+   "cost_usd": 45
+  },
+  {
+   "name": "Dates and date shakes",
+   "where": "Hadley Fruit Orchards or Shields Date Garden",
+   "cost_usd": 7
+  }
+ ],
+ "getting_around": "From PSP, the airport is about 10 minutes from downtown; a rideshare costs $15-25. Many visitors rent a car; downtown and Uptown are walkable, and hotels often arrange pool and spa shuttles.",
+ "airport_transfer_usd": 20,
+ "safety": "Heat is the real hazard: carry water, avoid midday hikes in summer, and watch for flash floods in canyons. Never park with valuables visible at trailheads.",
+ "traveler_digest": {
+  "loved": [
+   "Pool hotels and mid-century design",
+   "Warm sunshine in winter",
+   "Great for couples and relaxation",
+   "Joshua Tree and tram day trips"
+  ],
+  "complaints": [
+   "Scorching summer",
+   "Pricey hotels in winter high season",
+   "Event weekends book up",
+   "Limited nightlife outside downtown"
+  ],
+  "tips": [
+   "Book Modernism Week and Coachella far ahead",
+   "Go to the tram early",
+   "Choose a hotel with a pool and shade",
+   "Rent a car if you want Joshua Tree"
+  ],
+  "skip": [
+   "Do not hike midday in summer",
+   "Skip Coachella week unless you have tickets"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Palm Canyon Drive, pool time, dinner downtown",
+  "Day 2: Tram early, Indian Canyons hike, mid-century tour",
+  "Day 3: Joshua Tree day trip, sunset at Cap Rock",
+  "Day 4: Spa morning, Living Desert or museum"
+ ]
+}

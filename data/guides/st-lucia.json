@@ -1,0 +1,425 @@
+{
+ "slug": "st-lucia",
+ "updated": "2026-12",
+ "wiki_title": "Saint Lucia",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 85,
+   "lo_f": 74,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry-ish, sunny, high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 85,
+   "lo_f": 74,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Driest, peak rates"
+  },
+  {
+   "m": 3,
+   "hi_f": 86,
+   "lo_f": 74,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny; spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 87,
+   "lo_f": 75,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and warm; Easter bump"
+  },
+  {
+   "m": 5,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Jazz Festival, hotter, wetter"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy season; hurricane season starts"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 19,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wet and humid; Carnival"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, wet; storm risk rising"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; very wet"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wet; deals appear"
+  },
+  {
+   "m": 12,
+   "hi_f": 86,
+   "lo_f": 75,
+   "rain_days": 16,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak holiday; Atlantic rally"
+  }
+ ],
+ "when_to_go": "December to April is the dry season with the best weather and highest prices; the driest, sunniest months are February through April. May to November is wetter, with heavy tropical showers, and June to November is hurricane season. The Jazz and Arts Festival in May and Carnival in July bring crowds.",
+ "events": [
+  {
+   "name": "Saint Lucia Jazz and Arts Festival",
+   "month": 5,
+   "note": "Music festival across the island, usually May"
+  },
+  {
+   "name": "Saint Lucia Carnival",
+   "month": 7,
+   "note": "Colourful parades and soca in Castries"
+  },
+  {
+   "name": "Atlantic Rally for Cruisers arrival",
+   "month": 12,
+   "note": "Sailors arrive at Rodney Bay; busy marina and party atmosphere"
+  },
+  {
+   "name": "Gros Islet Friday Night Street Party",
+   "month": 1,
+   "note": "Weekly Friday street party with food and music"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Bay Gardens Inn",
+   "area": "Rodney Bay",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    210
+   ],
+   "known_for": "Small, simple hotel steps from Rodney Bay's restaurants and nightlife.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Auberge Seraphine",
+   "area": "Choc Bay",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    200
+   ],
+   "known_for": "Friendly small hotel with pool near Choc Bay beach.",
+   "good_for": [
+    "value",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Coco Palm",
+   "area": "Rodney Bay",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    200,
+    340
+   ],
+   "known_for": "Boutique hotel with pool and rooms near Reduit Beach.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Windjammer Landing Villa Beach Resort",
+   "area": "Labrelotte Bay",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Hillside villas and pools near Pigeon Island with beach access.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Ti Kaye Resort & Spa",
+   "area": "Anse Cochon",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    260,
+    450
+   ],
+   "known_for": "Cliffside cottages above a quiet bay on the west coast.",
+   "good_for": [
+    "couples",
+    "quiet",
+    "views"
+   ]
+  },
+  {
+   "name": "Sugar Beach, A Viceroy Resort",
+   "area": "Soufrière",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    650,
+    1200
+   ],
+   "known_for": "Luxury resort on a private beach between the Pitons.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Anse Chastanet",
+   "area": "Soufrière",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    900
+   ],
+   "known_for": "Beachfront resort and hillside cottages in a lush estate near the Pitons.",
+   "good_for": [
+    "couples",
+    "views",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Charlotte",
+   "Delta via Atlanta",
+   "JetBlue via New York or Boston",
+   "United via Newark"
+  ],
+  "typical_duration_h": 9,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "No nonstops from Chicago; connect via Miami, Atlanta, Charlotte or New York. The main international airport (UVF) is far south, 90 minutes from Rodney Bay, so choose lodging accordingly."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The roads are steep and winding with left-side driving; many visitors use transfers and taxis instead.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 75,
+   "suv": 95,
+   "minivan": 125
+  },
+  "notes": "Drive on the left. A local driving permit is required (about $25 to purchase). Roads have sharp curves and heavy rains; taxis or a guide are less stressful. Rental insurance is wise.",
+  "alternatives": "Taxis with set rates, water taxis along the west coast, minibuses, and guided tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Hike Gros Piton",
+   "type": "outdoors",
+   "cost_usd": 75,
+   "time_h": 4,
+   "tip": "Steep hike with a mandatory guide; start early."
+  },
+  {
+   "name": "Sulphur Springs mud baths",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Drive-in volcano and warm mud bath; combine with Diamond Falls."
+  },
+  {
+   "name": "Sugar Beach between the Pitons",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Public beach area at the foot of the Pitons; access varies."
+  },
+  {
+   "name": "Pigeon Island National Landmark",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 3,
+   "tip": "Historic fort and hill with views; swim at the beach."
+  },
+  {
+   "name": "Friday night street party at Gros Islet",
+   "type": "nightlife",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Weekly jump-up with BBQ and music."
+  },
+  {
+   "name": "Tet Paul Nature Trail",
+   "type": "outdoors",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Easy hike with Piton views and a local guide."
+  },
+  {
+   "name": "Diamond Falls Botanical Gardens",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 1,
+   "tip": "Mineral baths and waterfall in the gardens."
+  },
+  {
+   "name": "Catamaran trip along the west coast",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 6,
+   "tip": "Snorkelling and lunch with Piton views."
+  },
+  {
+   "name": "Marigot Bay water taxi and swim",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Calm bay with yachts and cafes."
+  },
+  {
+   "name": "Chocolate tour at Hotel Chocolat or Fond Doux",
+   "type": "tour",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Visit a cocoa plantation and make chocolate."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Green fig and saltfish",
+   "where": "Local breakfast spots",
+   "cost_usd": 8
+  },
+  {
+   "name": "Fresh grilled fish and breadfruit",
+   "where": "Beach shacks and Anse La Raye Fish Fry",
+   "cost_usd": 15
+  },
+  {
+   "name": "Creole chicken with rice and peas",
+   "where": "Local restaurants",
+   "cost_usd": 12
+  },
+  {
+   "name": "Bouyon (soup) and Creole stews",
+   "where": "Home-cooking restaurants",
+   "cost_usd": 10
+  },
+  {
+   "name": "Piton beer and rum punch",
+   "where": "Beach bars",
+   "cost_usd": 5
+  },
+  {
+   "name": "Chocolate desserts",
+   "where": "Cocoa estates",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "From Hewanorra International (UVF), the transfer to Rodney Bay is about 90 minutes and costs roughly $70-90 per car; to Soufrière it is about 45 minutes. Helicopter and water taxi transfers exist. Taxis use set rates, and locals use minibuses for cheap travel.",
+ "airport_transfer_usd": 80,
+ "safety": "Saint Lucia is relatively safe for visitors in resort areas, but petty theft and some serious crime occur, so use licensed taxis and don't leave valuables on beaches. Beware of pushy vendors and take care on steep, winding roads, especially at night.",
+ "traveler_digest": {
+  "loved": [
+   "The Pitons and lush scenery",
+   "Honeymoon-friendly luxury resorts",
+   "Natural attractions like Sulphur Springs and waterfalls",
+   "Friendly locals and Creole food"
+  ],
+  "complaints": [
+   "Long, winding transfers from UVF",
+   "High prices for resorts and meals",
+   "Persistent vendors in some places",
+   "Heavy rains in the wet season"
+  ],
+  "tips": [
+   "Choose lodging near your main plans to avoid long drives",
+   "Book Gros Piton hikes with a guide ahead",
+   "Consider water taxi for west-coast hops",
+   "Check hurricane season forecasts"
+  ],
+  "skip": [
+   "Skip renting a car if you dislike winding roads",
+   "Skip the long day trips if your time is short"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, transfer to Soufrière or Rodney Bay",
+  "Day 2: Sulphur Springs, Diamond Falls, Tet Paul Nature Trail",
+  "Day 3: Gros Piton hike, beach afternoon",
+  "Day 4: Catamaran cruise along west coast, Marigot Bay",
+  "Day 5: Pigeon Island, Friday street party if it is Friday"
+ ]
+}

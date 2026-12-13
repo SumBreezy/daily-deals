@@ -1,0 +1,424 @@
+{
+ "wiki_title": "Florence",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 51,
+   "lo_f": 36,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Chilly, quiet, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 55,
+   "lo_f": 37,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, short lines"
+  },
+  {
+   "m": 3,
+   "hi_f": 62,
+   "lo_f": 42,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring starting, mild"
+  },
+  {
+   "m": 4,
+   "hi_f": 68,
+   "lo_f": 47,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Easter crowds, green"
+  },
+  {
+   "m": 5,
+   "hi_f": 76,
+   "lo_f": 55,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, peak season begins"
+  },
+  {
+   "m": 6,
+   "hi_f": 84,
+   "lo_f": 62,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, packed lines"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 66,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Very hot, crowded"
+  },
+  {
+   "m": 8,
+   "hi_f": 89,
+   "lo_f": 65,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hottest, some closures"
+  },
+  {
+   "m": 9,
+   "hi_f": 81,
+   "lo_f": 59,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, great light, busy"
+  },
+  {
+   "m": 10,
+   "hi_f": 70,
+   "lo_f": 51,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, harvest season"
+  },
+  {
+   "m": 11,
+   "hi_f": 59,
+   "lo_f": 43,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 1,
+   "note": "Rainy, good deals"
+  },
+  {
+   "m": 12,
+   "hi_f": 51,
+   "lo_f": 37,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Christmas lights, pricier"
+  }
+ ],
+ "when_to_go": "April-May and late September-October give warm days without the furnace of July-August, when Florence regularly passes 90F and the museum queues are brutal. January-February is cheap and quiet if you can live with chilly, gray days. Many smaller restaurants close for a stretch in August.",
+ "events": [
+  {
+   "name": "Scoppio del Carro",
+   "month": 4,
+   "note": "Easter Sunday fireworks cart at the Duomo; crowds"
+  },
+  {
+   "name": "Maggio Musicale Fiorentino",
+   "month": 5,
+   "note": "Opera and concert festival, runs into June"
+  },
+  {
+   "name": "Festa di San Giovanni",
+   "month": 6,
+   "note": "Patron saint day, Jun 24, fireworks over the Arno"
+  },
+  {
+   "name": "Pitti Uomo",
+   "month": 1,
+   "note": "Menswear fair; hotels fill and prices jump"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Plus Florence",
+   "area": "Santa Maria Novella",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    70,
+    150
+   ],
+   "known_for": "Big hostel with private rooms, a rooftop pool and a solid breakfast near the train station.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Cestelli",
+   "area": "Santa Maria Novella",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Tiny, friendly family-run hotel on a quiet street near the Arno; a few rooms only.",
+   "good_for": [
+    "value",
+    "walkable",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hotel Davanzati",
+   "area": "Centro Storico",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    170,
+    280
+   ],
+   "known_for": "Family-run hotel in a palazzo near Piazza della Signoria, known for helpful staff.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Orto de' Medici",
+   "area": "San Marco",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    170,
+    300
+   ],
+   "known_for": "Former convent with a garden courtyard, a short walk from the Accademia and the Duomo.",
+   "good_for": [
+    "quiet",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Lungarno",
+   "area": "Oltrarno",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Riverside design hotel on the Ponte Vecchio side with Arno-view rooms and a notable restaurant.",
+   "good_for": [
+    "luxury",
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Brunelleschi Hotel",
+   "area": "Centro Storico",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    380,
+    650
+   ],
+   "known_for": "Built into a Byzantine tower beside the Duomo, with a rooftop terrace.",
+   "good_for": [
+    "walkable",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Pendini",
+   "area": "Piazza della Repubblica",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Old-school hotel on Piazza della Repubblica, central and fair for the location.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "Swiss via Zurich",
+   "KLM or Delta via Amsterdam",
+   "United via Newark or Washington to Rome/Milan then train/flight"
+  ],
+  "typical_duration_h": 14,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstops from Chicago. Pisa (PSA) or Bologna fares are sometimes cheaper; both are 1 to 1.5 hours by train from Florence. Fly into Rome or Milan and take the high-speed train (1.5 to 3 hours) if fares are lower."
+ },
+ "car": {
+  "needed": "no",
+  "why": "The center is a limited-traffic zone (ZTL) and Florence is very walkable; trains cover most day trips.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 65,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Only rent for a Tuscany countryside stretch, and pick up at the airport or edge of town. Driving into the ZTL gets automatic fines of 100 euro or more mailed months later. They drive on the right; a US license plus an International Driving Permit is required in Italy. Hotel parking runs 30 to 50 euro a night.",
+  "alternatives": "Walk in the city; trains to Pisa, Siena (bus), Lucca, Bologna; guided Chianti tours if you don't want to drive."
+ },
+ "things_to_do": [
+  {
+   "name": "Uffizi Gallery",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Book timed tickets online; the walk-up line can be 2+ hours."
+  },
+  {
+   "name": "Accademia (Michelangelo's David)",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 1.5,
+   "tip": "Reserve a time slot; the building is small so 1 hour is enough."
+  },
+  {
+   "name": "Duomo complex and Brunelleschi's Dome climb",
+   "type": "sight",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "The climb is about 460 steps; book the combined ticket and a dome slot."
+  },
+  {
+   "name": "Piazzale Michelangelo at sunset",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Walk up from the river via the rose garden; bring a drink."
+  },
+  {
+   "name": "Ponte Vecchio and Oltrarno wander",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Cross the bridge, then explore artisan workshops around Santo Spirito."
+  },
+  {
+   "name": "Palazzo Vecchio",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Book the tower or hidden passages tour for the best views."
+  },
+  {
+   "name": "Mercato Centrale",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Ground-floor market, upstairs food hall; go at lunch for the best selection."
+  },
+  {
+   "name": "Chianti wine tour",
+   "type": "tour",
+   "cost_usd": 110,
+   "time_h": 7,
+   "tip": "A small-group half or full day is better than a bus tour; includes tastings."
+  },
+  {
+   "name": "Siena and San Gimignano day trip",
+   "type": "daytrip",
+   "cost_usd": 100,
+   "time_h": 10,
+   "tip": "By tour, or bus to Siena (about 75 minutes) and do it yourself."
+  },
+  {
+   "name": "Boboli Gardens and Pitti Palace",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Good for a hot afternoon shade; the Pitti has several museums."
+  },
+  {
+   "name": "Pisa day trip",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 5,
+   "tip": "Train from Santa Maria Novella is about an hour; most people only need a couple of hours at the Leaning Tower."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Bistecca alla fiorentina",
+   "where": "Trattoria Mario or Buca Lapi",
+   "cost_usd": 55
+  },
+  {
+   "name": "Lampredotto sandwich",
+   "where": "L'Antico Trippaio or Nerbone in the market",
+   "cost_usd": 6
+  },
+  {
+   "name": "Schiacciata sandwiches",
+   "where": "All'Antico Vinaio or I Fratellini",
+   "cost_usd": 9
+  },
+  {
+   "name": "Pasta and ribollita",
+   "where": "Trattoria Sostanza or Osteria Santo Spirito",
+   "cost_usd": 22
+  },
+  {
+   "name": "Gelato",
+   "where": "Vivoli or La Carraia",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "Florence's center is flat and walkable; you rarely need a bus. From Florence Airport (FLR), the T2 tram reaches Santa Maria Novella for about 1.50 euro and taxis are a flat fare of about 25 to 30 euro. From Pisa airport, the PisaMover plus train takes about 1 to 1.25 hours for around 10 euro.",
+ "airport_transfer_usd": 30,
+ "safety": "Pickpockets work the crowded Duomo area, the Ponte Vecchio and buses 12 and 13, so keep phones and wallets in front pockets. Restaurants near the big sights sometimes add steep service charges; check the menu for 'coperto'.",
+ "traveler_digest": {
+  "loved": [
+   "The art density and the ability to see everything on foot",
+   "Oltrarno workshops, wine bars and quieter evenings",
+   "Easy day trips to Siena, Pisa and Chianti",
+   "Sunset at Piazzale Michelangelo"
+  ],
+  "complaints": [
+   "Heat and crowds in summer",
+   "Long lines without pre-booked tickets",
+   "Tourist-trap restaurants around the Duomo and Ponte Vecchio",
+   "Cobblestones are hard on feet and luggage wheels"
+  ],
+  "tips": [
+   "Book Uffizi, Accademia and Duomo slots before you fly",
+   "Eat a block or two away from the main sights",
+   "Consider the Firenze Card only if you plan many museums",
+   "Stay 3 nights and use the rest for day trips"
+  ],
+  "skip": [
+   "Restaurants with photo menus and street touts",
+   "Bus tours that cram Pisa and Siena into one day"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Duomo and dome climb, Mercato Centrale lunch, Palazzo Vecchio, sunset at Piazzale Michelangelo.",
+  "Day 2: Uffizi in the morning, Ponte Vecchio, Oltrarno wander and dinner in Santo Spirito.",
+  "Day 3: Accademia, Boboli Gardens, aperitivo and bistecca dinner.",
+  "Day 4: Chianti or Siena and San Gimignano day trip with a wine lunch."
+ ],
+ "slug": "florence-italy",
+ "updated": "2026-12",
+ "threads": []
+}

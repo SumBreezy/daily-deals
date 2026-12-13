@@ -1,0 +1,416 @@
+{
+ "slug": "playa-del-carmen-mexico",
+ "updated": "2026-12",
+ "wiki_title": "Playa del Carmen",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 83,
+   "lo_f": 68,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 84,
+   "lo_f": 68,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 86,
+   "lo_f": 70,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break crowds"
+  },
+  {
+   "m": 4,
+   "hi_f": 88,
+   "lo_f": 73,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Easter, hot"
+  },
+  {
+   "m": 5,
+   "hi_f": 90,
+   "lo_f": 76,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, sargassum risk"
+  },
+  {
+   "m": 6,
+   "hi_f": 91,
+   "lo_f": 77,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 1,
+   "note": "Sargassum, humid, cheaper"
+  },
+  {
+   "m": 7,
+   "hi_f": 91,
+   "lo_f": 77,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Summer, hot"
+  },
+  {
+   "m": 8,
+   "hi_f": 92,
+   "lo_f": 77,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, hurricane season"
+  },
+  {
+   "m": 9,
+   "hi_f": 91,
+   "lo_f": 76,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane risk, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 89,
+   "lo_f": 74,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane risk, cheap"
+  },
+  {
+   "m": 11,
+   "hi_f": 86,
+   "lo_f": 71,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooler, shoulder"
+  },
+  {
+   "m": 12,
+   "hi_f": 84,
+   "lo_f": 69,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak"
+  }
+ ],
+ "when_to_go": "December to April is dry and busiest. May to October is hot and humid with sargassum some years; hurricane season is August to October. November is a good shoulder month.",
+ "events": [
+  {
+   "name": "Riviera Maya Jazz Festival",
+   "month": 11,
+   "note": "Usually Nov; check dates"
+  },
+  {
+   "name": "Playa Carnaval",
+   "month": 2,
+   "note": "Parades along 5th Avenue"
+  },
+  {
+   "name": "Day of the Dead",
+   "month": 11,
+   "note": "Altars and events"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Posada Freddy's",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    50,
+    90
+   ],
+   "known_for": "Simple, long-time budget option a few blocks from 5th Avenue.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Casa Tortugas",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Small hotel close to Quinta Avenida and the beach.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Básico Playa",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Hip hotel on 5th Avenue with pool.",
+   "good_for": [
+    "nightlife",
+    "walkable",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Quinto Sol",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    190
+   ],
+   "known_for": "Mid-range hotel with pool a block from the sea.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Thompson Playa del Carmen",
+   "area": "Downtown beachfront",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    300,
+    600
+   ],
+   "known_for": "Beachfront design hotel with rooftop bar.",
+   "good_for": [
+    "nightlife",
+    "luxury",
+    "beach"
+   ]
+  },
+  {
+   "name": "Grand Hyatt Playa del Carmen Resort",
+   "area": "North Playa",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Large resort with beach and spa.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Paradisus Playa del Carmen",
+   "area": "North Playa",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Family-friendly all-inclusive with big pools.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Spirit",
+    "Frontier"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Dallas"
+  ],
+  "typical_duration_h": 4.0,
+  "cheapest_months": [
+   9,
+   10,
+   5,
+   6
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "Fly nonstop into Cancún (CUN), then take ADO bus (~1 hour, about US$15) or a shuttle. Nonstop airlines vary by season, confirm on Google Flights."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The town centre is walkable, but a car helps for cenotes, Akumal and day trips.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 65,
+   "minivan": 85
+  },
+  "notes": "Mandatory Mexican liability insurance applies; parking downtown is limited. Watch topes and checkpoints.",
+  "alternatives": "ADO buses along Highway 307, colectivos, ferry to Cozumel, taxis."
+ },
+ "things_to_do": [
+  {
+   "name": "Quinta Avenida (5th Avenue)",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Pedestrian street with shops and restaurants."
+  },
+  {
+   "name": "Playa Mamitas",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Beach clubs and loungers."
+  },
+  {
+   "name": "Ferry to Cozumel",
+   "type": "daytrip",
+   "cost_usd": 36,
+   "time_h": 8,
+   "tip": "Hourly ferry; rent a car or take a tour."
+  },
+  {
+   "name": "Cenotes near Playa",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Cenote Azul, Cristalino or Gran Cenote."
+  },
+  {
+   "name": "Xcaret or Xplor",
+   "type": "family",
+   "cost_usd": 110,
+   "time_h": 8,
+   "tip": "Large eco-parks south of town."
+  },
+  {
+   "name": "Akumal snorkeling with turtles",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Use a guide."
+  },
+  {
+   "name": "Tulum ruins day trip",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 6,
+   "tip": "Combine with cenotes."
+  },
+  {
+   "name": "Parque Fundadores",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Waterfront plaza with concerts."
+  },
+  {
+   "name": "Playacar and Xaman-Ha aviary",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Quiet side of town."
+  },
+  {
+   "name": "Scuba diving or snorkel boat",
+   "type": "tour",
+   "cost_usd": 70,
+   "time_h": 4,
+   "tip": "Nearby reefs and bull sharks in winter."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Tacos al pastor",
+   "where": "La Cueva del Chango or street stands",
+   "cost_usd": 6
+  },
+  {
+   "name": "Cochinita pibil",
+   "where": "Local taquerías",
+   "cost_usd": 8
+  },
+  {
+   "name": "Fresh seafood",
+   "where": "5th Avenue restaurants",
+   "cost_usd": 20
+  },
+  {
+   "name": "Craft cocktails",
+   "where": "Rooftop bars",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "From Cancún airport, ADO buses to Playa cost about US$15, shared shuttles US$25-40 pp, and taxis US$60-90. The town centre is walkable, and colectivo vans run along the highway.",
+ "airport_transfer_usd": 70,
+ "safety": "Playa is busy and popular; stay aware of pickpockets and overpriced bar tabs. Use official taxis and be cautious with drinks at nightlife spots.",
+ "traveler_digest": {
+  "loved": [
+   "Walkable and lively",
+   "Easy day trips to cenotes and Cozumel",
+   "Beaches and food in one place",
+   "Good for groups"
+  ],
+  "complaints": [
+   "Touristy 5th Avenue",
+   "Sargassum",
+   "Street vendors and hard sells",
+   "Noise at night"
+  ],
+  "tips": [
+   "Stay a few blocks from 5th Avenue",
+   "Use ADO buses",
+   "Take the ferry early",
+   "Bring cash for taxis"
+  ],
+  "skip": [
+   "Timeshare breakfasts",
+   "Overpriced tourist restaurants on 5th Avenue"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, 5th Avenue.",
+  "Day 2: Beach and cenotes.",
+  "Day 3: Ferry to Cozumel.",
+  "Day 4: Tulum ruins and Akumal.",
+  "Day 5: Relax at beach club."
+ ]
+}

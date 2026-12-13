@@ -1,0 +1,449 @@
+{
+ "slug": "punta-cana-dominican-republic",
+ "updated": "2026-12",
+ "wiki_title": "Punta Cana",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 84,
+   "lo_f": 70,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny, high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 84,
+   "lo_f": 70,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Driest stretch; peak prices"
+  },
+  {
+   "m": 3,
+   "hi_f": 85,
+   "lo_f": 71,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break crowds, great weather"
+  },
+  {
+   "m": 4,
+   "hi_f": 86,
+   "lo_f": 72,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Easter bump, then calmer"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid; shoulder-season deals"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane season starts; cheaper"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot with showers; summer families"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 76,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hottest month, storm risk rising"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 75,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; lowest prices"
+  },
+  {
+   "m": 10,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; some closures"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 73,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Storm risk fading; deals appear"
+  },
+  {
+   "m": 12,
+   "hi_f": 85,
+   "lo_f": 71,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak late month; book early"
+  }
+ ],
+ "when_to_go": "December to April is dry, sunny and busiest; Christmas and spring-break weeks are the most expensive. May and November are good value with a bit more rain. September and October are the lowest-priced but sit in peak hurricane season, so buy refundable or insured bookings.",
+ "events": [
+  {
+   "name": "Carnival",
+   "month": 2,
+   "note": "Parades in towns across the DR through February"
+  },
+  {
+   "name": "Semana Santa (Holy Week)",
+   "month": 4,
+   "note": "Local holiday week, busy beaches and higher prices"
+  },
+  {
+   "name": "Our Lady of Altagracia Day",
+   "month": 1,
+   "note": "Jan 21 holiday and pilgrimage in Higüey, near Punta Cana"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Whala!bávaro",
+   "area": "Bávaro",
+   "tier": "budget",
+   "style": "all-inclusive",
+   "typical_usd": [
+    90,
+    160
+   ],
+   "known_for": "Budget-friendly all-inclusive steps from Bávaro Beach with lively pools and entertainment.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Memories Splash Punta Cana",
+   "area": "Bávaro",
+   "tier": "budget",
+   "style": "all-inclusive",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Family-oriented all-inclusive with water slides and a children's club on Bávaro beach.",
+   "good_for": [
+    "families",
+    "pool",
+    "value"
+   ]
+  },
+  {
+   "name": "Barceló Bávaro Grand Resort",
+   "area": "Bávaro",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Huge all-inclusive complex with multiple pools, restaurants and a casino on Bávaro Beach.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Riu Palace Punta Cana",
+   "area": "Bávaro",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    200,
+    340
+   ],
+   "known_for": "Large, well-run all-inclusive popular with groups and couples looking for a classic resort day.",
+   "good_for": [
+    "beach",
+    "pool",
+    "value"
+   ]
+  },
+  {
+   "name": "Majestic Colonial Punta Cana",
+   "area": "Bávaro",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    210,
+    380
+   ],
+   "known_for": "Colonial-style all-inclusive with long beach and a big swim-up pool zone.",
+   "good_for": [
+    "beach",
+    "pool",
+    "couples"
+   ]
+  },
+  {
+   "name": "Excellence Punta Cana",
+   "area": "Uvero Alto",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    380,
+    650
+   ],
+   "known_for": "Adults-only luxury all-inclusive on the quieter Uvero Alto coast with swim-up suites.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hyatt Zilara Cap Cana",
+   "area": "Cap Cana",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    420,
+    720
+   ],
+   "known_for": "Adults-only all-inclusive in Cap Cana with a sheltered beach and sunset-facing rooms.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Eden Roc at Cap Cana",
+   "area": "Cap Cana",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    600,
+    1100
+   ],
+   "known_for": "Boutique luxury hotel with spa and marina close to golf, for a special-occasion stay.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "foodies"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United Airlines",
+    "American Airlines",
+    "Spirit Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Charlotte",
+   "Delta via Atlanta",
+   "United via Houston or Newark",
+   "JetBlue via New York or Fort Lauderdale"
+  ],
+  "typical_duration_h": 5,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "ORD has the most nonstops and several are seasonal; check the schedule for your dates. IND and MDW usually mean a connection, though schedules change, so verify on Google Flights. Packages that bundle flights and all-inclusive hotels are often cheaper than booking separately."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Most visitors stay at an all-inclusive and use resort transfers and booked excursions.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. Driving is aggressive with motorbikes and few signs; avoid driving at night. Insurance is mandatory and often priced separately; check coverage. Parking is easy at resorts and malls.",
+  "alternatives": "Resort transfers, taxis (agree the fare first), Uber where available, and booked excursion buses."
+ },
+ "things_to_do": [
+  {
+   "name": "Bávaro Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Miles of soft sand with calm water; the best stretches are in front of the larger resorts."
+  },
+  {
+   "name": "Saona Island catamaran trip",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 9,
+   "tip": "Full-day boat trip to a protected island; book a smaller group boat for fewer crowds."
+  },
+  {
+   "name": "Hoyo Azul at Scape Park",
+   "type": "outdoors",
+   "cost_usd": 100,
+   "time_h": 5,
+   "tip": "Cenote swim in a turquoise pool plus ziplines at the Cap Cana park."
+  },
+  {
+   "name": "Snorkel or dive Catalina Island",
+   "type": "tour",
+   "cost_usd": 85,
+   "time_h": 5,
+   "tip": "Day trip from Bayahibe; calm reef snorkelling and a drop-off for divers."
+  },
+  {
+   "name": "Buggy and ATV tour",
+   "type": "tour",
+   "cost_usd": 75,
+   "time_h": 3,
+   "tip": "Muddy jungle ride through villages and a visit to a cave or beach."
+  },
+  {
+   "name": "Marinarium snorkel and Natural Pool",
+   "type": "tour",
+   "cost_usd": 70,
+   "time_h": 4,
+   "tip": "Sandbar and starfish stop in a shallow bay."
+  },
+  {
+   "name": "Dolphin Explorer or dolphin habitat",
+   "type": "family",
+   "cost_usd": 85,
+   "time_h": 3,
+   "tip": "Popular family attraction; check animal-welfare concerns before booking."
+  },
+  {
+   "name": "Cap Cana Marina and Juanillo Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Quiet, upscale beach and marina dining area."
+  },
+  {
+   "name": "Higüey Basilica",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Major pilgrimage church about an hour north; modest dress required."
+  },
+  {
+   "name": "Manatí Park or lagoon day",
+   "type": "family",
+   "cost_usd": 50,
+   "time_h": 4,
+   "tip": "Shows and tropical gardens; older and touristy but easy for families."
+  },
+  {
+   "name": "Sunset catamaran or party boat",
+   "type": "nightlife",
+   "cost_usd": 60,
+   "time_h": 3,
+   "tip": "Open-bar boat trips are common; compare lengths and what is included."
+  }
+ ],
+ "eat": [
+  {
+   "name": "La bandera dominicana (rice, beans, stew)",
+   "where": "Local comedores in Higüey or Bávaro town",
+   "cost_usd": 6
+  },
+  {
+   "name": "Mofongo or fried plantains",
+   "where": "Restaurants along Bávaro's main road",
+   "cost_usd": 12
+  },
+  {
+   "name": "Fresh grilled fish and lobster",
+   "where": "Beachfront spots such as Juanillo or Macao",
+   "cost_usd": 25
+  },
+  {
+   "name": "Chimichurris and street snacks",
+   "where": "Roadside stalls in Bávaro",
+   "cost_usd": 3
+  },
+  {
+   "name": "Mamajuana (local herbal rum liqueur)",
+   "where": "Bars and gift shops",
+   "cost_usd": 8
+  },
+  {
+   "name": "Fresh fruit and coffee",
+   "where": "Resort breakfasts or local cafés",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "Most travellers take a pre-booked resort transfer from Punta Cana airport (about 20-40 minutes depending on resort, roughly $30-60 per van). Taxis and a few Uber options exist but fares for local trips add up. Excursions usually include hotel pickup.",
+ "airport_transfer_usd": 45,
+ "safety": "Resort areas are generally safe but petty theft and scams happen outside the resorts, so use hotel-arranged taxis and avoid showing valuables. Be wary of unlicensed vendors, overly friendly 'guides', and drinks left unattended at open bars; also ensure excursions are licensed.",
+ "traveler_digest": {
+  "loved": [
+   "Easy, cheap all-inclusive beach holiday close to Chicago",
+   "Wide beaches and calm blue water",
+   "Good value for families and groups",
+   "Nonstop flights from ORD on most schedules"
+  ],
+  "complaints": [
+   "Food and service quality vary a lot between resorts",
+   "Aggressive vendors and tour touts outside resorts",
+   "Seaweed (sargassum) can pile up on beaches in some months",
+   "Long lines for check-in or buffets at big resorts"
+  ],
+  "tips": [
+   "Pick a resort on the north Bávaro stretch if seaweed is a concern, or check recent reports",
+   "Book excursions through your hotel or a reputable operator and compare prices",
+   "Bring cash USD for tips",
+   "Buy travel insurance in hurricane season"
+  ],
+  "skip": [
+   "Skip off-resort day taxis at night",
+   "Skip overpriced duty-free shops near the airport"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, transfer to resort, beach and pool time",
+  "Day 2: Bávaro Beach and resort restaurants; sunset cocktails",
+  "Day 3: Saona Island catamaran full-day trip",
+  "Day 4: Hoyo Azul and Scape Park, evening in Cap Cana Marina",
+  "Day 5: Buggy tour in the morning, spa and swim in the afternoon"
+ ]
+}

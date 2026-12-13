@@ -1,0 +1,415 @@
+{
+ "slug": "marrakech-morocco",
+ "updated": "2026-12",
+ "wiki_title": "Marrakesh",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 66,
+   "lo_f": 41,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool nights, pleasant days"
+  },
+  {
+   "m": 2,
+   "hi_f": 69,
+   "lo_f": 44,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild and sunny"
+  },
+  {
+   "m": 3,
+   "hi_f": 73,
+   "lo_f": 47,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring, busy at Easter"
+  },
+  {
+   "m": 4,
+   "hi_f": 77,
+   "lo_f": 51,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Perfect weather, peak"
+  },
+  {
+   "m": 5,
+   "hi_f": 83,
+   "lo_f": 56,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, getting hot"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 61,
+   "rain_days": 1,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, quiet"
+  },
+  {
+   "m": 7,
+   "hi_f": 97,
+   "lo_f": 66,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, low prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 97,
+   "lo_f": 66,
+   "rain_days": 1,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, cheap"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 62,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, rates rise"
+  },
+  {
+   "m": 10,
+   "hi_f": 82,
+   "lo_f": 56,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, busy"
+  },
+  {
+   "m": 11,
+   "hi_f": 73,
+   "lo_f": 48,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, popular"
+  },
+  {
+   "m": 12,
+   "hi_f": 67,
+   "lo_f": 42,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak, cool nights"
+  }
+ ],
+ "when_to_go": "Mar to May and Oct to Nov are the best, with warm days and cool nights. Jun to Aug is very hot in the city but fine in the Atlas Mountains and Essaouira. Winter nights are cold, and riads may have little heating, so check.",
+ "events": [
+  {
+   "name": "Marrakech International Film Festival",
+   "month": 11,
+   "note": "Screenings in the medina (dates vary)"
+  },
+  {
+   "name": "Marrakech Biennale",
+   "month": 3,
+   "note": "Contemporary art events"
+  },
+  {
+   "name": "Ramadan",
+   "month": 3,
+   "note": "Dates shift each year; daytime dining closed"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Equity Point Marrakech",
+   "area": "Medina",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    15,
+    60
+   ],
+   "known_for": "Lively hostel with private rooms and a rooftop.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "ibis Marrakech Centre Gare",
+   "area": "Gueliz",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    50,
+    95
+   ],
+   "known_for": "Reliable chain near the train station and Gueliz.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Riad Yasmine",
+   "area": "Medina",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Photogenic riad with a courtyard pool, popular for couples.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Les Jardins de la Koutoubia",
+   "area": "Medina",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    120,
+    250
+   ],
+   "known_for": "Hotel in a gardened palace-style building near the Koutoubia.",
+   "good_for": [
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Riad Kniza",
+   "area": "Medina",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    400
+   ],
+   "known_for": "Elegant historic riad with refined service.",
+   "good_for": [
+    "luxury",
+    "quiet"
+   ]
+  },
+  {
+   "name": "La Mamounia",
+   "area": "Medina edge",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    550,
+    1200
+   ],
+   "known_for": "Legendary palace hotel with gardens and a spa.",
+   "good_for": [
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "Royal Mansour Marrakech",
+   "area": "Medina edge",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    1200,
+    2500
+   ],
+   "known_for": "Ultra-luxury riads with private courtyards.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Royal Air Maroc via Casablanca",
+   "Delta via Paris/Amsterdam",
+   "Iberia via Madrid"
+  ],
+  "typical_duration_h": 14,
+  "cheapest_months": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9
+  ],
+  "priciest_months": [
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "booking_tip": "No nonstop from the Midwest; typical routings are via Casablanca, Madrid, Paris or Lisbon. Royal Air Maroc flies Casablanca to Marrakech frequently."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The medina is car-free, so you only need one for Atlas and Essaouira excursions.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 70,
+   "minivan": 100
+  },
+  "notes": "Drive on the right. A US license plus an IDP is wise. Roads in the Atlas can be winding, and police checkpoints are common. Parking near the medina is limited.",
+  "alternatives": "Petit taxis, Careem, buses, group tours, trains to Casablanca and Fes."
+ },
+ "things_to_do": [
+  {
+   "name": "Jemaa el-Fnaa at dusk",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Street food stalls and performers; watch your bag."
+  },
+  {
+   "name": "Jardin Majorelle and YSL Museum",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Book timed tickets online."
+  },
+  {
+   "name": "Souk shopping",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Haggle; start around a third of the first price."
+  },
+  {
+   "name": "Bahia Palace",
+   "type": "museum",
+   "cost_usd": 7,
+   "time_h": 1,
+   "tip": "19th century palace with courtyards."
+  },
+  {
+   "name": "Saadian Tombs",
+   "type": "sight",
+   "cost_usd": 7,
+   "time_h": 1,
+   "tip": "Short visit near the Kasbah."
+  },
+  {
+   "name": "Hammam and spa",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Choose a local hammam or a spa."
+  },
+  {
+   "name": "Atlas Mountains day trip",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 8,
+   "tip": "Berber villages and waterfalls in the Ourika Valley."
+  },
+  {
+   "name": "Essaouira day trip",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 10,
+   "tip": "Coastal town 2.5 hours away; consider an overnight."
+  },
+  {
+   "name": "Agafay Desert camp",
+   "type": "tour",
+   "cost_usd": 80,
+   "time_h": 6,
+   "tip": "Sunset camel ride and dinner without a long drive."
+  },
+  {
+   "name": "Cooking class",
+   "type": "food",
+   "cost_usd": 50,
+   "time_h": 3,
+   "tip": "Learn tagine and bread in a riad."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Tagine",
+   "where": "Local restaurants",
+   "cost_usd": 10
+  },
+  {
+   "name": "Couscous (Friday)",
+   "where": "Local restaurants",
+   "cost_usd": 10
+  },
+  {
+   "name": "Msemen and mint tea",
+   "where": "Cafes",
+   "cost_usd": 3
+  },
+  {
+   "name": "Street food in Jemaa el-Fnaa",
+   "where": "Grill stalls",
+   "cost_usd": 8
+  },
+  {
+   "name": "Pastilla",
+   "where": "Riad restaurants",
+   "cost_usd": 18
+  }
+ ],
+ "getting_around": "From RAK, a petit taxi to the medina is about $8 to $15 (agree price). Walk in the medina; use petit taxis for longer trips. Pickup points for tours are usually near the Koutoubia.",
+ "airport_transfer_usd": 12,
+ "safety": "Marrakech is safe overall but touts, fake guides and pickpockets are common in the medina. Agree prices up front, ignore anyone who says a street is closed, and dress modestly.",
+ "traveler_digest": {
+  "loved": [
+   "Atmospheric medina and riads",
+   "Excellent food",
+   "Affordable luxury",
+   "Easy day trips"
+  ],
+  "complaints": [
+   "Constant hassle from touts",
+   "Getting lost in the medina",
+   "Heat in summer",
+   "Haggling fatigue"
+  ],
+  "tips": [
+   "Stay in a riad",
+   "Download offline maps",
+   "Carry small bills",
+   "Book day trips ahead"
+  ],
+  "skip": [
+   "Overpriced tourist restaurants on Jemaa el-Fnaa",
+   "Unlicensed guides"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, riad check-in, Jemaa el-Fnaa dinner.",
+  "Day 2: Bahia Palace, souks, Saadian Tombs.",
+  "Day 3: Jardin Majorelle, hammam.",
+  "Day 4: Atlas Mountains day trip.",
+  "Day 5: Agafay camp or Essaouira, depart."
+ ]
+}

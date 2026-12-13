@@ -1,0 +1,423 @@
+{
+ "wiki_title": "Bologna",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 44,
+   "lo_f": 31,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, foggy, quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 49,
+   "lo_f": 33,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, cheap"
+  },
+  {
+   "m": 3,
+   "hi_f": 58,
+   "lo_f": 40,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring starting"
+  },
+  {
+   "m": 4,
+   "hi_f": 65,
+   "lo_f": 46,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild and green"
+  },
+  {
+   "m": 5,
+   "hi_f": 74,
+   "lo_f": 54,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, great for dining"
+  },
+  {
+   "m": 6,
+   "hi_f": 82,
+   "lo_f": 61,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, trade fairs"
+  },
+  {
+   "m": 7,
+   "hi_f": 87,
+   "lo_f": 65,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, locals leave"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 64,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, many restaurants closed"
+  },
+  {
+   "m": 9,
+   "hi_f": 78,
+   "lo_f": 58,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, back to life, busy"
+  },
+  {
+   "m": 10,
+   "hi_f": 66,
+   "lo_f": 49,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Golden and mild, fairs"
+  },
+  {
+   "m": 11,
+   "hi_f": 53,
+   "lo_f": 40,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Foggy, cozy food season"
+  },
+  {
+   "m": 12,
+   "hi_f": 45,
+   "lo_f": 33,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Festive lights, cool"
+  }
+ ],
+ "when_to_go": "April-June and September-October are best: warm, sociable and everything open. In August many locals leave and a number of restaurants close, and January-February are cold and foggy. Trade-fair weeks (Cersaie in September, others) can spike hotel prices.",
+ "events": [
+  {
+   "name": "Cersaie tile fair",
+   "month": 9,
+   "note": "Huge trade fair; hotels full and pricey"
+  },
+  {
+   "name": "Bologna Children's Book Fair",
+   "month": 4,
+   "note": "Large international fair; check hotel dates"
+  },
+  {
+   "name": "Il Cinema Ritrovato",
+   "month": 6,
+   "note": "Classic film festival, late June"
+  },
+  {
+   "name": "Christmas markets and lights",
+   "month": 12,
+   "note": "Piazza Maggiore and the arcades"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Roma",
+   "area": "Centro Storico",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    95,
+    160
+   ],
+   "known_for": "Simple, central hotel a short walk from Piazza Maggiore.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Metropolitan",
+   "area": "Near the station",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Practical hotel by the train station and a short walk to the center.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel Orologio",
+   "area": "Centro Storico",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    150,
+    250
+   ],
+   "known_for": "Boutique hotel with some views of Piazza Maggiore and a good location.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Touring",
+   "area": "Centro Storico",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Family-run hotel near the Two Towers with a roof terrace and helpful staff.",
+   "good_for": [
+    "walkable",
+    "value",
+    "views"
+   ]
+  },
+  {
+   "name": "Corona d'Oro",
+   "area": "Centro Storico",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    210,
+    330
+   ],
+   "known_for": "Historic building with a notable Art Nouveau lobby and a quiet central address.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "I Portici Hotel",
+   "area": "Centro Storico",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    200,
+    360
+   ],
+   "known_for": "Design hotel in a former library near the station, with a notable restaurant.",
+   "good_for": [
+    "couples",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Grand Hotel Majestic gia Baglioni",
+   "area": "Via Indipendenza",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    270,
+    500
+   ],
+   "known_for": "Historic grand hotel with frescoed ceilings and a central position.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "Swiss via Zurich",
+   "KLM via Amsterdam",
+   "Delta via Paris or Amsterdam"
+  ],
+  "typical_duration_h": 14,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   9
+  ],
+  "booking_tip": "No nonstops from Chicago. Bologna (BLQ) is often pricier than Milan or Venice; consider open-jaw into Milan or Venice and take a fast train (about 1 to 2 hours) to Bologna."
+ },
+ "car": {
+  "needed": "no",
+  "why": "The center is a ZTL and Bologna is compact; trains reach Florence, Modena, Parma and Ravenna quickly.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 65,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Italy needs an International Driving Permit with your US license; they drive on the right. Hotel parking is expensive and ZTL cameras issue fines. Rent only for a countryside food tour (balsamic farms, Parmigiano dairies) and pick up at the airport.",
+  "alternatives": "Walk; buses (TPER); trains to Modena (25 min), Parma, Florence (37 min), Ravenna; guided food tours with transport."
+ },
+ "things_to_do": [
+  {
+   "name": "Piazza Maggiore and Basilica di San Petronio",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Free to enter; climb the terrace for views."
+  },
+  {
+   "name": "Two Towers (Asinelli)",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "Check if the climb is open; book a slot online."
+  },
+  {
+   "name": "Quadrilatero market walk",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Tastings of mortadella, Parmigiano and fresh pasta; go before lunch."
+  },
+  {
+   "name": "Portico di San Luca walk",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "3.8 km covered portico to the sanctuary; great views, gentle climb."
+  },
+  {
+   "name": "Archiginnasio Anatomical Theatre",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 0.75,
+   "tip": "Old university's carved wood anatomy theatre; short but fascinating."
+  },
+  {
+   "name": "Parmigiano, balsamic and ham tour",
+   "type": "tour",
+   "cost_usd": 120,
+   "time_h": 7,
+   "tip": "Day trip to Modena and Parma areas, typically includes tasting lunch."
+  },
+  {
+   "name": "Santo Stefano's Seven Churches",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Quiet complex of linked churches; free."
+  },
+  {
+   "name": "Fresh pasta cooking class",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 3,
+   "tip": "Learn tortellini or tagliatelle; many include lunch."
+  },
+  {
+   "name": "Ravenna mosaics day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 6,
+   "tip": "Train about 75 minutes; Byzantine mosaics are UNESCO-listed."
+  },
+  {
+   "name": "Modena day trip",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 5,
+   "tip": "Ferrari museum, Massimo Bottura's area and the Cathedral; train about 25 minutes."
+  },
+  {
+   "name": "Drink in the university district",
+   "type": "nightlife",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Via Zamboni and Piazza Verdi buzz with students after dark."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Tagliatelle al ragu",
+   "where": "Osteria dell'Orsa or Trattoria Anna Maria",
+   "cost_usd": 14
+  },
+  {
+   "name": "Tortellini in brodo",
+   "where": "Trattoria da Me or Da Cesari",
+   "cost_usd": 14
+  },
+  {
+   "name": "Mortadella panino",
+   "where": "Tamburini or Salumeria Simoni",
+   "cost_usd": 8
+  },
+  {
+   "name": "Lasagne verdi",
+   "where": "Osteria de' Poeti",
+   "cost_usd": 14
+  },
+  {
+   "name": "Gelato",
+   "where": "Cremeria Santo Stefano or Galliera 49",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "Bologna's center is compact and mostly walkable; its arcades protect you from rain. Bus 'Aerobus BLX' links Bologna Airport to the station for about 6 euro, and the Marconi Express shuttle takes under 10 minutes for similar cost; taxis are about 20 euro. Fast trains from Bologna Centrale reach Florence in about 40 minutes and Milan in 1 hour 5 minutes.",
+ "airport_transfer_usd": 8,
+ "safety": "Bologna is a safe, student-heavy city, but pickpockets work around the station and busy piazzas. Watch for bicycles and aggressive cars on narrow streets after dark.",
+ "traveler_digest": {
+  "loved": [
+   "The food, widely seen as Italy's best",
+   "Walkable, less touristy than Florence or Rome",
+   "Cheap and quick trains to Florence, Parma and Modena",
+   "Lively student nightlife"
+  ],
+  "complaints": [
+   "Fewer headline sights than other Italian cities",
+   "Closed restaurants in August and Sundays",
+   "Graffiti and a gritty vibe in some areas",
+   "Fall and winter fog"
+  ],
+  "tips": [
+   "Eat at lunch for the best value (pasta fixed menus)",
+   "Take a food tour in the first two days",
+   "Book popular trattorias a few days ahead",
+   "Combine with Florence and Venice by train"
+  ],
+  "skip": [
+   "Eating on Piazza Maggiore",
+   "Staying many nights unless you love food"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Piazza Maggiore, Quadrilatero markets, a long ragu lunch, evening in the university district.",
+  "Day 2: San Luca portico walk, Santo Stefano, tortellini cooking class.",
+  "Day 3: Food-tour day to Modena and Parma for Parmigiano, balsamic and prosciutto.",
+  "Day 4: Day trip to Ravenna or Florence by train."
+ ],
+ "slug": "bologna-italy",
+ "updated": "2026-12",
+ "threads": []
+}

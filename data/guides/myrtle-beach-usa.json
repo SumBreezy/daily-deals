@@ -1,0 +1,463 @@
+{
+ "slug": "myrtle-beach-usa",
+ "updated": "2026-12",
+ "wiki_title": "Myrtle Beach",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 56,
+   "lo_f": 37,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, quiet, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 59,
+   "lo_f": 39,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 66,
+   "lo_f": 46,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, golfers arrive"
+  },
+  {
+   "m": 4,
+   "hi_f": 73,
+   "lo_f": 53,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, spring golf"
+  },
+  {
+   "m": 5,
+   "hi_f": 80,
+   "lo_f": 62,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, season starts"
+  },
+  {
+   "m": 6,
+   "hi_f": 86,
+   "lo_f": 70,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, busy beach season"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 74,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, peak summer"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 73,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, storm risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 83,
+   "lo_f": 68,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, storm risk"
+  },
+  {
+   "m": 10,
+   "hi_f": 75,
+   "lo_f": 56,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, golf season"
+  },
+  {
+   "m": 11,
+   "hi_f": 67,
+   "lo_f": 46,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 58,
+   "lo_f": 40,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 2,
+   "note": "Cool, holiday lights"
+  }
+ ],
+ "when_to_go": "Late May through early September is peak beach season, with the warmest water and high prices. Spring and fall are best for golf and value; winter is quiet and many attractions close.",
+ "events": [
+  {
+   "name": "Sun Fun Festival",
+   "month": 6,
+   "note": "Local beach festival in early June"
+  },
+  {
+   "name": "Carolina Country Music Fest",
+   "month": 6,
+   "note": "Big country music festival"
+  },
+  {
+   "name": "Blue Crab Festival",
+   "month": 5,
+   "note": "Seafood festival in Little River"
+  },
+  {
+   "name": "Winter Wonderland Lights",
+   "month": 12,
+   "note": "Holiday light displays"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hilton Myrtle Beach Resort",
+   "area": "Oceanfront",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    200,
+    420
+   ],
+   "known_for": "Big oceanfront resort with pools and lazy river.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Embassy Suites by Hilton Myrtle Beach Oceanfront Resort",
+   "area": "Oceanfront",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    170,
+    360
+   ],
+   "known_for": "Suites with free breakfast and ocean views.",
+   "good_for": [
+    "families",
+    "beach"
+   ]
+  },
+  {
+   "name": "Sea Crest Oceanfront Resort",
+   "area": "Oceanfront",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    110,
+    260
+   ],
+   "known_for": "Family resort with pools and ocean rooms.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Holiday Inn Express Myrtle Beach-Broadway at the Beach",
+   "area": "Broadway",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    190
+   ],
+   "known_for": "Near Broadway at the Beach attractions.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Westgate Myrtle Beach Oceanfront Resort",
+   "area": "Oceanfront",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    120,
+    260
+   ],
+   "known_for": "Oceanfront suites with amenities.",
+   "good_for": [
+    "families",
+    "beach"
+   ]
+  },
+  {
+   "name": "Marriott Myrtle Beach Resort & Spa at Grande Dunes",
+   "area": "Grande Dunes",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    500
+   ],
+   "known_for": "Upscale resort on a quieter stretch.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Days Inn by Wyndham Myrtle Beach-Beach Front",
+   "area": "Oceanfront",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    160
+   ],
+   "known_for": "Basic rooms near the beach.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Breakers Resort",
+   "area": "Oceanfront",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    110,
+    250
+   ],
+   "known_for": "Large resort with lazy river.",
+   "good_for": [
+    "families",
+    "value"
+   ]
+  },
+  {
+   "name": "Ocean Reef Resort",
+   "area": "Oceanfront",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    110,
+    250
+   ],
+   "known_for": "Oceanfront tower with pool deck.",
+   "good_for": [
+    "families"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Spirit",
+    "United (seasonal)"
+   ],
+   "MDW": [
+    "Southwest (seasonal)"
+   ],
+   "IND": [
+    "Allegiant"
+   ]
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Charlotte",
+   "United via Newark"
+  ],
+  "typical_duration_h": 4.0,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "Spirit and Allegiant are the cheap options. Seasonal and limited nonstops; I couldn't confirm all of these."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "The Grand Strand is long and spread out, and attractions are not walkable between each other.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 50,
+   "suv": 75,
+   "minivan": 105
+  },
+  "notes": "Parking at oceanfront hotels is mostly free; downtown lots charge. Summer traffic on US-17 and 501 is heavy.",
+  "alternatives": "Rideshare, Coastal Rapid Transit buses, bikes."
+ },
+ "things_to_do": [
+  {
+   "name": "Myrtle Beach Boardwalk",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Arcades, rides and the SkyWheel; go in the evening."
+  },
+  {
+   "name": "Brookgreen Gardens",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Sculpture gardens and wildlife."
+  },
+  {
+   "name": "Broadway at the Beach",
+   "type": "family",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Shops, restaurants, aquarium."
+  },
+  {
+   "name": "Golf",
+   "type": "outdoors",
+   "cost_usd": 70,
+   "time_h": 4,
+   "tip": "Dozens of courses; shoulder-season rates are lowest."
+  },
+  {
+   "name": "Ripley's Aquarium",
+   "type": "family",
+   "cost_usd": 35,
+   "time_h": 2,
+   "tip": "Fun for families."
+  },
+  {
+   "name": "Huntington Beach State Park",
+   "type": "outdoors",
+   "cost_usd": 8,
+   "time_h": 3,
+   "tip": "Quiet beach with birds and alligators."
+  },
+  {
+   "name": "Pawleys Island",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Quieter beaches south of town."
+  },
+  {
+   "name": "Medieval Times or Pirates Voyage",
+   "type": "show",
+   "cost_usd": 60,
+   "time_h": 2.5,
+   "tip": "Dinner shows popular with families."
+  },
+  {
+   "name": "Murrells Inlet MarshWalk",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Waterfront restaurants and sunsets."
+  },
+  {
+   "name": "Myrtle Waves Water Park",
+   "type": "family",
+   "cost_usd": 40,
+   "time_h": 5,
+   "tip": "Large water park."
+  },
+  {
+   "name": "Dolphin watching cruise",
+   "type": "tour",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Boat tours from Murrells Inlet."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh seafood",
+   "where": "Murrells Inlet MarshWalk restaurants",
+   "cost_usd": 25
+  },
+  {
+   "name": "Calabash-style fried seafood",
+   "where": "Hot Fish Club or local shops",
+   "cost_usd": 22
+  },
+  {
+   "name": "Pancakes",
+   "where": "Original Benjamin's Calabash Seafood",
+   "cost_usd": 12
+  },
+  {
+   "name": "Shrimp and grits",
+   "where": "Chive Blossom or Rioz Brazilian Steakhouse",
+   "cost_usd": 18
+  },
+  {
+   "name": "Frozen custard",
+   "where": "Kohr Bros",
+   "cost_usd": 5
+  },
+  {
+   "name": "Steak",
+   "where": "Rioz Brazilian Steakhouse",
+   "cost_usd": 40
+  }
+ ],
+ "getting_around": "From MYR, the airport is 10 minutes from the beach; rideshare costs $15-25. Most visitors drive or use rideshare; buses run along the Strip.",
+ "airport_transfer_usd": 20,
+ "safety": "Beach hazards include rip currents and heat; swim near lifeguards. Spring break and summer nights can be rowdy; secure valuables on the beach.",
+ "traveler_digest": {
+  "loved": [
+   "Wide beaches and lots to do for families",
+   "Golf variety",
+   "Cheap compared to many beaches"
+  ],
+  "complaints": [
+   "Crowded and busy in summer",
+   "Kitschy strip",
+   "Hurricane risk"
+  ],
+  "tips": [
+   "Book oceanfront early",
+   "Visit shoulder seasons",
+   "Plan restaurants ahead"
+  ],
+  "skip": [
+   "Peak July weekends",
+   "Tourist-trap restaurants on Ocean Boulevard",
+   "Winter if you want beach days"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Beach, boardwalk, SkyWheel at night",
+  "Day 2: Brookgreen Gardens, Murrells Inlet MarshWalk",
+  "Day 3: Golf or Huntington Beach State Park",
+  "Day 4: Broadway at the Beach, aquarium"
+ ]
+}

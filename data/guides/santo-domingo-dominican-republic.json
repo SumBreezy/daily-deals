@@ -1,0 +1,422 @@
+{
+ "slug": "santo-domingo-dominican-republic",
+ "updated": "2026-12",
+ "wiki_title": "Santo Domingo",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 83,
+   "lo_f": 68,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 2,
+   "note": "Dry, warm, Three Kings and Altagracia"
+  },
+  {
+   "m": 2,
+   "hi_f": 83,
+   "lo_f": 68,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 2,
+   "note": "Carnival, dry, busiest"
+  },
+  {
+   "m": 3,
+   "hi_f": 85,
+   "lo_f": 69,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, sunny, fewer crowds"
+  },
+  {
+   "m": 4,
+   "hi_f": 86,
+   "lo_f": 71,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Semana Santa, higher hotel rates"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 73,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid, afternoon showers"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 74,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, rainy afternoons begin"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 74,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Merengue Festival, hot"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 74,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and humid; storm risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 74,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 89,
+   "lo_f": 74,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; cheap"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 72,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooler, drier; deals"
+  },
+  {
+   "m": 12,
+   "hi_f": 84,
+   "lo_f": 70,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas lights, cool, holiday peak"
+  }
+ ],
+ "when_to_go": "December to April is the driest, most comfortable stretch for walking the Zona Colonial. May to November is hot and humid with afternoon downpours and a peak hurricane risk in September and October. A short city stay pairs well with a few days on the beach in Punta Cana or Samaná.",
+ "events": [
+  {
+   "name": "Carnival (Carnaval)",
+   "month": 2,
+   "note": "Costumed parades and street music, especially around Feb 27 Independence Day"
+  },
+  {
+   "name": "Santo Domingo Merengue Festival",
+   "month": 7,
+   "note": "Waterfront concerts, usually late July or August"
+  },
+  {
+   "name": "Semana Santa",
+   "month": 4,
+   "note": "Holy Week; beaches and hotels get busy"
+  },
+  {
+   "name": "Christmas lights and Nochebuena",
+   "month": 12,
+   "note": "Colourful lights and family feasts in December"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hodelpa Caribe Colonial",
+   "area": "Zona Colonial",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    80,
+    140
+   ],
+   "known_for": "Modern chain hotel on the edge of the Zona Colonial with a rooftop pool.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Conde de Peñalba",
+   "area": "Zona Colonial",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Simple colonial-style hotel on El Conde pedestrian street with a rooftop terrace.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Billini Hotel",
+   "area": "Zona Colonial",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    160,
+    270
+   ],
+   "known_for": "Restored colonial mansion with a courtyard pool and one of the best addresses in the old city.",
+   "good_for": [
+    "couples",
+    "quiet",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Casas del XVI",
+   "area": "Zona Colonial",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Boutique hotel in restored colonial houses with a pool and rooftop views.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Renaissance Santo Domingo Jaragua",
+   "area": "Malecón",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Large waterfront hotel with casino and pool close to the Malecón seafront walk.",
+   "good_for": [
+    "pool",
+    "business"
+   ]
+  },
+  {
+   "name": "Sofitel Santo Domingo Nicolás de Ovando",
+   "area": "Zona Colonial",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Luxury in a 16th-century governor's mansion next to the Ozama river with a pool garden.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "JW Marriott Santo Domingo",
+   "area": "Piantini",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Modern high-rise in the business and dining district with a spa and rooftop pool.",
+   "good_for": [
+    "business",
+    "foodies"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "Delta via Atlanta",
+   "JetBlue via New York or Boston",
+   "United via Newark or Houston"
+  ],
+  "typical_duration_h": 7,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   7,
+   3
+  ],
+  "booking_tip": "Nonstops from Chicago to SDQ are not reliably offered; connections via Miami or Atlanta are common. Check Punta Cana (PUJ) too if nonstops are cheaper and you do not mind a 2.5-hour drive."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "You do not need a car inside the Zona Colonial, but beach trips and Los Tres Ojos are easier with one; city driving is chaotic.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. City traffic is heavy and signage is thin, so use Uber or a driver for urban trips. Tolls apply on highways. Keep valuables out of sight and avoid driving at night outside the city.",
+  "alternatives": "Uber and Cabify, hotel-arranged taxis, guaguas and metro for adventurous travellers, and tours to beaches."
+ },
+ "things_to_do": [
+  {
+   "name": "Zona Colonial walking tour",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "UNESCO-listed old city; a guided walk adds history behind the cobbled lanes."
+  },
+  {
+   "name": "Alcázar de Colón",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "Columbus family's residence, the oldest viceregal palace in the Americas."
+  },
+  {
+   "name": "Catedral Primada de América",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 0.5,
+   "tip": "First cathedral in the Americas; dress modestly."
+  },
+  {
+   "name": "Calle Las Damas and Fortaleza Ozama",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1,
+   "tip": "The first paved street in the New World and Spanish fort."
+  },
+  {
+   "name": "Los Tres Ojos",
+   "type": "outdoors",
+   "cost_usd": 4,
+   "time_h": 1.5,
+   "tip": "Limestone caves with lakes; short ride from the centre."
+  },
+  {
+   "name": "Faro a Colón (Columbus Lighthouse)",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "Monumental memorial with Columbus's tomb and museum exhibits."
+  },
+  {
+   "name": "Boca Chica beach day",
+   "type": "beach",
+   "cost_usd": 5,
+   "time_h": 5,
+   "tip": "Shallow, calm water and vendors; go on weekdays for fewer crowds."
+  },
+  {
+   "name": "Malecón and Plaza de la Bandera",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Seafront promenade with evening merengue and bachata."
+  },
+  {
+   "name": "Mercado Modelo",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Crowded souvenir and craft market; bargain and keep valuables close."
+  },
+  {
+   "name": "Bachata or merengue night",
+   "type": "nightlife",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Ask your hotel for current venues and safe return rides."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Mangú with eggs, fried cheese and salami",
+   "where": "Local cafés in the Zona Colonial",
+   "cost_usd": 7
+  },
+  {
+   "name": "La bandera dominicana",
+   "where": "Comedores and restaurants on Calle Las Damas",
+   "cost_usd": 9
+  },
+  {
+   "name": "Sancocho (hearty stew)",
+   "where": "Traditional restaurants, especially on Sundays",
+   "cost_usd": 10
+  },
+  {
+   "name": "Freshly caught fish and seafood",
+   "where": "Restaurants along the Malecón",
+   "cost_usd": 22
+  },
+  {
+   "name": "Chicharrón and street food",
+   "where": "Stalls near Parque Duarte",
+   "cost_usd": 4
+  },
+  {
+   "name": "Mamajuana and Dominican rum",
+   "where": "Bars and shops in the Zona Colonial",
+   "cost_usd": 7
+  }
+ ],
+ "getting_around": "From Las Américas airport (SDQ), a taxi or Uber to the Zona Colonial takes 30-40 minutes and costs about $35-50. In the Zona Colonial walk; elsewhere Uber or a hotel taxi is easiest. Public guaguas and the metro are cheap but confusing for short visits.",
+ "airport_transfer_usd": 40,
+ "safety": "The Zona Colonial is generally busy and safe by day but pickpocketing and motorbike snatch-thefts happen, especially at night and near the Malecón. Use Uber rather than street taxis, keep phones tucked away, and avoid walking alone after dark.",
+ "traveler_digest": {
+  "loved": [
+   "The oldest European city in the Americas, rich in history",
+   "Great food, music and nightlife",
+   "Lively and authentic compared with resort towns",
+   "Lower prices than the beach resorts"
+  ],
+  "complaints": [
+   "Heat and humidity in summer",
+   "Heavy traffic and noisy streets",
+   "Sidewalks are uneven and tight in the old city",
+   "Tourist hustlers and pushy guides in some spots"
+  ],
+  "tips": [
+   "Stay in the Zona Colonial to walk to most sights",
+   "Visit early to beat the heat and cruise crowds",
+   "Use Uber for trips outside the old city",
+   "Combine with Punta Cana or Samaná for beach time"
+  ],
+  "skip": [
+   "Skip walking late at night outside the Zona Colonial",
+   "Skip unmarked taxis and unofficial tour touts"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, walk Calle El Conde and Parque Colón, dinner in the Zona Colonial",
+  "Day 2: Alcázar de Colón, cathedral, Calle Las Damas, Fortaleza Ozama, sunset on the Malecón",
+  "Day 3: Los Tres Ojos and Columbus Lighthouse, evening music at a bachata or merengue venue",
+  "Day 4: Boca Chica beach morning, relaxed afternoon, depart"
+ ]
+}

@@ -1,0 +1,436 @@
+{
+ "slug": "mumbai-india",
+ "updated": "2026-12",
+ "wiki_title": "Mumbai",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 88,
+   "lo_f": 67,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, pleasant, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 89,
+   "lo_f": 69,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, warm, great"
+  },
+  {
+   "m": 3,
+   "hi_f": 92,
+   "lo_f": 74,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, getting hot"
+  },
+  {
+   "m": 4,
+   "hi_f": 93,
+   "lo_f": 78,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid"
+  },
+  {
+   "m": 5,
+   "hi_f": 93,
+   "lo_f": 81,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and humid, pre-monsoon"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 79,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Monsoon begins, floods"
+  },
+  {
+   "m": 7,
+   "hi_f": 86,
+   "lo_f": 78,
+   "rain_days": 22,
+   "crowds": 1,
+   "price": 1,
+   "note": "Heavy monsoon"
+  },
+  {
+   "m": 8,
+   "hi_f": 86,
+   "lo_f": 77,
+   "rain_days": 20,
+   "crowds": 1,
+   "price": 1,
+   "note": "Monsoon, humid"
+  },
+  {
+   "m": 9,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Monsoon ends"
+  },
+  {
+   "m": 10,
+   "hi_f": 90,
+   "lo_f": 76,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid, Diwali crowds"
+  },
+  {
+   "m": 11,
+   "hi_f": 91,
+   "lo_f": 73,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and warmer, good"
+  },
+  {
+   "m": 12,
+   "hi_f": 90,
+   "lo_f": 70,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, festive, pricey"
+  }
+ ],
+ "when_to_go": "November-February is the sweet spot: dry and warm. March-May is hot and humid, and June-September is heavy monsoon with flooding and disrupted transport. Diwali and Christmas weeks are pricey and busy.",
+ "events": [
+  {
+   "name": "Ganesh Chaturthi",
+   "month": 9,
+   "note": "Giant processions and immersions; huge crowds and road closures"
+  },
+  {
+   "name": "Kala Ghoda Arts Festival",
+   "month": 2,
+   "note": "Free arts, music and food in South Mumbai"
+  },
+  {
+   "name": "Diwali",
+   "month": 11,
+   "note": "Lights and fireworks across the city"
+  },
+  {
+   "name": "Mumbai Marathon",
+   "month": 1,
+   "note": "Mid-Jan races along Marine Drive"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Backpacker Panda Colaba",
+   "area": "Colaba",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    8,
+    35
+   ],
+   "known_for": "Well-known hostel in Colaba with private rooms and a good social vibe.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Abode Bombay",
+   "area": "Colaba",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    35,
+    70
+   ],
+   "known_for": "Charming small hotel with colonial-era rooms close to Gateway of India.",
+   "good_for": [
+    "value",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Residency Hotel Fort",
+   "area": "Fort",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    100
+   ],
+   "known_for": "Reliable older hotel near CST and Kala Ghoda.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Chateau Windsor",
+   "area": "Churchgate",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Classic art-deco hotel near Churchgate and Marine Drive.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Taj Mahal Palace",
+   "area": "Colaba",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Iconic 1903 palace hotel facing the Gateway of India.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "The Oberoi, Mumbai",
+   "area": "Nariman Point",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Sea-facing luxury hotel on Marine Drive with strong service.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Taj Lands End",
+   "area": "Bandra",
+   "tier": "upscale",
+   "style": "luxury",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Sea-view tower in Bandra with a spa and several restaurants.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Sofitel Mumbai BKC",
+   "area": "BKC",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    260
+   ],
+   "known_for": "Modern business-district hotel with a pool and good dining.",
+   "good_for": [
+    "business",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air India via Newark or JFK",
+   "United via Newark",
+   "Lufthansa via Frankfurt",
+   "Emirates or Qatar via Gulf hub"
+  ],
+  "typical_duration_h": 19,
+  "cheapest_months": [
+   2,
+   3,
+   4,
+   9,
+   10,
+   11
+  ],
+  "priciest_months": [
+   12,
+   1,
+   6,
+   7
+  ],
+  "booking_tip": "No reliable Chicago-Mumbai nonstop; most connect via Europe, the Gulf or a US east-coast hub. Air India's Delhi nonstop from Chicago plus a domestic hop to Mumbai is common. Apply for the e-visa at least 4 days ahead."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Driving is chaotic and slow; use Uber and trains.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 75,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Driving is on the left; hire a car with driver ($40-80 per day) rather than renting. Rates shown are for a car with driver (chauffeur), the practical option.",
+  "alternatives": "Local trains, Uber/Ola, taxis and auto-rickshaws (not allowed in South Mumbai)."
+ },
+ "things_to_do": [
+  {
+   "name": "Gateway of India and Colaba",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Visit early to dodge crowds and touts."
+  },
+  {
+   "name": "Elephanta Caves",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Ferry from the Gateway; closed Mondays."
+  },
+  {
+   "name": "Marine Drive at sunset",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Locals sit on the sea wall; bring snacks."
+  },
+  {
+   "name": "Dharavi responsible walking tour",
+   "type": "tour",
+   "cost_usd": 20,
+   "time_h": 2.5,
+   "tip": "Choose an ethical operator that supports the community."
+  },
+  {
+   "name": "Chhatrapati Shivaji Terminus",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Photogenic Victorian railway station."
+  },
+  {
+   "name": "Dhobi Ghat",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "View from the bridge; busy and fascinating."
+  },
+  {
+   "name": "Chowpatty street food",
+   "type": "food",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Vada pav, bhel puri and kulfi."
+  },
+  {
+   "name": "Kala Ghoda art district",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Galleries and cafes; Jehangir Art Gallery."
+  },
+  {
+   "name": "Bandra street art and Bandstand",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Stroll Carter Road and Mount Mary."
+  },
+  {
+   "name": "Colaba Causeway shopping",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Bargain hard."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Vada pav",
+   "where": "Anand or street stalls",
+   "cost_usd": 1
+  },
+  {
+   "name": "Pav bhaji",
+   "where": "Sardar Pav Bhaji",
+   "cost_usd": 3
+  },
+  {
+   "name": "Bombay sandwich",
+   "where": "Local stalls",
+   "cost_usd": 2
+  },
+  {
+   "name": "Seafood thali",
+   "where": "Trishna or Mahesh Lunch Home",
+   "cost_usd": 15
+  },
+  {
+   "name": "Irani chai and bun maska",
+   "where": "Kyani & Co or Cafe Mondegar",
+   "cost_usd": 2
+  }
+ ],
+ "getting_around": "Uber and Ola are the easiest way; local trains are fast but packed at rush hour. Auto-rickshaws are only allowed in the suburbs. Airport to South Mumbai by prepaid taxi or Uber costs $8-15 and can take 1-2 hours in traffic.",
+ "airport_transfer_usd": 12,
+ "safety": "Pickpockets and bag snatchers target crowded trains and tourist spots; keep valuables close. Monsoon flooding can disrupt transport and roads, so check forecasts June-September.",
+ "traveler_digest": {
+  "loved": [
+   "Colonial architecture and Art Deco",
+   "Incredible street food",
+   "Energy and nightlife",
+   "Gateway to Goa and Rajasthan"
+  ],
+  "complaints": [
+   "Traffic and noise",
+   "Heat and humidity",
+   "Pollution",
+   "Monsoon flooding"
+  ],
+  "tips": [
+   "Travel November-February",
+   "Use Uber, not random taxis",
+   "Avoid train rush hour",
+   "Try Elephanta ferry early"
+  ],
+  "skip": [
+   "Monsoon months",
+   "Tourist traps near Gateway",
+   "Unofficial Dharavi tours"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, Colaba and Gateway of India sunset",
+  "Day 2: Elephanta Caves, Fort and CST, Kala Ghoda",
+  "Day 3: Dharavi walking tour, Marine Drive, Chowpatty",
+  "Day 4: Bandra street art and nightlife"
+ ]
+}

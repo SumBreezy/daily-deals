@@ -1,0 +1,412 @@
+{
+ "wiki_title": "Lima",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 79,
+   "lo_f": 69,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, sunny, summer"
+  },
+  {
+   "m": 2,
+   "hi_f": 81,
+   "lo_f": 70,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hottest, beach season"
+  },
+  {
+   "m": 3,
+   "hi_f": 81,
+   "lo_f": 69,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, sunny"
+  },
+  {
+   "m": 4,
+   "hi_f": 78,
+   "lo_f": 66,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, drier"
+  },
+  {
+   "m": 5,
+   "hi_f": 73,
+   "lo_f": 63,
+   "rain_days": 1,
+   "crowds": 1,
+   "price": 1,
+   "note": "Grey garúa begins"
+  },
+  {
+   "m": 6,
+   "hi_f": 68,
+   "lo_f": 60,
+   "rain_days": 2,
+   "crowds": 1,
+   "price": 1,
+   "note": "Grey, damp and cool"
+  },
+  {
+   "m": 7,
+   "hi_f": 67,
+   "lo_f": 59,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Grey, school holidays"
+  },
+  {
+   "m": 8,
+   "hi_f": 66,
+   "lo_f": 59,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Coolest, grey skies"
+  },
+  {
+   "m": 9,
+   "hi_f": 67,
+   "lo_f": 59,
+   "rain_days": 2,
+   "crowds": 1,
+   "price": 1,
+   "note": "Grey, mild"
+  },
+  {
+   "m": 10,
+   "hi_f": 70,
+   "lo_f": 61,
+   "rain_days": 1,
+   "crowds": 1,
+   "price": 1,
+   "note": "Clearer, shoulder"
+  },
+  {
+   "m": 11,
+   "hi_f": 73,
+   "lo_f": 63,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Warming, pleasant"
+  },
+  {
+   "m": 12,
+   "hi_f": 76,
+   "lo_f": 66,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 2,
+   "note": "Sunny, holiday season"
+  }
+ ],
+ "when_to_go": "Lima's summer (December to April) is sunny and warm, perfect for beaches and coastal views. From May to November the city sits under a grey mist called garúa, not rainy but damp and cool. Food is excellent year-round, so go in winter if you mainly want to eat and visit museums, and combine it with Cusco in the dry season (May to September).",
+ "events": [
+  {
+   "name": "Mistura Gastronomic Festival",
+   "month": 9,
+   "note": "Occurs in some years; confirm it runs before planning around it"
+  },
+  {
+   "name": "Fiestas Patrias",
+   "month": 7,
+   "note": "Jul 28-29 Independence days; busy and some closures"
+  },
+  {
+   "name": "Señor de los Milagros",
+   "month": 10,
+   "note": "Purple-clad processions through the center all month"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Pariwana Hostel Lima",
+   "area": "Cercado de Lima",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    70
+   ],
+   "known_for": "Large social hostel in a restored mansion near the historic center, with private rooms.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "ibis Lima Miraflores Larco",
+   "area": "Miraflores",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    55,
+    90
+   ],
+   "known_for": "Simple, clean chain hotel a block from Parque Kennedy and the coastline.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Casa Andina Premium Miraflores",
+   "area": "Miraflores",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    160
+   ],
+   "known_for": "Reliable Peruvian chain with good breakfast and central location.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel Antigua Miraflores",
+   "area": "Miraflores",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Small boutique hotel in a restored mansion near the park.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hotel B",
+   "area": "Barranco",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    220,
+    350
+   ],
+   "known_for": "Elegant boutique hotel in a belle epoque mansion in artsy Barranco.",
+   "good_for": [
+    "couples",
+    "luxury",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Belmond Miraflores Park",
+   "area": "Miraflores",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    400
+   ],
+   "known_for": "Ocean-view luxury hotel on the Miraflores clifftop with rooftop pool.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "JW Marriott Hotel Lima",
+   "area": "Miraflores",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    320
+   ],
+   "known_for": "Large oceanfront hotel above the Larcomar mall with city and sea views.",
+   "good_for": [
+    "luxury",
+    "families",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "United via Houston",
+   "Delta via Atlanta",
+   "LATAM via a US hub"
+  ],
+  "typical_duration_h": 10,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "priciest_months": [
+   7,
+   12,
+   1
+  ],
+  "booking_tip": "No nonstop I could confirm from Chicago or Indianapolis; most itineraries connect in Miami, Houston, Atlanta or Dallas. July to August and December-January are priciest. Jorge Chávez Airport is far from Miraflores, about 40-60 minutes by road."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Traffic is chaotic and taxis and rideshare are cheap.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 48,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Drive on the right. Aggressive driving, scant lane discipline and street theft make driving hard; leave the car for coastal trips beyond Lima only.",
+  "alternatives": "Uber, Cabify, inDrive, Metropolitano bus and tours for Pachacamac or Paracas."
+ },
+ "things_to_do": [
+  {
+   "name": "Historic Center and Plaza Mayor",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Changing of the guard around noon; the Basílica y Convento de San Francisco has catacombs."
+  },
+  {
+   "name": "Larco Museum",
+   "type": "museum",
+   "cost_usd": 14,
+   "time_h": 2,
+   "tip": "Pre-Columbian pottery in a beautiful garden, with a good cafe."
+  },
+  {
+   "name": "Miraflores malecón and Parque del Amor",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Ocean-edge path; try paragliding off the cliffs."
+  },
+  {
+   "name": "Barranco neighborhood",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Street art, bars and the Bridge of Sighs; lively at night."
+  },
+  {
+   "name": "Huaca Pucllana",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Adobe pyramid in the middle of Miraflores, great at night with dinner."
+  },
+  {
+   "name": "Ceviche cooking class and market tour",
+   "type": "food",
+   "cost_usd": 60,
+   "time_h": 4,
+   "tip": "Mercado de Surquillo market visit followed by lessons."
+  },
+  {
+   "name": "Pachacamac ruins",
+   "type": "daytrip",
+   "cost_usd": 5,
+   "time_h": 3,
+   "tip": "Pre-Inca site 40 minutes south, ideal for a half day."
+  },
+  {
+   "name": "Paracas and Huacachina day trip",
+   "type": "daytrip",
+   "cost_usd": 120,
+   "time_h": 14,
+   "tip": "Long day; better with an overnight in Paracas for the Ballestas Islands boat."
+  },
+  {
+   "name": "Museo Larco and MALI",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "MALI (Museo de Arte de Lima) covers art of Peru from ancient times."
+  },
+  {
+   "name": "Magic Water Circuit",
+   "type": "family",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Evening light and fountain show in Parque de la Reserva."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Ceviche",
+   "where": "La Mar, Canta Rana or Punto Azul",
+   "cost_usd": 14
+  },
+  {
+   "name": "Lomo saltado",
+   "where": "Local menú restaurants in Miraflores",
+   "cost_usd": 9
+  },
+  {
+   "name": "Anticuchos",
+   "where": "Street carts or Los Anticuchos de la Tía Grimanesa",
+   "cost_usd": 8
+  },
+  {
+   "name": "Pisco sour",
+   "where": "Bars in Barranco",
+   "cost_usd": 8
+  },
+  {
+   "name": "Tasting menu",
+   "where": "Central, Maido or Astrid y Gastón (book far ahead)",
+   "cost_usd": 150
+  }
+ ],
+ "getting_around": "Rideshare apps (Uber, Cabify, inDrive) are the easiest, cheap and safer than street taxis. The Metropolitano bus is useful for the center. From Jorge Chávez airport to Miraflores allow 40-60 minutes by taxi at roughly 50-80 soles ($14-22).",
+ "airport_transfer_usd": 18,
+ "safety": "Stay in Miraflores, San Isidro and Barranco; avoid unknown neighborhoods at night. Opportunistic theft (phone and bag snatching), unofficial taxis and sporadic protests are the main concerns.",
+ "traveler_digest": {
+  "loved": [
+   "World-class food at every price",
+   "Clifftop oceanfront and walkable Miraflores",
+   "Great museums and Barranco's creativity"
+  ],
+  "complaints": [
+   "Grey skies for half the year",
+   "Traffic and long transfers",
+   "Street harassment and theft concerns"
+  ],
+  "tips": [
+   "Book big restaurants weeks ahead",
+   "Use ride-hailing and avoid hailed cabs",
+   "Use it as a food stop before or after Cusco"
+  ],
+  "skip": [
+   "Rushing to see ruins in Lima if heading to Cusco",
+   "Staying in the center in lieu of Miraflores"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive, malecón walk and ceviche dinner in Miraflores.",
+  "Day 2: Historic center, San Francisco catacombs and Larco Museum.",
+  "Day 3: Cooking class and Barranco evening.",
+  "Day 4: Pachacamac half-day, Huaca Pucllana dinner.",
+  "Day 5: Free morning, depart or fly to Cusco."
+ ],
+ "slug": "lima-peru",
+ "updated": "2026-12",
+ "threads": []
+}

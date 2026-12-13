@@ -1,0 +1,445 @@
+{
+ "slug": "philadelphia-usa",
+ "updated": "2026-12",
+ "wiki_title": "Philadelphia",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 40,
+   "lo_f": 26,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 44,
+   "lo_f": 28,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 53,
+   "lo_f": 35,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Early spring"
+  },
+  {
+   "m": 4,
+   "hi_f": 65,
+   "lo_f": 45,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring blooms"
+  },
+  {
+   "m": 5,
+   "hi_f": 75,
+   "lo_f": 55,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 83,
+   "lo_f": 64,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, summer events"
+  },
+  {
+   "m": 7,
+   "hi_f": 87,
+   "lo_f": 70,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid"
+  },
+  {
+   "m": 8,
+   "hi_f": 85,
+   "lo_f": 69,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid"
+  },
+  {
+   "m": 9,
+   "hi_f": 79,
+   "lo_f": 62,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant"
+  },
+  {
+   "m": 10,
+   "hi_f": 68,
+   "lo_f": 50,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Fall, pleasant"
+  },
+  {
+   "m": 11,
+   "hi_f": 57,
+   "lo_f": 40,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool"
+  },
+  {
+   "m": 12,
+   "hi_f": 45,
+   "lo_f": 31,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, holiday lights"
+  }
+ ],
+ "when_to_go": "Spring and fall are the most comfortable. Summer is hot and humid but lively with events; winter is cold but cheap and the holiday decorations are nice.",
+ "events": [
+  {
+   "name": "Fourth of July in Philly",
+   "month": 7,
+   "note": "Big celebration at Independence Hall"
+  },
+  {
+   "name": "Philadelphia Flower Show",
+   "month": 3,
+   "note": "One of the largest flower shows"
+  },
+  {
+   "name": "Mummers Parade",
+   "month": 1,
+   "note": "New Year's Day parade"
+  },
+  {
+   "name": "Christmas Village",
+   "month": 11,
+   "note": "German-style market at City Hall"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Rittenhouse Hotel",
+   "area": "Rittenhouse Square",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    700
+   ],
+   "known_for": "Luxury hotel on Rittenhouse Square.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Logan Philadelphia",
+   "area": "Logan Square",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Hotel near museums.",
+   "good_for": [
+    "views",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Kimpton Hotel Monaco Philadelphia",
+   "area": "Old City",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Boutique hotel in Old City.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Notary Hotel",
+   "area": "Center City",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Hotel in a former City Hall annex.",
+   "good_for": [
+    "foodies",
+    "couples"
+   ]
+  },
+  {
+   "name": "Aloft Philadelphia Downtown",
+   "area": "Center City",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    280
+   ],
+   "known_for": "Modern hotel near Reading Terminal.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Penn's View Hotel",
+   "area": "Old City",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    140,
+    250
+   ],
+   "known_for": "Small hotel near the waterfront.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hostelling International Philadelphia",
+   "area": "Center City",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    40,
+    120
+   ],
+   "known_for": "Hostel with private rooms.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Holiday Inn Express Midtown",
+   "area": "Center City",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Basic rooms near Convention Center.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American",
+    "United"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "American"
+   ]
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "United via Newark",
+   "JetBlue via Boston"
+  ],
+  "typical_duration_h": 2.5,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   10
+  ],
+  "booking_tip": "American is the hub; Frontier and Spirit may have cheaper deals. IND nonstops may vary."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Center City and Old City are walkable and SEPTA runs to most sights.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 65,
+   "suv": 90,
+   "minivan": 120
+  },
+  "notes": "Parking in Center City is $30-50 a night; street signs confusing. Driving is aggressive.",
+  "alternatives": "SEPTA trains and buses, rideshare, Amtrak to NYC and Washington."
+ },
+ "things_to_do": [
+  {
+   "name": "Independence Hall",
+   "type": "sight",
+   "cost_usd": 1,
+   "time_h": 1,
+   "tip": "Free timed tickets required (small online fee)."
+  },
+  {
+   "name": "Liberty Bell Center",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Short and free."
+  },
+  {
+   "name": "Philadelphia Museum of Art",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Run up the Rocky Steps; free first Friday."
+  },
+  {
+   "name": "Reading Terminal Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Eat Amish pretzels and roast pork."
+  },
+  {
+   "name": "Eastern State Penitentiary",
+   "type": "museum",
+   "cost_usd": 18,
+   "time_h": 2,
+   "tip": "Atmospheric historic prison."
+  },
+  {
+   "name": "Barnes Foundation",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Impressionist and modern art collection."
+  },
+  {
+   "name": "Mural Arts tour",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "See many murals."
+  },
+  {
+   "name": "Franklin Institute",
+   "type": "family",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Interactive science museum."
+  },
+  {
+   "name": "Rittenhouse Square and South Street",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Shops and cafes."
+  },
+  {
+   "name": "Fairmount Park and Boathouse Row",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Run or bike along the Schuylkill River."
+  },
+  {
+   "name": "Valley Forge National Historical Park",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Hiking and history 45 minutes away."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Cheesesteak",
+   "where": "Pat's or Geno's or Dalessandro's",
+   "cost_usd": 12
+  },
+  {
+   "name": "Soft pretzels",
+   "where": "Reading Terminal Market",
+   "cost_usd": 3
+  },
+  {
+   "name": "Roast pork sandwich",
+   "where": "DiNic's at Reading Terminal Market",
+   "cost_usd": 12
+  },
+  {
+   "name": "Water ice",
+   "where": "Rita's or John's Water Ice",
+   "cost_usd": 5
+  },
+  {
+   "name": "Hoagie",
+   "where": "Primo Hoagies",
+   "cost_usd": 10
+  },
+  {
+   "name": "Italian",
+   "where": "Marc Vetri restaurants",
+   "cost_usd": 40
+  }
+ ],
+ "getting_around": "From PHL, the SEPTA Airport Line to Center City costs about $6.50 and takes 25 minutes; rideshare is about $30-45. Center City is walkable; SEPTA covers further.",
+ "airport_transfer_usd": 30,
+ "safety": "Philadelphia has areas with higher crime away from tourist zones; stay in Center City, Old City and Rittenhouse at night. Watch for pickpockets at crowded markets.",
+ "traveler_digest": {
+  "loved": [
+   "Rich history and food",
+   "Walkable center",
+   "Cheaper than NYC or Boston"
+  ],
+  "complaints": [
+   "Gritty areas",
+   "Humid summers",
+   "Spotty street cleanliness"
+  ],
+  "tips": [
+   "Reserve Independence Hall tickets",
+   "Eat at Reading Terminal Market",
+   "Take the train to NYC for a day trip"
+  ],
+  "skip": [
+   "Cheesesteak tourist lines",
+   "Driving downtown",
+   "Winter if you dislike cold"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Independence Hall, Liberty Bell, Old City, dinner",
+  "Day 2: Museum of Art, Barnes, Rittenhouse",
+  "Day 3: Reading Terminal, Eastern State, South Street",
+  "Day 4: Valley Forge or Amtrak to NYC"
+ ]
+}

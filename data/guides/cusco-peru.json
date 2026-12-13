@@ -1,0 +1,411 @@
+{
+ "wiki_title": "Cusco",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 66,
+   "lo_f": 43,
+   "rain_days": 21,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy season, quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 66,
+   "lo_f": 43,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wettest, Inca Trail closed"
+  },
+  {
+   "m": 3,
+   "hi_f": 66,
+   "lo_f": 42,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Still wet, greener"
+  },
+  {
+   "m": 4,
+   "hi_f": 67,
+   "lo_f": 40,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Drying; Easter crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 67,
+   "lo_f": 37,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, cold nights"
+  },
+  {
+   "m": 6,
+   "hi_f": 66,
+   "lo_f": 35,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and very busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 66,
+   "lo_f": 34,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak season, cold nights"
+  },
+  {
+   "m": 8,
+   "hi_f": 67,
+   "lo_f": 37,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, peak crowds"
+  },
+  {
+   "m": 9,
+   "hi_f": 68,
+   "lo_f": 40,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warming, still dry"
+  },
+  {
+   "m": 10,
+   "hi_f": 69,
+   "lo_f": 42,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Showers start"
+  },
+  {
+   "m": 11,
+   "hi_f": 69,
+   "lo_f": 42,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, low prices"
+  },
+  {
+   "m": 12,
+   "hi_f": 67,
+   "lo_f": 43,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy, Christmas bump"
+  }
+ ],
+ "when_to_go": "May to September is the dry season, with sunny days and cold nights, and is the best time for trekking and clear Machu Picchu views, but also the busiest and priciest. November to March is wet, greener and cheaper; the Inca Trail closes in February for maintenance. April and October are good compromise months.",
+ "events": [
+  {
+   "name": "Inti Raymi",
+   "month": 6,
+   "note": "June 24 Sun festival at Sacsayhuamán; book far ahead"
+  },
+  {
+   "name": "Semana Santa (Lord of the Earthquakes procession)",
+   "month": 4,
+   "note": "Holy Monday procession through the center"
+  },
+  {
+   "name": "Corpus Christi",
+   "month": 6,
+   "note": "Cusco's saints parade; date varies"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Pariwana Hostel Cusco",
+   "area": "Historic Center",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    65
+   ],
+   "known_for": "Social hostel in the center with private rooms.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Casa Andina Standard Cusco Koricancha",
+   "area": "Historic Center",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    100
+   ],
+   "known_for": "Mid-range chain with reliable service and breakfast, steps from Koricancha.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Casa Andina Premium Cusco",
+   "area": "Historic Center",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Colonial-style hotel on a quiet courtyard with oxygen in rooms.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Wyndham Costa del Sol Cusco",
+   "area": "Historic Center",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Large hotel with an in-house restaurant and a decent breakfast.",
+   "good_for": [
+    "business",
+    "families"
+   ]
+  },
+  {
+   "name": "Belmond Hotel Monasterio",
+   "area": "Historic Center",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    650
+   ],
+   "known_for": "A 16th century seminary turned luxury hotel, with oxygen-enriched rooms.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Palacio del Inka, a Luxury Collection Hotel",
+   "area": "Historic Center",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    250,
+    400
+   ],
+   "known_for": "Elegant hotel in a 16th century mansion with courtyard bar.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "JW Marriott El Convento Cusco",
+   "area": "Historic Center",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    250,
+    400
+   ],
+   "known_for": "Large upscale hotel built around a restored convent.",
+   "good_for": [
+    "luxury",
+    "families"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "LATAM via Lima",
+   "American via Miami then Lima",
+   "United via Houston then Lima",
+   "Avianca via Bogotá and Lima"
+  ],
+  "typical_duration_h": 14,
+  "cheapest_months": [
+   2,
+   3,
+   4,
+   10,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "No nonstop I could confirm from Chicago or Indianapolis; you fly to Lima (LIM) then take a 1 hour 20 minute flight to Cusco on LATAM, Sky or JetSMART. Book Lima to Cusco early in July-August, and fly to Cusco in the morning before clouds close the airport."
+ },
+ "car": {
+  "needed": "no",
+  "why": "The center is pedestrian-heavy and tours cover the Sacred Valley.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 120
+  },
+  "notes": "Drive on the right. Mountain roads, altitude and aggressive driving; parking difficult. Machu Picchu cannot be reached by car; you need the train or hiking.",
+  "alternatives": "Taxis, PeruRail or Inca Rail to Aguas Calientes, colectivos and tours for the Sacred Valley."
+ },
+ "things_to_do": [
+  {
+   "name": "Machu Picchu",
+   "type": "daytrip",
+   "cost_usd": 120,
+   "time_h": 10,
+   "tip": "Book entry tickets and trains months ahead in dry season; the site uses timed circuits."
+  },
+  {
+   "name": "Sacred Valley (Pisac, Ollantaytambo)",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 9,
+   "tip": "Tours cost less than hiring a driver, or go by colectivo."
+  },
+  {
+   "name": "Sacsayhuamán",
+   "type": "sight",
+   "cost_usd": 50,
+   "time_h": 2,
+   "tip": "Covered by Boleto Turístico; walk up from the Plaza de Armas if acclimatized."
+  },
+  {
+   "name": "Rainbow Mountain",
+   "type": "outdoors",
+   "cost_usd": 40,
+   "time_h": 12,
+   "tip": "Very early start and high altitude; the Palccoyo alternative is easier."
+  },
+  {
+   "name": "San Pedro Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Fruit juices, cheese and local snacks; watch pockets."
+  },
+  {
+   "name": "Qorikancha and Plaza de Armas",
+   "type": "sight",
+   "cost_usd": 9,
+   "time_h": 2,
+   "tip": "The Inca Sun Temple topped by a convent."
+  },
+  {
+   "name": "San Blas neighborhood",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Artsy, steep streets with craft shops and cafes."
+  },
+  {
+   "name": "Maras salt mines and Moray",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 5,
+   "tip": "Often combined with a Sacred Valley tour."
+  },
+  {
+   "name": "Cusco chocolate museum workshop",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Bean-to-bar class and tasting."
+  },
+  {
+   "name": "Cuy and alpaca dinner with folk show",
+   "type": "show",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Touristy but fun; pick a smaller restaurant."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Alpaca steak and quinoa",
+   "where": "Cicciolina or Chicha",
+   "cost_usd": 25
+  },
+  {
+   "name": "Cuy (guinea pig)",
+   "where": "Pachapapa or Quinta Eulalia",
+   "cost_usd": 25
+  },
+  {
+   "name": "Mate de coca",
+   "where": "Every cafe, often free",
+   "cost_usd": 2
+  },
+  {
+   "name": "Caldo de gallina",
+   "where": "San Pedro Market",
+   "cost_usd": 3
+  },
+  {
+   "name": "Fresh juices",
+   "where": "San Pedro Market",
+   "cost_usd": 2
+  }
+ ],
+ "getting_around": "The historic center is walkable but steep; taxis are cheap and best arranged through your hotel or apps like InDrive. Airport to the Plaza de Armas is about 10-15 minutes by taxi for roughly 15-20 soles.",
+ "airport_transfer_usd": 6,
+ "safety": "Cusco is generally safe but has pickpocketing and unlicensed taxis. The biggest risk is altitude sickness at 11,150 ft: rest on arrival, drink water, limit alcohol and ask a doctor about acetazolamide. Trekking requires registered operators.",
+ "traveler_digest": {
+  "loved": [
+   "Machu Picchu is as impressive as hyped",
+   "Beautiful Inca and colonial stonework in the city",
+   "Warm hospitality and inexpensive services"
+  ],
+  "complaints": [
+   "Altitude headaches and sleeplessness",
+   "Tour and ticket logistics are confusing",
+   "Machu Picchu crowds and costs add up"
+  ],
+  "tips": [
+   "Spend 2 days in Cusco or the Sacred Valley before heading higher",
+   "Buy Machu Picchu tickets as soon as you know your dates",
+   "Pack layers for cold nights"
+  ],
+  "skip": [
+   "Hiking Rainbow Mountain on day one",
+   "Last-minute Machu Picchu booking in high season"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive, rest, slow walk around the Plaza de Armas and coca tea.",
+  "Day 2: San Blas, Qorikancha and San Pedro Market, easy dinner.",
+  "Day 3: Sacred Valley: Pisac market, Ollantaytambo, overnight there.",
+  "Day 4: Train to Machu Picchu, guided visit, return to Cusco or stay in Aguas Calientes.",
+  "Day 5: Maras and Moray or Sacsayhuamán, depart."
+ ],
+ "slug": "cusco-peru",
+ "updated": "2026-12",
+ "threads": []
+}

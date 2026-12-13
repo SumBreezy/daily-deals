@@ -1,0 +1,412 @@
+{
+ "slug": "hong-kong",
+ "updated": "2026-12",
+ "wiki_title": "Hong Kong",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 66,
+   "lo_f": 58,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, dry; Chinese New Year soon"
+  },
+  {
+   "m": 2,
+   "hi_f": 66,
+   "lo_f": 58,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Chinese New Year rush"
+  },
+  {
+   "m": 3,
+   "hi_f": 70,
+   "lo_f": 63,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warming; Art Basel nearby"
+  },
+  {
+   "m": 4,
+   "hi_f": 77,
+   "lo_f": 69,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and humid; spring fog"
+  },
+  {
+   "m": 5,
+   "hi_f": 83,
+   "lo_f": 75,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, wet; Golden Week"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 79,
+   "rain_days": 20,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, rainy; low season"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 80,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, thunderstorms"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 80,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, typhoons"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 79,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, typhoon risk"
+  },
+  {
+   "m": 10,
+   "hi_f": 83,
+   "lo_f": 75,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Best weather; Golden Week early"
+  },
+  {
+   "m": 11,
+   "hi_f": 76,
+   "lo_f": 67,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, dry, great views"
+  },
+  {
+   "m": 12,
+   "hi_f": 69,
+   "lo_f": 60,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool, dry; Christmas lights, NYE"
+  }
+ ],
+ "when_to_go": "October to December is the best: dry, sunny and mild. March to May is humid with fog, and June to September is hot, wet and typhoon-prone. January and February are cool, with Chinese New Year bringing parades and higher prices.",
+ "events": [
+  {
+   "name": "Chinese New Year",
+   "month": 2,
+   "note": "Parade, fireworks, and a Lunar New Year fair"
+  },
+  {
+   "name": "Hong Kong Rugby Sevens",
+   "month": 4,
+   "note": "Big stadium party, dates vary"
+  },
+  {
+   "name": "Mid-Autumn Festival",
+   "month": 9,
+   "note": "Lantern displays in Victoria Park"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Salisbury YMCA",
+   "area": "Tsim Sha Tsui",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Located next to The Peninsula with harbour views from some rooms.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "ibis Hong Kong Central & Sheung Wan",
+   "area": "Sheung Wan",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Basic, central hotel near the Mid-Levels escalator.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Dorsett Mongkok",
+   "area": "Mong Kok",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    200
+   ],
+   "known_for": "Convenient location near MTR and Ladies' Market.",
+   "good_for": [
+    "value",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Hotel Icon",
+   "area": "Tsim Sha Tsui East",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    160,
+    270
+   ],
+   "known_for": "Design-led university hotel with a rooftop pool.",
+   "good_for": [
+    "pool",
+    "views"
+   ]
+  },
+  {
+   "name": "The Peninsula Hong Kong",
+   "area": "Tsim Sha Tsui",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    600,
+    950
+   ],
+   "known_for": "Grand 1928 hotel known for its Rolls-Royce fleet and harbour views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Mandarin Oriental Hong Kong",
+   "area": "Central",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    650,
+    1050
+   ],
+   "known_for": "Flagship luxury hotel in Central.",
+   "good_for": [
+    "luxury",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Rosewood Hong Kong",
+   "area": "Tsim Sha Tsui",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    650,
+    1050
+   ],
+   "known_for": "Modern luxury with harbour views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Cathay Pacific"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via San Francisco or Tokyo",
+   "Delta via Seattle",
+   "Japan Airlines via Tokyo"
+  ],
+  "typical_duration_h": 16,
+  "cheapest_months": [
+   5,
+   6,
+   9
+  ],
+  "priciest_months": [
+   1,
+   2,
+   10,
+   12
+  ],
+  "booking_tip": "Cathay Pacific flies Chicago to Hong Kong nonstop (confirm for your dates). Book 3+ months ahead."
+ },
+ "car": {
+  "needed": "no",
+  "why": "MTR, trams and buses cover everything; driving is not recommended.",
+  "per_day_usd": {
+   "economy": 90,
+   "midsize": 110,
+   "suv": 150,
+   "minivan": 200
+  },
+  "notes": "Drive on the left; a rental car requires an IDP. Parking is expensive and traffic dense.",
+  "alternatives": "MTR, Octopus card, Star Ferry, tram, taxis, and the Airport Express."
+ },
+ "things_to_do": [
+  {
+   "name": "Victoria Peak and the Peak Tram",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 2.5,
+   "tip": "Go on a clear evening; line is long midday."
+  },
+  {
+   "name": "Star Ferry",
+   "type": "sight",
+   "cost_usd": 1,
+   "time_h": 0.5,
+   "tip": "Cheap harbour crossing between Central and TST."
+  },
+  {
+   "name": "Symphony of Lights",
+   "type": "show",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Nightly light show at 8 pm along the harbour."
+  },
+  {
+   "name": "Tian Tan Buddha and Ngong Ping 360",
+   "type": "sight",
+   "cost_usd": 30,
+   "time_h": 5,
+   "tip": "Cable car may close in windy weather."
+  },
+  {
+   "name": "Temple Street Night Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Street food and fortune tellers."
+  },
+  {
+   "name": "Dim sum at Tim Ho Wan or Lin Heung",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Go in the morning."
+  },
+  {
+   "name": "Lantau and Lamma hikes",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 5,
+   "tip": "Ferry to Lamma Island for seafood."
+  },
+  {
+   "name": "Man Mo Temple and Hollywood Road",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Antique shops nearby."
+  },
+  {
+   "name": "Hong Kong Museum of History",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Great overview of local history."
+  },
+  {
+   "name": "Macau day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 10,
+   "tip": "Ferry from Hong Kong; passport required."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Dim sum",
+   "where": "Tim Ho Wan, Tim's Kitchen or classic dim sum halls",
+   "cost_usd": 15
+  },
+  {
+   "name": "Roast goose or char siu",
+   "where": "Yat Lok",
+   "cost_usd": 12
+  },
+  {
+   "name": "Egg waffles",
+   "where": "Street vendors in Mong Kok",
+   "cost_usd": 3
+  },
+  {
+   "name": "Wonton noodles",
+   "where": "Mak's Noodle",
+   "cost_usd": 7
+  },
+  {
+   "name": "Milk tea and pineapple bun",
+   "where": "Kam Wah Cafe",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "From Hong Kong International Airport, the Airport Express train takes 24 minutes to Central for about $14. Buses and taxis are cheaper options ($40+ for a taxi). Get an Octopus card for the MTR and trams.",
+ "airport_transfer_usd": 15,
+ "safety": "Very safe and orderly. Watch for pickpockets in crowded markets and the occasional 'friendship bracelet' tout. Heat, typhoon signals and hiking trail hazards in summer are the main issues.",
+ "traveler_digest": {
+  "loved": [
+   "Food at every price",
+   "Skyline and harbour",
+   "Easy transport",
+   "Great hiking"
+  ],
+  "complaints": [
+   "Hotel prices",
+   "Humidity",
+   "Crowds at the Peak",
+   "Small rooms"
+  ],
+  "tips": [
+   "Buy an Octopus card",
+   "Visit the Peak on a clear evening",
+   "Use the Star Ferry",
+   "Try Lamma or Lantau for a break"
+  ],
+  "skip": [
+   "The Peak Tram queue midday",
+   "Shopping on Nathan Road if you do not need it"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Peak Tram, Central, Star Ferry, Symphony of Lights.",
+  "Day 2: Tian Tan Buddha, Lantau.",
+  "Day 3: Temple Street, Mong Kok, dim sum.",
+  "Day 4: Lamma Island hike or Macau."
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "slug": "barcelona-spain",
+ "wiki_title": "Barcelona",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 56,
+   "lo_f": 43,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, quiet, cheapest"
+  },
+  {
+   "m": 2,
+   "hi_f": 57,
+   "lo_f": 44,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet, mild, carnival late"
+  },
+  {
+   "m": 3,
+   "hi_f": 61,
+   "lo_f": 47,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warming up, spring fair"
+  },
+  {
+   "m": 4,
+   "hi_f": 65,
+   "lo_f": 51,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring and Easter crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 71,
+   "lo_f": 57,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "La Merce not yet; lovely"
+  },
+  {
+   "m": 6,
+   "hi_f": 78,
+   "lo_f": 64,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, beaches busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 83,
+   "lo_f": 68,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid, packed"
+  },
+  {
+   "m": 8,
+   "hi_f": 83,
+   "lo_f": 69,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak crowds and prices"
+  },
+  {
+   "m": 9,
+   "hi_f": 77,
+   "lo_f": 64,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "La Merce festival, warm sea"
+  },
+  {
+   "m": 10,
+   "hi_f": 70,
+   "lo_f": 58,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, good value"
+  },
+  {
+   "m": 11,
+   "hi_f": 62,
+   "lo_f": 50,
+   "rain_days": 6,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, quiet, cheaper"
+  },
+  {
+   "m": 12,
+   "hi_f": 57,
+   "lo_f": 45,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Christmas markets, mild"
+  }
+ ],
+ "when_to_go": "May-June and September-October have warm weather and open beaches without August crowds. Winter is mild and cheap but gray. Avoid August if you dislike heat and crowds.",
+ "events": [
+  {
+   "name": "La Merce festival",
+   "month": 9,
+   "note": "Parades, castells and fireworks"
+  },
+  {
+   "name": "Sant Joan (June 23-24)",
+   "month": 6,
+   "note": "Beach bonfires and fireworks"
+  },
+  {
+   "name": "Sonar festival",
+   "month": 6,
+   "note": "Electronic music; hotels spike"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Generator Barcelona",
+   "area": "Gracia",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    40,
+    140
+   ],
+   "known_for": "Design hostel with private rooms and a rooftop terrace.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hostal Girona",
+   "area": "Eixample",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    80,
+    140
+   ],
+   "known_for": "Simple, well-reviewed hostal in an Eixample modernist building.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Jazz",
+   "area": "Eixample",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Rooftop-pool hotel near Placa Catalunya.",
+   "good_for": [
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Constanza",
+   "area": "Eixample",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Small design hotel in the Eixample, good for walking to Casa Batllo.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Arts Barcelona",
+   "area": "Port Olimpic",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    700
+   ],
+   "known_for": "Landmark seafront tower with pool, spa and beach access.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Mandarin Oriental Barcelona",
+   "area": "Passeig de Gracia",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    600,
+    1100
+   ],
+   "known_for": "Luxury hotel on Passeig de Gracia with a rooftop terrace.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American Airlines",
+    "United Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via JFK/Atlanta",
+   "United via Newark",
+   "Iberia via Madrid",
+   "Air France or KLM via Paris/Amsterdam"
+  ],
+  "typical_duration_h": 10,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "Nonstops from O'Hare are generally seasonal (spring to fall); confirm for your dates. In winter expect a connection."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Barcelona is compact with excellent transit; driving and parking are costly and stressful.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 50,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Drive on the right. The center has low-emission zones and expensive garages; break-ins to rental cars are common. Rent only for day trips (Montserrat, Costa Brava) if needed.",
+  "alternatives": "Metro, buses, Rodalies trains to Montserrat and Girona, and bicycle."
+ },
+ "things_to_do": [
+  {
+   "name": "Sagrada Familia",
+   "type": "sight",
+   "cost_usd": 35,
+   "time_h": 2,
+   "tip": "Book timed tickets weeks ahead; tower access costs extra."
+  },
+  {
+   "name": "Park Guell",
+   "type": "sight",
+   "cost_usd": 13,
+   "time_h": 2,
+   "tip": "Monumental zone ticket required; go at opening."
+  },
+  {
+   "name": "Casa Batllo or La Pedrera",
+   "type": "sight",
+   "cost_usd": 40,
+   "time_h": 1.5,
+   "tip": "Choose one; both are pricey."
+  },
+  {
+   "name": "Gothic Quarter and El Born walk",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Do it early before crowds; watch for pickpockets."
+  },
+  {
+   "name": "La Boqueria and Santa Caterina market",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "La Boqueria is touristy; Santa Caterina is better for lunch."
+  },
+  {
+   "name": "Bunkers del Carmel sunset",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Bring a drink; crowded but spectacular."
+  },
+  {
+   "name": "Montserrat day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 6,
+   "tip": "R5 train plus rack railway from Placa Espanya."
+  },
+  {
+   "name": "Picasso Museum",
+   "type": "museum",
+   "cost_usd": 14,
+   "time_h": 1.5,
+   "tip": "Book online; free Thursday evenings and first Sundays."
+  },
+  {
+   "name": "Barceloneta and Bogatell beaches",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Bogatell is calmer than Barceloneta."
+  },
+  {
+   "name": "Tapas crawl in Poble-sec or El Born",
+   "type": "food",
+   "cost_usd": 35,
+   "time_h": 2.5,
+   "tip": "Carrer Blai is a pintxos street."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Pa amb tomaquet and jamon",
+   "where": "Any tapas bar",
+   "cost_usd": 8
+  },
+  {
+   "name": "Paella or fideua",
+   "where": "Barceloneta (avoid tourist traps)",
+   "cost_usd": 25
+  },
+  {
+   "name": "Patatas bravas",
+   "where": "Bar Tomas or local bars",
+   "cost_usd": 6
+  },
+  {
+   "name": "Crema catalana",
+   "where": "Cafes and bakeries",
+   "cost_usd": 5
+  },
+  {
+   "name": "Vermut",
+   "where": "Bodegas in Poble-sec",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "Use the T-casual metro/bus card (10 trips). From El Prat airport the Aerobus runs to Placa Catalunya in about 35 minutes for around 7 EUR; the R2 Nord train and metro L9 Sud also serve the city, and a taxi costs roughly 35-40 EUR.",
+ "airport_transfer_usd": 40,
+ "safety": "Barcelona has some of Europe's worst pickpocketing, especially on Las Ramblas, the metro and Barceloneta. Use a zipped bag, keep phones out of back pockets, and watch for distraction scams.",
+ "traveler_digest": {
+  "loved": [
+   "Gaudi architecture, beaches and food in one city",
+   "Great walkability and metro",
+   "Lively tapas and nightlife"
+  ],
+  "complaints": [
+   "Crowds and pickpockets",
+   "Rising tourist tax and prices",
+   "Overtouristed Sagrada Familia and Park Guell lines"
+  ],
+  "tips": [
+   "Book Sagrada Familia and Park Guell early",
+   "Stay in Eixample or Gracia",
+   "Eat away from Las Ramblas"
+  ],
+  "skip": [
+   "Skip paella on Las Ramblas",
+   "Do not leave valuables at the beach"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Gothic Quarter, El Born, Picasso Museum, tapas",
+  "Day 2: Sagrada Familia, Passeig de Gracia, Bunkers sunset",
+  "Day 3: Park Guell, Gracia, beach evening",
+  "Day 4: Montserrat day trip"
+ ],
+ "updated": "2026-12"
+}

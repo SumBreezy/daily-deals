@@ -1,0 +1,445 @@
+{
+ "slug": "nassau-bahamas",
+ "updated": "2026-12",
+ "wiki_title": "Nassau",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 77,
+   "lo_f": 64,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cooler, sunny, high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 78,
+   "lo_f": 65,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, pleasant, peak prices"
+  },
+  {
+   "m": 3,
+   "hi_f": 80,
+   "lo_f": 67,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break; busy and warm"
+  },
+  {
+   "m": 4,
+   "hi_f": 82,
+   "lo_f": 69,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, Easter crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 86,
+   "lo_f": 73,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid; shoulder deals"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Summer heat; hurricane season starts"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, showers; family travel"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 78,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hottest, storm risk rising"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 85,
+   "lo_f": 74,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Storm risk; some closures"
+  },
+  {
+   "m": 11,
+   "hi_f": 81,
+   "lo_f": 69,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooler, drier; deals"
+  },
+  {
+   "m": 12,
+   "hi_f": 78,
+   "lo_f": 66,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Junkanoo and holiday peak"
+  }
+ ],
+ "when_to_go": "December to April is dry, warm and the best weather, but also the priciest, and cruise ships pack downtown. May and November are good-value shoulder months. The Bahamas lies in the hurricane belt, so September and October are risky even though they are cheapest. Winter evenings can feel cool and the sea is brisk in January.",
+ "events": [
+  {
+   "name": "Junkanoo",
+   "month": 12,
+   "note": "Dec 26 and Jan 1 street parades with costumes and music"
+  },
+  {
+   "name": "Bahamas Independence Day",
+   "month": 7,
+   "note": "July 10 celebrations and fireworks"
+  },
+  {
+   "name": "Emancipation Day",
+   "month": 8,
+   "note": "First Monday of August; regattas and family events"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Orange Hill Beach Inn",
+   "area": "West Bay Street",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    220
+   ],
+   "known_for": "Small family-run beachfront inn west of Cable Beach with a pool and garden, far from the cruise crowds.",
+   "good_for": [
+    "value",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Comfort Suites Paradise Island",
+   "area": "Paradise Island",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    260
+   ],
+   "known_for": "Value option on Paradise Island with free access to nearby beaches and pools.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "British Colonial Hilton Nassau",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Historic downtown waterfront hotel steps from the cruise port and Bay Street.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "Melia Nassau Beach",
+   "area": "Cable Beach",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Large all-inclusive on Cable Beach with beach, pools and kids' facilities.",
+   "good_for": [
+    "beach",
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Warwick Paradise Island Bahamas",
+   "area": "Paradise Island",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Beachfront resort on Paradise Island with pool and good value for the area.",
+   "good_for": [
+    "beach",
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "Atlantis Paradise Island",
+   "area": "Paradise Island",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    800
+   ],
+   "known_for": "Mega-resort with waterslides, lagoon, casino and marina; the entry-level rooms get pricey.",
+   "good_for": [
+    "families",
+    "pool",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Grand Hyatt Baha Mar",
+   "area": "Cable Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    380,
+    750
+   ],
+   "known_for": "Massive upscale resort with beach, casino and many restaurants.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Graycliff Hotel",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Boutique colonial hotel and restaurant in downtown Nassau with wine cellar and cigar rolling.",
+   "good_for": [
+    "couples",
+    "foodies",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American Airlines",
+    "United Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Charlotte",
+   "Delta via Atlanta",
+   "JetBlue via Fort Lauderdale",
+   "Southwest via Orlando"
+  ],
+  "typical_duration_h": 4,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "Nonstops from ORD are seasonal (more in winter) and change often, so check Google Flights. IND and MDW usually connect. US preclearance on arrival at Nassau for the trip home, so add time at the airport."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Most guests stay on Paradise Island, Cable Beach or downtown; taxis and shuttles cover the short distances.",
+  "per_day_usd": {
+   "economy": 65,
+   "midsize": 80,
+   "suv": 110,
+   "minivan": 140
+  },
+  "notes": "Drive on the left, but many cars are left-hand-drive imports, so visibility can be tricky. Roads are narrow and traffic is heavy downtown. Rentals are costly and limited; taxis have fixed rates.",
+  "alternatives": "Fixed-rate taxis, jitney buses (cheap), water taxis between downtown and Paradise Island, and tour operators."
+ },
+ "things_to_do": [
+  {
+   "name": "Atlantis Aquaventure water park and Aquarium",
+   "type": "family",
+   "cost_usd": 120,
+   "time_h": 6,
+   "tip": "Day passes are pricey for non-guests; check which attractions are included."
+  },
+  {
+   "name": "Exumas day trip with swimming pigs",
+   "type": "tour",
+   "cost_usd": 300,
+   "time_h": 9,
+   "tip": "Fly or speedboat to Big Major Cay; book a small-group operator and check what is included."
+  },
+  {
+   "name": "Cable Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Long beach with watersports and resorts, quieter than Paradise Island."
+  },
+  {
+   "name": "Arawak Cay fish fry",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Casual shacks serving conch salad, cracked conch and Kalik beer; busiest on weekends."
+  },
+  {
+   "name": "Snorkel Rose Island",
+   "type": "tour",
+   "cost_usd": 110,
+   "time_h": 4,
+   "tip": "Half-day boat trips to sandbars and reef."
+  },
+  {
+   "name": "Queen's Staircase and Fort Fincastle",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Hand-carved limestone steps and a small fort with harbour views."
+  },
+  {
+   "name": "Pirates of Nassau Museum",
+   "type": "museum",
+   "cost_usd": 14,
+   "time_h": 1,
+   "tip": "Small museum on piracy history near the cruise port."
+  },
+  {
+   "name": "Straw Market and Bay Street shopping",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Bargain on crafts; expect vendors to haggle."
+  },
+  {
+   "name": "Blue Lagoon Island",
+   "type": "family",
+   "cost_usd": 100,
+   "time_h": 5,
+   "tip": "Beach day with dolphin encounters and kayaking; check animal-welfare concerns."
+  },
+  {
+   "name": "Junkanoo Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Beach near the cruise port with rental chairs and bars; crowded on cruise days."
+  },
+  {
+   "name": "Compass Point and Gambier area",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Colourful beach resort area and sunset drinks on the west side."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Conch salad and cracked conch",
+   "where": "Arawak Cay fish fry (Oh Andros, Twin Brothers)",
+   "cost_usd": 14
+  },
+  {
+   "name": "Fish Fry fried snapper",
+   "where": "Arawak Cay",
+   "cost_usd": 18
+  },
+  {
+   "name": "Johnny cake and boiled fish breakfast",
+   "where": "Local diners",
+   "cost_usd": 9
+  },
+  {
+   "name": "Rum cake",
+   "where": "Bakeries and Bay Street shops",
+   "cost_usd": 8
+  },
+  {
+   "name": "Rum punch and Kalik beer",
+   "where": "Beach bars",
+   "cost_usd": 8
+  },
+  {
+   "name": "Colonial fine dining",
+   "where": "Graycliff Restaurant",
+   "cost_usd": 90
+  }
+ ],
+ "getting_around": "Taxis are metered by zone and fixed-rate: from Lynden Pindling Airport to Cable Beach is about $20, to downtown $25-30 and to Paradise Island about $30-35. Water taxis connect downtown and Paradise Island, and jitney buses are cheap but confusing. Plan to use taxis or tours for most trips.",
+ "airport_transfer_usd": 30,
+ "safety": "Tourist areas are generally safe but Nassau has serious crime in some neighbourhoods, so stick to resorts, downtown by day, and taxis at night. Beware of aggressive vendors and unlicensed jet-ski operators near cruise ports, and don't walk alone on isolated beaches.",
+ "traveler_digest": {
+  "loved": [
+   "Beautiful water and beaches a short flight from Chicago",
+   "Atlantis is a big draw for families",
+   "Day trips to the Exumas",
+   "Fish fry and local food"
+  ],
+  "complaints": [
+   "Everything is expensive, from food to taxis",
+   "Cruise ship crowds in downtown",
+   "Some beaches and areas feel run-down",
+   "Persistent vendors and hustlers"
+  ],
+  "tips": [
+   "Book Exumas and Atlantis passes ahead",
+   "Stay at Cable Beach or Paradise Island for beaches",
+   "Carry small bills for tips",
+   "Consider day trips to Eleuthera or Exuma for quieter beaches"
+  ],
+  "skip": [
+   "Skip walking alone at night in downtown",
+   "Skip overpriced cruise-port shops"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Cable Beach or Paradise Island, sunset dinner",
+  "Day 2: Downtown: Queen's Staircase, Fort Fincastle, Straw Market, Graycliff lunch",
+  "Day 3: Exumas swimming-pig day trip",
+  "Day 4: Atlantis day pass or Rose Island snorkel, evening at Arawak Cay fish fry"
+ ]
+}

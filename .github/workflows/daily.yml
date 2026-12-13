@@ -31,6 +31,15 @@ jobs:
           TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
         run: python scripts/build_deals.py
 
+      - name: Build planner index
+        run: python scripts/build_planner_index.py
+
+      - name: Build cached fares (only with a Travelpayouts token)
+        env:
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+        continue-on-error: true
+        run: python scripts/build_fares.py
+
       - name: Commit data if changed
         run: |
           git config user.name "github-actions[bot]"

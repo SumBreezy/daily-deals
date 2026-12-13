@@ -1,0 +1,393 @@
+{
+ "slug": "gran-canaria-spain",
+ "wiki_title": "Gran Canaria",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 70,
+   "lo_f": 61,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak winter-sun season"
+  },
+  {
+   "m": 2,
+   "hi_f": 70,
+   "lo_f": 60,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak winter sun, Carnival"
+  },
+  {
+   "m": 3,
+   "hi_f": 72,
+   "lo_f": 62,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, Easter bump"
+  },
+  {
+   "m": 4,
+   "hi_f": 72,
+   "lo_f": 63,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easter, great weather"
+  },
+  {
+   "m": 5,
+   "hi_f": 74,
+   "lo_f": 65,
+   "rain_days": 1,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet, sunny, good value"
+  },
+  {
+   "m": 6,
+   "hi_f": 77,
+   "lo_f": 68,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 1,
+   "note": "Dry, sunny, calmer"
+  },
+  {
+   "m": 7,
+   "hi_f": 79,
+   "lo_f": 70,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 2,
+   "note": "Summer holiday crowds"
+  },
+  {
+   "m": 8,
+   "hi_f": 81,
+   "lo_f": 72,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spanish holiday peak"
+  },
+  {
+   "m": 9,
+   "hi_f": 81,
+   "lo_f": 72,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm sea, easing"
+  },
+  {
+   "m": 10,
+   "hi_f": 79,
+   "lo_f": 70,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, fairly quiet"
+  },
+  {
+   "m": 11,
+   "hi_f": 75,
+   "lo_f": 66,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, more people arrive"
+  },
+  {
+   "m": 12,
+   "hi_f": 72,
+   "lo_f": 63,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas peak prices"
+  }
+ ],
+ "when_to_go": "Gran Canaria has a mild climate year-round. Winter is peak with northern Europeans; May-June and October are good value. The south is sunnier; the north is cloudier.",
+ "events": [
+  {
+   "name": "Carnaval de Las Palmas",
+   "month": 2,
+   "note": "Huge street carnival; hotels fill"
+  },
+  {
+   "name": "Maspalomas Pride",
+   "month": 5,
+   "note": "Large LGBTQ festival"
+  },
+  {
+   "name": "Fiestas del Pino",
+   "month": 9,
+   "note": "Teror pilgrimage"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Faycan",
+   "area": "Las Palmas (Triana)",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Simple, central hotel near Triana shopping street.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Parque",
+   "area": "Las Palmas",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Central hotel close to Parque San Telmo.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Reina Isabel",
+   "area": "Las Canteras",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Beachfront hotel on Las Canteras beach with a rooftop pool.",
+   "good_for": [
+    "beach",
+    "pool",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Cristina by Tigotan",
+   "area": "Las Palmas",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Modern hotel near Las Canteras.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Santa Catalina, a Royal Hideaway Hotel",
+   "area": "Las Palmas",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    380
+   ],
+   "known_for": "Elegant 1890 hotel in a leafy park near the city.",
+   "good_for": [
+    "luxury",
+    "quiet",
+    "couples"
+   ]
+  },
+  {
+   "name": "Lopesan Costa Meloneras Resort",
+   "area": "Meloneras",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    220,
+    450
+   ],
+   "known_for": "Large resort with pools, spa, and beach access near Maspalomas.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Iberia via Madrid",
+   "Binter via Madrid/Lisbon",
+   "United/Delta via Madrid or Lisbon",
+   "TAP via Lisbon"
+  ],
+  "typical_duration_h": 15,
+  "cheapest_months": [
+   5,
+   6,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2
+  ],
+  "booking_tip": "No nonstop from Chicago. Connect via Madrid or Lisbon; winter and Christmas are most expensive."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Dunes, mountain villages and the south are far apart.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 65,
+   "minivan": 90
+  },
+  "notes": "Drive on the right. Mountain roads wind; Roque Nublo parking is limited. GC-1 highway runs along the east and south.",
+  "alternatives": "Global buses, taxis, and organized excursions."
+ },
+ "things_to_do": [
+  {
+   "name": "Maspalomas dunes",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Walk early or late; camel rides available."
+  },
+  {
+   "name": "Roque Nublo hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Moderate hike from La Goleta; clear mornings."
+  },
+  {
+   "name": "Las Canteras beach and promenade",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Sheltered by a reef; calm swimming."
+  },
+  {
+   "name": "Vegueta historic quarter",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Cathedral, Casa de Colon."
+  },
+  {
+   "name": "Puerto de Mogan",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Pretty harbor, Friday market."
+  },
+  {
+   "name": "Teror village and market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Sunday market and basilica."
+  },
+  {
+   "name": "Tejeda and Artenara",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Mountain villages and cave houses."
+  },
+  {
+   "name": "Cenobio de Valeron",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1,
+   "tip": "Aboriginal granary site near Galdar."
+  },
+  {
+   "name": "Palmitos Park",
+   "type": "family",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Botanical garden and animals."
+  },
+  {
+   "name": "Dolphin or whale watching",
+   "type": "tour",
+   "cost_usd": 40,
+   "time_h": 3,
+   "tip": "Boats from Puerto Rico."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Papas arrugadas",
+   "where": "Local restaurants",
+   "cost_usd": 6
+  },
+  {
+   "name": "Fresh fish (vieja, cherne)",
+   "where": "Las Canteras",
+   "cost_usd": 20
+  },
+  {
+   "name": "Gran Canaria cheeses",
+   "where": "Markets",
+   "cost_usd": 8
+  },
+  {
+   "name": "Bienmesabe dessert",
+   "where": "Cafes",
+   "cost_usd": 4
+  },
+  {
+   "name": "Barraquito",
+   "where": "Cafes",
+   "cost_usd": 3
+  }
+ ],
+ "getting_around": "Buses (Global) connect the airport to Las Palmas (about 3 EUR, 30 minutes) and Maspalomas. Taxis to Las Palmas cost around 30 EUR and to Maspalomas about 45 EUR.",
+ "airport_transfer_usd": 35,
+ "safety": "Safe overall; watch for pickpocketing in Las Palmas and beaches. Strong currents and rip tides occur on some beaches; follow flags.",
+ "traveler_digest": {
+  "loved": [
+   "Dunes, mountains and city beach in one island",
+   "Reliable warm winters",
+   "Good value"
+  ],
+  "complaints": [
+   "South resorts feel built-up",
+   "North is cloudy in winter",
+   "Public transport is slow"
+  ],
+  "tips": [
+   "Stay in Las Palmas for culture, Maspalomas for sun",
+   "Rent a car for mountains",
+   "Hike early"
+  ],
+  "skip": [
+   "Skip the Playa del Ingles strip for nightlife-free trips"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Las Canteras beach and Vegueta",
+  "Day 2: Maspalomas dunes and beach",
+  "Day 3: Roque Nublo and Tejeda drive",
+  "Day 4: Puerto de Mogan and Teror"
+ ],
+ "updated": "2026-12"
+}

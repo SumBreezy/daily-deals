@@ -1,0 +1,438 @@
+{
+ "slug": "honolulu-hawaii",
+ "updated": "2026-12",
+ "wiki_title": "Oahu",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 80,
+   "lo_f": 66,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 3,
+   "note": "Mild, whales, winter surf"
+  },
+  {
+   "m": 2,
+   "hi_f": 80,
+   "lo_f": 66,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Good weather, surfing season"
+  },
+  {
+   "m": 3,
+   "hi_f": 81,
+   "lo_f": 68,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, wet at times"
+  },
+  {
+   "m": 4,
+   "hi_f": 83,
+   "lo_f": 70,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, shoulder, good value"
+  },
+  {
+   "m": 5,
+   "hi_f": 85,
+   "lo_f": 72,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Excellent weather, shoulder"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, dry, summer starts"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Great, quieter"
+  },
+  {
+   "m": 10,
+   "hi_f": 86,
+   "lo_f": 74,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and good value"
+  },
+  {
+   "m": 11,
+   "hi_f": 83,
+   "lo_f": 71,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wetter, surf rising"
+  },
+  {
+   "m": 12,
+   "hi_f": 81,
+   "lo_f": 68,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak, big surf"
+  }
+ ],
+ "when_to_go": "April to June and September to early November are the best balance of weather, crowds and price. Winter brings big surf on the North Shore and whale watching but is wetter. Summer and holidays are busiest and most expensive.",
+ "events": [
+  {
+   "name": "Honolulu Festival",
+   "month": 3,
+   "note": "Cultural festival in Waikiki, mid-March"
+  },
+  {
+   "name": "Aloha Festivals",
+   "month": 9,
+   "note": "Parades and hula in September"
+  },
+  {
+   "name": "Eddie Aikau Big Wave Invitational",
+   "month": 1,
+   "note": "Held only when waves are huge; check status"
+  },
+  {
+   "name": "Honolulu Marathon",
+   "month": 12,
+   "note": "Early December, large race that fills hotels"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Queen Kapiolani Hotel",
+   "area": "Waikiki",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Older but central Waikiki hotel across from Kapiolani Park, a good value.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Ala Moana Hotel",
+   "area": "Ala Moana",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    190,
+    320
+   ],
+   "known_for": "Large hotel connected to Ala Moana Center, close to shopping and food.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Renew",
+   "area": "Waikiki",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Boutique adults-oriented hotel a block from Waikiki Beach.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hilton Hawaiian Village Waikiki Beach Resort",
+   "area": "Waikiki",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Huge beachfront resort with lagoons, pools and Friday fireworks.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Waikiki Beachcomber by Outrigger",
+   "area": "Waikiki",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Central, comfortable hotel with a pool, a short walk to the beach.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Moana Surfrider, A Westin Resort & Spa",
+   "area": "Waikiki",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    750
+   ],
+   "known_for": "1901 'First Lady of Waikiki' with a beachfront banyan courtyard.",
+   "good_for": [
+    "couples",
+    "luxury",
+    "beach"
+   ]
+  },
+  {
+   "name": "The Royal Hawaiian, a Luxury Collection Resort",
+   "area": "Waikiki",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    500,
+    900
+   ],
+   "known_for": "The 'Pink Palace' on Waikiki Beach, beloved for its tropical gardens.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Halekulani",
+   "area": "Waikiki",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    650,
+    1200
+   ],
+   "known_for": "Understated luxury with garden courtyards and a renowned restaurant.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via San Francisco",
+   "Alaska or Delta via Seattle",
+   "American via Phoenix or Dallas"
+  ],
+  "typical_duration_h": 10.0,
+  "cheapest_months": [
+   1,
+   2,
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   6,
+   7,
+   12
+  ],
+  "booking_tip": "United and American run nonstops from ORD; MDW and IND typically connect west. Look for sale fares in off-peak months and compare connections via LAX or SFO. Verify seasonal schedules."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Waikiki is walkable with buses and rideshare, but the North Shore and East Side are best with a car.",
+  "per_day_usd": {
+   "economy": 65,
+   "midsize": 75,
+   "suv": 100,
+   "minivan": 145
+  },
+  "notes": "Drive on the right; hotel parking is $40-60/day and free parking is rare. Waikiki rental pickups are easy. Traffic is heavy on the H1; never leave valuables in the car, a big problem at trailheads.",
+  "alternatives": "TheBus is cheap; rideshare; Waikiki Trolley; guided North Shore tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Pearl Harbor National Memorial",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Arizona Memorial is free but needs timed tickets; book a few weeks ahead."
+  },
+  {
+   "name": "Diamond Head crater hike",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Reservation required; go early for cooler air and sunrise views."
+  },
+  {
+   "name": "Waikiki Beach and surf lesson",
+   "type": "beach",
+   "cost_usd": 75,
+   "time_h": 2,
+   "tip": "Gentle waves; lessons are fun for beginners."
+  },
+  {
+   "name": "North Shore day trip",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 8,
+   "tip": "Shrimp trucks, Waimea Bay, Sunset Beach; winter has big waves, summer calm swimming."
+  },
+  {
+   "name": "Hanauma Bay snorkeling",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Reservation required; closed Mondays and Tuesdays."
+  },
+  {
+   "name": "Polynesian Cultural Center",
+   "type": "show",
+   "cost_usd": 100,
+   "time_h": 6,
+   "tip": "Day-long cultural experience; the evening show is excellent."
+  },
+  {
+   "name": "Iolani Palace",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Only royal palace in the US; guided tours available."
+  },
+  {
+   "name": "Manoa Falls hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Easy rainforest trail; expect mud and mosquitoes."
+  },
+  {
+   "name": "Kailua Beach and Lanikai",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "White sand and calm water on the windward side; arrive early for parking."
+  },
+  {
+   "name": "Luau (Paradise Cove or Chief's)",
+   "type": "show",
+   "cost_usd": 120,
+   "time_h": 4,
+   "tip": "Large touristy dinner show; good for first-timers."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Poke bowl",
+   "where": "Ono Seafood or Foodland grocery poke",
+   "cost_usd": 12
+  },
+  {
+   "name": "Shave ice",
+   "where": "Matsumoto Shave Ice or Waiola",
+   "cost_usd": 6
+  },
+  {
+   "name": "Garlic shrimp",
+   "where": "Giovanni's or Fumi's shrimp trucks on the North Shore",
+   "cost_usd": 15
+  },
+  {
+   "name": "Plate lunch",
+   "where": "Rainbow Drive-In or Helena's Hawaiian Food",
+   "cost_usd": 14
+  },
+  {
+   "name": "Loco moco and breakfast",
+   "where": "Highway Inn or Koa Pancake House",
+   "cost_usd": 14
+  }
+ ],
+ "getting_around": "From HNL, a rideshare to Waikiki is $30-45 and 25-40 minutes; shuttles are cheaper. Waikiki is walkable, and TheBus covers most of Oahu for a few dollars.",
+ "airport_transfer_usd": 40,
+ "safety": "Car break-ins at beaches and trailheads are common, so leave nothing in the car. Strong currents and shore break injure visitors every year; heed lifeguards and signs.",
+ "traveler_digest": {
+  "loved": [
+   "Waikiki convenience",
+   "North Shore beaches",
+   "Pearl Harbor and history",
+   "Great food and beaches for all budgets"
+  ],
+  "complaints": [
+   "High hotel and parking costs",
+   "Waikiki crowds",
+   "Car break-ins",
+   "Traffic"
+  ],
+  "tips": [
+   "Reserve Pearl Harbor and Diamond Head in advance",
+   "Rent a car for a day or two",
+   "Eat at local plate lunch spots",
+   "Visit in shoulder months"
+  ],
+  "skip": [
+   "Skip the cheesy Waikiki restaurants",
+   "Do not leave valuables in the car"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Waikiki Beach, surf lesson, sunset mai tai",
+  "Day 2: Pearl Harbor, Iolani Palace, Chinatown dinner",
+  "Day 3: Diamond Head, Kailua and Lanikai",
+  "Day 4: North Shore day trip",
+  "Day 5: Hanauma Bay snorkel and luau"
+ ]
+}

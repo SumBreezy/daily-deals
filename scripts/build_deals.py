@@ -185,7 +185,7 @@ def log(*a):
 # ---------------------------------------------------------------------------
 # Fetching
 # ---------------------------------------------------------------------------
-def http_get(url: str, timeout: int = 20, retries: int = 2, params=None, headers=None):
+def http_get(url: str, timeout: int = 35, retries: int = 2, params=None, headers=None):
     if requests is None:
         raise RuntimeError("requests not installed")
     h = {"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.8",
@@ -541,6 +541,102 @@ def extract_nights(text: str) -> int | None:
     return None
 
 
+def extract_explicit_nights(text: str) -> int | None:
+    """Only an explicit '4 nights' / '4-night' count (no 'weekend' guesses). Used for Deal.nights."""
+    m = re.search(r"\b(\d{1,2})[- ]?(?:nights?|nts?)\b", text, re.I)
+    if m:
+        n = int(m.group(1))
+        return n if 1 <= n <= 30 else None
+    return None
+
+
+HOTEL_BRANDS = (
+    r"hotel|hotels|resort|resorts|inn|suites|lodge|hostel|palace|villas?|spa|club med|"
+    r"dreams|secrets|breathless|zoetry|sunscape|alua|impression|hyatt|ziva|zilara|vivid|hilton|conrad|"
+    r"waldorf|doubletree|hampton|marriott|westin|sheraton|four points|ritz-carlton|st\. regis|jw|"
+    r"autograph collection|kimpton|intercontinental|holiday inn|crowne plaza|fairmont|sofitel|novotel|"
+    r"pullman|mercure|ibis|accor|four seasons|mandarin oriental|rosewood|aman|omni|loews|wyndham|"
+    r"radisson|scandic|melia|meliá|paradisus|iberostar|riu|barcel[oó]|occidental|allegro|royalton|"
+    r"hideaway|majestic|grand palladium|trs|moon palace|le blanc|excellence|sandals|beaches resort|"
+    r"bahia principe|grand oasis|oasis|decameron|catalonia|ocean (?:by h10|riviera|maya|el faro)|"
+    r"h10|eurostars|hard rock|planet hollywood|karisma|el dorado|"
+    r"hacienda|posada|parador|pousada|ryokan|b&b|bed and breakfast|motel|marina|"
+    r"atlantis|baha mar|caesars|bellagio|mgm grand|venetian|wynn|cosmopolitan|"
+    r"mandalay bay|disney'?s|universal'?s")
+HOTEL_KW_RE = re.compile(r"(?<![\w'])(?:" + HOTEL_BRANDS + r")(?![\w'])", re.I)
+HOTEL_GENERIC_RE = re.compile(
+    r"^(?:the\s+)?(?:(?:\d[\s-]?(?:star|\*)|\d\*|well-rated|highly[- ]rated|top[- ]rated|luxury|luxe|upscale|"
+    r"upgraded|beachfront|oceanfront|boutique|adults[- ]only|family|all[- ]inclusive|cheap|budget|stylish|"
+    r"new|historic|modern|private|island|city|beach|lake|mountain|ski|vegas|caribbean|mexico|cozy)\s+)*"
+    r"(?:hotels?|resorts?|inn|suites?|lodge|villas?|spa|stay|hostel)s?\b", re.I)
+HOTEL_BAD_RE = re.compile(r"[$€£%]|\d{3,}|\b(?:sale|deals?|off|save|up to|nights?|flights?|w/|package|"
+                          r"vacation|getaway|escape|trip|cruise|tour|for \d|\d+k?\s*(?:points|miles)|points program|news|week|"
+                          r"program|adds|opens?|review|best|top \d|guide|this|that|these|with|has|have|your|our|"
+                          r"my|massive|huge|amazing|perfect|dreamy|stunning|gorgeous|incredible|epic|iconic|"
+                          r"hidden|secret|ultimate|unique|one-of-a-kind)\b", re.I)
+HOTEL_SMALL = {"de", "del", "la", "las", "los", "el", "by", "at", "on", "the", "&", "and", "of", "an", "a",
+               "y", "du", "des", "le", "di", "da", "do", "dos", "das", "on-the", "in"}
+
+
+def _clean_hotel_candidate(s: str) -> str | None:
+    s = re.sub(r"[\U0001F000-\U0001FAFF☀-➿️]", " ", s)
+    s = WS_RE.sub(" ", s).strip(" -–—:|,.!")
+    s = re.sub(r"^(?:\$\d[\d,]*(?:\s*&\s*up)?\s*-+\s*)", "", s)
+    s = re.sub(r"^(?:(?:stay|stays|nights?|book|at|in|the|well-rated|highly[- ]rated|top[- ]rated|"
+               r"luxury|upscale|cheap|stylish)\s+)+", "", s, flags=re.I).strip()
+    s = re.sub(r"\s*[-–—,]?\s*(?:all[- ]inclusive|adults[- ]only)$", "", s, flags=re.I).strip(" ,-–—")
+    s = re.sub(r"\s+(?:in|near|on)\s+[A-Z][\w'’ .-]*$", "", s) if len(s.split()) > 4 else s
+    if not s or len(s) > 70 or len(s) < 4:
+        return None
+    words = re.sub(r"\([^)]*\)", "", s).split()
+    if not 2 <= len(words) <= 9:
+        return None
+    if HOTEL_BAD_RE.search(s) or HOTEL_GENERIC_RE.fullmatch(s.strip()):
+        return None
+    if not HOTEL_KW_RE.search(s):
+        return None
+    # proper-noun check: every significant word capitalised (or a digit like "Hotel 1898")
+    for w in words:
+        w2 = w.strip("(),.'’")
+        if not w2 or w2.lower() in HOTEL_SMALL:
+            continue
+        if not (w2[0].isupper() or w2[0].isdigit()):
+            return None
+    # a hotel name must contain at least one word that is not generic
+    sig = [w for w in words if w.lower().strip("(),") not in HOTEL_SMALL and
+           not re.fullmatch(r"(?:hotels?|resorts?|inn|suites|lodge|spa|villas?|all-inclusive)", w.lower().strip("(),"))]
+    if not sig:
+        return None
+    return s
+
+
+def extract_hotel_name(title: str, summary: str = "") -> str | None:
+    """Best-effort hotel/resort name from a deal title (then summary). Conservative: None when unsure."""
+    t = re.sub(r"\s+", " ", title or "")
+    cands: list[str] = []
+    # "... stay at the Four Points Flex by Sheraton for €63" / "at Dreams Tulum"
+    for m in re.finditer(r"\b(?:at|stay at|staying at)\s+(?:the\s+)?(?:well-rated\s+|highly[- ]rated\s+)?"
+                         r"((?:[A-Z0-9][\w'’&.-]*|by|de|del|la|el|of|&|and|on)(?:\s+(?:[A-Z0-9][\w'’&.-]*|by|de|del|la|el|of|&|and|on)){0,7})",
+                         t):
+        cands.append(m.group(1))
+    # leading segment: "Riu Palace Bavaro – All Inclusive ..." / "Name | ..." / "Name: ..."
+    for seg in re.split(r"\s+[–—|]\s+|\s+-{1,2}\s+|:\s+|,\s+(?=\d)|\s+from\s+[$€£]|\s+for\s+[$€£]", t):
+        cands.append(seg)
+    # explicit brand words inside a segment: "Highly rated 4🌟 Scandic Hotel Wroclaw for €51"
+    for m in re.finditer(r"((?:[A-Z][\w'’&.-]*\s+){0,3}(?:Hotel|Resort|Inn|Suites|Lodge)(?:\s+[A-Z][\w'’&.-]*){0,3})", t):
+        cands.append(m.group(1))
+    for c in cands:
+        name = _clean_hotel_candidate(c)
+        if name:
+            return name
+    s = (summary or "")[:400]
+    for m in re.finditer(r"\b(?:at|stay at|staying at)\s+(?:the\s+)?((?:[A-Z][\w'’&.-]*)(?:\s+(?:[A-Z][\w'’&.-]*|by|de|del|la|el|of|&)){1,7})", s):
+        name = _clean_hotel_candidate(m.group(1))
+        if name:
+            return name
+    return None
+
+
 AIRLINE_RE = re.compile(r"\b(american|united|delta|southwest|jetblue|alaska|spirit|frontier|allegiant|"
                         r"air canada|icelandair|lufthansa|british airways|air france|klm|tap|iberia|"
                         r"aer lingus|turkish|qatar|emirates|etihad|korean air|japan airlines|ana|cathay|"
@@ -704,7 +800,8 @@ def trip_dates(months: list[int], nights: int, today: dt.date) -> tuple[dt.date,
 
 
 def build_links(origin: str | None, dest_iata: str | None, city: str | None, country: str | None,
-                dest: dict | None, months: list[int], nights: int, today: dt.date) -> dict:
+                dest: dict | None, months: list[int], nights: int, today: dt.date,
+                hotel_name: str | None = None) -> dict:
     o = origin or "ORD"
     place = ", ".join([p for p in (city, country) if p]) if city else None
     d1, d2 = trip_dates(months, nights, today)
@@ -732,6 +829,13 @@ def build_links(origin: str | None, dest_iata: str | None, city: str | None, cou
             links["maps"] = f"https://www.google.com/maps/search/?api=1&query={q(place)}"
         else:
             links["maps"] = f"https://www.google.com/maps/search/?api=1&query={q(place)}"
+    if hotel_name:
+        hq = " ".join(p for p in (re.sub(r"\s*\((?:adults only|adults-only)\)", "", hotel_name), city) if p)
+        if city and city.lower() in hotel_name.lower():
+            hq = re.sub(r"\s*\((?:adults only|adults-only)\)", "", hotel_name)
+        links["hotel_booking"] = (f"https://www.booking.com/searchresults.html?ss={q(hq)}&checkin={d1.isoformat()}"
+                                  f"&checkout={d2.isoformat()}&group_adults=2&no_rooms=1")
+        links["hotel_reviews"] = f"https://www.tripadvisor.com/Search?q={q(hq)}"
     return links
 
 
@@ -960,6 +1064,21 @@ def build_deal(it: dict, src: dict, idx: DestIndex, prev_first_seen: dict, today
         pct = round((typical - rt_price) / typical * 100)
         savings = pct if pct > 0 else None
 
+    # --- hotel name / nights (optional Deal fields)
+    hotelish = typ in ("hotel", "package") or bool(re.search(r"all[- ]inclusive", text, re.I))
+    hotel_name = hint.get("hotel_name") or None
+    if isinstance(hotel_name, str):
+        hotel_name = clean_text(hotel_name)[:100] or None
+    else:
+        hotel_name = None
+    if not hotel_name and hotelish:
+        hotel_name = extract_hotel_name(title, summary)
+    deal_nights = None
+    if isinstance(hint.get("nights"), (int, float)) and not isinstance(hint.get("nights"), bool) and 1 <= hint["nights"] <= 60:
+        deal_nights = int(hint["nights"])
+    elif hotelish:
+        deal_nights = extract_explicit_nights(title) or extract_explicit_nights(summary[:600])
+
     hotel_ppn = None
     if hint.get("hotel_price_per_night"):
         hotel_ppn = int(hint["hotel_price_per_night"])
@@ -978,6 +1097,7 @@ def build_deal(it: dict, src: dict, idx: DestIndex, prev_first_seen: dict, today
         "dest_slug": slug, "dest_city": dest_city, "dest_country": dest_country, "dest_iata": dest_iata,
         "region": region, "travel_window": window, "expires": extract_expires(text),
         "savings_pct": savings, "score": 0, "tags": [], "breakdown": None, "links": {},
+        "hotel_name": hotel_name, "nights": deal_nights,
         "_converted": bool(price and price.get("cur") not in (None, "USD")),
         "source_type": it.get("source_type", "rss"),
     }
@@ -985,7 +1105,7 @@ def build_deal(it: dict, src: dict, idx: DestIndex, prev_first_seen: dict, today
     home_origin = next((o for o in origins if o in HOME_AIRPORTS), None)
     n_for_links = (d["breakdown"] or {}).get("nights") or nights or default_nights(region)
     d["links"] = build_links(home_origin or "ORD", dest_iata, dest_city, dest_country, dest, months,
-                             n_for_links, today)
+                             n_for_links, today, hotel_name)
     d["score"] = score_deal(d, dest, float(src.get("weight", 1.0)), months, age_h, today)
     d["tags"] = make_tags(d, text, dest, today_str)
     return d, None
@@ -1128,6 +1248,8 @@ def main(argv=None) -> int:
                 pub = parse_date(d.get("published")) or parse_date(d.get("first_seen"))
                 if pub and pub >= cutoff:
                     d = dict(d, is_new=False, tags=[t for t in d.get("tags", []) if t != "new today"])
+                    d.setdefault("hotel_name", None)
+                    d.setdefault("nights", None)
                     deals.append(d)
                     stats[d["source"]]["carried_over"] = stats[d["source"]].get("carried_over", 0) + 1
     if not deals and prev_out.get("deals") and not args.offline:

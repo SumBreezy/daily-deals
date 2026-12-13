@@ -1,0 +1,432 @@
+{
+ "wiki_title": "Sicily",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 59,
+   "lo_f": 48,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, wet, very quiet"
+  },
+  {
+   "m": 2,
+   "hi_f": 60,
+   "lo_f": 48,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Almonds blossom, cheap"
+  },
+  {
+   "m": 3,
+   "hi_f": 63,
+   "lo_f": 50,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Spring starting"
+  },
+  {
+   "m": 4,
+   "hi_f": 68,
+   "lo_f": 54,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easter, wildflowers"
+  },
+  {
+   "m": 5,
+   "hi_f": 75,
+   "lo_f": 60,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 2,
+   "note": "Perfect, warm, green"
+  },
+  {
+   "m": 6,
+   "hi_f": 82,
+   "lo_f": 67,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, beach season"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 72,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 73,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak heat and crowds"
+  },
+  {
+   "m": 9,
+   "hi_f": 82,
+   "lo_f": 68,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm sea, harvest"
+  },
+  {
+   "m": 10,
+   "hi_f": 74,
+   "lo_f": 62,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, great value"
+  },
+  {
+   "m": 11,
+   "hi_f": 66,
+   "lo_f": 55,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, many closures"
+  },
+  {
+   "m": 12,
+   "hi_f": 61,
+   "lo_f": 51,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Quiet, mild holidays"
+  }
+ ],
+ "when_to_go": "Late April-June and September-October are ideal: warm, with sights open and no scorching heat. July-August are hot (often 95F+ inland) and busy, with Italians on holiday on the coast. Winter is mild but wet and some tourist towns quiet down, though it's the cheapest.",
+ "events": [
+  {
+   "name": "Holy Week processions",
+   "month": 4,
+   "note": "Dramatic Easter rites in Trapani, Enna and elsewhere"
+  },
+  {
+   "name": "Festino di Santa Rosalia",
+   "month": 7,
+   "note": "Palermo's patron saint festival, mid-July"
+  },
+  {
+   "name": "Sagra del Mandorlo in Fiore",
+   "month": 2,
+   "note": "Almond blossom festival in Agrigento"
+  },
+  {
+   "name": "Feast of Sant'Agata",
+   "month": 2,
+   "note": "Huge Catania festival, early Feb"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Posta",
+   "area": "Palermo Centro",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Old-fashioned hotel near the Quattro Canti and Teatro Massimo with a rooftop terrace.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Gutkowski",
+   "area": "Ortigia, Syracuse",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Small waterfront hotel on Ortigia with simple, modern rooms and sea views.",
+   "good_for": [
+    "value",
+    "walkable",
+    "views"
+   ]
+  },
+  {
+   "name": "Villa Schuler",
+   "area": "Taormina",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    140,
+    250
+   ],
+   "known_for": "Family-run villa hotel in a garden with views toward Etna and the sea, a few minutes from the center.",
+   "good_for": [
+    "couples",
+    "quiet",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Algilà Ortigia Charme",
+   "area": "Ortigia, Syracuse",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Boutique hotel in a historic palazzo with stylish rooms on Ortigia.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Grand Hotel Timeo",
+   "area": "Taormina",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    500,
+    950
+   ],
+   "known_for": "Famed Belmond hotel next to the Greek Theatre with terraces facing Etna.",
+   "good_for": [
+    "luxury",
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Grand Hotel et des Palmes",
+   "area": "Palermo Centro",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    190,
+    320
+   ],
+   "known_for": "Historic grand hotel with Art Nouveau interiors, a good-value luxury option in Palermo.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Grand Hotel Ortigia",
+   "area": "Ortigia, Syracuse",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    230,
+    420
+   ],
+   "known_for": "Waterfront grand hotel with a pool and harbor views.",
+   "good_for": [
+    "luxury",
+    "views",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "ITA Airways via Rome",
+   "Delta or Air France via Paris",
+   "KLM via Amsterdam"
+  ],
+  "typical_duration_h": 15,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstops from Chicago. Catania (CTA) and Palermo (PMO) often both price out the same; open-jaw tickets (into Palermo, out of Catania) save a 3-hour backtrack and are worth searching for."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Sicily is big, trains are slow and buses sparse; a car makes temples, hill towns and coast far easier.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 120
+  },
+  "notes": "Italy needs an International Driving Permit with your US license; they drive on the right. Avoid driving in the centers of Palermo, Catania and Syracuse (ZTL zones and chaos). Take full-coverage insurance, as scratches and parking dings are common. Parking is easy outside the old towns.",
+  "alternatives": "Trains between Palermo, Catania, Syracuse and Messina; Interbus and AST buses; Etna tours by minibus; Taormina by bus from Catania airport."
+ },
+ "things_to_do": [
+  {
+   "name": "Mount Etna",
+   "type": "outdoors",
+   "cost_usd": 70,
+   "time_h": 5,
+   "tip": "Guided jeep or hike to the craters; higher zones are controlled by volcanic activity so check status."
+  },
+  {
+   "name": "Taormina Greek Theatre",
+   "type": "sight",
+   "cost_usd": 14,
+   "time_h": 1.5,
+   "tip": "Go at opening or late for the best light on Etna."
+  },
+  {
+   "name": "Valley of the Temples, Agrigento",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Visit late afternoon when the stone glows; the Temple of Concordia is the best preserved."
+  },
+  {
+   "name": "Palermo markets: Ballarò and Capo",
+   "type": "food",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Graze on street food; go with an empty stomach and small bills."
+  },
+  {
+   "name": "Cappella Palatina and Palermo Cathedral",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "The golden Norman mosaics are one of the island's best sights."
+  },
+  {
+   "name": "Ortigia island, Syracuse",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Wander the old town and the morning fish market; also visit the Neapolis archaeological park."
+  },
+  {
+   "name": "Monreale Cathedral",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Short bus or taxi from Palermo; the mosaics are astonishing."
+  },
+  {
+   "name": "Noto and Baroque towns",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Noto, Modica and Ragusa can be done in a day by car."
+  },
+  {
+   "name": "Scala dei Turchi",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "White cliffs near Agrigento; go early or late for fewer people."
+  },
+  {
+   "name": "Aeolian Islands day trip",
+   "type": "daytrip",
+   "cost_usd": 100,
+   "time_h": 9,
+   "tip": "Hydrofoil from Milazzo to Lipari or Vulcano; best in summer."
+  },
+  {
+   "name": "Cooking class or wine tasting at an Etna winery",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 4,
+   "tip": "Etna vineyards are a highlight; book a tour with a driver."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Arancina",
+   "where": "Bar Touring or Ke Palle in Palermo",
+   "cost_usd": 3
+  },
+  {
+   "name": "Pane con la milza and street food",
+   "where": "Antica Focacceria San Francesco in Palermo",
+   "cost_usd": 8
+  },
+  {
+   "name": "Pasta alla Norma",
+   "where": "Trattorias in Catania",
+   "cost_usd": 13
+  },
+  {
+   "name": "Cannoli and cassata",
+   "where": "Pasticceria Cappello in Palermo or Maria Grammatico in Erice",
+   "cost_usd": 4
+  },
+  {
+   "name": "Granita with brioche",
+   "where": "Caffè Sicilia in Noto or Mazzaro in Taormina",
+   "cost_usd": 5
+  },
+  {
+   "name": "Fresh swordfish and sea urchin",
+   "where": "Ortigia waterfront trattorias",
+   "cost_usd": 20
+  }
+ ],
+ "getting_around": "A rental car is the easiest way to see the island, though trains link Palermo, Catania and Syracuse slowly. From Catania airport, an Alibus runs to the center (about 5 euro) and the Etna Transporti bus to Taormina is about 8 euro; from Palermo the Prestia e Comandè bus is about 7 euro to the center.",
+ "airport_transfer_usd": 25,
+ "safety": "Sicily is generally safe for visitors, but petty theft happens in markets and in Catania and Palermo's busy areas. Rental-car scams include pre-existing damage claims, so photograph everything, and drivers on narrow roads can be aggressive.",
+ "traveler_digest": {
+  "loved": [
+   "The food and street markets, especially Palermo",
+   "Ancient Greek temples and Norman mosaics",
+   "Great value compared to the Italian mainland",
+   "Etna hikes and quiet beaches in spring and fall"
+  ],
+  "complaints": [
+   "Hot summers and inland heat",
+   "Chaotic city driving and difficult parking",
+   "Trash and graffiti in parts of Palermo and Catania",
+   "Slow trains and sparse buses"
+  ],
+  "tips": [
+   "Rent a car but park outside old centers",
+   "Split time between east (Etna, Syracuse) and west (Palermo, Agrigento)",
+   "Eat the local sweet and savory snacks daily",
+   "Plan 7+ days; the island is bigger than it looks"
+  ],
+  "skip": [
+   "Cramming Sicily into 3 days",
+   "Staying only in resort Taormina"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Palermo markets, Cappella Palatina and cathedral, street-food dinner.",
+  "Day 2: Monreale and Cefalu or the Segesta temple, then drive to Agrigento.",
+  "Day 3: Valley of the Temples at dawn, Scala dei Turchi, on to Syracuse.",
+  "Day 4: Ortigia, Neapolis park, drive Noto and Modica.",
+  "Day 5: Etna winery or summit hike, then Taormina sunset."
+ ],
+ "slug": "sicily-italy",
+ "updated": "2026-12",
+ "threads": []
+}

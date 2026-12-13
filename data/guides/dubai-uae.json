@@ -1,0 +1,417 @@
+{
+ "slug": "dubai-uae",
+ "updated": "2026-12",
+ "wiki_title": "Dubai",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 75,
+   "lo_f": 61,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Perfect weather, peak prices"
+  },
+  {
+   "m": 2,
+   "hi_f": 77,
+   "lo_f": 63,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Sunny and busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 83,
+   "lo_f": 67,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, Ramadan may shift hours"
+  },
+  {
+   "m": 4,
+   "hi_f": 92,
+   "lo_f": 73,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot but fine, shoulder rates"
+  },
+  {
+   "m": 5,
+   "hi_f": 100,
+   "lo_f": 79,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, cheap rates"
+  },
+  {
+   "m": 6,
+   "hi_f": 104,
+   "lo_f": 83,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Extreme heat, quiet"
+  },
+  {
+   "m": 7,
+   "hi_f": 106,
+   "lo_f": 87,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hottest, lowest prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 107,
+   "lo_f": 88,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hottest and humid, cheap"
+  },
+  {
+   "m": 9,
+   "hi_f": 103,
+   "lo_f": 84,
+   "rain_days": 0,
+   "crowds": 1,
+   "price": 1,
+   "note": "Still hot, prices climb"
+  },
+  {
+   "m": 10,
+   "hi_f": 96,
+   "lo_f": 78,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant again, rates rise"
+  },
+  {
+   "m": 11,
+   "hi_f": 86,
+   "lo_f": 70,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Great weather, high demand"
+  },
+  {
+   "m": 12,
+   "hi_f": 79,
+   "lo_f": 64,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak, top prices"
+  }
+ ],
+ "when_to_go": "Nov to Mar is the sweet spot, with highs in the 70s and 80s, but prices peak, especially around Christmas and New Year. Apr and Oct are shoulder months. Jun to Sep is dangerously hot, so you mostly stay in air conditioning, but hotel rates drop sharply.",
+ "events": [
+  {
+   "name": "Dubai Shopping Festival",
+   "month": 12,
+   "note": "Sales and entertainment from mid Dec to Jan"
+  },
+  {
+   "name": "Dubai Food Festival",
+   "month": 2,
+   "note": "Restaurant promotions and events"
+  },
+  {
+   "name": "Dubai Airshow (odd years)",
+   "month": 11,
+   "note": "Biennial aviation show; hotels fill up"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Rove Downtown",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "design",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Compact, modern rooms near Burj Khalifa with a rooftop pool.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "ibis Styles Dubai Jumeira",
+   "area": "Jumeirah",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    140
+   ],
+   "known_for": "Budget chain hotel close to the beach and Jumeirah's cafes.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Hilton Dubai Jumeirah",
+   "area": "JBR",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    200,
+    380
+   ],
+   "known_for": "Beachfront resort at JBR with pools and a walkable beach strip.",
+   "good_for": [
+    "beach",
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Sofitel Dubai Downtown",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    330
+   ],
+   "known_for": "Stylish hotel with Burj Khalifa views and a pool.",
+   "good_for": [
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Address Downtown",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    350,
+    800
+   ],
+   "known_for": "Tower hotel with direct mall access and views of the fountains.",
+   "good_for": [
+    "luxury",
+    "views",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Atlantis The Palm",
+   "area": "Palm Jumeirah",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    800
+   ],
+   "known_for": "Mega-resort with an aquarium, water park and many restaurants.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Burj Al Arab Jumeirah",
+   "area": "Jumeirah",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    1200,
+    2500
+   ],
+   "known_for": "Iconic sail-shaped hotel with all-suite rooms and strong service.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Emirates"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Qatar Airways via Doha",
+   "Turkish Airlines via Istanbul",
+   "Etihad via Abu Dhabi"
+  ],
+  "typical_duration_h": 14,
+  "cheapest_months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "booking_tip": "Emirates flies nonstop from ORD. Flights from IND connect in Chicago or Europe, and summer fares drop the most."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Metro and taxis cover most tourist areas, but a car helps for desert and road trips.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 50,
+   "suv": 75,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. An IDP is recommended with a US license; traffic is heavy and tolls (Salik) apply. Strict zero tolerance for drinking and driving. Parking can be costly in malls and hotels.",
+  "alternatives": "Dubai Metro and Tram, taxis, Careem and Uber, water taxis and abra boats."
+ },
+ "things_to_do": [
+  {
+   "name": "Burj Khalifa observation deck",
+   "type": "sight",
+   "cost_usd": 50,
+   "time_h": 1.5,
+   "tip": "Book sunset slots in advance; Level 124/125 is cheaper than 148."
+  },
+  {
+   "name": "Desert safari with dune bashing",
+   "type": "tour",
+   "cost_usd": 60,
+   "time_h": 6,
+   "tip": "Evening safari with dinner and camel rides; choose small group or private for fewer crowds."
+  },
+  {
+   "name": "Old Dubai souks and abra ride",
+   "type": "sight",
+   "cost_usd": 1,
+   "time_h": 3,
+   "tip": "Cross Dubai Creek on an abra for about 1 dirham."
+  },
+  {
+   "name": "Dubai Mall and Fountain show",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Free fountain shows every 30 minutes after sunset."
+  },
+  {
+   "name": "Palm Jumeirah beach and Atlantis",
+   "type": "beach",
+   "cost_usd": 50,
+   "time_h": 4,
+   "tip": "Day passes available at beach clubs."
+  },
+  {
+   "name": "Dubai Frame",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Great views of old and new Dubai."
+  },
+  {
+   "name": "Museum of the Future",
+   "type": "museum",
+   "cost_usd": 40,
+   "time_h": 2,
+   "tip": "Book tickets online; timed entry."
+  },
+  {
+   "name": "Al Fahidi Historic Neighbourhood",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Heritage houses, small museums and cafes."
+  },
+  {
+   "name": "Dubai Marina walk and JBR beach",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Evening stroll with restaurants."
+  },
+  {
+   "name": "Abu Dhabi day trip (Grand Mosque)",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 8,
+   "tip": "Around 90 minutes by taxi or bus."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Shawarma",
+   "where": "Al Mallah or street stands",
+   "cost_usd": 3
+  },
+  {
+   "name": "Arabic mezze and grill",
+   "where": "Al Fahidi area restaurants",
+   "cost_usd": 25
+  },
+  {
+   "name": "Karak chai and chapati",
+   "where": "Local cafeterias",
+   "cost_usd": 2
+  },
+  {
+   "name": "Brunch (Friday)",
+   "where": "Hotel brunches",
+   "cost_usd": 90
+  },
+  {
+   "name": "Indian and Pakistani food",
+   "where": "Karama",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "From DXB, the Metro (Red Line) is about $2 to $4 and taxis to Downtown run about $15 to $25. The Metro and Nol card cover most major areas, and taxis are cheap. Walk inside malls and use air conditioned links.",
+ "airport_transfer_usd": 20,
+ "safety": "Dubai is very safe, with low violent crime, but laws are strict about public behavior, alcohol and drugs. Be wary of unlicensed taxis and time-share touts, and carry your passport copy.",
+ "traveler_digest": {
+  "loved": [
+   "Clean, safe and easy",
+   "Spectacular architecture and food variety",
+   "Great winter weather",
+   "Good for stopovers"
+  ],
+  "complaints": [
+   "Very hot in summer",
+   "Expensive hotels and drinks in peak season",
+   "Spread out, car/taxi-dependent",
+   "Crowds at big attractions"
+  ],
+  "tips": [
+   "Go Nov to Mar",
+   "Use the Metro and book timed tickets",
+   "Dress modestly outside beach areas",
+   "Combine with Abu Dhabi"
+  ],
+  "skip": [
+   "Over-scheduling summer outdoor activities",
+   "Overpriced hotel brunches unless you want them"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Dubai Mall, fountain show, dinner Downtown.",
+  "Day 2: Burj Khalifa at sunset, Museum of the Future.",
+  "Day 3: Old Dubai souks, abra ride, Al Fahidi.",
+  "Day 4: Desert safari with dinner.",
+  "Day 5: Palm Jumeirah beach, Marina walk, depart."
+ ]
+}

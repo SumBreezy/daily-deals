@@ -1,0 +1,417 @@
+{
+ "wiki_title": "Santiago",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 85,
+   "lo_f": 55,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, dry, city is empty"
+  },
+  {
+   "m": 2,
+   "hi_f": 84,
+   "lo_f": 54,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and dry, holidays"
+  },
+  {
+   "m": 3,
+   "hi_f": 80,
+   "lo_f": 51,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, harvest season"
+  },
+  {
+   "m": 4,
+   "hi_f": 74,
+   "lo_f": 46,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Autumn, great colors"
+  },
+  {
+   "m": 5,
+   "hi_f": 66,
+   "lo_f": 42,
+   "rain_days": 4,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, rain begins"
+  },
+  {
+   "m": 6,
+   "hi_f": 60,
+   "lo_f": 38,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, ski season starts"
+  },
+  {
+   "m": 7,
+   "hi_f": 60,
+   "lo_f": 37,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Winter, ski crowds"
+  },
+  {
+   "m": 8,
+   "hi_f": 63,
+   "lo_f": 39,
+   "rain_days": 4,
+   "crowds": 1,
+   "price": 1,
+   "note": "Winter, fewer crowds"
+  },
+  {
+   "m": 9,
+   "hi_f": 67,
+   "lo_f": 42,
+   "rain_days": 3,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, fiestas patrias"
+  },
+  {
+   "m": 10,
+   "hi_f": 73,
+   "lo_f": 46,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Lovely spring weather"
+  },
+  {
+   "m": 11,
+   "hi_f": 79,
+   "lo_f": 50,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, sunny, wine"
+  },
+  {
+   "m": 12,
+   "hi_f": 84,
+   "lo_f": 53,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, holiday travel"
+  }
+ ],
+ "when_to_go": "October to April is warm and dry; March-April harvest and the spring months of October-November are especially nice. January and February are hot, with many locals away, so some restaurants close, though the weather suits Andes and coast trips. June to August is the ski season in the Andes just an hour from town.",
+ "events": [
+  {
+   "name": "Fiestas Patrias",
+   "month": 9,
+   "note": "Sept 18-19 Independence Day; fondas (food fairs) and long weekend"
+  },
+  {
+   "name": "Vendimia (harvest) season",
+   "month": 3,
+   "note": "Wine valley harvest festivals Mar-Apr"
+  },
+  {
+   "name": "Santiago a Mil",
+   "month": 1,
+   "note": "International theater festival, usually January"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Foresta",
+   "area": "Lastarria",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    70,
+    110
+   ],
+   "known_for": "Small hotel overlooking Parque Forestal, steps from Lastarria's restaurants.",
+   "good_for": [
+    "walkable",
+    "couples",
+    "value"
+   ]
+  },
+  {
+   "name": "ibis Santiago Providencia",
+   "area": "Providencia",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    55,
+    90
+   ],
+   "known_for": "Simple chain hotel with metro access near the Providencia shops.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel Cumbres Lastarria",
+   "area": "Lastarria",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Stylish boutique hotel with a rooftop pool on the Lastarria edge.",
+   "good_for": [
+    "couples",
+    "walkable",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Plaza San Francisco",
+   "area": "Santiago Centro",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Classic mid-size hotel facing Iglesia San Francisco, near the metro.",
+   "good_for": [
+    "business",
+    "walkable"
+   ]
+  },
+  {
+   "name": "W Santiago",
+   "area": "Las Condes",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    200,
+    330
+   ],
+   "known_for": "Trendy tower in El Golf with a rooftop pool and popular bars.",
+   "good_for": [
+    "nightlife",
+    "luxury",
+    "pool"
+   ]
+  },
+  {
+   "name": "The Ritz-Carlton Santiago",
+   "area": "Las Condes",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Classic luxury hotel with spa and pool in the El Golf district.",
+   "good_for": [
+    "luxury",
+    "business",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Mandarin Oriental Santiago",
+   "area": "Las Condes",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    400
+   ],
+   "known_for": "A sleek luxury hotel with an excellent spa and pool.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "LATAM via Miami or Dallas",
+   "United via Houston",
+   "Delta via Atlanta"
+  ],
+  "typical_duration_h": 13,
+  "cheapest_months": [
+   4,
+   5,
+   6,
+   8,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   7
+  ],
+  "booking_tip": "No nonstop I could confirm from Chicago or Indianapolis; most trips connect in Miami, Dallas, Houston or Atlanta with overnight flights. Peak fares at Christmas, January and February; shoulder months are cheaper. US citizens do not need a visa."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Santiago is a solid Metro city, but a car helps for the wine valleys and coast.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 48,
+   "suv": 70,
+   "minivan": 95
+  },
+  "notes": "Drive on the right. Highways have electronic tolls (TAG), so ask your rental company how fees are charged. Traffic is heavy and Andes roads need chains in winter.",
+  "alternatives": "Metro, Uber/Cabify, buses to Valparaíso (2 hours, $10), wine tours and ski shuttles."
+ },
+ "things_to_do": [
+  {
+   "name": "Cerro San Cristóbal and funicular",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Best views over Santiago on clear days; go in the morning."
+  },
+  {
+   "name": "Plaza de Armas and Cathedral",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Heart of the old center with plenty of street life."
+  },
+  {
+   "name": "Museo de la Memoria y los Derechos Humanos",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Powerful museum on the dictatorship period; free."
+  },
+  {
+   "name": "Mercado Central and La Vega",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Seafood stalls and produce market; avoid the pushy restaurant touts."
+  },
+  {
+   "name": "Barrio Lastarria and Bellas Artes",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Cafes, bookshops and pedestrian streets."
+  },
+  {
+   "name": "Valparaíso and Viña del Mar day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 10,
+   "tip": "Colorful hills and ascensores; ride the bus from Pajaritos terminal."
+  },
+  {
+   "name": "Concha y Toro or Undurraga winery",
+   "type": "tour",
+   "cost_usd": 35,
+   "time_h": 4,
+   "tip": "Short drive; reserve tasting online."
+  },
+  {
+   "name": "Cajón del Maipo hike and hot springs",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 8,
+   "tip": "Andean canyon east of town; a tour or car is useful."
+  },
+  {
+   "name": "Skiing at Valle Nevado/La Parva",
+   "type": "outdoors",
+   "cost_usd": 90,
+   "time_h": 8,
+   "tip": "June to September; rent gear in town."
+  },
+  {
+   "name": "Palacio de La Moneda and Centro Cultural",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Free cultural center beneath the Palace."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Completo (Chilean hot dog)",
+   "where": "Dominó or Fuente Alemana",
+   "cost_usd": 6
+  },
+  {
+   "name": "Pastel de choclo",
+   "where": "Casa Lastarria or local picadas",
+   "cost_usd": 12
+  },
+  {
+   "name": "Seafood at Mercado Central (caldillo de congrio)",
+   "where": "Mercado Central",
+   "cost_usd": 18
+  },
+  {
+   "name": "Empanada de pino",
+   "where": "Bakery counters",
+   "cost_usd": 3
+  },
+  {
+   "name": "Pisco sour and wine",
+   "where": "Bars in Lastarria",
+   "cost_usd": 7
+  }
+ ],
+ "getting_around": "The Metro is clean, fast and cheap with a Bip! card. Uber and Cabify work well; the airport bus Centropuerto (about $3) runs to Los Héroes, taxis cost around $25-30.",
+ "airport_transfer_usd": 28,
+ "safety": "Santiago is among the safer big cities in the region, but petty theft such as phone snatching and bag cutting is common in the center and on the Metro. Avoid protests (the Plaza Italia area) and keep your phone out of sight.",
+ "traveler_digest": {
+  "loved": [
+   "Mountain backdrop and a modern, easy city",
+   "Excellent wine and seafood",
+   "Great base for day trips to ski, coast and wineries"
+  ],
+  "complaints": [
+   "Smog in winter",
+   "Heavy traffic",
+   "City center feels grim at night",
+   "Prices higher than other South American cities"
+  ],
+  "tips": [
+   "Use the Metro",
+   "Stay in Lastarria or Providencia",
+   "Plan Valparaíso as a day trip"
+  ],
+  "skip": [
+   "Overstaying in the city; 3 days is enough",
+   "Too much time on the downtown streets after dark"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive, walk Lastarria and Cerro Santa Lucía, pisco sour at dinner.",
+  "Day 2: Plaza de Armas, Mercado Central, Museo de la Memoria, Cerro San Cristóbal sunset.",
+  "Day 3: Valparaíso and Viña del Mar day trip.",
+  "Day 4: Wine tour at Maipo Valley or Cajón del Maipo.",
+  "Day 5: Free morning, depart."
+ ],
+ "slug": "santiago-chile",
+ "updated": "2026-12",
+ "threads": []
+}

@@ -1,0 +1,432 @@
+{
+ "wiki_title": "Mérida, Yucatán",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 85,
+   "lo_f": 63,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, pleasant, peak snowbird season"
+  },
+  {
+   "m": 2,
+   "hi_f": 87,
+   "lo_f": 64,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and dry, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 91,
+   "lo_f": 68,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Heating up; good ruin weather early"
+  },
+  {
+   "m": 4,
+   "hi_f": 95,
+   "lo_f": 71,
+   "rain_days": 2,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot; cheap rooms"
+  },
+  {
+   "m": 5,
+   "hi_f": 96,
+   "lo_f": 74,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Brutal heat before rains"
+  },
+  {
+   "m": 6,
+   "hi_f": 94,
+   "lo_f": 74,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, humid, afternoon storms"
+  },
+  {
+   "m": 7,
+   "hi_f": 94,
+   "lo_f": 73,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot; Mexican school holidays"
+  },
+  {
+   "m": 8,
+   "hi_f": 94,
+   "lo_f": 73,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Humid, quiet"
+  },
+  {
+   "m": 9,
+   "hi_f": 92,
+   "lo_f": 73,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet season peak, very quiet"
+  },
+  {
+   "m": 10,
+   "hi_f": 90,
+   "lo_f": 70,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Humid, easing; Day of the Dead"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 67,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooler, dry, festivals start"
+  },
+  {
+   "m": 12,
+   "hi_f": 85,
+   "lo_f": 64,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool nights, holidays, high prices"
+  }
+ ],
+ "when_to_go": "November through March is the sweet spot: dry, highs in the 80s and cool evenings, though it is also the most expensive and busiest stretch. April to September is punishingly hot (mid-90s with high humidity), which makes ruins and cenotes hard in the afternoons, but hotels are cheap and the city is nearly empty. Hurricane risk is highest August to October.",
+ "events": [
+  {
+   "name": "Day of the Dead / Hanal Pixán",
+   "month": 10,
+   "note": "Altars and processions in late Oct and early Nov; book ahead"
+  },
+  {
+   "name": "Mérida Fest",
+   "month": 1,
+   "note": "Month-long cultural festival, many free events"
+  },
+  {
+   "name": "Carnaval de Mérida",
+   "month": 2,
+   "note": "Parades before Lent, dates move yearly"
+  },
+  {
+   "name": "Semana Santa",
+   "month": 3,
+   "note": "Easter week; processions and busy hotels (date moves between Mar and Apr)"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Dolores Alba",
+   "area": "Centro",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    45,
+    80
+   ],
+   "known_for": "Long-running family-run hotel with a pool a few blocks from the Plaza Grande; simple but reliable.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Santa Lucía",
+   "area": "Centro",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    50,
+    85
+   ],
+   "known_for": "Small, friendly hotel facing the Santa Lucía park, steps from the Sunday and Thursday night entertainment.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Casa Lecanda Boutique Hotel",
+   "area": "Centro",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    110,
+    170
+   ],
+   "known_for": "Restored colonial house with a pool and a good included breakfast, a quiet base a short walk from the Plaza Grande.",
+   "good_for": [
+    "couples",
+    "quiet",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Casa del Balam",
+   "area": "Centro",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    100,
+    160
+   ],
+   "known_for": "Large colonial-style hotel with a courtyard pool right on Calle 60, close to restaurants and the main plaza.",
+   "good_for": [
+    "walkable",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Medio Mundo",
+   "area": "Centro",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Small design-forward boutique in a converted mansion with a plunge pool.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Rosas & Xocolate Boutique Hotel and Spa",
+   "area": "Paseo de Montejo",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    380
+   ],
+   "known_for": "Pink mansion on Paseo de Montejo with a spa, pool and an on-site chocolate theme.",
+   "good_for": [
+    "couples",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Hyatt Regency Mérida",
+   "area": "Paseo de Montejo area",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    160,
+    260
+   ],
+   "known_for": "Modern full-service tower on the Paseo de Montejo with a rooftop-level pool and reliable service.",
+   "good_for": [
+    "business",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hacienda Xcanatún",
+   "area": "Outside the city (Xcanatún)",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Restored henequen hacienda about 15 minutes north of the city with a well-known restaurant and spa.",
+   "good_for": [
+    "couples",
+    "luxury",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Dallas (DFW) or Miami",
+   "United via Houston (IAH)",
+   "Delta via Atlanta"
+  ],
+  "typical_duration_h": 6.0,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   3
+  ],
+  "booking_tip": "I could not confirm a nonstop from Chicago or Indianapolis, so assume one connection (about 5 to 6.5 hours total) and verify on Google Flights since seasonal routes change. Mexico City flights are often cheaper, but the connection to Mérida adds time."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "The city is walkable and cheap by Uber, but ruins, cenotes and haciendas are far easier with your own car.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 50,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Drive on the right; US license is fine. Mexican liability insurance is mandatory and often not included in online rates, so expect the final price to be well above the teaser. Yucatán toll roads (cuotas) are good but cost real money; watch for topes (speed bumps). Parking in Centro is tight; most hotels have some.",
+  "alternatives": "Uber and taxis in the city, ADO buses to Chichén Itzá and Izamal, and group tours or colectivos to cenotes and Uxmal."
+ },
+ "things_to_do": [
+  {
+   "name": "Plaza Grande and Cathedral",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Free; go in the evening when the plaza fills up. The cathedral is the oldest on the continent."
+  },
+  {
+   "name": "Paseo de Montejo",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Walk the mansion-lined boulevard; closed to cars on Sunday mornings."
+  },
+  {
+   "name": "Gran Museo del Mundo Maya",
+   "type": "museum",
+   "cost_usd": 8,
+   "time_h": 2,
+   "tip": "Best context before visiting ruins; closed Tuesdays."
+  },
+  {
+   "name": "Uxmal",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 3.5,
+   "tip": "About 1 hr 15 min south; go at opening to beat heat and tour groups. Pair with a hacienda lunch."
+  },
+  {
+   "name": "Chichén Itzá",
+   "type": "daytrip",
+   "cost_usd": 35,
+   "time_h": 4,
+   "tip": "Arrive at opening (8 am) and expect crowds by 10. Combine with Cenote Ik Kil or Valladolid."
+  },
+  {
+   "name": "Cuzamá cenotes by horse-drawn cart",
+   "type": "outdoors",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Three cenotes reached on old rail carts; bring swimwear and cash."
+  },
+  {
+   "name": "Izamal, the yellow town",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Around 1 hr east; walk the convento and eat lunch in the market."
+  },
+  {
+   "name": "Sunday Mérida en Domingo",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Downtown streets close to cars with markets, food and live music."
+  },
+  {
+   "name": "Celestún flamingo boat tour",
+   "type": "tour",
+   "cost_usd": 70,
+   "time_h": 4,
+   "tip": "Best November to March; about 1 hr 15 min west. Book a boat at the estuary."
+  },
+  {
+   "name": "Hacienda Yaxcopoil or Sotuta de Peón",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 2.5,
+   "tip": "Working henequen haciendas; Sotuta de Peón includes a cenote swim."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Cochinita pibil taco or torta",
+   "where": "Taqueria in Mercado Lucas de Gálvez or Manjar Blanco",
+   "cost_usd": 4
+  },
+  {
+   "name": "Sopa de lima and poc chuc",
+   "where": "La Chaya Maya (Centro)",
+   "cost_usd": 14
+  },
+  {
+   "name": "Panucho and salbute",
+   "where": "Local cocinas around Santa Ana",
+   "cost_usd": 5
+  },
+  {
+   "name": "Marquesita crepe",
+   "where": "Street carts near Parque de Santa Lucía",
+   "cost_usd": 2
+  },
+  {
+   "name": "Tasting menu of Yucatecan dishes",
+   "where": "Hacienda or restaurant in Paseo de Montejo area",
+   "cost_usd": 50
+  }
+ ],
+ "getting_around": "From MID airport a taxi to Centro is roughly 20 to 30 minutes and about $12 to $20; Uber also runs. Inside Centro you can walk, and Uber is cheap for longer hops. Buses (ADO) serve major towns, but for several ruins and cenotes in a day a rental car or private driver is easier.",
+ "airport_transfer_usd": 18,
+ "safety": "Mérida consistently ranks among Mexico's safest cities and most visitors feel comfortable walking at night in Centro. Main hazards are heat, dehydration, sunburn and petty issues like overpriced unmetered taxis or aggressive timeshare pitches near Plaza Grande.",
+ "traveler_digest": {
+  "loved": [
+   "Walkable colonial centre with excellent, inexpensive food",
+   "Feels safe and unhurried compared with many tourist cities",
+   "Easy base for ruins, cenotes and haciendas",
+   "Great value for hotels with pools"
+  ],
+  "complaints": [
+   "Heat and humidity from April through September",
+   "Slow and congested Centro traffic and uneven sidewalks",
+   "Chichén Itzá crowds and vendors"
+  ],
+  "tips": [
+   "Do ruins early and cenotes in the afternoon",
+   "Bring cash pesos for small places and cenote fees",
+   "Book Sunday if possible for the street events",
+   "Pre-check your rental's insurance total"
+  ],
+  "skip": [
+   "Visiting in May or June unless you love heat",
+   "Day trips that cram too many sites into one day"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, walk Plaza Grande and the cathedral, dinner at La Chaya Maya.",
+  "Day 2: Morning at Uxmal, hacienda lunch, evening on Paseo de Montejo.",
+  "Day 3: Cuzamá cenotes by cart in the morning, afternoon museum or pool time, Santa Lucía park evening.",
+  "Day 4: Izamal then Chichén Itzá or Valladolid, return to Mérida.",
+  "Day 5: Celestún flamingos (Nov to Mar) or Sunday market and a slow farewell lunch."
+ ],
+ "slug": "merida-mexico",
+ "updated": "2026-12"
+}

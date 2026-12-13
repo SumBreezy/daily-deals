@@ -1,0 +1,432 @@
+{
+ "wiki_title": "Tampa, Florida",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 70,
+   "lo_f": 52,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, dry, snowbird season"
+  },
+  {
+   "m": 2,
+   "hi_f": 73,
+   "lo_f": 55,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, sunny, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 77,
+   "lo_f": 58,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 82,
+   "lo_f": 63,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and dry, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 88,
+   "lo_f": 70,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, dry, shoulder"
+  },
+  {
+   "m": 6,
+   "hi_f": 91,
+   "lo_f": 74,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid, rain begins"
+  },
+  {
+   "m": 7,
+   "hi_f": 92,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, stormy, holiday crowds"
+  },
+  {
+   "m": 8,
+   "hi_f": 92,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, humid, storm risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 75,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak hurricane risk, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 85,
+   "lo_f": 68,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, drier, nice weather"
+  },
+  {
+   "m": 11,
+   "hi_f": 78,
+   "lo_f": 60,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, Thanksgiving"
+  },
+  {
+   "m": 12,
+   "hi_f": 72,
+   "lo_f": 55,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, holiday lights"
+  }
+ ],
+ "when_to_go": "February to May and October to November have warm, dry weather and fewer storms; March is busiest for spring break. Summer is hot with afternoon thunderstorms, and hurricane season runs June to November. Winter is mild for beaches but water can be cool.",
+ "events": [
+  {
+   "name": "Gasparilla Pirate Festival",
+   "month": 1,
+   "note": "Tampa's biggest party, parade and boat invasion; late January"
+  },
+  {
+   "name": "Clearwater Jazz Holiday",
+   "month": 10,
+   "note": "Free outdoor concerts"
+  },
+  {
+   "name": "Guavaween",
+   "month": 10,
+   "note": "Ybor City Halloween street party"
+  },
+  {
+   "name": "Florida State Fair",
+   "month": 2,
+   "note": "Mid-February fair in Tampa"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Postcard Inn on the Beach",
+   "area": "St. Pete Beach",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    140,
+    260
+   ],
+   "known_for": "Retro-chic beachfront hotel with a pool and tiki bar.",
+   "good_for": [
+    "beach",
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hampton Inn & Suites Tampa Downtown Channel District",
+   "area": "Channel District",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Reliable chain hotel near the Channelside entertainment district.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Epicurean Hotel",
+   "area": "SoHo, Tampa",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    190,
+    330
+   ],
+   "known_for": "Food-focused boutique hotel with rooftop dining in South Tampa.",
+   "good_for": [
+    "foodies",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Haya",
+   "area": "Ybor City",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    170,
+    300
+   ],
+   "known_for": "Spanish-style boutique hotel with a courtyard pool in historic Ybor City.",
+   "good_for": [
+    "nightlife",
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Don CeSar",
+   "area": "St. Pete Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    650
+   ],
+   "known_for": "Pink 'Pink Palace' beachfront resort on the Gulf with a spa and multiple restaurants.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Vinoy Resort & Golf Club",
+   "area": "Downtown St. Petersburg",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    550
+   ],
+   "known_for": "Historic Renaissance resort on the waterfront with a marina and pools.",
+   "good_for": [
+    "luxury",
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hyatt Regency Clearwater Beach Resort & Spa",
+   "area": "Clearwater Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    520
+   ],
+   "known_for": "Beachfront resort with a pool and watersports.",
+   "good_for": [
+    "beach",
+    "families",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Spirit",
+    "Frontier",
+    "Southwest"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "Southwest",
+    "Delta",
+    "Allegiant"
+   ]
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Charlotte",
+   "United via Newark or Denver"
+  ],
+  "typical_duration_h": 3.0,
+  "cheapest_months": [
+   1,
+   9,
+   10
+  ],
+  "priciest_months": [
+   3,
+   12,
+   6
+  ],
+  "booking_tip": "TPA and St. Pete-Clearwater (PIE) are the two airports. Allegiant flies to PIE, which is closer to the beaches. I could not verify exact current IND routes; check live schedules."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Beaches, Tampa and St. Pete are 20 to 40 minutes apart and public transit is limited.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 52,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Bridge traffic across Tampa Bay can be heavy; tolls apply on some roads. Parking at beaches costs a few dollars an hour.",
+  "alternatives": "Rideshare, SunRunner bus in St. Pete, streetcar in Ybor and trolleys at beaches."
+ },
+ "things_to_do": [
+  {
+   "name": "Clearwater Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Quartz-white sand; sunset celebration at Pier 60."
+  },
+  {
+   "name": "The Dalí Museum",
+   "type": "museum",
+   "cost_usd": 32,
+   "time_h": 2,
+   "tip": "Reserve timed tickets; best on weekdays."
+  },
+  {
+   "name": "Ybor City historic district",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Cigar shops and Cuban sandwiches."
+  },
+  {
+   "name": "Busch Gardens Tampa Bay",
+   "type": "family",
+   "cost_usd": 120,
+   "time_h": 8,
+   "tip": "Roller coasters and animals."
+  },
+  {
+   "name": "Fort De Soto Park",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 4,
+   "tip": "Beaches, kayaking and fort tours."
+  },
+  {
+   "name": "Tampa Riverwalk",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Waterfront path with museums and restaurants."
+  },
+  {
+   "name": "St. Pete Pier and downtown",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Restaurants, museums and waterfront."
+  },
+  {
+   "name": "Honeymoon Island State Park",
+   "type": "outdoors",
+   "cost_usd": 8,
+   "time_h": 3,
+   "tip": "Quiet beach and nature trails."
+  },
+  {
+   "name": "Florida Aquarium",
+   "type": "family",
+   "cost_usd": 35,
+   "time_h": 2.5,
+   "tip": "Fish and a dolphin cruise."
+  },
+  {
+   "name": "Dolphin or sunset boat cruise",
+   "type": "tour",
+   "cost_usd": 35,
+   "time_h": 2,
+   "tip": "From Clearwater or Tarpon Springs."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Cuban sandwich",
+   "where": "Columbia Restaurant or La Segunda Bakery",
+   "cost_usd": 10
+  },
+  {
+   "name": "Grouper sandwich",
+   "where": "Beachfront seafood spots",
+   "cost_usd": 18
+  },
+  {
+   "name": "Greek food in Tarpon Springs",
+   "where": "Local tavernas",
+   "cost_usd": 16
+  },
+  {
+   "name": "Stone crab",
+   "where": "Seasonal Gulf seafood spots (Oct to May)",
+   "cost_usd": 50
+  },
+  {
+   "name": "Craft beer",
+   "where": "St. Pete breweries",
+   "cost_usd": 7
+  }
+ ],
+ "getting_around": "From TPA, rideshare to downtown Tampa is about $15 to $25 and takes 15 to 20 minutes; to Clearwater Beach about $40 to $55 (30 to 40 minutes). A car makes it easier to move between Tampa, St. Pete and the beaches. The TECO Line streetcar links Ybor City and Channelside.",
+ "airport_transfer_usd": 30,
+ "safety": "The beaches and downtown areas are generally safe. Watch for rip currents, the Florida sun and car break-ins, and avoid leaving belongings visible.",
+ "traveler_digest": {
+  "loved": [
+   "Gulf Coast sunsets and sand",
+   "Good food and breweries",
+   "Less crowded than other Florida hubs",
+   "Easy flights from Chicago"
+  ],
+  "complaints": [
+   "Distances between areas require a car",
+   "Hotels can be pricey at the beaches",
+   "Red tide or seaweed some seasons",
+   "Summer storms"
+  ],
+  "tips": [
+   "Stay at the beach and visit Tampa for day trips",
+   "Book Dalí tickets ahead",
+   "Check red tide reports",
+   "Visit Fort De Soto early"
+  ],
+  "skip": [
+   "Visiting in August if you dislike heat",
+   "Expecting a walkable region"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Clearwater Beach sunset.",
+  "Day 2: Dalí Museum and downtown St. Pete.",
+  "Day 3: Ybor City and Tampa Riverwalk.",
+  "Day 4: Fort De Soto or Busch Gardens.",
+  "Day 5: Beach morning, depart."
+ ],
+ "slug": "tampa-usa",
+ "updated": "2026-12"
+}

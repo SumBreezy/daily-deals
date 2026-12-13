@@ -1,0 +1,416 @@
+{
+ "wiki_title": "Frankfurt",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 38,
+   "lo_f": 30,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, gray, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 42,
+   "lo_f": 30,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet"
+  },
+  {
+   "m": 3,
+   "hi_f": 52,
+   "lo_f": 35,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 2,
+   "note": "Cool, early spring"
+  },
+  {
+   "m": 4,
+   "hi_f": 60,
+   "lo_f": 40,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 68,
+   "lo_f": 48,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, terraces open"
+  },
+  {
+   "m": 6,
+   "hi_f": 73,
+   "lo_f": 53,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm, long days"
+  },
+  {
+   "m": 7,
+   "hi_f": 77,
+   "lo_f": 57,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm, trade fairs"
+  },
+  {
+   "m": 8,
+   "hi_f": 77,
+   "lo_f": 57,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm, quiet in town"
+  },
+  {
+   "m": 9,
+   "hi_f": 69,
+   "lo_f": 50,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, fairs spike prices"
+  },
+  {
+   "m": 10,
+   "hi_f": 58,
+   "lo_f": 43,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fall colors"
+  },
+  {
+   "m": 11,
+   "hi_f": 46,
+   "lo_f": 36,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 1,
+   "note": "Cold, gray, cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 39,
+   "lo_f": 32,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Christmas market, festive"
+  }
+ ],
+ "when_to_go": "May-June and September are best for comfortable weather, though trade fairs (Messe) in spring and autumn can spike hotel prices. December brings the Römerberg Christmas market. January-February are cold and cheap, and Frankfurt is quiet in August.",
+ "events": [
+  {
+   "name": "Frankfurt Book Fair",
+   "month": 10,
+   "note": "Huge trade fair, hotel prices surge"
+  },
+  {
+   "name": "Museumsuferfest",
+   "month": 8,
+   "note": "Museum embankment festival with music and food"
+  },
+  {
+   "name": "Christmas market",
+   "month": 12,
+   "note": "Römerberg market, late Nov to Dec 22"
+  },
+  {
+   "name": "Rheingau Wine Festival",
+   "month": 8,
+   "note": "Wine stands and music along the Rhine and in the Rheingau"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Five Elements Hostel",
+   "area": "Bahnhofsviertel",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    120
+   ],
+   "known_for": "Design-minded hostel with private rooms near the main station.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Meininger Hotel Frankfurt/Main Messe",
+   "area": "Messe",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    60,
+    150
+   ],
+   "known_for": "Modern budget hotel and hostel near the exhibition grounds.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Motel One Frankfurt-Römer",
+   "area": "Altstadt",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    210
+   ],
+   "known_for": "Stylish chain hotel a short walk from the Römerberg and Zeil.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "25hours Hotel by Levi's",
+   "area": "Bahnhofsviertel",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    150,
+    270
+   ],
+   "known_for": "Quirky design hotel with a rooftop bar and bike rentals.",
+   "good_for": [
+    "nightlife",
+    "couples"
+   ]
+  },
+  {
+   "name": "Steigenberger Frankfurter Hof",
+   "area": "Innenstadt",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    230,
+    450
+   ],
+   "known_for": "Grand old hotel near the opera and the Fressgass, a Frankfurt classic.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Villa Kennedy",
+   "area": "Sachsenhausen",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    320,
+    600
+   ],
+   "known_for": "Luxury Rocco Forte villa hotel on the Main with a spa.",
+   "good_for": [
+    "luxury",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Roomers Frankfurt",
+   "area": "Gallus",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    230,
+    420
+   ],
+   "known_for": "Design hotel with a rooftop pool and a sleek bar.",
+   "good_for": [
+    "pool",
+    "nightlife"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Lufthansa",
+    "United"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Amsterdam or Paris",
+   "Air France via Paris",
+   "KLM via Amsterdam"
+  ],
+  "typical_duration_h": 8.5,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "Lufthansa and United run daily ORD-FRA nonstops, plus occasional American or Air Canada options. Frankfurt is a hub, so many travelers use it for onward flights across Europe; no nonstops from MDW or IND."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Frankfurt's center is compact and transit is excellent; rent only for the Rhine Valley or Heidelberg if you want flexibility.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 70,
+   "suv": 105,
+   "minivan": 140
+  },
+  "notes": "Germany drives on the right; a US license is accepted for short stays and an IDP is a cheap precaution. The city has an environmental zone (Umweltzone); parking in the center is costly. Autobahn driving can be fast and busy.",
+  "alternatives": "U-Bahn, S-Bahn, trams, regional trains to Heidelberg, Mainz, Rhine Valley and Wiesbaden; Rhine cruises."
+ },
+ "things_to_do": [
+  {
+   "name": "Romerberg and Altstadt",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Rebuilt old town square, great for a first stroll."
+  },
+  {
+   "name": "Main Tower observation deck",
+   "type": "sight",
+   "cost_usd": 9,
+   "time_h": 1,
+   "tip": "360-degree skyline view; open after dark on weekends."
+  },
+  {
+   "name": "Museumsufer",
+   "type": "museum",
+   "cost_usd": 12,
+   "time_h": 3,
+   "tip": "Several museums on the Main; the Stadel is the star."
+  },
+  {
+   "name": "Sachsenhausen apple-wine taverns",
+   "type": "food",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Try Ebbelwoi in traditional taverns like Zum Gemalten Haus."
+  },
+  {
+   "name": "Palmengarten",
+   "type": "outdoors",
+   "cost_usd": 9,
+   "time_h": 2,
+   "tip": "Large botanical garden in the Westend."
+  },
+  {
+   "name": "Rhine Valley castles cruise",
+   "type": "tour",
+   "cost_usd": 35,
+   "time_h": 5,
+   "tip": "Take a train to Rudesheim then a ferry; UNESCO Upper Middle Rhine."
+  },
+  {
+   "name": "Heidelberg day trip",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 7,
+   "tip": "Castle, old town and the Philosopher's Walk; about an hour by train."
+  },
+  {
+   "name": "Kleinmarkthalle",
+   "type": "food",
+   "cost_usd": 10,
+   "time_h": 1,
+   "tip": "Indoor market with sausages and cheese; closed Sundays."
+  },
+  {
+   "name": "Goethe House",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 1,
+   "tip": "Birthplace of Goethe, rebuilt after WWII."
+  },
+  {
+   "name": "Mainz and Wiesbaden day trip",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 5,
+   "tip": "Gutenberg Museum in Mainz; thermal spas in Wiesbaden."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Apple wine (Ebbelwoi) with Handkase",
+   "where": "Sachsenhausen taverns",
+   "cost_usd": 8
+  },
+  {
+   "name": "Frankfurter Grüne Sosse",
+   "where": "Local taverns like Adolf Wagner",
+   "cost_usd": 16
+  },
+  {
+   "name": "Frankfurter sausage",
+   "where": "Kleinmarkthalle",
+   "cost_usd": 5
+  },
+  {
+   "name": "Currywurst",
+   "where": "Frankfurt stands near the Hauptwache",
+   "cost_usd": 5
+  },
+  {
+   "name": "Eritrean and Turkish food",
+   "where": "Bahnhofsviertel",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "Frankfurt's S-Bahn, U-Bahn and trams are efficient; a day ticket is about 6 to 8 euro. Frankfurt airport has S-Bahn trains to the Hauptbahnhof in about 12 minutes for about 5 euro, and taxis are about 35 euro. The ICE trains reach Heidelberg in about an hour.",
+ "airport_transfer_usd": 6,
+ "safety": "Frankfurt is safe overall, but the Bahnhofsviertel (station district) has drug and street crime at night, so avoid wandering there late. Pickpockets operate in crowded stations and on trams.",
+ "traveler_digest": {
+  "loved": [
+   "Convenient airport and trains",
+   "Rebuilt old town and museums",
+   "Apple wine taverns",
+   "Close to Heidelberg and the Rhine"
+  ],
+  "complaints": [
+   "Station district can feel seedy",
+   "Business-oriented, not a big sightseeing city",
+   "Hotel prices spike during fairs",
+   "Quiet on Sundays"
+  ],
+  "tips": [
+   "Use Frankfurt as a base for 2 nights, then go",
+   "Book hotels away from fair dates",
+   "Walk along the Main",
+   "Take a Rhine day trip"
+  ],
+  "skip": [
+   "Staying by the Hauptbahnhof at night",
+   "Long stays if you want big attractions"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Romerberg, Altstadt, Main Tower and Museumsufer, apple wine dinner in Sachsenhausen.",
+  "Day 2: Day trip to Heidelberg castle and old town.",
+  "Day 3: Rhine Valley train and ferry cruise from Rudesheim, back by evening."
+ ],
+ "slug": "frankfurt-germany",
+ "updated": "2026-12",
+ "threads": []
+}

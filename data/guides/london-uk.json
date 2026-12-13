@@ -1,0 +1,436 @@
+{
+ "wiki_title": "London",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 47,
+   "lo_f": 38,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, gray, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 48,
+   "lo_f": 38,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, good deals"
+  },
+  {
+   "m": 3,
+   "hi_f": 53,
+   "lo_f": 40,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, daffodils"
+  },
+  {
+   "m": 4,
+   "hi_f": 58,
+   "lo_f": 43,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring blooms, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 65,
+   "lo_f": 48,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 2,
+   "note": "Pleasant, long days"
+  },
+  {
+   "m": 6,
+   "hi_f": 71,
+   "lo_f": 53,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, peak season"
+  },
+  {
+   "m": 7,
+   "hi_f": 75,
+   "lo_f": 57,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warmest, busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 74,
+   "lo_f": 57,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Busy, school holidays"
+  },
+  {
+   "m": 9,
+   "hi_f": 69,
+   "lo_f": 53,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, back to normal"
+  },
+  {
+   "m": 10,
+   "hi_f": 60,
+   "lo_f": 48,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, cheaper"
+  },
+  {
+   "m": 11,
+   "hi_f": 52,
+   "lo_f": 42,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Gray, early dark"
+  },
+  {
+   "m": 12,
+   "hi_f": 47,
+   "lo_f": 39,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 2,
+   "note": "Christmas lights, crowded"
+  }
+ ],
+ "when_to_go": "May-June and September offer long days and mild weather; July-August are warm but busy and expensive. January-March are the cheapest, with cold, damp weather and fewer queues. December is festive but busy near Christmas.",
+ "events": [
+  {
+   "name": "Wimbledon",
+   "month": 7,
+   "note": "Tennis tournament, tickets by lottery"
+  },
+  {
+   "name": "Notting Hill Carnival",
+   "month": 8,
+   "note": "Late-August bank holiday weekend"
+  },
+  {
+   "name": "Winter Wonderland",
+   "month": 12,
+   "note": "Hyde Park Christmas fair"
+  },
+  {
+   "name": "Trooping the Colour",
+   "month": 6,
+   "note": "King's birthday parade, mid-June"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Generator London",
+   "area": "Bloomsbury",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    60,
+    170
+   ],
+   "known_for": "Large hostel with private rooms near Russell Square and the British Museum.",
+   "good_for": [
+    "value",
+    "nightlife",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Premier Inn London County Hall",
+   "area": "South Bank",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    170,
+    260
+   ],
+   "known_for": "Chain hotel opposite the London Eye, with good beds and an unbeatable location.",
+   "good_for": [
+    "value",
+    "walkable",
+    "families"
+   ]
+  },
+  {
+   "name": "citizenM Tower of London",
+   "area": "Tower Hill",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    190,
+    330
+   ],
+   "known_for": "Modern, compact rooms near the Tower and Tower Bridge, with a lively lobby bar.",
+   "good_for": [
+    "couples",
+    "value"
+   ]
+  },
+  {
+   "name": "The Hoxton Shoreditch",
+   "area": "Shoreditch",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    160,
+    300
+   ],
+   "known_for": "Trendy hotel in Shoreditch with a lively lobby and bar.",
+   "good_for": [
+    "nightlife",
+    "foodies"
+   ]
+  },
+  {
+   "name": "The Savoy",
+   "area": "Strand",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    650,
+    1300
+   ],
+   "known_for": "Legendary Thames-side hotel with theatre-district access and afternoon tea.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Langham London",
+   "area": "Marylebone",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    500,
+    950
+   ],
+   "known_for": "Grand hotel near Regent Street with a famous afternoon tea.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Claridge's",
+   "area": "Mayfair",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    800,
+    1500
+   ],
+   "known_for": "Art Deco Mayfair icon with classic service.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American",
+    "British Airways",
+    "United",
+    "Virgin Atlantic"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via New York, Boston or Detroit",
+   "Aer Lingus via Dublin",
+   "Icelandair via Reykjavik"
+  ],
+  "typical_duration_h": 8,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "Chicago has many daily nonstops to Heathrow, so fares are competitive; watch for seasonal sales and flash fares in winter. IND has no nonstop; the cheapest are often one-stops via ORD or JFK."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Skip a car in London; congestion charges and parking make it painful, and the Tube covers everything.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 65,
+   "suv": 100,
+   "minivan": 140
+  },
+  "notes": "UK drives on the left; there is a Congestion Charge (about 18 GBP/day) and ULEZ fees in central London. For countryside day trips, pick up at the airport away from the center. Book automatics in advance.",
+  "alternatives": "Tube, buses (contactless caps), trains to Bath, Oxford, Cambridge, and Black cabs/Ubers."
+ },
+ "things_to_do": [
+  {
+   "name": "British Museum",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Free; book a timed slot for busy times."
+  },
+  {
+   "name": "National Gallery and Trafalgar Square",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free, great collection; open late on Fridays."
+  },
+  {
+   "name": "Tower of London and Tower Bridge",
+   "type": "sight",
+   "cost_usd": 40,
+   "time_h": 3,
+   "tip": "Book ahead and arrive early; see the Crown Jewels first."
+  },
+  {
+   "name": "West End show",
+   "type": "show",
+   "cost_usd": 90,
+   "time_h": 3,
+   "tip": "Book half-price at TKTS in Leicester Square or direct."
+  },
+  {
+   "name": "Borough Market",
+   "type": "food",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Go midweek; weekends are mobbed."
+  },
+  {
+   "name": "Westminster, Big Ben and the Thames Path",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Walk Westminster to Tower Bridge via the South Bank."
+  },
+  {
+   "name": "Westminster Abbey",
+   "type": "sight",
+   "cost_usd": 32,
+   "time_h": 1.5,
+   "tip": "Book online; photography is restricted."
+  },
+  {
+   "name": "Victoria and Albert Museum / Natural History Museum",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Free; busy on rainy afternoons."
+  },
+  {
+   "name": "Greenwich",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Ferry along the Thames, then the Royal Observatory and market."
+  },
+  {
+   "name": "Hampstead Heath and Primrose Hill",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "Great skyline views and a quiet escape."
+  },
+  {
+   "name": "Windsor Castle or Hampton Court",
+   "type": "daytrip",
+   "cost_usd": 35,
+   "time_h": 5,
+   "tip": "Easy trains from Waterloo or Paddington."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fish and chips",
+   "where": "Poppies or The Golden Hind",
+   "cost_usd": 15
+  },
+  {
+   "name": "Sunday roast",
+   "where": "Gastropub in Islington or Hampstead",
+   "cost_usd": 30
+  },
+  {
+   "name": "Curry on Brick Lane or Dishoom",
+   "where": "Dishoom or Tayyabs",
+   "cost_usd": 25
+  },
+  {
+   "name": "Afternoon tea",
+   "where": "Fortnum & Mason or Brown's Hotel",
+   "cost_usd": 75
+  },
+  {
+   "name": "Pie and mash",
+   "where": "Manze's",
+   "cost_usd": 9
+  },
+  {
+   "name": "Borough Market street food",
+   "where": "Borough Market",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "The Tube and buses are cheap and fast: tap a contactless card or phone for fare caps. From Heathrow, the Elizabeth line to central London takes about 30 minutes and costs about 14 GBP; the Heathrow Express is about 25 GBP; Uber/taxi is about 60 to 80 GBP. Other airports (Gatwick, Stansted, Luton) have trains and buses.",
+ "airport_transfer_usd": 25,
+ "safety": "London is safe for visitors but pickpockets operate around tourist hotspots, the Tube and phone thieves on mopeds. Beware ticket touts, fake charity collectors, and overpriced tourist restaurants near Leicester Square.",
+ "traveler_digest": {
+  "loved": [
+   "World-class free museums",
+   "Easy public transport and walkable neighborhoods",
+   "The theatre and pub scene",
+   "Plenty of nonstop flights from Chicago"
+  ],
+  "complaints": [
+   "Very high hotel and restaurant prices",
+   "Weather is gray and damp",
+   "Crowds at top sights",
+   "Cramped, old hotel rooms"
+  ],
+  "tips": [
+   "Use contactless on the Tube, no Oyster needed",
+   "Book hotels in zones 1-2 near a Tube line",
+   "Book Tower and Abbey ahead",
+   "Check for rail or Tube strikes"
+  ],
+  "skip": [
+   "Eating around Leicester Square",
+   "Driving in central London"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Westminster, Big Ben, Thames Path to Tower Bridge, Borough Market.",
+  "Day 2: British Museum, Covent Garden, West End show.",
+  "Day 3: Tower of London, Greenwich, evening on the South Bank.",
+  "Day 4: Hampstead Heath or V&A, then pub dinner.",
+  "Day 5: Day trip to Windsor, Oxford or Bath."
+ ],
+ "slug": "london-uk",
+ "updated": "2026-12",
+ "threads": []
+}

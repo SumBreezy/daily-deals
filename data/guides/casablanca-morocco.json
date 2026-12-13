@@ -1,0 +1,409 @@
+{
+ "slug": "casablanca-morocco",
+ "updated": "2026-12",
+ "wiki_title": "Casablanca",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 64,
+   "lo_f": 48,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, damp, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 65,
+   "lo_f": 49,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, some rain"
+  },
+  {
+   "m": 3,
+   "hi_f": 68,
+   "lo_f": 51,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, spring"
+  },
+  {
+   "m": 4,
+   "hi_f": 70,
+   "lo_f": 54,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Comfortable, some showers"
+  },
+  {
+   "m": 5,
+   "hi_f": 73,
+   "lo_f": 58,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, low crowds"
+  },
+  {
+   "m": 6,
+   "hi_f": 77,
+   "lo_f": 63,
+   "rain_days": 1,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, dry"
+  },
+  {
+   "m": 7,
+   "hi_f": 80,
+   "lo_f": 66,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, coastal breezes"
+  },
+  {
+   "m": 8,
+   "hi_f": 81,
+   "lo_f": 67,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warmest, busy beaches"
+  },
+  {
+   "m": 9,
+   "hi_f": 80,
+   "lo_f": 64,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and mellow"
+  },
+  {
+   "m": 10,
+   "hi_f": 75,
+   "lo_f": 60,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, rain returns"
+  },
+  {
+   "m": 11,
+   "hi_f": 69,
+   "lo_f": 54,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cooler, wetter"
+  },
+  {
+   "m": 12,
+   "hi_f": 65,
+   "lo_f": 50,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool and damp, festive"
+  }
+ ],
+ "when_to_go": "Mar to Jun and Sep to Nov have the nicest weather and moderate prices. Jul and Aug are warm with busy beaches. Casablanca is more a business hub than a resort, so most visitors stay 1 to 2 nights before heading to Marrakech or Fes.",
+ "events": [
+  {
+   "name": "Jazzablanca",
+   "month": 6,
+   "note": "Jazz festival (dates vary)"
+  },
+  {
+   "name": "Casablanca Art Festival",
+   "month": 5,
+   "note": "Contemporary art events"
+  },
+  {
+   "name": "Ramadan",
+   "month": 3,
+   "note": "Dates shift each year; daytime dining closed"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "ibis Casablanca City Center",
+   "area": "City centre",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    50,
+    95
+   ],
+   "known_for": "Convenient chain hotel in the city centre.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "ibis Casablanca Sidi Maarouf",
+   "area": "Sidi Maarouf",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    45,
+    90
+   ],
+   "known_for": "Budget chain hotel in a business district.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Novotel Casablanca City Center",
+   "area": "City centre",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "Modern hotel near the Corniche with a pool.",
+   "good_for": [
+    "business",
+    "pool"
+   ]
+  },
+  {
+   "name": "Kenzi Tower Hotel",
+   "area": "Casablanca Finance",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    170
+   ],
+   "known_for": "High-rise with views and a rooftop.",
+   "good_for": [
+    "views",
+    "business"
+   ]
+  },
+  {
+   "name": "Hyatt Regency Casablanca",
+   "area": "City centre",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    300
+   ],
+   "known_for": "Hotel overlooking Place des Nations Unies with a spa.",
+   "good_for": [
+    "luxury",
+    "business"
+   ]
+  },
+  {
+   "name": "Four Seasons Hotel Casablanca",
+   "area": "Anfa",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    600
+   ],
+   "known_for": "Seafront luxury hotel near the Corniche.",
+   "good_for": [
+    "luxury",
+    "beach"
+   ]
+  },
+  {
+   "name": "Le Doge Hotel & Spa",
+   "area": "Oasis",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    220,
+    450
+   ],
+   "known_for": "Art Deco boutique hotel with a spa.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Royal Air Maroc via New York or Washington",
+   "Delta via Paris/Amsterdam",
+   "Iberia via Madrid"
+  ],
+  "typical_duration_h": 14,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "Royal Air Maroc flies direct to Casablanca from several US cities but not Chicago or Indianapolis. Many travelers connect via New York or Washington."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Casablanca traffic is heavy, and trains and taxis cover most trips.",
+  "per_day_usd": {
+   "economy": 30,
+   "midsize": 40,
+   "suv": 70,
+   "minivan": 100
+  },
+  "notes": "Drive on the right. Use a hotel or official taxi; parking is hard.",
+  "alternatives": "Petit taxis, tram, trains (Al Boraq to Tangier), buses."
+ },
+ "things_to_do": [
+  {
+   "name": "Hassan II Mosque",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "One of the largest mosques; guided tours available."
+  },
+  {
+   "name": "Corniche walk",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Seaside promenade with cafes."
+  },
+  {
+   "name": "Rick's Café",
+   "type": "nightlife",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Casablanca film-themed restaurant."
+  },
+  {
+   "name": "Habous Quarter",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Walkable neighbourhood of arches and shops."
+  },
+  {
+   "name": "Old Medina",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Small market district."
+  },
+  {
+   "name": "Villa des Arts",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Contemporary art in an Art Deco villa."
+  },
+  {
+   "name": "Day trip to Rabat",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 8,
+   "tip": "Train from Casa Voyageurs in about an hour."
+  },
+  {
+   "name": "Day trip to Marrakech",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 10,
+   "tip": "Train takes about 3 hours; consider overnight."
+  },
+  {
+   "name": "Mohammed V Square and Art Deco architecture",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Walk the downtown boulevards."
+  },
+  {
+   "name": "Beach at Ain Diab",
+   "type": "beach",
+   "cost_usd": 10,
+   "time_h": 3,
+   "tip": "Beach clubs and surf."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Seafood tagine",
+   "where": "Local restaurants",
+   "cost_usd": 20
+  },
+  {
+   "name": "Sardines grilled",
+   "where": "La Sqala",
+   "cost_usd": 15
+  },
+  {
+   "name": "Msemen",
+   "where": "Cafes",
+   "cost_usd": 2
+  },
+  {
+   "name": "Moroccan breakfast",
+   "where": "Cafes",
+   "cost_usd": 6
+  },
+  {
+   "name": "Couscous (Friday)",
+   "where": "Local restaurants",
+   "cost_usd": 10
+  }
+ ],
+ "getting_around": "From CMN, trains to Casa Voyageurs take about 45 minutes and cost $5 to $8, taxis about $25 to $35. Use petit taxis, tram and trains for the city. Al Boraq high-speed rail reaches Rabat and Tangier.",
+ "airport_transfer_usd": 30,
+ "safety": "Casablanca is generally safe but has petty theft, so watch bags and avoid isolated areas at night. Agree on taxi prices or insist on the meter.",
+ "traveler_digest": {
+  "loved": [
+   "Hassan II Mosque is stunning",
+   "Good seafood",
+   "Convenient hub",
+   "Relaxed pace"
+  ],
+  "complaints": [
+   "Less atmospheric than Marrakech",
+   "Traffic",
+   "Few must-see sights",
+   "Taxi haggling"
+  ],
+  "tips": [
+   "Limit to 1 or 2 nights",
+   "Take the train to Rabat or Marrakech",
+   "Visit the mosque early",
+   "Use the meter"
+  ],
+  "skip": [
+   "Spending a week here",
+   "Rick's Café if you hate tourist traps"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Corniche walk, seafood dinner.",
+  "Day 2: Hassan II Mosque, Habous Quarter, downtown Art Deco.",
+  "Day 3: Day trip to Rabat or train to Marrakech."
+ ]
+}

@@ -1,0 +1,443 @@
+{
+ "wiki_title": "New York City",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 39,
+   "lo_f": 27,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, cheapest rooms, shorter lines"
+  },
+  {
+   "m": 2,
+   "hi_f": 42,
+   "lo_f": 29,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold; Restaurant Week deals"
+  },
+  {
+   "m": 3,
+   "hi_f": 50,
+   "lo_f": 35,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Raw, shoulder season"
+  },
+  {
+   "m": 4,
+   "hi_f": 62,
+   "lo_f": 45,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring blooms, mild"
+  },
+  {
+   "m": 5,
+   "hi_f": 72,
+   "lo_f": 55,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Pleasant, busy, Memorial Day"
+  },
+  {
+   "m": 6,
+   "hi_f": 80,
+   "lo_f": 64,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, long days, high demand"
+  },
+  {
+   "m": 7,
+   "hi_f": 85,
+   "lo_f": 70,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 2,
+   "note": "Hot and humid; tourists but cheaper"
+  },
+  {
+   "m": 8,
+   "hi_f": 84,
+   "lo_f": 69,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 2,
+   "note": "Hot, humid; late-summer lull"
+  },
+  {
+   "m": 9,
+   "hi_f": 77,
+   "lo_f": 62,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, bright; fall peak begins"
+  },
+  {
+   "m": 10,
+   "hi_f": 65,
+   "lo_f": 51,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Crisp fall, top season"
+  },
+  {
+   "m": 11,
+   "hi_f": 54,
+   "lo_f": 42,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cool, Thanksgiving crowds"
+  },
+  {
+   "m": 12,
+   "hi_f": 44,
+   "lo_f": 33,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Cold but festive; peak prices"
+  }
+ ],
+ "when_to_go": "April-June and September-October are the best balance of mild weather and lots to do, though hotels run higher. December is magical but crowded and expensive, especially the week before New Year's. January and February are cold but offer the lowest hotel prices and shorter museum and show lines.",
+ "events": [
+  {
+   "name": "NYC Marathon",
+   "month": 11,
+   "note": "First Sunday; hotels fill, book early"
+  },
+  {
+   "name": "Macy's Thanksgiving Day Parade",
+   "month": 11,
+   "note": "Crowds and road closures; watch from the Upper West Side"
+  },
+  {
+   "name": "Rockefeller Center Christmas Tree Lighting",
+   "month": 12,
+   "note": "Large crowds; watch a few days after instead"
+  },
+  {
+   "name": "Restaurant Week",
+   "month": 1,
+   "note": "Prix fixe deals, also in summer; check dates"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Pod 51",
+   "area": "Midtown East",
+   "tier": "budget",
+   "style": "design",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Compact, design-minded rooms with shared or private baths in a quiet part of Midtown.",
+   "good_for": [
+    "value",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Jane Hotel",
+   "area": "West Village",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    120,
+    200
+   ],
+   "known_for": "Historic building with tiny cabin-style rooms and a lively bar and ballroom.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "citizenM New York Times Square",
+   "area": "Midtown West",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Modern, tech-forward rooms with a rooftop bar steps from the theaters.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "Arlo NoMad",
+   "area": "NoMad",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    240,
+    400
+   ],
+   "known_for": "Compact rooms with a rooftop bar near Madison Square Park.",
+   "good_for": [
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "The Hoxton, Williamsburg",
+   "area": "Williamsburg, Brooklyn",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Brooklyn boutique with a rooftop pool and strong restaurants.",
+   "good_for": [
+    "foodies",
+    "nightlife",
+    "pool"
+   ]
+  },
+  {
+   "name": "The Plaza Hotel",
+   "area": "Midtown (Central Park South)",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    700,
+    1300
+   ],
+   "known_for": "Landmark hotel at Central Park with grand rooms and afternoon tea.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Park Hyatt New York",
+   "area": "Midtown",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    600,
+    1100
+   ],
+   "known_for": "Quiet luxury near Carnegie Hall with large rooms and city views.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "The Standard, High Line",
+   "area": "Meatpacking District",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    400,
+    700
+   ],
+   "known_for": "Glassy hotel on the High Line with a nightlife-heavy scene.",
+   "good_for": [
+    "nightlife",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Delta",
+    "JetBlue",
+    "Spirit"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "American",
+    "Delta",
+    "United"
+   ]
+  },
+  "common_connections": [
+   "United to Newark (EWR)",
+   "American to LaGuardia (LGA) or JFK",
+   "Delta to LGA/JFK"
+  ],
+  "typical_duration_h": 2.5,
+  "cheapest_months": [
+   1,
+   2,
+   9
+  ],
+  "priciest_months": [
+   6,
+   11,
+   12
+  ],
+  "booking_tip": "Check all three airports (JFK, LGA, EWR); fares and ground transport vary by neighborhood. Midweek and off-peak departures are cheaper, and flexible-date searches pay off. Most routes are frequent, so you can pick convenient times."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Subways and walking beat driving, and parking in Manhattan runs $40 to $80 a day.",
+  "per_day_usd": {
+   "economy": 70,
+   "midsize": 85,
+   "suv": 120,
+   "minivan": 150
+  },
+  "notes": "Congestion pricing applies in Manhattan below 60th Street, and tolls on bridges and tunnels are high. Garage parking is expensive and street parking is confusing.",
+  "alternatives": "Subway and buses (OMNY tap-to-pay), taxis, Uber, ferries, and Metro-North or LIRR for day trips."
+ },
+ "things_to_do": [
+  {
+   "name": "Broadway show",
+   "type": "show",
+   "cost_usd": 150,
+   "time_h": 3,
+   "tip": "Use TKTS or digital lottery for discounted seats; midweek matinees are cheaper."
+  },
+  {
+   "name": "Central Park and the Met",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "The Met has a pay-what-you-wish policy only for NY residents; others pay about $30."
+  },
+  {
+   "name": "Statue of Liberty and Ellis Island",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 5,
+   "tip": "Book timed tickets directly with Statue City Cruises; reserve a crown ticket weeks ahead."
+  },
+  {
+   "name": "Brooklyn Bridge walk to DUMBO",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Go early or at sunset; walk Manhattan to Brooklyn."
+  },
+  {
+   "name": "Top of the Rock or Edge",
+   "type": "sight",
+   "cost_usd": 45,
+   "time_h": 1.5,
+   "tip": "Book sunset timeslots; Top of the Rock has Central Park views."
+  },
+  {
+   "name": "9/11 Memorial & Museum",
+   "type": "museum",
+   "cost_usd": 33,
+   "time_h": 2.5,
+   "tip": "Reserve timed entry; allow time for reflection."
+  },
+  {
+   "name": "High Line and Chelsea Market",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2.5,
+   "tip": "Walk the elevated park and eat at the market."
+  },
+  {
+   "name": "Museum of Modern Art",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 2.5,
+   "tip": "Free Friday evenings may be limited; check the schedule."
+  },
+  {
+   "name": "Grand Central and the Public Library",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Free architecture stops in Midtown."
+  },
+  {
+   "name": "Chinatown and Little Italy food walk",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Dumplings, bakeries and Italian pastries."
+  }
+ ],
+ "eat": [
+  {
+   "name": "New York slice",
+   "where": "Joe's Pizza (Greenwich Village) or L'Industrie in Brooklyn",
+   "cost_usd": 5
+  },
+  {
+   "name": "Pastrami sandwich",
+   "where": "Katz's Delicatessen (Lower East Side)",
+   "cost_usd": 28
+  },
+  {
+   "name": "Bagel with lox",
+   "where": "Russ & Daughters or Ess-a-Bagel",
+   "cost_usd": 14
+  },
+  {
+   "name": "Dumplings",
+   "where": "Joe's Shanghai or Nom Wah Tea Parlor",
+   "cost_usd": 14
+  },
+  {
+   "name": "Halal cart platter",
+   "where": "53rd & 6th (Halal Guys)",
+   "cost_usd": 10
+  }
+ ],
+ "getting_around": "From JFK, the AirTrain plus subway is about $11 and takes roughly 60 minutes; a taxi to Manhattan is a flat $70 plus tolls and tip. From LGA, a taxi runs about $40 to $55; from EWR, NJ Transit trains run about $15 to Penn Station. Subway rides are $3 with OMNY tap-to-pay and a weekly fare cap.",
+ "airport_transfer_usd": 70,
+ "safety": "NYC is generally safe in tourist areas, but be alert for pickpockets on crowded subway trains and around Times Square. Common scams include fake tickets, costumed characters demanding tips and unlicensed taxi drivers at airports.",
+ "traveler_digest": {
+  "loved": [
+   "Walkable neighborhoods and nonstop energy",
+   "World-class museums and shows",
+   "Food at every price point",
+   "Subway makes it easy without a car"
+  ],
+  "complaints": [
+   "Hotels are expensive and rooms small",
+   "Crowds and noise in Midtown",
+   "Tourist traps in Times Square",
+   "Heat and humidity in summer"
+  ],
+  "tips": [
+   "Book popular attractions ahead",
+   "Stay near a subway line",
+   "Use TKTS for discounted Broadway tickets",
+   "Wear comfortable shoes"
+  ],
+  "skip": [
+   "Eating in Times Square",
+   "Renting a car in Manhattan"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, High Line walk and dinner in the West Village.",
+  "Day 2: Statue of Liberty ferry, Wall Street and 9/11 Memorial, Brooklyn Bridge sunset.",
+  "Day 3: Central Park and the Met, then Broadway show.",
+  "Day 4: MoMA, Chelsea Market and Top of the Rock at sunset.",
+  "Day 5: Williamsburg brunch and flight home."
+ ],
+ "slug": "new-york-city-usa",
+ "updated": "2026-12"
+}

@@ -1,0 +1,420 @@
+{
+ "wiki_title": "Belize",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 82,
+   "lo_f": 67,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry season, great diving, busy"
+  },
+  {
+   "m": 2,
+   "hi_f": 83,
+   "lo_f": 68,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny, high prices"
+  },
+  {
+   "m": 3,
+   "hi_f": 85,
+   "lo_f": 70,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and hot; spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 87,
+   "lo_f": 72,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Peak dry, good value late"
+  },
+  {
+   "m": 5,
+   "hi_f": 88,
+   "lo_f": 74,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Heat builds, rains begin"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 74,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 1,
+   "note": "Wet season starts, squalls"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 73,
+   "rain_days": 19,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy, mid-summer lull"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 73,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Humid, hurricane risk"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 73,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane season peak, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 72,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet and cheap; few tourists"
+  },
+  {
+   "m": 11,
+   "hi_f": 84,
+   "lo_f": 70,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rains easing, shoulder deals"
+  },
+  {
+   "m": 12,
+   "hi_f": 82,
+   "lo_f": 68,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry returns, holiday premium"
+  }
+ ],
+ "when_to_go": "December to May is the dry season with calm seas and the best snorkeling and diving, and it is also the priciest. June to November is wetter, with rain, higher humidity and hurricane risk peaking September to October, but prices drop and crowds thin. Whale-shark season is roughly March to June off Placencia.",
+ "events": [
+  {
+   "name": "Carnival (San Pedro)",
+   "month": 2,
+   "note": "Parades and costumes; dates vary"
+  },
+  {
+   "name": "Lobsterfest / Lobster season opening",
+   "month": 7,
+   "note": "Festivals on Ambergris and Caulker; lobster season opens July 1"
+  },
+  {
+   "name": "Garifuna Settlement Day",
+   "month": 11,
+   "note": "Nov 19 in Dangriga and Hopkins; drumming, dancing"
+  },
+  {
+   "name": "Belize Independence / Sep Celebrations",
+   "month": 9,
+   "note": "Sept 10 to 21 national events; shops close some days"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Ruby's Hotel",
+   "area": "San Pedro, Ambergris Caye",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "No-frills, central, on the beachfront in San Pedro, a reliable budget standby.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Yuma's House",
+   "area": "Caye Caulker",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Small, friendly guesthouse on the island with simple rooms and a social vibe.",
+   "good_for": [
+    "value",
+    "couples"
+   ]
+  },
+  {
+   "name": "Iguana Reef Inn",
+   "area": "Caye Caulker",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Quiet beachfront inn on Caye Caulker with a good bar and dive trips.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Ramon's Village Resort",
+   "area": "San Pedro, Ambergris Caye",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    190,
+    320
+   ],
+   "known_for": "Palapa-style beachfront resort in San Pedro with a pool, dive shop and a long pier.",
+   "good_for": [
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Victoria House Resort & Spa",
+   "area": "South Ambergris Caye",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    320,
+    550
+   ],
+   "known_for": "Long-standing beachfront resort a few miles south of town with a spa and pools.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Matachica Beach Resort",
+   "area": "North Ambergris Caye",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Adults-leaning casita resort north of San Pedro with a restaurant and spa.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Chaa Creek Lodge & Spa",
+   "area": "San Ignacio (Cayo)",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Jungle lodge on the Macal River with cottages, a spa and guided tours to Xunantunich and caves.",
+   "good_for": [
+    "couples",
+    "luxury",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Dallas or Miami",
+   "United via Houston (IAH)",
+   "Delta via Atlanta",
+   "Southwest via Houston"
+  ],
+  "typical_duration_h": 7.0,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   3
+  ],
+  "booking_tip": "I did not confirm a Chicago nonstop, so plan on one connection (about 6 to 8 hours). Houston and Atlanta are the usual hubs. Tropic Air or Maya Island Air small planes connect the cayes cheaply to the airport."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Islands rely on golf carts and water taxis, but the mainland (Cayo, Hopkins, caves) is easier with a car or driver.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 75,
+   "suv": 100,
+   "minivan": 140
+  },
+  "notes": "Drive on the right; US license accepted. Belize rental cars cost more than US norms and many roads are rough; 4x4s are useful in the rainy season. Insurance and a fuel surcharge are common extras.",
+  "alternatives": "Water taxis from Belize City to Caye Caulker and San Pedro, domestic flights, shuttles to San Ignacio, and tours that include transport."
+ },
+ "things_to_do": [
+  {
+   "name": "Hol Chan Marine Reserve and Shark Ray Alley",
+   "type": "outdoors",
+   "cost_usd": 75,
+   "time_h": 4,
+   "tip": "The classic snorkel from San Pedro or Caye Caulker; book a half-day tour."
+  },
+  {
+   "name": "Great Blue Hole",
+   "type": "tour",
+   "cost_usd": 350,
+   "time_h": 8,
+   "tip": "Scenic flight or an advanced dive trip; flights run about $300 to $400 and dives need experience."
+  },
+  {
+   "name": "ATM Cave tour",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 8,
+   "tip": "Walk-and-swim into a Mayan ceremonial cave; strict rules and guide required."
+  },
+  {
+   "name": "Xunantunich ruins",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Near San Ignacio; climb El Castillo for jungle views."
+  },
+  {
+   "name": "Caracol ruins",
+   "type": "daytrip",
+   "cost_usd": 90,
+   "time_h": 9,
+   "tip": "Belize's largest Mayan site, a long drive from San Ignacio; go with a tour."
+  },
+  {
+   "name": "Caye Caulker",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Take the water taxi from Belize City or San Pedro; snorkel and swim at The Split."
+  },
+  {
+   "name": "Snorkel or dive at Turneffe or Lighthouse Reef",
+   "type": "outdoors",
+   "cost_usd": 200,
+   "time_h": 8,
+   "tip": "Multi-day or day trips; book dive operators with good reviews."
+  },
+  {
+   "name": "Cave tubing on the Caves Branch",
+   "type": "outdoors",
+   "cost_usd": 70,
+   "time_h": 5,
+   "tip": "Float through a cave with a headlamp; a popular family-friendly option."
+  },
+  {
+   "name": "Mayan chocolate or Garifuna cooking",
+   "type": "tour",
+   "cost_usd": 60,
+   "time_h": 2.5,
+   "tip": "Cultural experiences in Hopkins and Cayo."
+  },
+  {
+   "name": "Manatee watching or Gales Point",
+   "type": "tour",
+   "cost_usd": 75,
+   "time_h": 4,
+   "tip": "Boat tours along the Belize River and lagoon."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fry jacks with eggs",
+   "where": "Local breakfast spots on the islands",
+   "cost_usd": 6
+  },
+  {
+   "name": "Stew chicken with rice and beans",
+   "where": "Local cookshops (e.g., on Caye Caulker)",
+   "cost_usd": 8
+  },
+  {
+   "name": "Grilled lobster (in season)",
+   "where": "Beach shacks and restaurants in San Pedro (July onward)",
+   "cost_usd": 25
+  },
+  {
+   "name": "Conch ceviche",
+   "where": "Beachside stands",
+   "cost_usd": 9
+  },
+  {
+   "name": "Rum punch and Belikin beer",
+   "where": "Any beach bar",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "From BZE airport, shuttle or taxi to the water taxi terminal in Belize City is about 20 to 30 minutes and $25 to $40; water taxis to San Pedro or Caye Caulker run roughly $20 to $30 each way (the ride takes 45 to 75 minutes). Small planes run $100 to $200 round trip. Golf carts and bikes are the transport on the islands.",
+ "airport_transfer_usd": 35,
+ "safety": "Tourist areas on the cayes are mostly fine, but Belize City itself has high crime and is best passed through quickly. Take the usual theft precautions, avoid walking on empty beaches at night, and stick to guided cave and jungle tours.",
+ "traveler_digest": {
+  "loved": [
+   "English is widely spoken, so logistics feel easy",
+   "Superb snorkeling and diving, and reef access from shore",
+   "Relaxed Caye Caulker 'go slow' atmosphere",
+   "Mix of beach and jungle in one trip"
+  ],
+  "complaints": [
+   "Everything is pricier than expected for Central America",
+   "Sargassum seaweed can foul beaches in some seasons",
+   "Belize City feels rough and transfers can be confusing",
+   "Public buses are slow and tours add up"
+  ],
+  "tips": [
+   "Book tours and activity operators early in peak season",
+   "Carry small USD bills (2 BZD = 1 USD)",
+   "Use sunscreen that is reef-safe",
+   "Split your time between a caye and Cayo"
+  ],
+  "skip": [
+   "Staying in Belize City",
+   "Booking only luxury packages without checking reviews"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, water taxi to Caye Caulker, sunset at The Split.",
+  "Day 2: Hol Chan and Shark Ray Alley snorkel tour.",
+  "Day 3: Water taxi to San Pedro, golf-cart tour and beach time.",
+  "Day 4: Travel to San Ignacio; Xunantunich in the afternoon.",
+  "Day 5: ATM Cave or cave tubing, then fly or drive back to BZE."
+ ],
+ "slug": "belize",
+ "updated": "2026-12"
+}

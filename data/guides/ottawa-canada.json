@@ -1,0 +1,401 @@
+{
+ "slug": "ottawa-canada",
+ "updated": "2026-12",
+ "wiki_title": "Ottawa",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 21,
+   "lo_f": 5,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Frigid but sunny; skating on the canal"
+  },
+  {
+   "m": 2,
+   "hi_f": 24,
+   "lo_f": 7,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Winterlude; Rideau Canal Skateway peak"
+  },
+  {
+   "m": 3,
+   "hi_f": 35,
+   "lo_f": 18,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Slushy, drab; cheap rooms"
+  },
+  {
+   "m": 4,
+   "hi_f": 52,
+   "lo_f": 32,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Spring thaw; tulip anticipation"
+  },
+  {
+   "m": 5,
+   "hi_f": 67,
+   "lo_f": 44,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Tulip Festival and spring warmth"
+  },
+  {
+   "m": 6,
+   "hi_f": 76,
+   "lo_f": 53,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, patios open; Canada Day soon"
+  },
+  {
+   "m": 7,
+   "hi_f": 81,
+   "lo_f": 58,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and busy; Canada Day, festivals"
+  },
+  {
+   "m": 8,
+   "hi_f": 78,
+   "lo_f": 56,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot; busy; Bluesfest over"
+  },
+  {
+   "m": 9,
+   "hi_f": 70,
+   "lo_f": 48,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, fall colours start"
+  },
+  {
+   "m": 10,
+   "hi_f": 55,
+   "lo_f": 37,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Peak fall colour in Gatineau"
+  },
+  {
+   "m": 11,
+   "hi_f": 40,
+   "lo_f": 28,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, bleak; quiet and cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 27,
+   "lo_f": 12,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Christmas lights and skating"
+  }
+ ],
+ "when_to_go": "Late May for tulips, July for Canada Day and long patio evenings, and late September to October for fall colour in Gatineau Park are the best times for weather. February is cold but magical if you want to skate the Rideau Canal, as long as the ice is open. Late March and April are muddy and grey.",
+ "events": [
+  {
+   "name": "Canadian Tulip Festival",
+   "month": 5,
+   "note": "Over a million tulips in bloom in mid-May"
+  },
+  {
+   "name": "Winterlude",
+   "month": 2,
+   "note": "Ice sculptures and Rideau Canal Skateway, if the ice is safe"
+  },
+  {
+   "name": "Canada Day",
+   "month": 7,
+   "note": "July 1 celebrations on Parliament Hill with fireworks"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "HI Ottawa Jail Hostel",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    55,
+    150
+   ],
+   "known_for": "Sleep in a former 19th century jail; dorm beds and private cells near the ByWard Market.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Ottawa Embassy Hotel & Suites",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    190
+   ],
+   "known_for": "Plain, affordable suite hotel on Laurier Avenue near Elgin Street.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Arc The Hotel",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    180,
+    270
+   ],
+   "known_for": "Design-forward boutique hotel close to the Rideau Canal and Elgin Street restaurants.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Lord Elgin Hotel",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    170,
+    270
+   ],
+   "known_for": "Historic 1941 hotel right at Confederation Park and the National Arts Centre.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Fairmont Château Laurier",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    290,
+    460
+   ],
+   "known_for": "The castle-style landmark beside Parliament Hill and the Rideau Locks.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Andaz Ottawa Byward Market",
+   "area": "ByWard Market",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    300,
+    470
+   ],
+   "known_for": "Boutique-style Hyatt hotel with rooftop views in the heart of the Market.",
+   "good_for": [
+    "luxury",
+    "foodies",
+    "nightlife"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Air Canada",
+    "United",
+    "American"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air Canada via Toronto or Montreal",
+   "United via Newark or Washington",
+   "American via Charlotte"
+  ],
+  "typical_duration_h": 4,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   4,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "Nonstops from Chicago run about 2 hours but are limited, so check your dates. Winter and early spring fares are lowest."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Downtown is compact, and the LRT, buses and walking cover the main sights.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 65,
+   "suv": 90,
+   "minivan": 125
+  },
+  "notes": "Drive on the right. Downtown parking is expensive, about $15-35 a day. You only need a car for Gatineau Park, the Perth area or the Laurentians.",
+  "alternatives": "OC Transpo LRT and buses, Rideau Canal paths, bikeshare, and VIA Rail to Montreal or Toronto."
+ },
+ "things_to_do": [
+  {
+   "name": "Parliament Hill tour",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Free timed tours of Centre Block; reserve online."
+  },
+  {
+   "name": "National Gallery of Canada",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2.5,
+   "tip": "Big collection with a Maman spider sculpture outside."
+  },
+  {
+   "name": "Canadian Museum of History",
+   "type": "museum",
+   "cost_usd": 22,
+   "time_h": 3,
+   "tip": "Across the river in Gatineau with a skyline view of Parliament."
+  },
+  {
+   "name": "Rideau Canal",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Skate in winter, bike or paddle in summer."
+  },
+  {
+   "name": "ByWard Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Food stalls and patios; try a Beavertail pastry."
+  },
+  {
+   "name": "Gatineau Park",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Trails, lookouts and fall colours 20 minutes from downtown."
+  },
+  {
+   "name": "Rideau Hall grounds",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Free grounds of the Governor General's residence."
+  },
+  {
+   "name": "Canadian War Museum",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2.5,
+   "tip": "Excellent exhibits on Canadian military history."
+  },
+  {
+   "name": "Dows Lake Pavilion",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Tulip viewing and paddle boat rentals."
+  },
+  {
+   "name": "Notre-Dame Cathedral Basilica",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Interior is richly decorated and free to enter."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Beavertail pastry",
+   "where": "ByWard Market",
+   "cost_usd": 6
+  },
+  {
+   "name": "Poutine",
+   "where": "Smoke's Poutinerie or local pubs in ByWard Market",
+   "cost_usd": 9
+  },
+  {
+   "name": "Maple taffy and maple treats",
+   "where": "Seasonal sugar shacks around Ottawa-Gatineau",
+   "cost_usd": 8
+  },
+  {
+   "name": "Lebanese food",
+   "where": "Ottawa's many Lebanese shawarma and mezze spots",
+   "cost_usd": 15
+  },
+  {
+   "name": "Craft beer",
+   "where": "ByWard Market breweries",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "The O-Train Line 1 connects the airport to downtown with a transfer, taking about 30-40 minutes for C$4-5. A taxi or Uber costs about C$35-45. Downtown, ByWard Market and Parliament Hill are walkable, and the LRT and bus cover everything else.",
+ "airport_transfer_usd": 40,
+ "safety": "Very safe and clean. Common issues are petty theft in crowded areas, winter ice and extreme cold, and some late-night intoxicated crowds around the ByWard Market bars.",
+ "traveler_digest": {
+  "loved": [
+   "Free or cheap museums and Parliament tours",
+   "Canal skating and cycling",
+   "Clean, safe, easy to walk",
+   "Gatineau Park close by"
+  ],
+  "complaints": [
+   "Brutal winter cold",
+   "Fewer attractions after dark",
+   "Government quarter feels empty on weekends",
+   "Smaller than Toronto or Montreal"
+  ],
+  "tips": [
+   "Combine with Montreal on a 4-5 day trip",
+   "Book Parliament tours ahead",
+   "Bring layers in winter",
+   "Pay with card; Canada is nearly cashless"
+  ],
+  "skip": [
+   "The Rideau Canal when the ice is closed",
+   "Nightlife expectations"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Parliament Hill, ByWard Market, Beavertail.",
+  "Day 2: National Gallery, Rideau Canal, Notre-Dame Basilica.",
+  "Day 3: Canadian Museum of History, Gatineau Park hike.",
+  "Day 4: War Museum or day trip to Montreal."
+ ]
+}

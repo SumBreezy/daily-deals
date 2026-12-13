@@ -1,0 +1,414 @@
+{
+ "slug": "tel-aviv-israel",
+ "updated": "2026-12",
+ "wiki_title": "Tel Aviv",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 64,
+   "lo_f": 52,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, rainy, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 65,
+   "lo_f": 52,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Mild, a few showers"
+  },
+  {
+   "m": 3,
+   "hi_f": 69,
+   "lo_f": 54,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, spring flowers"
+  },
+  {
+   "m": 4,
+   "hi_f": 76,
+   "lo_f": 58,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Perfect weather, Easter/Passover"
+  },
+  {
+   "m": 5,
+   "hi_f": 80,
+   "lo_f": 64,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and sunny, busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 84,
+   "lo_f": 70,
+   "rain_days": 0,
+   "crowds": 2,
+   "price": 3,
+   "note": "Hot, beaches busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and humid, high season"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hottest, crowded beaches"
+  },
+  {
+   "m": 9,
+   "hi_f": 86,
+   "lo_f": 73,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, holidays busy"
+  },
+  {
+   "m": 10,
+   "hi_f": 82,
+   "lo_f": 68,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and pleasant"
+  },
+  {
+   "m": 11,
+   "hi_f": 74,
+   "lo_f": 61,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, quieter"
+  },
+  {
+   "m": 12,
+   "hi_f": 67,
+   "lo_f": 55,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, showers, festive"
+  }
+ ],
+ "when_to_go": "Apr to Jun and Sep to Nov are the most comfortable, with warm sea and sun. Jul and Aug are hot and humid, and Jewish holidays raise prices and close businesses. Check current security advisories and your airline's operating status before booking.",
+ "events": [
+  {
+   "name": "Tel Aviv Pride",
+   "month": 6,
+   "note": "Large parade and beach parties"
+  },
+  {
+   "name": "White Night (Laila Lavan)",
+   "month": 6,
+   "note": "Night of free culture events"
+  },
+  {
+   "name": "Holiday of Sukkot",
+   "month": 10,
+   "note": "Festival week with school holidays and crowds"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Abraham Hostel Tel Aviv",
+   "area": "City centre",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    170
+   ],
+   "known_for": "Social hostel with private rooms and walking tours.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Center Chic Hotel",
+   "area": "Rothschild/City centre",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Compact boutique hotel near the beach and Rothschild.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Brown TLV Urban Hotel",
+   "area": "Rothschild",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Trendy hotel with rooftop and central location.",
+   "good_for": [
+    "nightlife",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Poli House",
+   "area": "Beachfront",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    220,
+    380
+   ],
+   "known_for": "Boutique hotel with Bauhaus charm near the beach.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "The Norman Tel Aviv",
+   "area": "Rothschild",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Two restored Bauhaus buildings with a rooftop and a spa.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Jaffa",
+   "area": "Jaffa",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    450,
+    900
+   ],
+   "known_for": "Restored convent and hospital in Jaffa, with design and history.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Carlton Tel Aviv",
+   "area": "Beachfront",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Beachfront hotel with a pool and balconies.",
+   "good_for": [
+    "beach",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United Airlines (service has been interrupted by security events; verify before booking)"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via New York",
+   "Lufthansa via Frankfurt",
+   "Turkish Airlines via Istanbul"
+  ],
+  "typical_duration_h": 12.5,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   4,
+   7,
+   8,
+   9
+  ],
+  "booking_tip": "United has operated ORD to TLV at times, but schedules have been interrupted by security events, so confirm before you book. Connecting through Europe is the usual alternative."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Tel Aviv itself is walkable and rideshare/taxis are easy; rent a car for the Dead Sea, Masada or Galilee.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 120
+  },
+  "notes": "Drive on the right. A US license is accepted for tourists. Heavy traffic and parking scarcity in the city. Road signs are in English and Hebrew.",
+  "alternatives": "Buses, light rail, taxis (Gett), bike share, trains to Jerusalem."
+ },
+ "things_to_do": [
+  {
+   "name": "Old City of Jerusalem day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 9,
+   "tip": "Train and bus take about 30 to 60 minutes; hire a guide."
+  },
+  {
+   "name": "Float in the Dead Sea",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 5,
+   "tip": "Combine with Masada; pack a swimsuit and water shoes."
+  },
+  {
+   "name": "Jaffa Old Port and flea market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Wander alleys, galleries and the waterfront."
+  },
+  {
+   "name": "Carmel Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Produce, spices and snacks."
+  },
+  {
+   "name": "Masada sunrise hike",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 5,
+   "tip": "Start early to avoid heat; snake path takes about 45 minutes."
+  },
+  {
+   "name": "Bauhaus White City walk",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Guided or self-guided; the UNESCO neighbourhood."
+  },
+  {
+   "name": "Tel Aviv Beach and promenade",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Gordon, Frishman and Banana beaches are favorites."
+  },
+  {
+   "name": "Neve Tzedek",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Boutiques, cafes and Suzanne Dellal Centre."
+  },
+  {
+   "name": "Tel Aviv Museum of Art",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 2.5,
+   "tip": "Strong modern and contemporary collection."
+  },
+  {
+   "name": "Sarona Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Indoor food hall in a restored German colony."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Hummus and falafel",
+   "where": "Abu Hassan or HaCarmel",
+   "cost_usd": 8
+  },
+  {
+   "name": "Sabich",
+   "where": "Sabich Frishman or street shops",
+   "cost_usd": 8
+  },
+  {
+   "name": "Shakshuka",
+   "where": "Dr. Shakshuka in Jaffa",
+   "cost_usd": 14
+  },
+  {
+   "name": "Fresh juice at Carmel Market",
+   "where": "Market stalls",
+   "cost_usd": 4
+  },
+  {
+   "name": "Seafood and mezze",
+   "where": "Old Jaffa Port",
+   "cost_usd": 45
+  }
+ ],
+ "getting_around": "From TLV, trains to Tel Aviv Savidor take about 15 to 20 minutes and cost about $3, while a taxi runs $35 to $45. In the city, walking, e-scooters and buses work; the light rail Red Line is useful. Note that public transit largely stops on Shabbat.",
+ "airport_transfer_usd": 40,
+ "safety": "Tel Aviv is usually safe for visitors, but regional security can change quickly, so check government advisories and flight status before booking. Follow local guidance, know where shelters are, and keep travel insurance with relevant coverage.",
+ "traveler_digest": {
+  "loved": [
+   "Great food and beach culture",
+   "Lively, open-minded city",
+   "Easy day trips to Jerusalem and the Dead Sea",
+   "Fun nightlife"
+  ],
+  "complaints": [
+   "Very expensive",
+   "Shabbat closures",
+   "Security concerns can disrupt trips",
+   "Humid summers"
+  ],
+  "tips": [
+   "Use rideshare or Gett",
+   "Book popular restaurants ahead",
+   "Plan around Shabbat",
+   "Check advisories before booking"
+  ],
+  "skip": [
+   "Overpriced tourist cafes near the beach",
+   "Visiting Jerusalem in a rushed half day"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, beach walk, dinner in Neve Tzedek.",
+  "Day 2: Jaffa old port, flea market, Carmel Market.",
+  "Day 3: Day trip to Jerusalem's Old City.",
+  "Day 4: Dead Sea and Masada.",
+  "Day 5: Bauhaus walk, museum, depart."
+ ]
+}

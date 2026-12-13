@@ -1,0 +1,416 @@
+{
+ "slug": "quebec-city-canada",
+ "updated": "2026-12",
+ "wiki_title": "Quebec City",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 21,
+   "lo_f": 4,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold and snowy, Carnival prep"
+  },
+  {
+   "m": 2,
+   "hi_f": 24,
+   "lo_f": 6,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Winter Carnival, pricey"
+  },
+  {
+   "m": 3,
+   "hi_f": 34,
+   "lo_f": 16,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, slush, cheap"
+  },
+  {
+   "m": 4,
+   "hi_f": 47,
+   "lo_f": 29,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, melting, quiet"
+  },
+  {
+   "m": 5,
+   "hi_f": 62,
+   "lo_f": 41,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, blooms"
+  },
+  {
+   "m": 6,
+   "hi_f": 71,
+   "lo_f": 50,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, festivals"
+  },
+  {
+   "m": 7,
+   "hi_f": 76,
+   "lo_f": 55,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer, festivals"
+  },
+  {
+   "m": 8,
+   "hi_f": 74,
+   "lo_f": 54,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 65,
+   "lo_f": 46,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fall color begins"
+  },
+  {
+   "m": 10,
+   "hi_f": 51,
+   "lo_f": 36,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Color peaks early"
+  },
+  {
+   "m": 11,
+   "hi_f": 37,
+   "lo_f": 25,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Gray, cold, cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 25,
+   "lo_f": 12,
+   "rain_days": 17,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas markets"
+  }
+ ],
+ "when_to_go": "June to September has festivals and patios; September to early October brings fall color. February offers Winter Carnival (cold!). December has a lovely German-style Christmas market; November and March are gray and cheap.",
+ "events": [
+  {
+   "name": "Quebec Winter Carnival",
+   "month": 2,
+   "note": "Ice sculptures, parade and Bonhomme; dress warmly"
+  },
+  {
+   "name": "Festival d'été de Québec",
+   "month": 7,
+   "note": "Big summer music festival"
+  },
+  {
+   "name": "New France Festival",
+   "month": 8,
+   "note": "Costumed celebration in Old Quebec"
+  },
+  {
+   "name": "German Christmas Market",
+   "month": 12,
+   "note": "Traditional Christmas market in the Old Town"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Auberge Internationale de Québec",
+   "area": "Old Quebec",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    120
+   ],
+   "known_for": "Hostel with private rooms in the heart of the Old Town.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hôtel Manoir de l'Esplanade",
+   "area": "Old Quebec",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Small hotel in the walled city with simple rooms.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Auberge Place d'Armes",
+   "area": "Old Quebec",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    130,
+    240
+   ],
+   "known_for": "Charming stone building steps from the Chateau Frontenac.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hôtel Palace Royal",
+   "area": "Old Quebec",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    280
+   ],
+   "known_for": "Suites with a pool, close to Rue Saint-Jean.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hôtel Le Priori",
+   "area": "Old Port",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    200,
+    360
+   ],
+   "known_for": "Design boutique in Petit-Champlain with a good restaurant.",
+   "good_for": [
+    "couples",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Auberge Saint-Antoine",
+   "area": "Old Port",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    260,
+    480
+   ],
+   "known_for": "Luxury inn with archaeological finds on display and a good restaurant.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Fairmont Le Château Frontenac",
+   "area": "Old Quebec",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    280,
+    550
+   ],
+   "known_for": "The famous castle-like hotel overlooking the St. Lawrence.",
+   "good_for": [
+    "luxury",
+    "views",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Air Canada via Montreal or Toronto",
+   "United via Newark",
+   "Delta via Detroit"
+  ],
+  "typical_duration_h": 6.0,
+  "cheapest_months": [
+   1,
+   3,
+   4,
+   11
+  ],
+  "priciest_months": [
+   2,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "Quebec City is typically a connection (often via Montreal or Toronto). You can also fly nonstop to Montreal (YUL) and take a train or drive 3 hours. Verify any new seasonal service."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Old Quebec is very walkable; a car helps for Montmorency Falls and Charlevoix.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Drive on the right; speeds in km/h, signs in French. Winter tires are mandatory from December to March. Parking in Old Quebec is expensive and tight.",
+  "alternatives": "Walking, buses, RTC; tours for Charlevoix and Ile d'Orleans."
+ },
+ "things_to_do": [
+  {
+   "name": "Château Frontenac and Dufferin Terrace",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Iconic views over the river."
+  },
+  {
+   "name": "Petit-Champlain district",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Cobblestone shopping street with the funicular."
+  },
+  {
+   "name": "Plains of Abraham and Citadelle",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Historic battlefield park and military museum."
+  },
+  {
+   "name": "Montmorency Falls",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Taller than Niagara, with a cable car."
+  },
+  {
+   "name": "Île d'Orléans",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Farms, cideries and chocolate."
+  },
+  {
+   "name": "Musée de la civilisation",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Good museum on local history."
+  },
+  {
+   "name": "Old Quebec walls walking tour",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Guided walking tours of fortifications."
+  },
+  {
+   "name": "Basilica-Cathedral Notre-Dame",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Elaborate interior; free to enter."
+  },
+  {
+   "name": "Quartier Petit-Champlain at Christmas",
+   "type": "show",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Holiday lights and markets."
+  },
+  {
+   "name": "Sainte-Anne-de-Beaupré basilica",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Impressive pilgrimage church 30 minutes away."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Poutine",
+   "where": "Le Chic Shack or Chez Ashton",
+   "cost_usd": 10
+  },
+  {
+   "name": "Tourtière",
+   "where": "Aux Anciens Canadiens",
+   "cost_usd": 28
+  },
+  {
+   "name": "Maple taffy",
+   "where": "Sugar shack stops in winter",
+   "cost_usd": 6
+  },
+  {
+   "name": "Crêpes",
+   "where": "Casse-Crêpe Breton",
+   "cost_usd": 12
+  },
+  {
+   "name": "Fine dining",
+   "where": "Le Clocher Penché or Initiale",
+   "cost_usd": 90
+  }
+ ],
+ "getting_around": "From YQB, a taxi to Old Quebec costs about $40-50 CAD; it takes 25 minutes. Old Quebec is compact and walkable; steep streets and stairs are the main challenge.",
+ "airport_transfer_usd": 32,
+ "safety": "Quebec City is very safe. Winter ice and steep stairs are hazards; wear shoes with grip.",
+ "traveler_digest": {
+  "loved": [
+   "Walkable European-style old town",
+   "Winter Carnival and Christmas markets",
+   "Great food",
+   "Friendly locals"
+  ],
+  "complaints": [
+   "Cold winters",
+   "Small, touristy core",
+   "Some French-only services",
+   "Limited nonstop flights"
+  ],
+  "tips": [
+   "Allow 2-3 days",
+   "Wear good shoes",
+   "Book Carnival lodging early",
+   "Take the funicular"
+  ],
+  "skip": [
+   "Skip Quebec City in March",
+   "Do not try to see Old Quebec by car"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Château Frontenac, Dufferin Terrace, Petit-Champlain",
+  "Day 2: Plains of Abraham, Citadelle, Old Port",
+  "Day 3: Montmorency Falls, Île d'Orléans"
+ ]
+}

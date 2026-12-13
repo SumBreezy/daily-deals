@@ -1,0 +1,407 @@
+{
+ "slug": "salzburg-austria",
+ "updated": "2026-12",
+ "wiki_title": "Salzburg",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 36,
+   "lo_f": 24,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Snowy, quiet, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 41,
+   "lo_f": 26,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, off-season prices"
+  },
+  {
+   "m": 3,
+   "hi_f": 50,
+   "lo_f": 32,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Early spring, chilly"
+  },
+  {
+   "m": 4,
+   "hi_f": 59,
+   "lo_f": 38,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easter, variable weather"
+  },
+  {
+   "m": 5,
+   "hi_f": 67,
+   "lo_f": 46,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Green and pleasant"
+  },
+  {
+   "m": 6,
+   "hi_f": 72,
+   "lo_f": 51,
+   "rain_days": 15,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, rainy afternoons"
+  },
+  {
+   "m": 7,
+   "hi_f": 76,
+   "lo_f": 55,
+   "rain_days": 15,
+   "crowds": 3,
+   "price": 3,
+   "note": "Festival month, busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 75,
+   "lo_f": 55,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Festival crowds, summer storms"
+  },
+  {
+   "m": 9,
+   "hi_f": 68,
+   "lo_f": 48,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 2,
+   "note": "Golden light, mild, busy"
+  },
+  {
+   "m": 10,
+   "hi_f": 58,
+   "lo_f": 40,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, quieter, color"
+  },
+  {
+   "m": 11,
+   "hi_f": 45,
+   "lo_f": 33,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Gray and chilly, markets start"
+  },
+  {
+   "m": 12,
+   "hi_f": 37,
+   "lo_f": 26,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas markets, pricey"
+  }
+ ],
+ "when_to_go": "Late May-June and September-early October offer the best weather and fewer crowds. December is classic Christmas-market Salzburg with high prices. July-August is festival season (Salzburg Festival) with high prices and frequent afternoon rain in the Alps.",
+ "events": [
+  {
+   "name": "Salzburg Easter Festival",
+   "month": 3,
+   "note": "Classical concerts around Easter; tickets sell out"
+  },
+  {
+   "name": "Salzburg Festival",
+   "month": 7,
+   "note": "Opera and theater, late July to Aug; hotels triple"
+  },
+  {
+   "name": "Christkindlmarkt",
+   "month": 12,
+   "note": "Domplatz and Hellbrunn, mid-Nov to Dec 26"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Yoho International Youth Hostel",
+   "area": "Neustadt",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    85
+   ],
+   "known_for": "Friendly hostel near the station, famous for its Sound of Music screenings.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Motel One Salzburg-Mirabell",
+   "area": "Neustadt",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    160
+   ],
+   "known_for": "Stylish compact rooms steps from Mirabell Gardens.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Amadeus",
+   "area": "Altstadt",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    140,
+    220
+   ],
+   "known_for": "Small hotel on Linzer Gasse near the Salzach with good breakfast.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Arthotel Blaue Gans",
+   "area": "Altstadt",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    150,
+    240
+   ],
+   "known_for": "Modern rooms in an old inn right in the Getreidegasse area.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Sacher Salzburg",
+   "area": "Altstadt",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Riverside luxury hotel with views of the fortress and the cafe's famous cake.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Hotel Goldener Hirsch, a Luxury Collection Hotel",
+   "area": "Altstadt",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    380,
+    650
+   ],
+   "known_for": "Historic inn on Getreidegasse with traditional alpine decor and a fine dining room.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "Austrian via Vienna",
+   "Swiss via Zurich"
+  ],
+  "typical_duration_h": 13.5,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "No nonstops to Salzburg from Chicago. Flying into Munich (MUC) or Vienna is often cheaper; MUC to Salzburg is about 1.5-2 hours by train."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The old town is walkable, but a car helps for Hallstatt, the Salzkammergut lakes and Berchtesgaden.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 50,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Right-hand traffic. Vignette required for motorways (buy digital for about 12 USD for 10 days). Parking in the Altstadt is very limited; use Park & Ride. Hallstatt has restricted parking, so go early.",
+  "alternatives": "Buses (24h pass about 7 USD), Salzburg Card, rail to Hallstatt (train plus boat) and day tours to Hallstatt and Salzkammergut."
+ },
+ "things_to_do": [
+  {
+   "name": "Hohensalzburg Fortress",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 2.5,
+   "tip": "Take the funicular up and walk down; the museum ticket adds a lot."
+  },
+  {
+   "name": "Mozart's Birthplace",
+   "type": "museum",
+   "cost_usd": 14,
+   "time_h": 1,
+   "tip": "Small but interesting; go at opening to avoid groups."
+  },
+  {
+   "name": "Mirabell Palace and Gardens",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Free gardens made famous by the Sound of Music; marble hall hosts concerts."
+  },
+  {
+   "name": "Sound of Music Tour",
+   "type": "tour",
+   "cost_usd": 55,
+   "time_h": 4,
+   "tip": "Fun for fans; a bus takes you to locations in town and Mondsee."
+  },
+  {
+   "name": "Day trip to Hallstatt",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 8,
+   "tip": "Train to Attnang-Puchheim then Hallstatt; arrive before 9am or after 4pm to avoid tour buses."
+  },
+  {
+   "name": "Salzburg Salt Mines (Hallein)",
+   "type": "tour",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Slides and a mine train; fun for families."
+  },
+  {
+   "name": "Mönchsberg and Festung hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Walk from the Altstadt for city views; free."
+  },
+  {
+   "name": "Stiegl Brewery visit",
+   "type": "food",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Brewery museum and beer garden; take the bus or walk."
+  },
+  {
+   "name": "Hellbrunn Palace trick fountains",
+   "type": "family",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Be ready to get wet; open April-October."
+  },
+  {
+   "name": "Mozart concert dinner at St. Peter Stiftskeller",
+   "type": "show",
+   "cost_usd": 65,
+   "time_h": 2.5,
+   "tip": "Touristy but a cozy way to hear Mozart in one of Europe's oldest restaurants."
+  },
+  {
+   "name": "Berchtesgaden and Eagle's Nest",
+   "type": "daytrip",
+   "cost_usd": 35,
+   "time_h": 7,
+   "tip": "Seasonal (May-October); the Konigssee boat is a highlight."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Salzburger Nockerl",
+   "where": "Stiftskeller St. Peter or Triangel",
+   "cost_usd": 12
+  },
+  {
+   "name": "Kasnocken",
+   "where": "Zum Eulenspiegel or Gasthaus in the Altstadt",
+   "cost_usd": 15
+  },
+  {
+   "name": "Mozartkugeln",
+   "where": "Furst Bakery (original)",
+   "cost_usd": 2
+  },
+  {
+   "name": "Brewery beer and pretzel",
+   "where": "Augustiner Brau Muelln",
+   "cost_usd": 9
+  },
+  {
+   "name": "Wiener Schnitzel",
+   "where": "Sternbrau",
+   "cost_usd": 20
+  },
+  {
+   "name": "Coffee and cake",
+   "where": "Cafe Tomaselli",
+   "cost_usd": 9
+  }
+ ],
+ "getting_around": "The Altstadt is compact and walkable; buses serve the rest, and a 24-hour pass is about 6 USD. From SZG, take bus 2 or a taxi to the center (about 10-14 USD); from Munich, the train takes 1.5-2 hours (about 40-60 USD).",
+ "airport_transfer_usd": 14,
+ "safety": "Salzburg is very safe; watch for pickpockets around Getreidegasse. Day-tour sellers on the street can overpromise; book via official sites.",
+ "traveler_digest": {
+  "loved": [
+   "Postcard-perfect old town",
+   "Mozart and Sound of Music nostalgia",
+   "Day trips to Hallstatt and lakes",
+   "Walkable and small"
+  ],
+  "complaints": [
+   "Tourist crowds in summer on Getreidegasse",
+   "Hallstatt is overcrowded",
+   "Weather changes quickly",
+   "Prices high, especially in festival season"
+  ],
+  "tips": [
+   "Buy the Salzburg Card only for 3+ attractions",
+   "Visit Hallstatt early or late",
+   "Use Park & Ride if you drive",
+   "Carry a rain jacket"
+  ],
+  "skip": [
+   "Pricey dinner shows if not interested",
+   "Hallstatt midday"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Altstadt walk, Hohensalzburg, Getreidegasse, Stiftskeller dinner.",
+  "Day 2: Mirabell Gardens, Sound of Music tour or Mozart sites, Monchsberg walk.",
+  "Day 3: Day trip to Hallstatt (early) with lakeside lunch.",
+  "Day 4: Hellbrunn or Berchtesgaden, brewery dinner at Augustiner Brau."
+ ]
+}

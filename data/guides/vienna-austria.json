@@ -1,0 +1,428 @@
+{
+ "slug": "vienna-austria",
+ "updated": "2026-12",
+ "wiki_title": "Vienna",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 38,
+   "lo_f": 29,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet, ball season"
+  },
+  {
+   "m": 2,
+   "hi_f": 42,
+   "lo_f": 31,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, cheap, ball season ends"
+  },
+  {
+   "m": 3,
+   "hi_f": 51,
+   "lo_f": 37,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Chilly, spring creeps in"
+  },
+  {
+   "m": 4,
+   "hi_f": 61,
+   "lo_f": 45,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring and Easter, pleasant"
+  },
+  {
+   "m": 5,
+   "hi_f": 70,
+   "lo_f": 53,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy, good terraces"
+  },
+  {
+   "m": 6,
+   "hi_f": 76,
+   "lo_f": 59,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, long days, peak crowds"
+  },
+  {
+   "m": 7,
+   "hi_f": 80,
+   "lo_f": 63,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, many locals away"
+  },
+  {
+   "m": 8,
+   "hi_f": 79,
+   "lo_f": 62,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, but big attractions open"
+  },
+  {
+   "m": 9,
+   "hi_f": 70,
+   "lo_f": 54,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, harvest and wine season"
+  },
+  {
+   "m": 10,
+   "hi_f": 58,
+   "lo_f": 45,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, fall color, good value"
+  },
+  {
+   "m": 11,
+   "hi_f": 46,
+   "lo_f": 38,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, markets begin"
+  },
+  {
+   "m": 12,
+   "hi_f": 39,
+   "lo_f": 31,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas markets, high prices"
+  }
+ ],
+ "when_to_go": "May-June and September-October are the sweet spots: mild weather, outdoor cafes, and open opera houses. December is atmospheric with Christmas markets but busy and pricey; January-February is cheap and cold but ideal for coffeehouses and ball season. July and August are hot and some opera and concert venues take a summer break.",
+ "events": [
+  {
+   "name": "Vienna Ball Season",
+   "month": 1,
+   "note": "Opera Ball and many smaller balls, late Jan to Feb; book formal wear"
+  },
+  {
+   "name": "Wiener Festwochen",
+   "month": 5,
+   "note": "Arts festival through late May to mid June"
+  },
+  {
+   "name": "Christkindlmarkt and Christmas markets",
+   "month": 12,
+   "note": "Rathausplatz, Schonbrunn and Spittelberg; mid-Nov to Dec 26"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Wombat's City Hostel Vienna The Naschmarkt",
+   "area": "Naschmarkt",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    100
+   ],
+   "known_for": "Clean, social hostel with private rooms near Naschmarkt and the U-Bahn.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Motel One Wien-Staatsoper",
+   "area": "Innere Stadt",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    170
+   ],
+   "known_for": "Small stylish rooms right behind the Opera at a good price for the location.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Karntnerhof",
+   "area": "Innere Stadt",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    150,
+    240
+   ],
+   "known_for": "Family-run hotel near Stephansdom, known for a generous breakfast.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel am Brillantengrund",
+   "area": "Neubau",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    130,
+    210
+   ],
+   "known_for": "Quirky design hotel with a courtyard cafe in Neubau's shopping district.",
+   "good_for": [
+    "foodies",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Sans Souci Wien",
+   "area": "Neubau",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    300,
+    480
+   ],
+   "known_for": "Art-filled luxury hotel beside the Museum Quarter with a spa.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Sacher Wien",
+   "area": "Innere Stadt",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    650
+   ],
+   "known_for": "The legendary hotel behind the Opera, home to the original Sachertorte.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Hotel Imperial, a Luxury Collection Hotel",
+   "area": "Innere Stadt",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    420,
+    700
+   ],
+   "known_for": "Former palace on the Ring with grand service and a famous cafe.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Austrian Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "United via Newark or Frankfurt",
+   "Swiss via Zurich",
+   "Delta via Amsterdam"
+  ],
+  "typical_duration_h": 9.5,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "Austrian Airlines runs the Chicago nonstop (year-round, check schedule). Book 3-5 months ahead for summer and early for Christmas markets."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Vienna has superb public transit and the center is pedestrian-heavy.",
+  "per_day_usd": {
+   "economy": 38,
+   "midsize": 48,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Right-hand traffic. A Vignette is required for motorways (buy digital at asfinag.at). Parking in the inner districts is paid and time-limited. Rent only for Wachau or Burgenland day trips.",
+  "alternatives": "U-Bahn, trams, buses (24h pass about 9 USD), plus ÖBB trains to Salzburg, Bratislava, Wachau valley and Budapest."
+ },
+ "things_to_do": [
+  {
+   "name": "Schonbrunn Palace and gardens",
+   "type": "sight",
+   "cost_usd": 28,
+   "time_h": 3.5,
+   "tip": "Book timed tickets online; the Imperial Tour is plenty, the gardens are free."
+  },
+  {
+   "name": "Belvedere (Klimt's The Kiss)",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Go at opening; the Upper Belvedere gets crowded by 11am."
+  },
+  {
+   "name": "St. Stephen's Cathedral and tower",
+   "type": "sight",
+   "cost_usd": 18,
+   "time_h": 1.5,
+   "tip": "The south tower climb is 343 steps; the catacombs tour is extra."
+  },
+  {
+   "name": "Vienna State Opera standing room",
+   "type": "show",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Standing tickets (about 15 EUR) sell an hour before curtain at the side entrance."
+  },
+  {
+   "name": "Kunsthistorisches Museum",
+   "type": "museum",
+   "cost_usd": 24,
+   "time_h": 3,
+   "tip": "Bruegel and Habsburg collections; pick one wing if short on time."
+  },
+  {
+   "name": "Naschmarkt and Wienzeile flea market",
+   "type": "food",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Flea market only on Saturdays; mid-morning for the best selection."
+  },
+  {
+   "name": "Prater Ferris wheel and park walk",
+   "type": "family",
+   "cost_usd": 14,
+   "time_h": 1.5,
+   "tip": "The Riesenrad is iconic but the lines are long; evening is best."
+  },
+  {
+   "name": "Wachau valley day trip",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 9,
+   "tip": "Train to Krems then bike or boat; Melk Abbey is the highlight."
+  },
+  {
+   "name": "Heuriger wine tavern in Grinzing or Nussdorf",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Take tram D or U4 and bus; a casual evening with local white wine and buffet."
+  },
+  {
+   "name": "Hofburg and Sisi Museum",
+   "type": "museum",
+   "cost_usd": 18,
+   "time_h": 2,
+   "tip": "Combine with the Spanish Riding School morning exercise if available."
+  },
+  {
+   "name": "Classical concert in a historic hall",
+   "type": "show",
+   "cost_usd": 45,
+   "time_h": 2,
+   "tip": "Musikverein and Konzerthaus have real programs; avoid costumed ticket sellers on the street."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Wiener Schnitzel",
+   "where": "Figlmuller or Gasthaus Pöschl",
+   "cost_usd": 22
+  },
+  {
+   "name": "Sachertorte",
+   "where": "Hotel Sacher or Cafe Landtmann",
+   "cost_usd": 9
+  },
+  {
+   "name": "Apfelstrudel",
+   "where": "Cafe Central or Cafe Demel",
+   "cost_usd": 8
+  },
+  {
+   "name": "Kasekrainer sausage",
+   "where": "Bitzinger Wurstelstand at the Albertina",
+   "cost_usd": 6
+  },
+  {
+   "name": "Tafelspitz",
+   "where": "Plachutta Wollzeile",
+   "cost_usd": 30
+  },
+  {
+   "name": "Melange coffee in a coffeehouse",
+   "where": "Cafe Sperl or Cafe Hawelka",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "The U-Bahn, trams and buses are fast and cheap; a 24-hour pass is about 9 USD and 72-hour about 18 USD. From VIE, take the S7 train (about 25 minutes, 5 USD); a taxi to the center runs 40-45 EUR or less with Bolt/Uber. Validate paper tickets before boarding.",
+ "airport_transfer_usd": 8,
+ "safety": "Vienna is very safe; petty theft occurs around Stephansplatz, Karlsplatz and on trams. Beware of costumed ticket sellers outside the Opera and overpriced tourist cafes on the Graben.",
+ "traveler_digest": {
+  "loved": [
+   "Coffeehouse culture and cakes",
+   "Grand, clean, easy to navigate",
+   "World-class music and museums",
+   "Excellent public transport"
+  ],
+  "complaints": [
+   "Prices for restaurants can be high near sights",
+   "Sundays are very quiet; shops are closed",
+   "Pomp can feel stiff",
+   "Winter dusk arrives early"
+  ],
+  "tips": [
+   "Buy the Vienna City Card only if visiting many museums",
+   "Reserve opera or concert tickets ahead",
+   "Try a Heuriger for a local evening",
+   "Learn to say Gruss Gott"
+  ],
+  "skip": [
+   "Costumed Mozart ticket sellers",
+   "Tourist cafe on the Graben",
+   "Overpriced horse-carriage rides"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Stephansdom, Graben, Hofburg, coffee at Cafe Central, evening opera standing room.",
+  "Day 2: Schonbrunn in the morning, Naschmarkt lunch, Belvedere in the late afternoon.",
+  "Day 3: Kunsthistorisches Museum, Museumsquartier, Spittelberg dinner.",
+  "Day 4: Wachau valley day trip by train and boat, Heuriger evening."
+ ]
+}

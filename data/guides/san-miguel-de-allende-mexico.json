@@ -1,0 +1,415 @@
+{
+ "wiki_title": "San Miguel de Allende",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 74,
+   "lo_f": 43,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny days, cold nights"
+  },
+  {
+   "m": 2,
+   "hi_f": 77,
+   "lo_f": 45,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and pleasant, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 81,
+   "lo_f": 49,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, spring break crowds"
+  },
+  {
+   "m": 4,
+   "hi_f": 85,
+   "lo_f": 54,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot days, Semana Santa possible"
+  },
+  {
+   "m": 5,
+   "hi_f": 86,
+   "lo_f": 57,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hottest, rains begin late"
+  },
+  {
+   "m": 6,
+   "hi_f": 82,
+   "lo_f": 58,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Green, afternoon storms, quiet"
+  },
+  {
+   "m": 7,
+   "hi_f": 79,
+   "lo_f": 57,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy but pleasant; fewer visitors"
+  },
+  {
+   "m": 8,
+   "hi_f": 79,
+   "lo_f": 57,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy afternoons, lush hills"
+  },
+  {
+   "m": 9,
+   "hi_f": 78,
+   "lo_f": 57,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Independence Day fiestas mid-Sep"
+  },
+  {
+   "m": 10,
+   "hi_f": 77,
+   "lo_f": 53,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry again; festival season"
+  },
+  {
+   "m": 11,
+   "hi_f": 75,
+   "lo_f": 47,
+   "rain_days": 2,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooler, Day of the Dead events"
+  },
+  {
+   "m": 12,
+   "hi_f": 72,
+   "lo_f": 43,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday posadas, busy and pricey"
+  }
+ ],
+ "when_to_go": "October through April is ideal: sunny, dry days in the 70s and 80s, with chilly nights that need a jacket. Summer is rainy but green and cheaper, with short afternoon storms. Avoid trying to book last minute around Semana Santa, Christmas and Independence Day in mid-September.",
+ "events": [
+  {
+   "name": "Independence Day / Fiestas Patrias",
+   "month": 9,
+   "note": "Huge celebrations; Grito on Sept 15, book early"
+  },
+  {
+   "name": "Day of the Dead",
+   "month": 11,
+   "note": "Altars and processions in late Oct and early Nov"
+  },
+  {
+   "name": "San Miguel Writers' Conference",
+   "month": 2,
+   "note": "Annual literary conference; dates vary"
+  },
+  {
+   "name": "Semana Santa",
+   "month": 3,
+   "note": "Easter processions (date moves between Mar and Apr)"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Quinta Loreto Hotel",
+   "area": "Centro (Loreto)",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    75,
+    120
+   ],
+   "known_for": "Long-running garden hotel with a pool a short walk uphill from the Jardín.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Real de Minas San Miguel de Allende",
+   "area": "Centro",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    85,
+    140
+   ],
+   "known_for": "Sprawling colonial-style hotel with big courtyards and parking, one of the better-value central options.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Hotel Posada de San Francisco",
+   "area": "Centro",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    130,
+    200
+   ],
+   "known_for": "Right on the Jardín opposite the parish church, so you step out into the action.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Posada de las Monjas",
+   "area": "Centro",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    130,
+    210
+   ],
+   "known_for": "Former convent with terraces and rooftop views over the church, near the Jardín.",
+   "good_for": [
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Live Aqua Urban Resort San Miguel de Allende",
+   "area": "Centro (just north)",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Modern full-service resort with a spa and pools a short walk from the Jardín.",
+   "good_for": [
+    "pool",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Casa de Sierra Nevada, A Belmond Hotel",
+   "area": "Centro",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    650
+   ],
+   "known_for": "Cluster of restored colonial mansions with a spa and one of the town's top restaurants.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Rosewood San Miguel de Allende",
+   "area": "Centro (Antiguo Camino Real)",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    550,
+    950
+   ],
+   "known_for": "Large, design-heavy luxury hotel with rooftop and spa, one of the town's top-end stays.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Dallas (DFW)",
+   "United via Houston (IAH)",
+   "Delta via Atlanta",
+   "Connect via Mexico City, then drive"
+  ],
+  "typical_duration_h": 7.5,
+  "cheapest_months": [
+   5,
+   6,
+   9
+  ],
+  "priciest_months": [
+   12,
+   1,
+   3
+  ],
+  "booking_tip": "San Miguel has no major airport; you fly into León/Guanajuato (BJX, ~1.5 hr) or Querétaro (QRO, ~1.25 hr) and shuttle. I did not confirm nonstops from Chicago so verify BJX and QRO schedules. Mexico City is also an option with a long drive."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The old town is compact and cobbled, so a car is more hassle than help unless you plan lots of day trips.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 105
+  },
+  "notes": "Drive on the right; Mexican liability insurance is required and usually adds a lot to the base price. Centro streets are narrow, one-way and steep with cobblestones; parking is scarce, so use hotel parking.",
+  "alternatives": "Airport shuttles, taxis (cheap), private drivers, and buses to Guanajuato or Querétaro."
+ },
+ "things_to_do": [
+  {
+   "name": "Parroquia de San Miguel Arcángel",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.75,
+   "tip": "The pink Gothic-style church on the Jardín; best at golden hour."
+  },
+  {
+   "name": "Rooftop sunset drinks",
+   "type": "nightlife",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Try Quince Letras, Luna Rooftop at Rosewood, or Hotel Posada rooftops; reserve sunset spots."
+  },
+  {
+   "name": "La Gruta hot springs",
+   "type": "outdoors",
+   "cost_usd": 12,
+   "time_h": 3,
+   "tip": "Cave pool and thermal pools about 15 minutes north; go early and weekdays."
+  },
+  {
+   "name": "Fábrica La Aurora",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Former textile factory turned art and design galleries; shops and cafés."
+  },
+  {
+   "name": "Day trip to Guanajuato",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 8,
+   "tip": "About 1 to 1.5 hr away; Callejón del Beso, the mummies and the funicular."
+  },
+  {
+   "name": "Mercado de Artesanías",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Ceramics, tin and textiles; negotiate politely."
+  },
+  {
+   "name": "Mirador viewpoint",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Short climb or taxi for a classic view across the town."
+  },
+  {
+   "name": "Atotonilco Sanctuary",
+   "type": "daytrip",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Painted baroque church and UNESCO site 20 minutes away."
+  },
+  {
+   "name": "Cooking class",
+   "type": "tour",
+   "cost_usd": 85,
+   "time_h": 4,
+   "tip": "Market-to-table classes in Centro; good for a morning."
+  },
+  {
+   "name": "Walk the Jardín at night",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Mariachi, families and street food after dark."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Tacos and gorditas",
+   "where": "Local market stalls and Mercado San Juan de Dios area",
+   "cost_usd": 5
+  },
+  {
+   "name": "Pozole or enchiladas mineras",
+   "where": "Family-run cocinas in Centro",
+   "cost_usd": 10
+  },
+  {
+   "name": "Rooftop dinner",
+   "where": "Quince Letras or Luna Rooftop (reserve)",
+   "cost_usd": 40
+  },
+  {
+   "name": "Churros and coffee",
+   "where": "Churro vendors near the Jardín or Café Contento",
+   "cost_usd": 4
+  },
+  {
+   "name": "Fine Mexican tasting",
+   "where": "Casa Sierra Nevada or Aperi",
+   "cost_usd": 80
+  }
+ ],
+ "getting_around": "From BJX, a pre-booked shuttle or private car takes about 1.5 hours and runs roughly $55 to $120 per trip. Once there, walk the Centro; taxis are cheap but have no meters, so agree the fare first. Uber exists but is unevenly available.",
+ "airport_transfer_usd": 85,
+ "safety": "Centro is generally relaxed, and most visitors are comfortable on foot after dark. Watch for uneven cobblestones, altitude (about 6,200 ft) and occasional pickpockets in crowded festivals.",
+ "traveler_digest": {
+  "loved": [
+   "Beautiful colonial streets and rooftops",
+   "Great food and art scene",
+   "Mild weather for most of the year"
+  ],
+  "complaints": [
+   "Cobblestones are rough on feet and rolling bags",
+   "Prices run well above elsewhere in Mexico",
+   "Hard airport transfer without a car",
+   "Loud fireworks and festivals can interrupt sleep"
+  ],
+  "tips": [
+   "Book sunset rooftops ahead",
+   "Pack layers: chilly nights",
+   "Stay near the Jardín for easy walking",
+   "Hire a private driver for BJX or QRO"
+  ],
+  "skip": [
+   "Driving in Centro",
+   "Overpacking: bags on cobbles are miserable"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land at BJX, shuttle in, Jardín stroll and rooftop dinner.",
+  "Day 2: Galleries at Fábrica La Aurora, market, long lunch, sunset from a rooftop.",
+  "Day 3: La Gruta hot springs in the morning, Atotonilco on the way back, evening in Centro.",
+  "Day 4: Day trip to Guanajuato.",
+  "Day 5: Slow morning, shopping and cooking class before departure."
+ ],
+ "slug": "san-miguel-de-allende-mexico",
+ "updated": "2026-12"
+}

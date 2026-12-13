@@ -1,0 +1,419 @@
+{
+ "slug": "kauai-hawaii",
+ "updated": "2026-12",
+ "wiki_title": "Kauai",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 78,
+   "lo_f": 65,
+   "rain_days": 17,
+   "crowds": 3,
+   "price": 3,
+   "note": "Wet, whales, holiday crowds"
+  },
+  {
+   "m": 2,
+   "hi_f": 78,
+   "lo_f": 65,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 3,
+   "note": "Wet but lush, pricey"
+  },
+  {
+   "m": 3,
+   "hi_f": 78,
+   "lo_f": 66,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wet, quieter"
+  },
+  {
+   "m": 4,
+   "hi_f": 79,
+   "lo_f": 67,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Shoulder, good value"
+  },
+  {
+   "m": 5,
+   "hi_f": 81,
+   "lo_f": 69,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Drier, good weather"
+  },
+  {
+   "m": 6,
+   "hi_f": 83,
+   "lo_f": 71,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, dry"
+  },
+  {
+   "m": 7,
+   "hi_f": 84,
+   "lo_f": 72,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak summer"
+  },
+  {
+   "m": 8,
+   "hi_f": 85,
+   "lo_f": 73,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 85,
+   "lo_f": 72,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Best weather, calm"
+  },
+  {
+   "m": 10,
+   "hi_f": 83,
+   "lo_f": 71,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Shoulder, good value"
+  },
+  {
+   "m": 11,
+   "hi_f": 81,
+   "lo_f": 69,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wetter, quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 79,
+   "lo_f": 66,
+   "rain_days": 18,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak, wet"
+  }
+ ],
+ "when_to_go": "April to June and September to October are the best bets for dry weather, calm seas and fewer people. December to February is wettest on the North Shore, and rough ocean closes Hanalei beaches at times. Summer is busy and pricey.",
+ "events": [
+  {
+   "name": "Kauai Mokihana Festival",
+   "month": 9,
+   "note": "Hawaiian music and hula in September"
+  },
+  {
+   "name": "Kauai Marathon",
+   "month": 9,
+   "note": "Early-September race near Poipu"
+  },
+  {
+   "name": "Prince Kuhio Day",
+   "month": 3,
+   "note": "Celebration with local events"
+  },
+  {
+   "name": "Waimea Town Celebration",
+   "month": 2,
+   "note": "Local festival with food and games"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Kauai Shores Hotel",
+   "area": "Kapaa",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Oceanfront, simple rooms on the Coconut Coast; good value.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Aston Islander on the Beach",
+   "area": "Kapaa",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    190,
+    320
+   ],
+   "known_for": "Casual beachfront hotel with a pool and garden.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Courtyard Kauai at Coconut Beach",
+   "area": "Kapaa",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    250,
+    400
+   ],
+   "known_for": "Coconut Coast resort with beach and pool, central for both coasts.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hilton Garden Inn Kauai Wailua Bay",
+   "area": "Wailua",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    230,
+    380
+   ],
+   "known_for": "Easy-going hotel steps from the beach; good for families.",
+   "good_for": [
+    "families",
+    "value"
+   ]
+  },
+  {
+   "name": "Sheraton Kauai Resort",
+   "area": "Poipu",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    520
+   ],
+   "known_for": "Poipu beachfront resort with big pools and sunset views.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Grand Hyatt Kauai Resort & Spa",
+   "area": "Poipu",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    500,
+    900
+   ],
+   "known_for": "Large resort with a lagoon-style pool and a spa; popular for couples and families.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "couples"
+   ]
+  },
+  {
+   "name": "1 Hotel Hanalei Bay",
+   "area": "Princeville",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    650,
+    1100
+   ],
+   "known_for": "North Shore resort with sweeping views of Hanalei Bay.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via Honolulu or San Francisco",
+   "Alaska or Delta via Seattle or LAX",
+   "American via Phoenix"
+  ],
+  "typical_duration_h": 12.0,
+  "cheapest_months": [
+   4,
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   6,
+   7,
+   12
+  ],
+  "booking_tip": "I could not confirm nonstop flights from Chicago to LIH; most trips connect in Honolulu or the West Coast. Check Hawaiian and Alaska Airlines and United for possible seasonal service."
+ },
+ "car": {
+  "needed": "essential",
+  "why": "Kauai is a small island with few public buses; beaches and trails are scattered.",
+  "per_day_usd": {
+   "economy": 65,
+   "midsize": 80,
+   "suv": 110,
+   "minivan": 160
+  },
+  "notes": "Drive on the right; roads are narrow in places, with one-lane bridges on the North Shore. Park carefully at trailheads and never leave valuables inside.",
+  "alternatives": "Limited Kauai Bus; tours for Na Pali and Waimea Canyon."
+ },
+ "things_to_do": [
+  {
+   "name": "Napali Coast boat tour",
+   "type": "tour",
+   "cost_usd": 150,
+   "time_h": 5,
+   "tip": "Calm-season boat or catamaran trips; the best views are from the sea."
+  },
+  {
+   "name": "Waimea Canyon and Kokee",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Scenic overlooks; drive up for sunset and clear days."
+  },
+  {
+   "name": "Kalalau Trail to Hanakapiai Beach",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Permit for day hiking at Haena State Park required; do not swim at Hanakapiai in surf."
+  },
+  {
+   "name": "Poipu Beach and Mahaulepu",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Calm beaches and a coastal trail."
+  },
+  {
+   "name": "Hanalei Bay",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Beautiful bay; summer is calm, winter big surf."
+  },
+  {
+   "name": "Wailua River kayak",
+   "type": "outdoors",
+   "cost_usd": 80,
+   "time_h": 4,
+   "tip": "Paddle to Secret Falls; tours available."
+  },
+  {
+   "name": "Spouting Horn",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.5,
+   "tip": "Free blowhole; best at high tide."
+  },
+  {
+   "name": "Kilauea Lighthouse",
+   "type": "sight",
+   "cost_usd": 10,
+   "time_h": 1,
+   "tip": "Seabird sanctuary with views."
+  },
+  {
+   "name": "Helicopter tour",
+   "type": "tour",
+   "cost_usd": 300,
+   "time_h": 1,
+   "tip": "Pricey but unforgettable; book morning flights."
+  },
+  {
+   "name": "Luau at Smith's Family Garden",
+   "type": "show",
+   "cost_usd": 125,
+   "time_h": 3,
+   "tip": "Long-running luau in lush gardens."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh poke",
+   "where": "Pono Market or Ishihara Market",
+   "cost_usd": 12
+  },
+  {
+   "name": "Shave ice",
+   "where": "Jo-Jo's Anuenue Shave Ice in Waimea",
+   "cost_usd": 6
+  },
+  {
+   "name": "Plate lunch",
+   "where": "Kauai Pasta or Hamura Saimin",
+   "cost_usd": 14
+  },
+  {
+   "name": "Seafood",
+   "where": "Hanalei Dolphin or Dolphin Poipu",
+   "cost_usd": 35
+  },
+  {
+   "name": "Coffee and breakfast",
+   "where": "Kauai Coffee or Hanalei Bread Co.",
+   "cost_usd": 10
+  }
+ ],
+ "getting_around": "From LIH, rental car is standard; a rideshare to Poipu is $35-50 and to Hanalei $90-110. Few buses exist, and tours handle Na Pali.",
+ "airport_transfer_usd": 50,
+ "safety": "Ocean hazards are serious: winter surf, rip currents and flash floods on trails. Car break-ins at trailheads are common; carry valuables and avoid leaving anything visible.",
+ "traveler_digest": {
+  "loved": [
+   "Lush scenery and uncrowded beaches",
+   "Na Pali Coast",
+   "Waimea Canyon",
+   "Relaxed pace"
+  ],
+  "complaints": [
+   "Rain on the North Shore in winter",
+   "High prices",
+   "Limited nightlife",
+   "Few nonstops"
+  ],
+  "tips": [
+   "Reserve Haena State Park and Napali boat tours early",
+   "Stay near Poipu for sunny weather",
+   "Carry rain gear",
+   "Visit in spring or fall"
+  ],
+  "skip": [
+   "Skip winter North Shore beaches",
+   "Do not swim at beaches with high surf signs"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Poipu Beach, Spouting Horn, sunset",
+  "Day 2: Waimea Canyon and Kokee",
+  "Day 3: Napali boat tour",
+  "Day 4: Hanalei Bay and the Kalalau Trail start",
+  "Day 5: Wailua kayak or luau"
+ ]
+}

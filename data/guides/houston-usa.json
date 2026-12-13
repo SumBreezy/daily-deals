@@ -1,0 +1,423 @@
+{
+ "slug": "houston-usa",
+ "updated": "2026-12",
+ "wiki_title": "Houston",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 63,
+   "lo_f": 44,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 1,
+   "note": "Mild, good for museums and food"
+  },
+  {
+   "m": 2,
+   "hi_f": 67,
+   "lo_f": 47,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 1,
+   "note": "Cool and dry-ish, cheap"
+  },
+  {
+   "m": 3,
+   "hi_f": 73,
+   "lo_f": 53,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring flowers, rodeo in March"
+  },
+  {
+   "m": 4,
+   "hi_f": 79,
+   "lo_f": 60,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Ideal weather, storms possible"
+  },
+  {
+   "m": 5,
+   "hi_f": 86,
+   "lo_f": 68,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm and humid, rain bursts"
+  },
+  {
+   "m": 6,
+   "hi_f": 91,
+   "lo_f": 74,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid, hurricane season starts"
+  },
+  {
+   "m": 7,
+   "hi_f": 94,
+   "lo_f": 75,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Very hot, low prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 95,
+   "lo_f": 75,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hottest month, cheap rooms"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 71,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, peak hurricane risk"
+  },
+  {
+   "m": 10,
+   "hi_f": 83,
+   "lo_f": 62,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, drier, great patios"
+  },
+  {
+   "m": 11,
+   "hi_f": 73,
+   "lo_f": 53,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool and comfortable"
+  },
+  {
+   "m": 12,
+   "hi_f": 65,
+   "lo_f": 46,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, holiday lights, busy flights"
+  }
+ ],
+ "when_to_go": "Late October through April is the sweet spot: dry, mild, and patio weather. June to September is brutally hot and humid, but hotel prices drop and everything is air conditioned. Hurricane season runs June through November, with the real risk in August and September.",
+ "events": [
+  {
+   "name": "Houston Livestock Show & Rodeo",
+   "month": 3,
+   "note": "Three weeks of rodeo and concerts at NRG; book early"
+  },
+  {
+   "name": "Art Car Parade",
+   "month": 4,
+   "note": "Quirky free parade downtown, usually April"
+  },
+  {
+   "name": "Chevron Houston Marathon",
+   "month": 1,
+   "note": "Mid-January race weekend; downtown hotels fill up"
+  },
+  {
+   "name": "Bayou City Art Festival",
+   "month": 10,
+   "note": "Outdoor art fair in Memorial Park area"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Moxy Houston Downtown",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "design",
+   "typical_usd": [
+    120,
+    190
+   ],
+   "known_for": "Playful Marriott brand near Discovery Green, usually the cheapest decent room downtown.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hampton Inn & Suites Houston Medical Center NRG Park",
+   "area": "Medical Center",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    170
+   ],
+   "known_for": "Reliable chain with free breakfast, close to the METRORail Red Line.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Hilton Americas-Houston",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    170,
+    280
+   ],
+   "known_for": "Big convention hotel across from Discovery Green, easy walking to dining and Toyota Center.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel Sorella CityCentre",
+   "area": "CityCentre / Energy Corridor",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    180,
+    280
+   ],
+   "known_for": "Quiet boutique-style hotel in a walkable dining and movie complex on the west side.",
+   "good_for": [
+    "foodies",
+    "quiet"
+   ]
+  },
+  {
+   "name": "The Lancaster Hotel",
+   "area": "Theater District",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    190,
+    300
+   ],
+   "known_for": "Small historic hotel by Jones Hall and the theaters; good for a downtown dinner and show weekend.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Alessandra",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    270,
+    420
+   ],
+   "known_for": "Stylish boutique hotel with a good restaurant and rooftop-style amenities near Main Street.",
+   "good_for": [
+    "couples",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Hotel ZaZa Houston Museum District",
+   "area": "Museum District",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Over-the-top design hotel next to Hermann Park and the museums, with a pool scene.",
+   "good_for": [
+    "couples",
+    "pool",
+    "walkable"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "United",
+    "Southwest"
+   ]
+  },
+  "common_connections": [
+   "American via Dallas",
+   "Delta via Atlanta",
+   "United via Denver"
+  ],
+  "typical_duration_h": 3.5,
+  "cheapest_months": [
+   1,
+   2,
+   9
+  ],
+  "priciest_months": [
+   3,
+   6,
+   7,
+   12
+  ],
+  "booking_tip": "United's hub at IAH means lots of ORD flights; Southwest uses smaller, closer Hobby (HOU) from MDW. Check both Houston airports, since fares and ground distance differ. Confirm IND service, which can change by season."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Houston is huge and spread out; the best museums, food and NASA are all a drive apart.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Drive on the right; US license is fine. Freeways are congested at rush hour and drivers are aggressive in the rain. Downtown garages run $15-30/day and hotel parking fees add up; tolls exist on Beltway 8 and Westpark with EZ Tag or plate billing.",
+  "alternatives": "METRORail covers downtown, Museum District and NRG only; rideshare is viable for a downtown-only trip."
+ },
+ "things_to_do": [
+  {
+   "name": "Space Center Houston",
+   "type": "sight",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "Tram tour of Mission Control and Saturn V hall; allow a half-day and arrive at opening. Parking about $10-15."
+  },
+  {
+   "name": "Museum District (MFAH, Natural Science)",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Museum of Fine Arts is $20-25; Museum of Natural Science has the dinosaur and gem halls. Many offer free Thursday hours."
+  },
+  {
+   "name": "Menil Collection",
+   "type": "museum",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free contemporary and ancient art in a quiet Montrose campus; add the Rothko Chapel nearby, also free."
+  },
+  {
+   "name": "Buffalo Bayou Park and Cistern",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Walk or bike the bayou trail; the Water Works cistern is a cool underground space."
+  },
+  {
+   "name": "Discovery Green",
+   "type": "family",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Downtown park with events, pop-up markets and a playground; free concerts in season."
+  },
+  {
+   "name": "Hermann Park and Houston Zoo",
+   "type": "family",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Zoo is about $25-30; the park has paddle boats and the Japanese garden."
+  },
+  {
+   "name": "Kemah Boardwalk",
+   "type": "family",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Amusement rides and seafood on Galveston Bay, 40 minutes south; touristy but fun with kids."
+  },
+  {
+   "name": "Galveston day trip",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 6,
+   "tip": "Beach, historic Strand district and Moody Gardens are about 50 miles away; weekends get crowded."
+  },
+  {
+   "name": "Astros game at Daikin Park",
+   "type": "show",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Minute Maid Park has a retractable roof, so summer games are comfortable."
+  },
+  {
+   "name": "Eat your way through Chinatown (Bellaire)",
+   "type": "food",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Pho, Viet-Cajun crawfish and dim sum on Bellaire Boulevard, a short drive from the Galleria."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Tex-Mex fajitas and queso",
+   "where": "Ninfa's on Navigation or Original Ninfa's",
+   "cost_usd": 25
+  },
+  {
+   "name": "Texas barbecue brisket",
+   "where": "Truth BBQ or Killen's BBQ (Pearland)",
+   "cost_usd": 22
+  },
+  {
+   "name": "Viet-Cajun crawfish",
+   "where": "Crawfish & Noodles on Bellaire",
+   "cost_usd": 30
+  },
+  {
+   "name": "Breakfast tacos",
+   "where": "Villa Arcos or Teotihuacan",
+   "cost_usd": 8
+  },
+  {
+   "name": "Pie and Southern comfort",
+   "where": "Hugo's or Brennan's of Houston",
+   "cost_usd": 35
+  }
+ ],
+ "getting_around": "From IAH, a rideshare to downtown is $40-60 and about 35-60 minutes depending on traffic; Hobby is closer at $25-35. METRORail serves downtown, Museum District and NRG, but most visitors need a car or rideshare for the rest.",
+ "airport_transfer_usd": 50,
+ "safety": "Houston is a big city, and the usual urban rules apply: do not leave valuables visible in your car, which is the most common crime for visitors. Summer heat and sudden flash floods on underpasses are real hazards; do not drive through flooded streets.",
+ "traveler_digest": {
+  "loved": [
+   "Food is the star: Viet-Cajun, Tex-Mex, barbecue and global eats are all excellent value",
+   "Free or cheap museums and Menil Collection",
+   "Space Center is better than many expect",
+   "Warm winters compared with Chicago"
+  ],
+  "complaints": [
+   "Sprawl and traffic make everything a drive",
+   "Summer heat and humidity",
+   "Downtown is quiet after business hours",
+   "Not very walkable outside a few pockets"
+  ],
+  "tips": [
+   "Group sights by area to limit driving",
+   "Visit October to April",
+   "Book Space Center tickets online",
+   "Eat at lunch for the best barbecue value"
+  ],
+  "skip": [
+   "Do not stay near the airport unless you have an early flight",
+   "Skip summer outdoor plans"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Museum District and Hermann Park, dinner in Montrose",
+  "Day 2: Space Center Houston in the morning, Kemah Boardwalk at sunset",
+  "Day 3: Buffalo Bayou Park, downtown and Discovery Green, then a Bellaire Chinatown dinner",
+  "Day 4: Day trip to Galveston for beach and the Strand"
+ ]
+}

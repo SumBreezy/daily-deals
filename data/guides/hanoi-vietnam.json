@@ -1,0 +1,432 @@
+{
+ "slug": "hanoi-vietnam",
+ "updated": "2026-12",
+ "wiki_title": "Hanoi",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 68,
+   "lo_f": 57,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 1,
+   "note": "Cool, grey, drizzly"
+  },
+  {
+   "m": 2,
+   "hi_f": 70,
+   "lo_f": 60,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 1,
+   "note": "Tet holiday, drizzle, bumpy prices"
+  },
+  {
+   "m": 3,
+   "hi_f": 75,
+   "lo_f": 65,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, humid, light drizzle"
+  },
+  {
+   "m": 4,
+   "hi_f": 83,
+   "lo_f": 72,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, great all-round"
+  },
+  {
+   "m": 5,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid, start of storms"
+  },
+  {
+   "m": 6,
+   "hi_f": 92,
+   "lo_f": 79,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot and wet, fewer tourists"
+  },
+  {
+   "m": 7,
+   "hi_f": 92,
+   "lo_f": 79,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, rainy, typhoon season"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 78,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, rainy, typhoon season"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, wet to dry transition"
+  },
+  {
+   "m": 10,
+   "hi_f": 83,
+   "lo_f": 70,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 2,
+   "note": "Great weather, crowds build"
+  },
+  {
+   "m": 11,
+   "hi_f": 77,
+   "lo_f": 63,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 2,
+   "note": "Dry, crisp, best of year"
+  },
+  {
+   "m": 12,
+   "hi_f": 70,
+   "lo_f": 57,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 2,
+   "note": "Cool, dry, Christmas lights"
+  }
+ ],
+ "when_to_go": "October-December and March-April are the best: dry, mild and good for walking and Ha Long Bay. January-February is cool and grey with drizzle, and Tet (Lunar New Year) shuts many restaurants. June-August is hot and rainy with typhoon risks for Ha Long Bay.",
+ "events": [
+  {
+   "name": "Tet (Lunar New Year)",
+   "month": 2,
+   "note": "Jan/Feb dates vary; locals travel, many businesses close"
+  },
+  {
+   "name": "Mid-Autumn Festival",
+   "month": 9,
+   "note": "Lanterns and moon cakes in the Old Quarter"
+  },
+  {
+   "name": "Hanoi Autumn Season",
+   "month": 10,
+   "note": "Cool nights, flower markets"
+  },
+  {
+   "name": "Christmas lights",
+   "month": 12,
+   "note": "Decorations around St Joseph's Cathedral"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hanoi Backpackers Hostel",
+   "area": "Old Quarter",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    8,
+    30
+   ],
+   "known_for": "Popular party-leaning hostel with dorms and private rooms in the Old Quarter.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Vietnam Backpacker Hostels Downtown",
+   "area": "Old Quarter",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    10,
+    35
+   ],
+   "known_for": "Long-running hostel chain with tours to Ha Long and Sapa.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hanoi La Selva Hotel",
+   "area": "Old Quarter",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    45,
+    80
+   ],
+   "known_for": "Friendly boutique hotel with free breakfast near Hoan Kiem Lake.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hanoi La Siesta Hotel & Spa",
+   "area": "Old Quarter",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Well-regarded central boutique with a spa and rooftop.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hilton Hanoi Opera",
+   "area": "French Quarter",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Elegant hotel beside the Opera House with a strong breakfast.",
+   "good_for": [
+    "luxury",
+    "business"
+   ]
+  },
+  {
+   "name": "Sofitel Legend Metropole Hanoi",
+   "area": "French Quarter",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Historic 1901 colonial landmark with a pool and famous bar.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Lotte Hotel Hanoi",
+   "area": "Ba Dinh",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    240
+   ],
+   "known_for": "High-rise hotel with city views and a 65th floor sky bar.",
+   "good_for": [
+    "views",
+    "business"
+   ]
+  },
+  {
+   "name": "InterContinental Hanoi Westlake",
+   "area": "Tay Ho",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Stilted-on-the-lake resort feel in the calmer Tay Ho district.",
+   "good_for": [
+    "quiet",
+    "pool",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via SFO then Vietnam Airlines",
+   "Korean Air via Seoul",
+   "EVA Air or China Airlines via Taipei",
+   "Japan Airlines or ANA via Tokyo"
+  ],
+  "typical_duration_h": 21,
+  "cheapest_months": [
+   1,
+   2,
+   5,
+   6
+  ],
+  "priciest_months": [
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "No Chicago nonstops. Seoul, Tokyo or Taipei connections are the usual route; cheapest are often via Seoul on Korean Air. Mix HAN in and SGN out as open-jaw to save backtracking."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Traffic is chaotic and motorbike-heavy; taxis, Grab and tours are cheap.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 75,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Foreigners generally need a Vietnamese licence to drive; avoid rentals. Hire cars with driver for day trips ($60-100). Rates shown are for a car with driver (chauffeur), the practical option.",
+  "alternatives": "Grab cars and bikes, taxis, tours, sleeper buses and trains to Sapa/Ninh Binh."
+ },
+ "things_to_do": [
+  {
+   "name": "Old Quarter street food tour",
+   "type": "food",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Go with a local guide; try bun cha, egg coffee and banh mi."
+  },
+  {
+   "name": "Ha Long Bay overnight cruise",
+   "type": "tour",
+   "cost_usd": 150,
+   "time_h": 24,
+   "tip": "Pick a reputable operator; check typhoon season."
+  },
+  {
+   "name": "Ninh Binh day trip",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 10,
+   "tip": "Tam Coc boat ride and Mua Cave climb; 2 hours from Hanoi."
+  },
+  {
+   "name": "Hoan Kiem Lake and Ngoc Son Temple",
+   "type": "sight",
+   "cost_usd": 2,
+   "time_h": 1.5,
+   "tip": "Walk the lake at dawn when locals exercise."
+  },
+  {
+   "name": "Temple of Literature",
+   "type": "sight",
+   "cost_usd": 2,
+   "time_h": 1.5,
+   "tip": "Hanoi's old university; open daily."
+  },
+  {
+   "name": "Hoa Lo Prison Museum",
+   "type": "museum",
+   "cost_usd": 2,
+   "time_h": 1.5,
+   "tip": "Historic prison with a mixed but sobering exhibit."
+  },
+  {
+   "name": "Water puppet show",
+   "type": "show",
+   "cost_usd": 8,
+   "time_h": 1,
+   "tip": "Thang Long Theatre; short and popular."
+  },
+  {
+   "name": "Train Street coffee",
+   "type": "sight",
+   "cost_usd": 3,
+   "time_h": 1,
+   "tip": "Check current rules; some cafes were closed for safety."
+  },
+  {
+   "name": "Lotus Tea ceremony or cooking class",
+   "type": "tour",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Book a class with market visit."
+  },
+  {
+   "name": "Sapa trek (2-3 days)",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 48,
+   "tip": "Sleeper train or bus; good for rice terrace months."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Bun cha",
+   "where": "Bun Cha Huong Lien or any local shop",
+   "cost_usd": 3
+  },
+  {
+   "name": "Pho bo",
+   "where": "Pho Gia Truyen",
+   "cost_usd": 3
+  },
+  {
+   "name": "Egg coffee",
+   "where": "Cafe Giang or Cafe Dinh",
+   "cost_usd": 2
+  },
+  {
+   "name": "Banh mi",
+   "where": "Banh Mi 25",
+   "cost_usd": 2
+  },
+  {
+   "name": "Cha ca",
+   "where": "Cha Ca La Vong",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "Grab is cheap and easy; the Old Quarter is walkable but crossing streets takes practice. From Noi Bai, take a taxi or Grab (about $12-18, 45 minutes) or the 86 bus ($1.50) to the Old Quarter. Hanoi Metro lines are limited.",
+ "airport_transfer_usd": 15,
+ "safety": "Petty theft and motorbike snatch thefts happen; keep phones away from curbs and use Grab. Taxi meter scams and overpriced tours are common, so use Grab and book trips through known operators.",
+ "traveler_digest": {
+  "loved": [
+   "Incredible street food and egg coffee",
+   "Atmospheric Old Quarter and lake life",
+   "Cheap and friendly",
+   "Easy day trips to Ninh Binh and Ha Long"
+  ],
+  "complaints": [
+   "Motorbike traffic and noise",
+   "Air quality in winter",
+   "Hawker haggling",
+   "Tourist-trap cruises"
+  ],
+  "tips": [
+   "Book Ha Long cruises with reputable operators",
+   "Cross streets slowly and steadily",
+   "Apply for e-visa on the official evisa.gov.vn",
+   "Give 3 nights in Hanoi plus a day or two for Ninh Binh"
+  ],
+  "skip": [
+   "Cheap budget Ha Long cruises",
+   "Peak summer heat",
+   "Unmetered taxis"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land, Old Quarter walk and dinner",
+  "Day 2: Hoan Kiem, Temple of Literature, water puppets",
+  "Day 3: Ninh Binh day trip",
+  "Day 4: Ha Long Bay overnight (or Sapa) departure"
+ ]
+}

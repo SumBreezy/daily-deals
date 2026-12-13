@@ -1,0 +1,430 @@
+{
+ "slug": "st-maarten",
+ "updated": "2026-12",
+ "wiki_title": "Saint Martin (island)",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 84,
+   "lo_f": 74,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, breezy, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 84,
+   "lo_f": 74,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak season, driest"
+  },
+  {
+   "m": 3,
+   "hi_f": 85,
+   "lo_f": 74,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and sunny, spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 86,
+   "lo_f": 76,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 2,
+   "note": "Easter crowds, still dry"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 78,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Quieter, prices drop"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 79,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Start of hurricane season, cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 79,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, some showers, low prices"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot and humid, cheap"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak hurricane risk, many closures"
+  },
+  {
+   "m": 10,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak hurricane risk, cheapest"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rain easing, shoulder season"
+  },
+  {
+   "m": 12,
+   "hi_f": 85,
+   "lo_f": 75,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak, book early"
+  }
+ ],
+ "when_to_go": "Mid-December to April is the dry, breezy sweet spot and priciest. May to early June has softer prices and good weather. September and October are hurricane peak (Irma in 2017 shows the risk) and some businesses close.",
+ "events": [
+  {
+   "name": "Carnival (Sint Maarten)",
+   "month": 4,
+   "note": "April-May on the Dutch side; parades and calypso"
+  },
+  {
+   "name": "St. Maarten Heineken Regatta",
+   "month": 3,
+   "note": "Early March; big sailing party week, hotels full"
+  },
+  {
+   "name": "Grand Case Lolos and Food Festival",
+   "month": 2,
+   "note": "Informal food events along the French waterfront"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Holland House Beach Hotel",
+   "area": "Philipsburg",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    160,
+    260
+   ],
+   "known_for": "Small beachfront hotel on Great Bay in the middle of Philipsburg.",
+   "good_for": [
+    "walkable",
+    "value",
+    "couples"
+   ]
+  },
+  {
+   "name": "Simpson Bay Resort & Marina",
+   "area": "Simpson Bay",
+   "tier": "budget",
+   "style": "apartment",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "Large condo-style suites near restaurants and the marina.",
+   "good_for": [
+    "families",
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Sonesta Maho Beach Resort",
+   "area": "Maho",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    290,
+    500
+   ],
+   "known_for": "Lively beach resort right by the airport runway with a casino and many restaurants.",
+   "good_for": [
+    "nightlife",
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Sonesta Great Bay Beach Resort",
+   "area": "Philipsburg",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    230,
+    420
+   ],
+   "known_for": "Beachfront resort on the Philipsburg boardwalk.",
+   "good_for": [
+    "walkable",
+    "beach",
+    "value"
+   ]
+  },
+  {
+   "name": "Divi Little Bay Beach Resort",
+   "area": "Little Bay",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Resort on a small peninsula with calm water and good views of Philipsburg.",
+   "good_for": [
+    "beach",
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Grand Case Beach Club",
+   "area": "Grand Case",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "French-side beachfront suites, a short walk from the dining strip.",
+   "good_for": [
+    "foodies",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Westin St. Maarten Dawn Beach Resort & Spa",
+   "area": "Dawn Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Atlantic-side resort with a spa and beach; Quieter than Maho.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Belmond La Samanna",
+   "area": "Baie Longue",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    700,
+    1500
+   ],
+   "known_for": "Long-standing luxury resort on a hill and quiet beach on the French side.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami, Charlotte or Philadelphia",
+   "Delta via Atlanta or JFK",
+   "United via Newark"
+  ],
+  "typical_duration_h": 9.0,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "booking_tip": "I could not confirm a Chicago nonstop; check seasonally on Google Flights. Connecting via Miami, Charlotte, Atlanta or Newark is typical."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Two-nation island with beaches and restaurants spread out; a car gives you the French side and Orient Bay.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Drive on the right. Traffic gets heavy in Simpson Bay and Philipsburg at rush hour and when cruise ships dock. Bridge openings at Simpson Bay can add waits.",
+  "alternatives": "Taxis (set rates, no meters), cheap minivan buses on main routes, and the water taxi to some beaches."
+ },
+ "things_to_do": [
+  {
+   "name": "Maho Beach plane watching",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Planes land low over the beach; check arrival schedule posted at Sunset Bar and keep clear of jet blast."
+  },
+  {
+   "name": "Orient Bay",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "French-side beach with beach clubs, loungers and water sports."
+  },
+  {
+   "name": "Grand Case dining",
+   "type": "food",
+   "cost_usd": 50,
+   "time_h": 3,
+   "tip": "Dinner strip of French and Creole bistros; try the lolos for cheaper BBQ."
+  },
+  {
+   "name": "Philipsburg boardwalk and Front Street",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Duty-free shops, Great Bay views; very busy on cruise-ship days."
+  },
+  {
+   "name": "Marigot Market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "French-side market, best Wed and Sat mornings with spices and crafts."
+  },
+  {
+   "name": "Fort Louis viewpoint",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 0.75,
+   "tip": "Short climb above Marigot with harbor views."
+  },
+  {
+   "name": "Snorkeling at Creole Rock or Tintamarre",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 4,
+   "tip": "Boat tours leave from Orient Bay; Tintamarre is a quiet island beach."
+  },
+  {
+   "name": "Loterie Farm Pic Paradis",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Ziplines, hiking and a pool restaurant in the forest."
+  },
+  {
+   "name": "Day trip to Anguilla",
+   "type": "daytrip",
+   "cost_usd": 120,
+   "time_h": 9,
+   "tip": "Ferry from Marigot; passport required, beautiful beaches."
+  },
+  {
+   "name": "Pinel Island",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Short ferry from Cul de Sac for beach lunch and snorkeling."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Johnny cakes and saltfish",
+   "where": "Local lolos",
+   "cost_usd": 8
+  },
+  {
+   "name": "Grilled lobster or ribs",
+   "where": "Grand Case lolos",
+   "cost_usd": 30
+  },
+  {
+   "name": "French pastries and baguettes",
+   "where": "Marigot bakeries",
+   "cost_usd": 5
+  },
+  {
+   "name": "Guavaberry rum",
+   "where": "Philipsburg shops",
+   "cost_usd": 15
+  }
+ ],
+ "getting_around": "From Princess Juliana airport (SXM) it is 10-20 minutes by taxi to most Dutch-side hotels, about US$15-40 depending on destination and number of people. Taxis are set-rate; if you rent a car, you can cross the French/Dutch border freely.",
+ "airport_transfer_usd": 30,
+ "safety": "Tourist areas are generally safe but car break-ins at beach parking lots are common, so leave nothing visible. Be careful near the Maho runway and swimming off exposed Atlantic beaches.",
+ "traveler_digest": {
+  "loved": [
+   "Two cultures on one small island",
+   "Great French food and beach clubs",
+   "Maho plane spotting",
+   "Easy to get around with a rental car"
+  ],
+  "complaints": [
+   "Cruise-ship crowds in Philipsburg",
+   "Traffic congestion and bridge delays",
+   "Prices are high",
+   "Hurricane damage still visible in places"
+  ],
+  "tips": [
+   "Rent a car for flexibility",
+   "Visit Philipsburg when fewer ships are in port",
+   "Check the Maho landing schedule",
+   "Buy rum and cheese on the French side"
+  ],
+  "skip": [
+   "Philipsburg shopping on a big cruise day",
+   "September-October travel without insurance"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Simpson Bay dinner.",
+  "Day 2: Maho Beach, Philipsburg and Fort Amsterdam.",
+  "Day 3: Orient Bay beach day and lunch at a beach club.",
+  "Day 4: Boat to Tintamarre or Anguilla day trip.",
+  "Day 5: Marigot market, Grand Case dinner."
+ ]
+}

@@ -1,0 +1,425 @@
+{
+ "wiki_title": "San José, Costa Rica",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 77,
+   "lo_f": 61,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry season, cool mornings"
+  },
+  {
+   "m": 2,
+   "hi_f": 78,
+   "lo_f": 61,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and sunny, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 80,
+   "lo_f": 62,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, high demand"
+  },
+  {
+   "m": 4,
+   "hi_f": 80,
+   "lo_f": 64,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry but heating; Semana Santa"
+  },
+  {
+   "m": 5,
+   "hi_f": 79,
+   "lo_f": 65,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Green season starts, cheaper"
+  },
+  {
+   "m": 6,
+   "hi_f": 78,
+   "lo_f": 65,
+   "rain_days": 20,
+   "crowds": 2,
+   "price": 2,
+   "note": "Afternoon rains, lush"
+  },
+  {
+   "m": 7,
+   "hi_f": 77,
+   "lo_f": 64,
+   "rain_days": 19,
+   "crowds": 2,
+   "price": 2,
+   "note": "July veranillo mini-dry spell"
+  },
+  {
+   "m": 8,
+   "hi_f": 78,
+   "lo_f": 64,
+   "rain_days": 19,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy afternoons"
+  },
+  {
+   "m": 9,
+   "hi_f": 77,
+   "lo_f": 64,
+   "rain_days": 22,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wettest period, quiet"
+  },
+  {
+   "m": 10,
+   "hi_f": 76,
+   "lo_f": 64,
+   "rain_days": 22,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wettest month; landslides possible"
+  },
+  {
+   "m": 11,
+   "hi_f": 75,
+   "lo_f": 63,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rains ease, shoulder deals"
+  },
+  {
+   "m": 12,
+   "hi_f": 76,
+   "lo_f": 62,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry returns, holiday premium"
+  }
+ ],
+ "when_to_go": "December to April is the dry season with sunshine and the biggest crowds and prices. May to November is the green season with daily afternoon rain, September and October being the wettest. On the Caribbean side (Tortuguero, Puerto Viejo) the pattern differs and can be drier in September and October.",
+ "events": [
+  {
+   "name": "Día de la Independencia",
+   "month": 9,
+   "note": "Sept 15 parades and lantern marches"
+  },
+  {
+   "name": "Fiestas de Palmares",
+   "month": 1,
+   "note": "Big rural fair in Palmares, bullfights and music"
+  },
+  {
+   "name": "Semana Santa",
+   "month": 4,
+   "note": "Domestic holiday week; beaches and hotels book out"
+  },
+  {
+   "name": "Turtle nesting at Tortuguero",
+   "month": 8,
+   "note": "Green sea turtle season roughly July to October"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Presidente",
+   "area": "Downtown San José",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    70,
+    115
+   ],
+   "known_for": "Central, no-frills tower hotel on Avenida Central with a restaurant and casino.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Arenal Backpackers Resort",
+   "area": "La Fortuna",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    30,
+    110
+   ],
+   "known_for": "Big hostel-resort with dorms and private rooms, pools and a bar near the town center.",
+   "good_for": [
+    "value",
+    "pool",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Gran Hotel Costa Rica, Curio Collection by Hilton",
+   "area": "Downtown San José",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    150,
+    230
+   ],
+   "known_for": "Neoclassical hotel facing the Teatro Nacional with a lively café.",
+   "good_for": [
+    "walkable",
+    "business"
+   ]
+  },
+  {
+   "name": "Arenal Springs Resort & Spa",
+   "area": "La Fortuna",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    160,
+    280
+   ],
+   "known_for": "Volcano-view rooms and thermal pools just outside La Fortuna.",
+   "good_for": [
+    "pool",
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Belmar",
+   "area": "Monteverde",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    220,
+    350
+   ],
+   "known_for": "Eco-chic lodge in the cloud forest with gardens, trails and a small farm.",
+   "good_for": [
+    "views",
+    "couples",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Tabacón Thermal Resort & Spa",
+   "area": "La Fortuna",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Famous hot springs resort at the base of Arenal with river-fed pools and spa.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Si Como No Resort, Spa & Wildlife Refuge",
+   "area": "Manuel Antonio",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Hillside resort near Manuel Antonio National Park with wildlife and a theater.",
+   "good_for": [
+    "views",
+    "families",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Dallas or Miami",
+   "United via Houston (IAH)",
+   "Delta via Atlanta",
+   "Southwest via Houston"
+  ],
+  "typical_duration_h": 6.0,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   3
+  ],
+  "booking_tip": "Nonstops from Chicago to SJO exist on some airlines (I believe United and American, with schedules changing seasonally), but verify. Fares are cheapest in the green season. Allow 3 hours at SJO for immigration and customs."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Distances between La Fortuna, Monteverde and Manuel Antonio are long; shuttles work but a car gives freedom.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 85,
+   "minivan": 125
+  },
+  "notes": "Drive on the right; US license valid for 90 days. Mandatory insurance is often missing from online quotes. Mountain roads are steep, winding and sometimes unpaved; plan for slow drives and avoid driving at night. 4x4 is useful for Monteverde.",
+  "alternatives": "Interbus shuttle vans ($50 to $90 per trip), buses, private drivers and short domestic flights (Sansa)."
+ },
+ "things_to_do": [
+  {
+   "name": "Arenal Volcano hike and hot springs",
+   "type": "outdoors",
+   "cost_usd": 70,
+   "time_h": 6,
+   "tip": "Hike lava fields in the morning, then soak at a hot springs such as Tabacón or Ecotermales."
+  },
+  {
+   "name": "Monteverde hanging bridges and cloud forest",
+   "type": "outdoors",
+   "cost_usd": 50,
+   "time_h": 3,
+   "tip": "Go early for wildlife; consider a guide for sloths and birds."
+  },
+  {
+   "name": "Manuel Antonio National Park",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 4,
+   "tip": "Closed Mondays; hire a guide to spot sloths and monkeys."
+  },
+  {
+   "name": "White-water rafting on the Pacuare",
+   "type": "tour",
+   "cost_usd": 120,
+   "time_h": 8,
+   "tip": "Class III to IV; one of the country's best day trips."
+  },
+  {
+   "name": "Tortuguero turtle tours",
+   "type": "tour",
+   "cost_usd": 250,
+   "time_h": 24,
+   "tip": "Overnight with boat trip; nesting runs roughly July to October."
+  },
+  {
+   "name": "Poás or Irazú volcano",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Go early before clouds; check access for Poás."
+  },
+  {
+   "name": "Coffee tour",
+   "type": "tour",
+   "cost_usd": 45,
+   "time_h": 3,
+   "tip": "Doka, Britt or a Monteverde farm; tastings included."
+  },
+  {
+   "name": "Sloth sanctuary or wildlife refuge",
+   "type": "family",
+   "cost_usd": 35,
+   "time_h": 2,
+   "tip": "Several options; choose rescue centers with strong ethics."
+  },
+  {
+   "name": "Rio Celeste hike",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Blue river and waterfall; trail can be muddy."
+  },
+  {
+   "name": "Teatro Nacional and downtown San José walk",
+   "type": "sight",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Short stop; most visitors only pass through."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Casado",
+   "where": "Sodas (local diners) across the country",
+   "cost_usd": 8
+  },
+  {
+   "name": "Gallo pinto breakfast",
+   "where": "Hotels and cafes",
+   "cost_usd": 6
+  },
+  {
+   "name": "Fresh fruit and smoothies",
+   "where": "Mercado Central or roadside stalls",
+   "cost_usd": 4
+  },
+  {
+   "name": "Arenal tilapia or beef dinner",
+   "where": "Restaurants in La Fortuna",
+   "cost_usd": 20
+  },
+  {
+   "name": "Coffee tasting",
+   "where": "Cafés in Monteverde and San José",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "From SJO to central San José is about 20 to 30 minutes and $30 to $40 in an official orange taxi (Uber also works). For other regions, take pre-booked shuttle vans ($50 to $90 each) or rent a car; roads are slow and traffic is heavy around the capital. Public buses are cheap but slow.",
+ "airport_transfer_usd": 35,
+ "safety": "Petty theft is common in San José and at beaches; leave nothing visible in parked cars and avoid walking at night downtown. Rip currents and slippery trails are the main outdoor hazards.",
+ "traveler_digest": {
+  "loved": [
+   "Wildlife and nature in a small country",
+   "Hot springs and volcano views",
+   "Easy to string together regions",
+   "Friendly, helpful locals"
+  ],
+  "complaints": [
+   "Higher prices than other Central American destinations",
+   "Long drives on winding, slow roads",
+   "San José is not worth much time",
+   "Rain and fog can ruin views at times"
+  ],
+  "tips": [
+   "Pre-book popular tours and parks",
+   "Use shuttle vans if you do not want to drive",
+   "Pack a light rain jacket",
+   "Visit parks early for wildlife"
+  ],
+  "skip": [
+   "Spending more than one night in San José",
+   "Trying to cover too many regions in one week"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land at SJO, drive or shuttle to La Fortuna.",
+  "Day 2: Arenal hike and hot springs.",
+  "Day 3: Transfer to Monteverde, night walk.",
+  "Day 4: Hanging bridges and coffee tour, then head to Manuel Antonio.",
+  "Day 5: Manuel Antonio National Park in the morning, then drive or shuttle back toward SJO (allow a full travel day)."
+ ],
+ "slug": "san-jose-costa-rica",
+ "updated": "2026-12"
+}

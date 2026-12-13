@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate a deals.json against CONTRACT.md. Usage: python tests/validate_deals.py [path]"""
+"""Validate a deals.json against CONTRACT.md (+ optional hotel_name/nights/hotel links from v2). Usage: python tests/validate_deals.py [path]"""
 import json, re, sys
 p = sys.argv[1] if len(sys.argv) > 1 else "data/deals.json"
 D = json.load(open(p, encoding="utf-8"))
@@ -19,6 +19,7 @@ KEYS = ["id", "title", "type", "source", "url", "published", "first_seen", "is_n
 BD = ["nights", "travelers", "tier", "flight_pp", "hotel_per_night", "hotel_total", "food_total",
       "transport_total", "activities_total", "total_pp", "total_for_two"]
 LINKS = ["google_flights", "kayak", "skyscanner", "booking", "airbnb", "hotels", "tripadvisor", "maps"]
+HOTEL_LINKS = ["hotel_booking", "hotel_reviews"]  # optional, only when hotel_name is known
 ids = set()
 prev = 101
 for d in D.get("deals", []):
@@ -34,7 +35,18 @@ for d in D.get("deals", []):
     chk(isinstance(d["origin_iata"], list), f"{t}: origin_iata")
     chk(d["price_usd"] is None or isinstance(d["price_usd"], int), f"{t}: price type")
     chk(isinstance(d["tags"], list), f"{t}: tags")
-    chk(set(d["links"]) == set(LINKS), f"{t}: links keys")
+    lk = set(d["links"])
+    chk(lk >= set(LINKS) and lk - set(LINKS) <= set(HOTEL_LINKS), f"{t}: links keys {sorted(lk ^ set(LINKS))}")
+    # optional v2 fields
+    hn = d.get("hotel_name")
+    chk(hn is None or (isinstance(hn, str) and 0 < len(hn) <= 100), f"{t}: hotel_name")
+    n = d.get("nights")
+    chk(n is None or (isinstance(n, int) and not isinstance(n, bool) and 1 <= n <= 60), f"{t}: nights {n!r}")
+    if hn:
+        for k in HOTEL_LINKS:
+            chk(isinstance(d["links"].get(k), str) and d["links"][k].startswith("https://"), f"{t}: links.{k} missing for hotel_name")
+    else:
+        chk(not (lk & set(HOTEL_LINKS)), f"{t}: hotel links without hotel_name")
     if d["breakdown"] is not None:
         b = d["breakdown"]
         for k in BD: chk(k in b, f"{t}: breakdown missing {k}")

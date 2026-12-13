@@ -1,0 +1,416 @@
+{
+ "slug": "krakow-poland",
+ "updated": "2026-12",
+ "wiki_title": "Krakow",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 34,
+   "lo_f": 24,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 38,
+   "lo_f": 26,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, off-season"
+  },
+  {
+   "m": 3,
+   "hi_f": 47,
+   "lo_f": 32,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Chilly, spring starts"
+  },
+  {
+   "m": 4,
+   "hi_f": 58,
+   "lo_f": 40,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring, Easter crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 66,
+   "lo_f": 48,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 2,
+   "note": "Pleasant, busy"
+  },
+  {
+   "m": 6,
+   "hi_f": 71,
+   "lo_f": 54,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, long days"
+  },
+  {
+   "m": 7,
+   "hi_f": 75,
+   "lo_f": 58,
+   "rain_days": 13,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, peak crowds"
+  },
+  {
+   "m": 8,
+   "hi_f": 74,
+   "lo_f": 57,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy but cheap"
+  },
+  {
+   "m": 9,
+   "hi_f": 66,
+   "lo_f": 50,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm and golden, quieter"
+  },
+  {
+   "m": 10,
+   "hi_f": 56,
+   "lo_f": 42,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, cheap"
+  },
+  {
+   "m": 11,
+   "hi_f": 43,
+   "lo_f": 34,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Gray, cold"
+  },
+  {
+   "m": 12,
+   "hi_f": 35,
+   "lo_f": 27,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Christmas market, busy"
+  }
+ ],
+ "when_to_go": "May-June and September-early October are ideal for walking and outdoor cafes. Winter is cold and gray but very cheap with cozy cafes; December has a lovely Christmas market. July-August is warm and busy, especially with day-trippers to Auschwitz and Wieliczka.",
+ "events": [
+  {
+   "name": "Krakow Easter Market",
+   "month": 4,
+   "note": "Rynek Glowny stalls with crafts and food"
+  },
+  {
+   "name": "Wianki (Midsummer)",
+   "month": 6,
+   "note": "River concerts and floating wreaths"
+  },
+  {
+   "name": "Jewish Culture Festival",
+   "month": 6,
+   "note": "Kazimierz concerts and workshops, late June to early July"
+  },
+  {
+   "name": "Christmas Market",
+   "month": 12,
+   "note": "Main Market Square, late Nov to Dec 26"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Greg & Tom Hostel",
+   "area": "Old Town",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    70
+   ],
+   "known_for": "Well-reviewed hostel with private rooms near the Old Town.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Saski",
+   "area": "Old Town",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Old-fashioned hotel in a 19th-century building steps from the main square.",
+   "good_for": [
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Rubinstein",
+   "area": "Kazimierz",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Boutique hotel in a historic Kazimierz building named for Helena Rubinstein.",
+   "good_for": [
+    "couples",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Hotel Eden",
+   "area": "Kazimierz",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Cozy hotel in Kazimierz with a salt-water pool and sauna.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hotel Stary",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    350
+   ],
+   "known_for": "Restored 16th-century townhouse with a rooftop pool and spa.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hotel Copernicus",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Renaissance-era hotel near Wawel with a wine cellar and spa.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "LOT Polish Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "LOT via Warsaw",
+   "Lufthansa via Frankfurt or Munich",
+   "United via Newark or Frankfurt",
+   "KLM via Amsterdam"
+  ],
+  "typical_duration_h": 12.5,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "LOT has operated a seasonal ORD-KRK nonstop in recent summers; confirm dates on LOT or Google Flights. Otherwise connect via Warsaw or Frankfurt."
+ },
+ "car": {
+  "needed": "no",
+  "why": "The Old Town and Kazimierz are walkable and trams/Uber cover the rest; parking is hard.",
+  "per_day_usd": {
+   "economy": 25,
+   "midsize": 35,
+   "suv": 60,
+   "minivan": 85
+  },
+  "notes": "Right-hand traffic. Motorway tolls on A4; keep headlights on at all times in Poland. US licenses valid, IDP recommended. Rent only for Zakopane or Tatra mountain day trips.",
+  "alternatives": "Trams, buses, Bolt/Uber; trains to Auschwitz (about 1.5 hours) and shuttle buses from the station."
+ },
+ "things_to_do": [
+  {
+   "name": "Main Market Square and Cloth Hall",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Climb St. Mary's Basilica tower and see the hourly bugle call."
+  },
+  {
+   "name": "Wawel Castle and Cathedral",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Book tickets online; entry is limited per day."
+  },
+  {
+   "name": "Auschwitz-Birkenau Memorial",
+   "type": "museum",
+   "cost_usd": 15,
+   "time_h": 6,
+   "tip": "Book weeks ahead; guided tours are required for most entries; allow a full half-day plus transport."
+  },
+  {
+   "name": "Wieliczka Salt Mine",
+   "type": "tour",
+   "cost_usd": 25,
+   "time_h": 3.5,
+   "tip": "Go in the morning; 800+ steps down but elevator back up."
+  },
+  {
+   "name": "Schindler's Factory Museum",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 2.5,
+   "tip": "Excellent exhibit in Podgorze; reserve a timed ticket."
+  },
+  {
+   "name": "Kazimierz Jewish Quarter walking tour",
+   "type": "tour",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Free walking tours (tip-based) are good; also see the synagogues."
+  },
+  {
+   "name": "Kosciuszko Mound",
+   "type": "outdoors",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Great sunset view; take a bus or walk."
+  },
+  {
+   "name": "Rynek Underground Museum",
+   "type": "museum",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Atmospheric tech-driven exhibit under the square."
+  },
+  {
+   "name": "Zakopane day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 10,
+   "tip": "Long day; consider staying overnight and riding Kasprowy Wierch cable car."
+  },
+  {
+   "name": "Vistula river boulevards walk",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Easy evening stroll with bars along the water."
+  },
+  {
+   "name": "Old Town food hall (Hala Targowa) and Plac Nowy",
+   "type": "food",
+   "cost_usd": 8,
+   "time_h": 1.5,
+   "tip": "Try a zapiekanka at Plac Nowy."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Pierogi",
+   "where": "Pierogarnia Krakowiacy or Podwawelskie",
+   "cost_usd": 8
+  },
+  {
+   "name": "Zapiekanka",
+   "where": "Plac Nowy Okraglak stalls",
+   "cost_usd": 3
+  },
+  {
+   "name": "Obwarzanek krakowski",
+   "where": "Street carts on the Rynek",
+   "cost_usd": 1
+  },
+  {
+   "name": "Zurek (sour rye soup in bread)",
+   "where": "Morskie Oko or Starka",
+   "cost_usd": 7
+  },
+  {
+   "name": "Milk bar lunch",
+   "where": "Bar Mleczny Pod Temida",
+   "cost_usd": 6
+  },
+  {
+   "name": "Craft beer",
+   "where": "Ursa Maior or Pub Warka",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "The center is compact; most visits are on foot with tram or Bolt for farther trips (a taxi across town is 5-10 USD). From KRK, take the train to Krakow Glowny (about 20 minutes, 3 USD) or Bolt/taxi (about 15-20 USD).",
+ "airport_transfer_usd": 18,
+ "safety": "Krakow is safe; watch for pickpockets in the Old Town crowds and overcharging by unregistered taxis; use Bolt/Uber. Smog can be bad in winter.",
+ "traveler_digest": {
+  "loved": [
+   "Beautiful medieval center",
+   "Cheap food and drinks",
+   "Kazimierz nightlife",
+   "Easy for first-time Central Europe travelers"
+  ],
+  "complaints": [
+   "Day-tour crowds at Auschwitz and Wieliczka",
+   "Winter smog",
+   "Horse carriages on the square",
+   "Stag parties on weekends"
+  ],
+  "tips": [
+   "Book Auschwitz as early as possible",
+   "Use Bolt instead of street taxis",
+   "Eat at milk bars for cheap lunches",
+   "Visit Schindler's Factory with a reservation"
+  ],
+  "skip": [
+   "Over-commercial restaurants on the Rynek",
+   "Horse-drawn carriages"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Rynek Glowny, St. Mary's Basilica, Cloth Hall, Rynek Underground, pierogi dinner.",
+  "Day 2: Wawel Castle and Cathedral, Kazimierz walk, Plac Nowy zapiekanka.",
+  "Day 3: Auschwitz-Birkenau (morning), return and quiet evening.",
+  "Day 4: Wieliczka Salt Mine, Schindler's Factory, Vistula stroll."
+ ]
+}

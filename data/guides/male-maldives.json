@@ -1,0 +1,434 @@
+{
+ "slug": "male-maldives",
+ "updated": "2026-12",
+ "wiki_title": "Maldives",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 87,
+   "lo_f": 78,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, peak season, pricey"
+  },
+  {
+   "m": 2,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and sunny, peak"
+  },
+  {
+   "m": 3,
+   "hi_f": 89,
+   "lo_f": 79,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, hot, great diving"
+  },
+  {
+   "m": 4,
+   "hi_f": 89,
+   "lo_f": 80,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, last of dry season"
+  },
+  {
+   "m": 5,
+   "hi_f": 88,
+   "lo_f": 80,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Start of wet monsoon"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 79,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, windy, cheapest"
+  },
+  {
+   "m": 7,
+   "hi_f": 87,
+   "lo_f": 79,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, good for surfing"
+  },
+  {
+   "m": 8,
+   "hi_f": 87,
+   "lo_f": 79,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Showers, cheaper"
+  },
+  {
+   "m": 9,
+   "hi_f": 87,
+   "lo_f": 78,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Showers, some sun"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 78,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wet, cheaper rates"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 78,
+   "rain_days": 15,
+   "crowds": 2,
+   "price": 2,
+   "note": "Improving, shoulder season"
+  },
+  {
+   "m": 12,
+   "hi_f": 87,
+   "lo_f": 78,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry season returns, Christmas peak"
+  }
+ ],
+ "when_to_go": "December-April is the dry northeast monsoon: sunny and calm, best for beaches but most expensive. May-October is wetter and windier but still warm, with big discounts and good manta season on the west side.",
+ "events": [
+  {
+   "name": "Eid festivals",
+   "month": 4,
+   "note": "Dates vary; local islands busy"
+  },
+  {
+   "name": "Maldives Independence Day",
+   "month": 7,
+   "note": "Jul 26 celebrations in Male"
+  },
+  {
+   "name": "Christmas and New Year",
+   "month": 12,
+   "note": "Peak pricing and minimum stays"
+  },
+  {
+   "name": "Whale shark and manta season (peak)",
+   "month": 6,
+   "note": "Wet-season snorkel highlights"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Arena Beach Hotel Maafushi",
+   "area": "Maafushi (local island)",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Popular local-island hotel with beach access and excursion options.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Kaani Grand Seaview Maafushi",
+   "area": "Maafushi (local island)",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    210
+   ],
+   "known_for": "Guesthouse-style hotel with rooftop and tours on a local island.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Meeru Island Resort & Spa",
+   "area": "North Male Atoll",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    280,
+    480
+   ],
+   "known_for": "Large, family-friendly resort island with many restaurants and water villas.",
+   "good_for": [
+    "families",
+    "beach"
+   ]
+  },
+  {
+   "name": "Kurumba Maldives",
+   "area": "North Male Atoll",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    400,
+    700
+   ],
+   "known_for": "Maldives' first resort island, 10 minutes by speedboat from the airport.",
+   "good_for": [
+    "couples",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Sun Siyam Iru Fushi",
+   "area": "Noonu Atoll",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    600,
+    1100
+   ],
+   "known_for": "Luxury resort with overwater villas and many dining options.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Conrad Maldives Rangali Island",
+   "area": "South Ari Atoll",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    1000,
+    1800
+   ],
+   "known_for": "Two-island resort with underwater restaurant and long overwater villas.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Soneva Fushi",
+   "area": "Baa Atoll",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    1500,
+    3000
+   ],
+   "known_for": "Barefoot luxury with huge villas and an observatory.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Four Seasons Resort Maldives at Landaa Giraavaru",
+   "area": "Baa Atoll",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    1100,
+    2200
+   ],
+   "known_for": "UNESCO biosphere reserve with a marine centre and manta trips.",
+   "good_for": [
+    "luxury",
+    "families"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Qatar Airways via Doha",
+   "Emirates via Dubai",
+   "Etihad via Abu Dhabi",
+   "Turkish Airlines via Istanbul"
+  ],
+  "typical_duration_h": 23,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   7
+  ],
+  "booking_tip": "No nonstops from Chicago; Doha, Dubai and Abu Dhabi connections are the norm. Resort transfers by speedboat or seaplane are booked via the resort; seaplanes only run in daylight, so late arrivals may need a Male night."
+ },
+ "car": {
+  "needed": "no",
+  "why": "No car rentals; transfers are by boat, seaplane or ferry.",
+  "per_day_usd": {
+   "economy": 60,
+   "midsize": 75,
+   "suv": 95,
+   "minivan": 130
+  },
+  "notes": "Resort islands have no roads for cars; Male has taxis only. Local-island ferries run on a schedule. Rates shown are for a car with driver (chauffeur), the practical option.",
+  "alternatives": "Speedboats, seaplanes, ferries and domestic flights (varies by island)."
+ },
+ "things_to_do": [
+  {
+   "name": "Overwater villa stay",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 24,
+   "tip": "Splurge for at least 2 nights."
+  },
+  {
+   "name": "Snorkel with manta rays",
+   "type": "outdoors",
+   "cost_usd": 80,
+   "time_h": 3,
+   "tip": "Best in Baa Atoll (Hanifaru Bay) in wet-season months."
+  },
+  {
+   "name": "Whale shark snorkel excursion",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 4,
+   "tip": "South Ari Atoll; choose an operator that does not feed."
+  },
+  {
+   "name": "House reef snorkel",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free at many resorts; go in the morning."
+  },
+  {
+   "name": "Dive Maaya Thila",
+   "type": "tour",
+   "cost_usd": 120,
+   "time_h": 3,
+   "tip": "Great reef sharks; advanced divers."
+  },
+  {
+   "name": "Sandbank picnic",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 3,
+   "tip": "Book through your resort; bring sun protection."
+  },
+  {
+   "name": "Sunset dolphin cruise",
+   "type": "tour",
+   "cost_usd": 40,
+   "time_h": 2,
+   "tip": "Short cruise; no guarantee of dolphins."
+  },
+  {
+   "name": "Male city walk",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 2,
+   "tip": "Fish market, Grand Friday Mosque and presidential palace."
+  },
+  {
+   "name": "Local island day trip",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 6,
+   "tip": "Visit Maafushi or Thoddoo for lower costs."
+  },
+  {
+   "name": "Spa day",
+   "type": "show",
+   "cost_usd": 150,
+   "time_h": 3,
+   "tip": "Resort spas are pricey but memorable."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Garudhiya (fish soup)",
+   "where": "Local island cafes",
+   "cost_usd": 8
+  },
+  {
+   "name": "Mas huni (tuna breakfast)",
+   "where": "Local cafes in Male",
+   "cost_usd": 6
+  },
+  {
+   "name": "Fresh fish BBQ",
+   "where": "Resort or local guesthouse",
+   "cost_usd": 25
+  },
+  {
+   "name": "Hedhikaa (Maldivian snacks)",
+   "where": "Local tea shops",
+   "cost_usd": 5
+  },
+  {
+   "name": "Fresh coconut",
+   "where": "Island stalls",
+   "cost_usd": 3
+  }
+ ],
+ "getting_around": "Transfers are by speedboat, seaplane or domestic flight and are priced per person. Seaplane transfers often run $400-1,000 round trip per person; speedboats are cheaper for close atolls. Local islands use public ferries ($2-5) or speedboats.",
+ "airport_transfer_usd": 300,
+ "safety": "The main hazards are strong sun, rip currents and boat safety; follow resort briefings and use reef-safe sunscreen. Alcohol is only served at resorts and on liveaboards; local islands are dry, and public displays of affection are discouraged.",
+ "traveler_digest": {
+  "loved": [
+   "Stunning water and house reefs",
+   "Ultimate romantic getaway",
+   "Easy snorkelling with turtles and rays",
+   "Excellent service at resorts"
+  ],
+  "complaints": [
+   "Very expensive",
+   "Seaplane transfer costs and delays",
+   "Dry local islands",
+   "Limited dining variety on small resorts"
+  ],
+  "tips": [
+   "Book all-inclusive to control costs",
+   "Mix a local island stay with a resort night",
+   "Check seaplane timing vs flight arrival",
+   "Bring reef-safe sunscreen"
+  ],
+  "skip": [
+   "Resorts with weak house reef",
+   "Peak Christmas week",
+   "Paying for pricey resort excursions without comparing"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land at Male, transfer to resort, house reef snorkel",
+  "Day 2: Manta or whale shark excursion",
+  "Day 3: Sandbank picnic, spa evening",
+  "Day 4: Local island visit or sunset dolphin cruise"
+ ]
+}

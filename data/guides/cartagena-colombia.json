@@ -1,0 +1,414 @@
+{
+ "wiki_title": "Cartagena, Colombia",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, hot, busy"
+  },
+  {
+   "m": 2,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 2,
+   "note": "Driest, breezy"
+  },
+  {
+   "m": 3,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 2,
+   "crowds": 3,
+   "price": 2,
+   "note": "Dry and hot"
+  },
+  {
+   "m": 4,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 2,
+   "note": "Semana Santa crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 90,
+   "lo_f": 80,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 1,
+   "note": "Humid, rains begin"
+  },
+  {
+   "m": 6,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 1,
+   "note": "Humid, cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 2,
+   "note": "Local holidays, hot"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Humid, afternoon rain"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 16,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wettest month"
+  },
+  {
+   "m": 11,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry again, peak"
+  }
+ ],
+ "when_to_go": "December to March is dry and breezy but peak-priced; Semana Santa and New Year are the busiest. September to November is wettest, with flooded streets possible during heavy downpours but the cheapest rooms. It is hot and humid year-round, so plan outdoor sightseeing for morning and late afternoon.",
+ "events": [
+  {
+   "name": "Hay Festival Cartagena",
+   "month": 1,
+   "note": "Literary festival, usually late Jan; book hotels early"
+  },
+  {
+   "name": "Cartagena Film Festival (FICCI)",
+   "month": 3,
+   "note": "Dates vary; busy in the old town"
+  },
+  {
+   "name": "Fiestas de la Independencia",
+   "month": 11,
+   "note": "Nov 11 parade and street party; busy and rowdy"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hostel Mamallena",
+   "area": "Old Town / Centro",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    30,
+    80
+   ],
+   "known_for": "Long-established social hostel with private rooms close to the walls.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Media Luna Hostel",
+   "area": "Getsemaní",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    70
+   ],
+   "known_for": "Party-friendly hostel with a pool in the artsy Getsemaní quarter.",
+   "good_for": [
+    "nightlife",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Bantú",
+   "area": "Getsemaní",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Small boutique hotel, with a rooftop pool, steps from Getsemaní's plazas.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Capilla del Mar",
+   "area": "Bocagrande",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    160
+   ],
+   "known_for": "Beachfront tower with several pools and a family-friendly setup.",
+   "good_for": [
+    "beach",
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Sofitel Legend Santa Clara",
+   "area": "Old Town / San Diego",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    450
+   ],
+   "known_for": "A restored 17th century convent with a pool courtyard, the grande dame of the old town.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Casa San Agustín",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    480
+   ],
+   "known_for": "Three restored colonial mansions combined into a hotel with a pool and good restaurant.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hotel Charleston Santa Teresa",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    250,
+    400
+   ],
+   "known_for": "Former convent with rooftop pool right on the walls and bay.",
+   "good_for": [
+    "luxury",
+    "views",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "United via Houston",
+   "Avianca via a US hub",
+   "JetBlue or Spirit via Fort Lauderdale"
+  ],
+  "typical_duration_h": 7.5,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10,
+   11
+  ],
+  "priciest_months": [
+   12,
+   1,
+   3
+  ],
+  "booking_tip": "No nonstop I could confirm from Chicago or Indianapolis; connect in Miami or Houston, with some options via Fort Lauderdale. Avoid Christmas and New Year if possible. Rafael Núñez airport (CTG) is only 10-20 minutes from the old town."
+ },
+ "car": {
+  "needed": "no",
+  "why": "The old town is walled and walkable; taxis are cheap and parking is a hassle.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. Old town streets are narrow and congested; no point in driving there. Roads to beaches are rough in places.",
+  "alternatives": "Taxis (agree the fare first), Uber (gray area) and boat tours to Rosario Islands and Playa Blanca."
+ },
+ "things_to_do": [
+  {
+   "name": "Walk the old city walls at sunset",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Best at golden hour; Café del Mar is the busy sunset bar."
+  },
+  {
+   "name": "Castillo San Felipe de Barajas",
+   "type": "sight",
+   "cost_usd": 12,
+   "time_h": 1.5,
+   "tip": "Go early, it is hot and shadeless; audio guide helps."
+  },
+  {
+   "name": "Getsemaní street art stroll",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Lively plazas like Trinidad, great for dinner and drinks."
+  },
+  {
+   "name": "Rosario Islands day trip",
+   "type": "tour",
+   "cost_usd": 50,
+   "time_h": 8,
+   "tip": "Boat from the Bay; pick a tour with a lunch-and-beach stop; expect vendors."
+  },
+  {
+   "name": "Playa Blanca",
+   "type": "beach",
+   "cost_usd": 25,
+   "time_h": 6,
+   "tip": "Easier on weekdays; lively and commercial on weekends."
+  },
+  {
+   "name": "Palace of the Inquisition museum",
+   "type": "museum",
+   "cost_usd": 8,
+   "time_h": 1.5,
+   "tip": "Gruesome yet interesting history; shaded and cool."
+  },
+  {
+   "name": "Mud volcano El Totumo",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "Soak in a warm mud crater; tours also stop at beaches."
+  },
+  {
+   "name": "Bocagrande and Castillogrande walk",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Resort neighborhood with high-rises; skip if short on time."
+  },
+  {
+   "name": "Salsa night at Café Havana",
+   "type": "nightlife",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Live music in Getsemaní; great energy."
+  },
+  {
+   "name": "Cooking class or market tour at Bazurto",
+   "type": "food",
+   "cost_usd": 50,
+   "time_h": 3,
+   "tip": "Bustling local market; go with a guide."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Arepa de huevo and ceviche",
+   "where": "Street carts and Plaza de la Trinidad stalls",
+   "cost_usd": 4
+  },
+  {
+   "name": "Cazuela de mariscos",
+   "where": "La Cevichería or Restaurante Interno",
+   "cost_usd": 22
+  },
+  {
+   "name": "Fresh coconut lemonade",
+   "where": "Beach and square vendors",
+   "cost_usd": 3
+  },
+  {
+   "name": "Modern Colombian tasting menu",
+   "where": "Candé or Alma",
+   "cost_usd": 50
+  },
+  {
+   "name": "Fried fish with coconut rice",
+   "where": "Beach stalls in Playa Blanca",
+   "cost_usd": 12
+  }
+ ],
+ "getting_around": "The old town and Getsemaní are walkable. Taxis are cheap but unmetered, so agree the fare up front. Airport to the walled city by taxi is about 20,000-25,000 COP (roughly $6-10).",
+ "airport_transfer_usd": 8,
+ "safety": "Cartagena is a heavily touristed city with lots of vendors; petty theft and overpriced tours or taxis are the main issues. Avoid isolated beaches and deserted streets at night and ignore unlicensed drug sellers.",
+ "traveler_digest": {
+  "loved": [
+   "The walled old town is unusually pretty and atmospheric",
+   "Warm sea and easy beach trips",
+   "Colorful, lively nightlife and music"
+  ],
+  "complaints": [
+   "Persistent street vendors",
+   "Heat and humidity",
+   "Tours and restaurants priced high in the old town",
+   "Island day trips can be crowded"
+  ],
+  "tips": [
+   "Stay in the old town or Getsemaní and not in Bocagrande for atmosphere",
+   "Book Rosario tours via your hotel to avoid the lowball boats",
+   "Use air-con midday and sightsee early and late"
+  ],
+  "skip": [
+   "Overly commercialized beach clubs",
+   "Rushing the castle in midday heat"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive, walk the old city and walls at sunset, dinner in Getsemaní.",
+  "Day 2: Castillo San Felipe early, Palace of the Inquisition, afternoon pool.",
+  "Day 3: Rosario Islands or Playa Blanca by boat.",
+  "Day 4: Mud volcano or Bazurto market tour, then salsa night.",
+  "Day 5: Last stroll, coffee and depart."
+ ],
+ "slug": "cartagena-colombia",
+ "updated": "2026-12",
+ "threads": []
+}

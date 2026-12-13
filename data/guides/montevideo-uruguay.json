@@ -1,0 +1,412 @@
+{
+ "wiki_title": "Montevideo",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 83,
+   "lo_f": 64,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, beach season"
+  },
+  {
+   "m": 2,
+   "hi_f": 82,
+   "lo_f": 64,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy beaches"
+  },
+  {
+   "m": 3,
+   "hi_f": 79,
+   "lo_f": 62,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, nice for walking"
+  },
+  {
+   "m": 4,
+   "hi_f": 73,
+   "lo_f": 56,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cooling, pleasant"
+  },
+  {
+   "m": 5,
+   "hi_f": 66,
+   "lo_f": 50,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, quiet"
+  },
+  {
+   "m": 6,
+   "hi_f": 61,
+   "lo_f": 46,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Chilly, cheap"
+  },
+  {
+   "m": 7,
+   "hi_f": 60,
+   "lo_f": 44,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, damp"
+  },
+  {
+   "m": 8,
+   "hi_f": 62,
+   "lo_f": 46,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, windy"
+  },
+  {
+   "m": 9,
+   "hi_f": 65,
+   "lo_f": 48,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, spring begins"
+  },
+  {
+   "m": 10,
+   "hi_f": 71,
+   "lo_f": 53,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, nice"
+  },
+  {
+   "m": 11,
+   "hi_f": 76,
+   "lo_f": 57,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, ideal"
+  },
+  {
+   "m": 12,
+   "hi_f": 81,
+   "lo_f": 62,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, holiday time"
+  }
+ ],
+ "when_to_go": "November to March is warm and sunny, ideal for the rambla and beaches, though January-February are busiest and priciest with Argentine visitors. October and April are great shoulder months. June to August is cold, damp and wind-blown but quiet and cheap.",
+ "events": [
+  {
+   "name": "Carnaval Uruguayo",
+   "month": 2,
+   "note": "World's longest carnival, with murga and candombe, runs Jan-Feb"
+  },
+  {
+   "name": "Noche de la Nostalgia",
+   "month": 8,
+   "note": "Aug 24 retro music night and all-night party"
+  },
+  {
+   "name": "Tourism Week (Semana de Turismo)",
+   "month": 3,
+   "note": "Holy week; locals travel, hotels fill in beach towns"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Balfer",
+   "area": "Ciudad Vieja",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    45,
+    80
+   ],
+   "known_for": "Simple hotel in a historic building in the old city, close to the port.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "ibis Montevideo Pocitos",
+   "area": "Pocitos",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    55,
+    90
+   ],
+   "known_for": "Basic chain hotel near the Pocitos waterfront.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "NH Collection Montevideo Columbia",
+   "area": "Ciudad Vieja",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    150
+   ],
+   "known_for": "Solid mid-range hotel facing Plaza Independencia.",
+   "good_for": [
+    "business",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Dazzler Montevideo",
+   "area": "Pocitos",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    140
+   ],
+   "known_for": "Modern comfortable hotel in the Pocitos seafront district.",
+   "good_for": [
+    "beach",
+    "value"
+   ]
+  },
+  {
+   "name": "Sofitel Montevideo Casino Carrasco & Spa",
+   "area": "Carrasco",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    220,
+    350
+   ],
+   "known_for": "Landmark 1921 beaux-arts hotel by the beach in elegant Carrasco, with casino and spa.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Radisson Montevideo Victoria Plaza",
+   "area": "Plaza Independencia",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    240
+   ],
+   "known_for": "Upscale hotel overlooking Plaza Independencia with a pool and casino.",
+   "good_for": [
+    "luxury",
+    "business",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Sheraton Montevideo Hotel",
+   "area": "Punta Carretas / Pocitos",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    230
+   ],
+   "known_for": "Large hotel with pool near the waterfront and Punta Carretas mall.",
+   "good_for": [
+    "pool",
+    "business",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Dallas",
+   "United via Houston",
+   "Delta via Atlanta",
+   "Copa via Panama City"
+  ],
+  "typical_duration_h": 14.5,
+  "cheapest_months": [
+   5,
+   6,
+   8,
+   9
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2
+  ],
+  "booking_tip": "No nonstop I could confirm from Chicago or Indianapolis; all itineraries connect, many in Miami or Panama City, or through Buenos Aires or Santiago. Carrasco (MVD) is 30 minutes from the old city. Another option is flying into Buenos Aires and taking the ferry across."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Montevideo is easy without one, but a rental helps on the coast and wine country.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 115
+  },
+  "notes": "Drive on the right. Roads are good, drivers are courteous but toll roads exist; check if your insurance covers it. Parking in the old city can be tricky.",
+  "alternatives": "City buses (STM card), taxis and Cabify, intercity buses to Punta del Este and Colonia."
+ },
+ "things_to_do": [
+  {
+   "name": "The Rambla",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "22 km waterfront promenade; walk or bike at sunset and sip mate."
+  },
+  {
+   "name": "Ciudad Vieja and Plaza Independencia",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Art deco and colonial buildings; walk Peatonal Sarandí."
+  },
+  {
+   "name": "Mercado del Puerto",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Parrillas in an iron market hall; go for a long lunch."
+  },
+  {
+   "name": "Palacio Salvo and Teatro Solís",
+   "type": "sight",
+   "cost_usd": 8,
+   "time_h": 1.5,
+   "tip": "Tower and a historic theatre, guided tours."
+  },
+  {
+   "name": "Carrasco and Playa Pocitos",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "City beaches, nice in summer."
+  },
+  {
+   "name": "Candombe drum walk in Barrio Sur",
+   "type": "show",
+   "cost_usd": 10,
+   "time_h": 2,
+   "tip": "Afro-Uruguayan rhythm tradition; Sunday groups."
+  },
+  {
+   "name": "Day trip to Colonia del Sacramento",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 9,
+   "tip": "UNESCO old town 2.5 hours by bus or 1 hour by ferry from BA."
+  },
+  {
+   "name": "Wine tasting in Canelones (Bouza or Juanicó)",
+   "type": "tour",
+   "cost_usd": 50,
+   "time_h": 5,
+   "tip": "Tannat is the signature red; a short drive from the city."
+  },
+  {
+   "name": "Punta del Este day trip",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 12,
+   "tip": "Glam beach resort 2 hours away; best in summer."
+  },
+  {
+   "name": "Sunday Tristán Narvaja market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Antiques, books and street food in Cordón."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Chivito",
+   "where": "Bar Facal or Choperia Fleming",
+   "cost_usd": 12
+  },
+  {
+   "name": "Parrillada",
+   "where": "Mercado del Puerto (El Palenque)",
+   "cost_usd": 28
+  },
+  {
+   "name": "Dulce de leche desserts and medialunas",
+   "where": "Bakeries",
+   "cost_usd": 4
+  },
+  {
+   "name": "Tannat wine",
+   "where": "Wine bars",
+   "cost_usd": 8
+  },
+  {
+   "name": "Chajá cake",
+   "where": "Bakeries",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "The center is walkable and buses with the STM card are cheap. Taxis and Cabify/Uber are reliable. Airport to Ciudad Vieja by taxi is about $40-50 (fixed fare), or ride shuttles for less.",
+ "airport_transfer_usd": 40,
+ "safety": "Uruguay is one of the safer countries in South America, but petty theft, car break-ins and phone snatching occur, especially in Ciudad Vieja at night. Keep valuables out of sight and avoid Ciudad Vieja after dark when it empties.",
+ "traveler_digest": {
+  "loved": [
+   "Laid-back, safe and friendly",
+   "Beautiful rambla and beaches",
+   "Great meat, wine and an easygoing pace"
+  ],
+  "complaints": [
+   "Pricey compared with neighbors",
+   "Quiet on Sundays and in winter",
+   "Limited nightlife compared with Buenos Aires"
+  ],
+  "tips": [
+   "Combine with Colonia and Buenos Aires",
+   "Join locals sipping mate on the rambla",
+   "Check opening times, many things close on Sunday"
+  ],
+  "skip": [
+   "Staying more than 2-3 days unless adding beaches",
+   "Ciudad Vieja after dark"
+  ]
+ },
+ "sample_itinerary": [
+  "Day 1: Arrive, Plaza Independencia and Ciudad Vieja walk, dinner at Mercado del Puerto.",
+  "Day 2: Rambla bike ride, Pocitos beach and sunset.",
+  "Day 3: Day trip to Colonia del Sacramento.",
+  "Day 4: Wine tasting in Canelones or Sunday Tristán Narvaja market.",
+  "Day 5: Teatro Solís tour, leisurely lunch and depart."
+ ],
+ "slug": "montevideo-uruguay",
+ "updated": "2026-12",
+ "threads": []
+}

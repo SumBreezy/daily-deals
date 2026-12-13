@@ -1,0 +1,441 @@
+{
+ "slug": "istanbul-turkey",
+ "updated": "2026-12",
+ "wiki_title": "Istanbul",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 49,
+   "lo_f": 40,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, rainy, quiet, cheapest"
+  },
+  {
+   "m": 2,
+   "hi_f": 50,
+   "lo_f": 40,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, rainy, low season"
+  },
+  {
+   "m": 3,
+   "hi_f": 55,
+   "lo_f": 43,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mild, spring begins"
+  },
+  {
+   "m": 4,
+   "hi_f": 63,
+   "lo_f": 49,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 2,
+   "note": "Tulip festival, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 72,
+   "lo_f": 57,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm and sunny, ideal"
+  },
+  {
+   "m": 6,
+   "hi_f": 80,
+   "lo_f": 64,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, busy, long days"
+  },
+  {
+   "m": 7,
+   "hi_f": 84,
+   "lo_f": 69,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid, peak crowds"
+  },
+  {
+   "m": 8,
+   "hi_f": 84,
+   "lo_f": 70,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and crowded"
+  },
+  {
+   "m": 9,
+   "hi_f": 77,
+   "lo_f": 64,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, sunny, great"
+  },
+  {
+   "m": 10,
+   "hi_f": 69,
+   "lo_f": 58,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, fewer crowds"
+  },
+  {
+   "m": 11,
+   "hi_f": 60,
+   "lo_f": 51,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, wet"
+  },
+  {
+   "m": 12,
+   "hi_f": 52,
+   "lo_f": 44,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Chilly, festive, cheap"
+  }
+ ],
+ "when_to_go": "April-May and September-October are the best months: warm, mostly dry and not too hot. July-August is hot and packed. Winter is rainy and cool but cheap, and the sights are quieter; April brings the Tulip Festival.",
+ "events": [
+  {
+   "name": "Istanbul Tulip Festival",
+   "month": 4,
+   "note": "Parks across the city bloom in April"
+  },
+  {
+   "name": "Istanbul Music Festival",
+   "month": 6,
+   "note": "Classical concerts in historic venues across June"
+  },
+  {
+   "name": "Ramadan",
+   "month": 2,
+   "note": "Dates shift yearly (about Feb 8 - Mar 9, 2027); some daytime closures, festive evenings"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Cheers Hostel",
+   "area": "Sultanahmet",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    20,
+    60
+   ],
+   "known_for": "Well-run hostel with a rooftop terrace and private rooms near the sights.",
+   "good_for": [
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Santa Sophia",
+   "area": "Sultanahmet",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Small family-run hotel near Hagia Sophia.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Sirkeci Mansion",
+   "area": "Sirkeci",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    120,
+    200
+   ],
+   "known_for": "Restored hotel with indoor pool and a rooftop near Gülhane Park.",
+   "good_for": [
+    "pool",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Georges Hotel Galata",
+   "area": "Galata",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Boutique hotel with a rooftop terrace and Bosphorus views.",
+   "good_for": [
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Empress Zoe",
+   "area": "Sultanahmet",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Charming hotel with a garden near Hagia Sophia.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Pera Palace Hotel",
+   "area": "Beyoğlu",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    250,
+    450
+   ],
+   "known_for": "Historic hotel where Agatha Christie stayed, run by Jumeirah.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Four Seasons Hotel Istanbul at Sultanahmet",
+   "area": "Sultanahmet",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    400,
+    700
+   ],
+   "known_for": "A converted prison turned luxury hotel next to the major sights.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Çırağan Palace Kempinski",
+   "area": "Beşiktaş",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    500,
+    900
+   ],
+   "known_for": "Ottoman palace on the Bosphorus with a pool and gardens.",
+   "good_for": [
+    "luxury",
+    "views",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Turkish Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via Newark or Frankfurt",
+   "Lufthansa via Frankfurt or Munich",
+   "Air France via Paris",
+   "KLM via Amsterdam"
+  ],
+  "typical_duration_h": 11,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "Turkish Airlines runs ORD-IST nonstop. Book early for summer; Turkey fares are usually cheapest in winter. Istanbul has two airports: IST (main) and SAW."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Istanbul's traffic is chaotic and parking is scarce; public transport and taxis are cheap.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 70,
+   "minivan": 95
+  },
+  "notes": "Right-hand traffic. Tolls on highways and bridges (HGS). Aggressive driving. Rent only for Cappadocia or other regions.",
+  "alternatives": "Tram T1, metro, Marmaray train, ferries; Istanbulkart; BiTaksi and Uber."
+ },
+ "things_to_do": [
+  {
+   "name": "Hagia Sophia",
+   "type": "sight",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Now a mosque; foreign-visitor fees and modest dress apply. Buy tickets online."
+  },
+  {
+   "name": "Blue Mosque",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Free; closed to tourists during prayers; cover shoulders and legs."
+  },
+  {
+   "name": "Topkapı Palace",
+   "type": "museum",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Opens daily except Tuesday; the Harem costs extra."
+  },
+  {
+   "name": "Grand Bazaar and Spice Bazaar",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Negotiate everything; compare prices before buying."
+  },
+  {
+   "name": "Bosphorus ferry cruise",
+   "type": "tour",
+   "cost_usd": 3,
+   "time_h": 2,
+   "tip": "Public ferries from Eminönü to Anadolu Kavağı are far cheaper than tours."
+  },
+  {
+   "name": "Basilica Cistern",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 1,
+   "tip": "Atmospheric underground cistern; book online."
+  },
+  {
+   "name": "Galata Tower and Beyoğlu stroll",
+   "type": "sight",
+   "cost_usd": 18,
+   "time_h": 2,
+   "tip": "Climb for views, then walk down İstiklal Avenue."
+  },
+  {
+   "name": "Kadıköy food crawl",
+   "type": "food",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Take the ferry to the Asian side; Kadıköy market is a delight."
+  },
+  {
+   "name": "Traditional hammam (Çemberlitaş or Cağaloğlu)",
+   "type": "outdoors",
+   "cost_usd": 60,
+   "time_h": 2,
+   "tip": "Book in advance; bring a swimsuit if uncomfortable."
+  },
+  {
+   "name": "Süleymaniye Mosque",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Quieter and bigger views than the Blue Mosque."
+  },
+  {
+   "name": "Cappadocia add-on (domestic flight)",
+   "type": "daytrip",
+   "cost_usd": 250,
+   "time_h": 24,
+   "tip": "Better as 2-3 nights; flights are about 1.5 hours."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Kebab and pide",
+   "where": "Hamdi Restaurant (Eminönü) for kebab",
+   "cost_usd": 15
+  },
+  {
+   "name": "Simit",
+   "where": "Street vendors",
+   "cost_usd": 1
+  },
+  {
+   "name": "Turkish breakfast (kahvaltı)",
+   "where": "Van Kahvaltı Evi or Kadıköy cafes",
+   "cost_usd": 12
+  },
+  {
+   "name": "Balık ekmek (fish sandwich)",
+   "where": "Eminönü stalls",
+   "cost_usd": 5
+  },
+  {
+   "name": "Baklava and Turkish coffee",
+   "where": "Karaköy Güllüoğlu or Hafız Mustafa",
+   "cost_usd": 6
+  },
+  {
+   "name": "Mezze and rakı",
+   "where": "Meyhanes in Beyoğlu or Kadıköy",
+   "cost_usd": 30
+  }
+ ],
+ "getting_around": "Get an Istanbulkart for trams, metro and ferries; a ride costs about 0.50 USD. From IST, take the Havaist bus or the M11 metro to the center (about 4-6 USD, 60-90 minutes); a taxi is about 40-50 USD. SAW is on the Asian side.",
+ "airport_transfer_usd": 45,
+ "safety": "Beware of taxi overcharging, the shoe-shine brush trick, restaurant bait-and-switch and carpet-shop pressure. Use BiTaksi or Uber and agree on prices up front.",
+ "traveler_digest": {
+  "loved": [
+   "Incredible history and food",
+   "Friendly people and great value",
+   "Ferries and views are free highlights",
+   "Many layers of culture"
+  ],
+  "complaints": [
+   "Aggressive touts and bazaar hassle",
+   "Crowded mosques and long lines",
+   "Taxi scams",
+   "Traffic and hills"
+  ],
+  "tips": [
+   "Buy an Istanbulkart",
+   "Decline overpriced rooftop restaurants",
+   "Dress modestly for mosques",
+   "Book Hagia Sophia and cistern tickets online"
+  ],
+  "skip": [
+   "Whirling dervish dinner shows",
+   "Bosphorus 'tourist' dinner cruises"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Sultanahmet: Hagia Sophia, Blue Mosque, Basilica Cistern, Topkapı.",
+  "Day 2: Grand Bazaar, Süleymaniye Mosque, Spice Bazaar, Bosphorus ferry at sunset.",
+  "Day 3: Galata Tower, İstiklal Avenue, ferry to Kadıköy for dinner.",
+  "Day 4: Hammam, Chora Church or Princes' Islands day trip."
+ ]
+}

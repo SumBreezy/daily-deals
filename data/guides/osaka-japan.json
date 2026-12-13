@@ -1,0 +1,415 @@
+{
+ "slug": "osaka-japan",
+ "updated": "2026-12",
+ "wiki_title": "Osaka",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 49,
+   "lo_f": 35,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, dry; New Year shrines busy"
+  },
+  {
+   "m": 2,
+   "hi_f": 50,
+   "lo_f": 35,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Coldest month, cheapest, plum blossoms"
+  },
+  {
+   "m": 3,
+   "hi_f": 56,
+   "lo_f": 40,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Early blossoms, crowds building"
+  },
+  {
+   "m": 4,
+   "hi_f": 66,
+   "lo_f": 48,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak cherry blossoms; Kyoto packed"
+  },
+  {
+   "m": 5,
+   "hi_f": 75,
+   "lo_f": 57,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant; Golden Week crowds early"
+  },
+  {
+   "m": 6,
+   "hi_f": 81,
+   "lo_f": 65,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Rainy season; cheaper and quiet"
+  },
+  {
+   "m": 7,
+   "hi_f": 88,
+   "lo_f": 73,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid; Gion Matsuri in Kyoto"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 75,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Very hot; many travelers avoid"
+  },
+  {
+   "m": 9,
+   "hi_f": 83,
+   "lo_f": 69,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm; typhoon risk, quieter"
+  },
+  {
+   "m": 10,
+   "hi_f": 73,
+   "lo_f": 58,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Comfortable; busy"
+  },
+  {
+   "m": 11,
+   "hi_f": 63,
+   "lo_f": 48,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Autumn colours peak in Kyoto; busiest"
+  },
+  {
+   "m": 12,
+   "hi_f": 54,
+   "lo_f": 39,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, illuminations, NYE closures"
+  }
+ ],
+ "when_to_go": "Late March to early April for blossoms and mid-November for maples are the classic windows, but Kyoto gets very crowded. Winter is cold and clear with thinner crowds and good rates. July and August are very hot and humid.",
+ "events": [
+  {
+   "name": "Cherry blossom season",
+   "month": 3,
+   "note": "Kyoto's Philosopher's Path and Osaka Castle are popular"
+  },
+  {
+   "name": "Gion Matsuri, Kyoto",
+   "month": 7,
+   "note": "Month-long festival; floats parade on July 17 and 24"
+  },
+  {
+   "name": "Autumn leaves in Kyoto",
+   "month": 11,
+   "note": "Mid to late November at Tofuku-ji and Arashiyama"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "K's House Kyoto",
+   "area": "Kyoto Station area",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    110
+   ],
+   "known_for": "Well-run hostel in a traditional-style building with private rooms.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Gracery Kyoto Sanjo",
+   "area": "Kyoto, Sanjo",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    160
+   ],
+   "known_for": "Modern hotel near Nishiki Market and Teramachi arcade.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Cross Hotel Osaka",
+   "area": "Dotonbori / Shinsaibashi",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Stylish hotel near the Dotonbori canal and a short walk to Namba.",
+   "good_for": [
+    "nightlife",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Hotel Granvia Kyoto",
+   "area": "Kyoto Station",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    170,
+    300
+   ],
+   "known_for": "Huge hotel integrated into Kyoto Station with a rooftop view over the city.",
+   "good_for": [
+    "walkable",
+    "views"
+   ]
+  },
+  {
+   "name": "Conrad Osaka",
+   "area": "Nakanoshima",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Skyscraper hotel with river views and a good Nakanoshima location.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "The Ritz-Carlton, Kyoto",
+   "area": "Kamogawa River",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    800,
+    1400
+   ],
+   "known_for": "Riverside luxury with Japanese garden design and a spa.",
+   "good_for": [
+    "luxury",
+    "quiet",
+    "couples"
+   ]
+  },
+  {
+   "name": "Four Seasons Hotel Kyoto",
+   "area": "Higashiyama",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    800,
+    1400
+   ],
+   "known_for": "Garden hotel near Hokan-ji Pagoda with a pond and temples nearby.",
+   "good_for": [
+    "luxury",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "United via Tokyo or San Francisco",
+   "Delta via Seattle or Minneapolis",
+   "ANA or JAL via Tokyo Haneda"
+  ],
+  "typical_duration_h": 17,
+  "cheapest_months": [
+   1,
+   2,
+   5,
+   6,
+   11
+  ],
+  "priciest_months": [
+   3,
+   4,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "Osaka Kansai has no nonstop that I know of from Chicago, so a Tokyo connection is typical; consider flying open-jaw into Tokyo and out of Osaka to save a day."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Trains cover Osaka, Kyoto, Nara and Kobe quickly and cheaply.",
+  "per_day_usd": {
+   "economy": 65,
+   "midsize": 80,
+   "suv": 115,
+   "minivan": 150
+  },
+  "notes": "Drive on the left; an International Driving Permit is required. Parking is expensive and streets are narrow.",
+  "alternatives": "JR Kansai Area passes, Hankyu and Keihan private rail, ICOCA cards, and the Shinkansen for longer hops."
+ },
+ "things_to_do": [
+  {
+   "name": "Fushimi Inari Taisha, Kyoto",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Walk the torii gates early morning or at night for fewer crowds."
+  },
+  {
+   "name": "Kinkaku-ji and Arashiyama",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 5,
+   "tip": "Take the bus or Randen tram; the bamboo grove is busy by 9 am."
+  },
+  {
+   "name": "Gion and Pontocho evening",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Hope to see a maiko at dusk; do not chase them."
+  },
+  {
+   "name": "Osaka Castle",
+   "type": "sight",
+   "cost_usd": 7,
+   "time_h": 2,
+   "tip": "Park and keep for an easy half-day."
+  },
+  {
+   "name": "Dotonbori food crawl",
+   "type": "food",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Try takoyaki, okonomiyaki and kushikatsu."
+  },
+  {
+   "name": "Nara deer and Todai-ji",
+   "type": "daytrip",
+   "cost_usd": 5,
+   "time_h": 4,
+   "tip": "45 minutes by train; buy deer crackers for about $2."
+  },
+  {
+   "name": "Universal Studios Japan",
+   "type": "family",
+   "cost_usd": 75,
+   "time_h": 8,
+   "tip": "Super Nintendo World needs timed entry."
+  },
+  {
+   "name": "Himeji Castle",
+   "type": "daytrip",
+   "cost_usd": 8,
+   "time_h": 5,
+   "tip": "Shinkansen from Osaka; one of Japan's best castles."
+  },
+  {
+   "name": "Kuromon Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Street snacks and seafood; some stalls have English signs."
+  },
+  {
+   "name": "Namba Yasaka Shrine and Shinsekai",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Quirky retro Osaka and kushikatsu alleys."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Takoyaki",
+   "where": "Dotonbori street stalls like Wanaka",
+   "cost_usd": 5
+  },
+  {
+   "name": "Okonomiyaki",
+   "where": "Mizuno or Chibo in Dotonbori",
+   "cost_usd": 12
+  },
+  {
+   "name": "Kushikatsu",
+   "where": "Daruma in Shinsekai",
+   "cost_usd": 15
+  },
+  {
+   "name": "Kyoto kaiseki or tofu",
+   "where": "Tofu restaurants near Nanzen-ji",
+   "cost_usd": 40
+  },
+  {
+   "name": "Matcha desserts",
+   "where": "Uji teahouses and Gion shops",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "From Kansai Airport, the Nankai Rapi:t train to Namba takes 40 minutes for about $9, and the JR Haruka to Kyoto takes 75 minutes for about $20-25. Within the region, use ICOCA cards and the JR, Hankyu and Keihan lines. Kyoto to Osaka takes about 30-45 minutes by train.",
+ "airport_transfer_usd": 20,
+ "safety": "Very safe; the main nuisances are crowds at Kyoto landmarks and the occasional scam from touts in the Dotonbori area. Be careful with bicycles on narrow sidewalks.",
+ "traveler_digest": {
+  "loved": [
+   "Street food and the casual Osaka vibe",
+   "Kyoto temples and gardens",
+   "Easy Nara day trip",
+   "Efficient trains"
+  ],
+  "complaints": [
+   "Kyoto crowds in peak seasons",
+   "Overtourism at Fushimi Inari and Arashiyama",
+   "Hot, humid summers",
+   "Hotel prices spike at cherry blossom time"
+  ],
+  "tips": [
+   "Stay in Osaka for food, Kyoto for culture, or split",
+   "Rise early for temples",
+   "Reserve restaurants for Kyoto kaiseki",
+   "Use luggage forwarding between cities"
+  ],
+  "skip": [
+   "Midday at Fushimi Inari in blossom season",
+   "Universal Studios on weekends without Express passes"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive Osaka; Dotonbori food crawl.",
+  "Day 2: Osaka Castle, Shinsekai and Kuromon Market.",
+  "Day 3: Train to Kyoto; Fushimi Inari, Gion, Pontocho.",
+  "Day 4: Arashiyama, Kinkaku-ji.",
+  "Day 5: Nara day trip, then return to Osaka."
+ ]
+}

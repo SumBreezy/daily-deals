@@ -1,0 +1,423 @@
+{
+ "slug": "cancun-mexico",
+ "updated": "2026-12",
+ "wiki_title": "Cancún",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 83,
+   "lo_f": 68,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, peak season"
+  },
+  {
+   "m": 2,
+   "hi_f": 84,
+   "lo_f": 69,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 86,
+   "lo_f": 71,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break crowds"
+  },
+  {
+   "m": 4,
+   "hi_f": 88,
+   "lo_f": 74,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Easter, hot and busy"
+  },
+  {
+   "m": 5,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, sargassum possible"
+  },
+  {
+   "m": 6,
+   "hi_f": 91,
+   "lo_f": 78,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, sargassum, cheaper"
+  },
+  {
+   "m": 7,
+   "hi_f": 91,
+   "lo_f": 78,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 2,
+   "note": "Summer family season"
+  },
+  {
+   "m": 8,
+   "hi_f": 92,
+   "lo_f": 78,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 2,
+   "note": "Hot, hurricane season"
+  },
+  {
+   "m": 9,
+   "hi_f": 91,
+   "lo_f": 77,
+   "rain_days": 15,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane risk, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 89,
+   "lo_f": 75,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane risk, cheap"
+  },
+  {
+   "m": 11,
+   "hi_f": 86,
+   "lo_f": 72,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooler, shoulder season"
+  },
+  {
+   "m": 12,
+   "hi_f": 84,
+   "lo_f": 69,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak"
+  }
+ ],
+ "when_to_go": "December to April is dry and pleasant but crowded and priciest. May to July are hot with sargassum seaweed some years. September and October are hurricane season and cheapest. November is a good shoulder month.",
+ "events": [
+  {
+   "name": "Carnaval de Cancún",
+   "month": 2,
+   "note": "Parades and street parties around Lent"
+  },
+  {
+   "name": "Cancún Jazz Festival",
+   "month": 5,
+   "note": "Usually in May; check dates"
+  },
+  {
+   "name": "Day of the Dead (Hanal Pixán)",
+   "month": 11,
+   "note": "Yucatán-style altars and events"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Selina Cancún Laguna",
+   "area": "Hotel Zone",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    50,
+    110
+   ],
+   "known_for": "Hostel and private rooms on the lagoon side of the Hotel Zone.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hotel Plaza Caribe",
+   "area": "Downtown Cancún",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    50,
+    90
+   ],
+   "known_for": "Centrally located hotel near the bus terminal and downtown.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Fiesta Americana Condesa Cancun",
+   "area": "Hotel Zone",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    150,
+    280
+   ],
+   "known_for": "Large all-inclusive style resort on the beach.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Riu Palace Las Americas",
+   "area": "Hotel Zone",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    230,
+    420
+   ],
+   "known_for": "Adult-friendly all-inclusive with long beach.",
+   "good_for": [
+    "beach",
+    "pool",
+    "value"
+   ]
+  },
+  {
+   "name": "Grand Fiesta Americana Coral Beach",
+   "area": "Hotel Zone",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    280,
+    550
+   ],
+   "known_for": "Long-time luxury favorite with big pools and spa.",
+   "good_for": [
+    "luxury",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Hyatt Ziva Cancún",
+   "area": "Punta Cancún",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    400,
+    750
+   ],
+   "known_for": "All-inclusive at the point with calm and rough beaches.",
+   "good_for": [
+    "families",
+    "pool",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Secrets The Vine Cancun",
+   "area": "Hotel Zone",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    450,
+    900
+   ],
+   "known_for": "Adults-only all-inclusive with swim-out suites.",
+   "good_for": [
+    "couples",
+    "luxury",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Spirit",
+    "Frontier"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "American via Dallas",
+   "Southwest via Houston"
+  ],
+  "typical_duration_h": 4.0,
+  "cheapest_months": [
+   9,
+   10,
+   5,
+   6
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "Cancún is one of the cheapest beach flights from Chicago; ORD and MDW both have nonstops (which airlines fly varies by season, so confirm). IND nonstops are rare, check Allegiant and Frontier."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "The Hotel Zone has frequent buses and taxis, but a car helps for Tulum, Chichén Itzá and cenotes.",
+  "per_day_usd": {
+   "economy": 35,
+   "midsize": 45,
+   "suv": 65,
+   "minivan": 85
+  },
+  "notes": "Book mandatory Mexican liability insurance up front; online rates of $5 a day often become $40 at the counter. Expect police checkpoints and use toll road 180D.",
+  "alternatives": "R1 and R2 buses in the Hotel Zone (about 1 US dollar), ADO buses to Playa and Tulum, taxis (agree fare), Uber limited."
+ },
+ "things_to_do": [
+  {
+   "name": "Hotel Zone beaches (Playa Delfines)",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Public beach with Cancún sign and good views."
+  },
+  {
+   "name": "Isla Mujeres day trip",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 7,
+   "tip": "Ferry from Puerto Juárez or Costa Mujeres; rent a golf cart."
+  },
+  {
+   "name": "Chichén Itzá",
+   "type": "daytrip",
+   "cost_usd": 90,
+   "time_h": 10,
+   "tip": "Long day; go early with a tour or rental."
+  },
+  {
+   "name": "Cenote tours",
+   "type": "outdoors",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Ik Kil, Dos Ojos, or Cenote Azul."
+  },
+  {
+   "name": "Snorkel at MUSA underwater museum",
+   "type": "tour",
+   "cost_usd": 60,
+   "time_h": 3,
+   "tip": "Sculptures near Punta Nizuc."
+  },
+  {
+   "name": "Xcaret or Xplor",
+   "type": "family",
+   "cost_usd": 110,
+   "time_h": 8,
+   "tip": "Large eco-parks south of Cancún."
+  },
+  {
+   "name": "El Rey Ruins",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "Small ruins in the Hotel Zone with iguanas."
+  },
+  {
+   "name": "Downtown Cancún Parque de las Palapas",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Local food stalls and evening events."
+  },
+  {
+   "name": "Isla Contoy",
+   "type": "tour",
+   "cost_usd": 100,
+   "time_h": 8,
+   "tip": "Protected bird island with limited daily visitors."
+  },
+  {
+   "name": "La Isla shopping village",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Open-air mall with aquarium."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Tacos al pastor",
+   "where": "Taquerías in downtown (El Fogoncito)",
+   "cost_usd": 6
+  },
+  {
+   "name": "Cochinita pibil",
+   "where": "Local restaurants",
+   "cost_usd": 10
+  },
+  {
+   "name": "Ceviche",
+   "where": "Hotel Zone restaurants",
+   "cost_usd": 14
+  },
+  {
+   "name": "Marquesitas",
+   "where": "Parque de las Palapas",
+   "cost_usd": 3
+  },
+  {
+   "name": "Fresh seafood",
+   "where": "Puerto Juárez",
+   "cost_usd": 20
+  }
+ ],
+ "getting_around": "From Cancún airport, official transport is about US$20-30 by shuttle or US$30-50 by taxi to the Hotel Zone, and downtown ADO buses run cheaply. In the Hotel Zone, R1 and R2 buses are the cheapest option.",
+ "airport_transfer_usd": 35,
+ "safety": "Cancún's tourist zone is heavily patrolled, but avoid isolated areas at night and use official taxis. Common scams include timeshare pitches, overcharging taxis and hidden rental-car fees.",
+ "traveler_digest": {
+  "loved": [
+   "Great beaches and clear water",
+   "Easy flights from Chicago",
+   "Lots of day trips and cenotes",
+   "Good all-inclusive value"
+  ],
+  "complaints": [
+   "Crowded and commercial Hotel Zone",
+   "Timeshare pushes",
+   "Sargassum on some days",
+   "Rental car insurance surprises"
+  ],
+  "tips": [
+   "Use ADO buses or pre-arranged transfers",
+   "Choose resort beaches with calm water",
+   "Avoid airport timeshare booths",
+   "Ask about resort fees"
+  ],
+  "skip": [
+   "Peak spring break if you want quiet",
+   "Big airport tour desks"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Hotel Zone beach.",
+  "Day 2: Isla Mujeres.",
+  "Day 3: Chichén Itzá and cenote swim.",
+  "Day 4: Snorkel and downtown dinner.",
+  "Day 5: Relax or Xcaret."
+ ]
+}

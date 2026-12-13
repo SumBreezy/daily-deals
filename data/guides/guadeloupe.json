@@ -1,0 +1,415 @@
+{
+ "slug": "guadeloupe",
+ "updated": "2026-12",
+ "wiki_title": "Guadeloupe",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 83,
+   "lo_f": 72,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry season, busy"
+  },
+  {
+   "m": 2,
+   "hi_f": 83,
+   "lo_f": 72,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Carnival season"
+  },
+  {
+   "m": 3,
+   "hi_f": 84,
+   "lo_f": 73,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and breezy"
+  },
+  {
+   "m": 4,
+   "hi_f": 85,
+   "lo_f": 74,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Easter, school holidays"
+  },
+  {
+   "m": 5,
+   "hi_f": 86,
+   "lo_f": 75,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Showers begin"
+  },
+  {
+   "m": 6,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wet, quieter"
+  },
+  {
+   "m": 7,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "French holidays"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "French holidays, humid"
+  },
+  {
+   "m": 9,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane peak"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 75,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane peak, cheapest"
+  },
+  {
+   "m": 11,
+   "hi_f": 86,
+   "lo_f": 74,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rain easing"
+  },
+  {
+   "m": 12,
+   "hi_f": 84,
+   "lo_f": 73,
+   "rain_days": 15,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak"
+  }
+ ],
+ "when_to_go": "December to April is the dry season. Carnival runs January to Ash Wednesday. July and August bring French holidaymakers; September to October is hurricane risk and quiet.",
+ "events": [
+  {
+   "name": "Carnaval de Guadeloupe",
+   "month": 2,
+   "note": "Weekend parades through Pointe-à-Pitre"
+  },
+  {
+   "name": "Terre-de-Haut Fête des Saintes",
+   "month": 8,
+   "note": "Island festival with boat races, check date"
+  },
+  {
+   "name": "Fête des Cuisinières",
+   "month": 8,
+   "note": "Cooks' parade and feast in Pointe-à-Pitre, check date"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Karibea Beach Resort",
+   "area": "Gosier",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Mid-sized beach hotel with pools in Gosier.",
+   "good_for": [
+    "value",
+    "beach",
+    "families"
+   ]
+  },
+  {
+   "name": "Auberge de la Distillerie",
+   "area": "Petit-Bourg",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Small hotel in a former distillery near the national park.",
+   "good_for": [
+    "quiet",
+    "value",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Le Creole Beach Hotel & Spa",
+   "area": "Gosier",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Resort with beach and spa near Gosier islet.",
+   "good_for": [
+    "beach",
+    "pool",
+    "families"
+   ]
+  },
+  {
+   "name": "La Toubana Hotel & Spa",
+   "area": "Sainte-Anne",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    170,
+    290
+   ],
+   "known_for": "Hillside bungalows with sea views over Sainte-Anne.",
+   "good_for": [
+    "views",
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Hôtel Fleur d'Epée",
+   "area": "Bas-du-Fort",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Hotel on the bay near Pointe-à-Pitre and the aquarium.",
+   "good_for": [
+    "value",
+    "business",
+    "pool"
+   ]
+  },
+  {
+   "name": "Langley Resort Fort Royal",
+   "area": "Deshaies",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    480
+   ],
+   "known_for": "Resort in the north-west near Grande Anse beach and botanical gardens.",
+   "good_for": [
+    "couples",
+    "luxury",
+    "beach"
+   ]
+  },
+  {
+   "name": "Club Med La Caravelle",
+   "area": "Sainte-Anne",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    250,
+    500
+   ],
+   "known_for": "All-inclusive on one of the island's best beaches.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "Air France via Paris",
+   "Air Canada via Montreal",
+   "Delta via Atlanta"
+  ],
+  "typical_duration_h": 10.5,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   2,
+   7
+  ],
+  "booking_tip": "I could not confirm a Chicago nonstop; connect via Miami or Montreal. Fares spike around French school holidays."
+ },
+ "car": {
+  "needed": "essential",
+  "why": "Attractions are spread across two main wings of the island and public transport is limited.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 75,
+   "minivan": 95
+  },
+  "notes": "Drive on the right; French rules. Roads can be congested around Pointe-à-Pitre. Automatics are fewer, book early. Have car insurance details in order.",
+  "alternatives": "Ferries to Les Saintes and Marie-Galante from Trois-Rivières and Pointe-à-Pitre; taxis."
+ },
+ "things_to_do": [
+  {
+   "name": "Parc National de la Guadeloupe",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Rainforest trails and waterfalls like Carbet Falls."
+  },
+  {
+   "name": "La Soufrière volcano hike",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Summit hike on the active volcano; check conditions and bring a rain layer."
+  },
+  {
+   "name": "Les Saintes day trip",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 9,
+   "tip": "Ferry to Terre-de-Haut; rent a scooter, see the bay."
+  },
+  {
+   "name": "Cousteau Reserve snorkel",
+   "type": "outdoors",
+   "cost_usd": 60,
+   "time_h": 3,
+   "tip": "Pigeon Island snorkeling off Bouillante."
+  },
+  {
+   "name": "Plage de Grande Anse (Deshaies)",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Golden-sand beach in the north-west."
+  },
+  {
+   "name": "Pointe-à-Pitre market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Spices, flowers and rum."
+  },
+  {
+   "name": "Sainte-Anne beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Popular south-coast beach with lunch shacks."
+  },
+  {
+   "name": "Marie-Galante",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 9,
+   "tip": "Ferry to island known for rum and cane."
+  },
+  {
+   "name": "Distillerie Damoiseau or Bologne",
+   "type": "tour",
+   "cost_usd": 10,
+   "time_h": 1.5,
+   "tip": "Rum tasting at working distilleries."
+  },
+  {
+   "name": "Fort Delgrès",
+   "type": "sight",
+   "cost_usd": 5,
+   "time_h": 1.5,
+   "tip": "Historic fort in Basse-Terre with views."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Boudin créole",
+   "where": "Roadside stands",
+   "cost_usd": 5
+  },
+  {
+   "name": "Ti-punch",
+   "where": "Beach bars",
+   "cost_usd": 6
+  },
+  {
+   "name": "Bokit sandwich",
+   "where": "Pointe-à-Pitre vendors",
+   "cost_usd": 8
+  },
+  {
+   "name": "Colombo de poulet",
+   "where": "Creole restaurants",
+   "cost_usd": 16
+  }
+ ],
+ "getting_around": "From Pointe-à-Pitre airport, taxis to Gosier cost about US$30-40; to Sainte-Anne about US$55. Rental car is the standard way around the island; ferries link Les Saintes and Marie-Galante.",
+ "airport_transfer_usd": 40,
+ "safety": "Guadeloupe is generally safe for visitors, but car break-ins at beaches and trailheads are common, so never leave valuables in the car. Strikes occasionally disrupt services.",
+ "traveler_digest": {
+  "loved": [
+   "Dramatic rainforest and waterfalls",
+   "Les Saintes and Marie-Galante day trips",
+   "Great Creole food",
+   "Euro prices feel more French than American"
+  ],
+  "complaints": [
+   "Limited English",
+   "Heavy traffic around Pointe-à-Pitre",
+   "Strikes and blockades occasionally",
+   "Pricey hotels in peak"
+  ],
+  "tips": [
+   "Rent a car early",
+   "Book Les Saintes ferry ahead",
+   "Learn French basics",
+   "Carry euros"
+  ],
+  "skip": [
+   "Pointe-à-Pitre at night",
+   "Hikes in heavy rain"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Gosier.",
+  "Day 2: Basse-Terre rainforest and Carbet Falls.",
+  "Day 3: Cousteau snorkel and Deshaies.",
+  "Day 4: Les Saintes day trip.",
+  "Day 5: Sainte-Anne and rum distillery."
+ ]
+}

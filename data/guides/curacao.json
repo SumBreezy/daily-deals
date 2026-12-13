@@ -1,0 +1,426 @@
+{
+ "slug": "curacao",
+ "updated": "2026-12",
+ "wiki_title": "Curaçao",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 86,
+   "lo_f": 76,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, breezy, high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and busy; peak prices"
+  },
+  {
+   "m": 3,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break, sunny"
+  },
+  {
+   "m": 4,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Easter bump, then quieter"
+  },
+  {
+   "m": 5,
+   "hi_f": 90,
+   "lo_f": 78,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and calm; shoulder deals"
+  },
+  {
+   "m": 6,
+   "hi_f": 90,
+   "lo_f": 78,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, steady trade winds"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 78,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 2,
+   "note": "Summer visitors; breezy"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 79,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 2,
+   "note": "Hot; summer family peak"
+  },
+  {
+   "m": 9,
+   "hi_f": 91,
+   "lo_f": 79,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, calm; cheaper"
+  },
+  {
+   "m": 10,
+   "hi_f": 90,
+   "lo_f": 78,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 1,
+   "note": "Showers begin; cheaper"
+  },
+  {
+   "m": 11,
+   "hi_f": 88,
+   "lo_f": 77,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wettest start; low prices"
+  },
+  {
+   "m": 12,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Rainy spell; holiday peak late"
+  }
+ ],
+ "when_to_go": "Curaçao is outside the hurricane belt, so the weather is steady and sunny; the dry months are February to September, with rains arriving in October through December. Peak prices run December to April and again in July and August. For diving and snorkelling, calm water is typically best April to September.",
+ "events": [
+  {
+   "name": "Carnival",
+   "month": 2,
+   "note": "Month-long season, grand parade in Willemstad around Feb/Mar"
+  },
+  {
+   "name": "Seú harvest festival",
+   "month": 4,
+   "note": "Easter-time folklore parade"
+  },
+  {
+   "name": "Tula Day",
+   "month": 8,
+   "note": "Aug 17 commemoration of the 1795 slave revolt"
+  },
+  {
+   "name": "Dia di Rincon",
+   "month": 4,
+   "note": "April 30 local festival in Rincon village"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Morena Resort",
+   "area": "Jan Thiel",
+   "tier": "budget",
+   "style": "apartment",
+   "typical_usd": [
+    100,
+    180
+   ],
+   "known_for": "Small, affordable resort near Jan Thiel beach with pool.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Papagayo Beach Resort",
+   "area": "Jan Thiel",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Casual resort near Jan Thiel Beach and restaurants, with villas and a pool.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Avila Beach Hotel",
+   "area": "Willemstad",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    360
+   ],
+   "known_for": "Waterfront boutique-style hotel with a private beach near the historic centre.",
+   "good_for": [
+    "couples",
+    "walkable",
+    "beach"
+   ]
+  },
+  {
+   "name": "Scuba Lodge & Suites",
+   "area": "Pietermaai",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    160,
+    280
+   ],
+   "known_for": "Waterfront suites in the hip Pietermaai district with a dive shop on site.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Sunscape Curaçao Resort",
+   "area": "Willemstad",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    250,
+    430
+   ],
+   "known_for": "Large all-inclusive near Mambo Beach with pools and entertainment.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Hyatt Regency Curaçao",
+   "area": "Piscadera",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    280,
+    480
+   ],
+   "known_for": "Large resort with golf, spa and a beach on Piscadera Bay.",
+   "good_for": [
+    "pool",
+    "families",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Baoase Luxury Resort",
+   "area": "Willemstad",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    600,
+    1100
+   ],
+   "known_for": "Intimate beachfront luxury resort with villas and a private beach.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United Airlines"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Charlotte",
+   "Delta via Atlanta",
+   "United via Newark or Houston",
+   "JetBlue via New York"
+  ],
+  "typical_duration_h": 6,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "Nonstops to Curaçao from Chicago are seasonal and limited; most trips connect via Miami, Atlanta or Newark. Check dates on Google Flights. US preclearance at CUR means arrive early for your flight home."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "The best beaches (Grote Knip, Cas Abao, Playa Kenepa) are scattered on the west side and there is little public transport to them.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 105
+  },
+  "notes": "Drive on the right. Roads are generally good but narrow and winding on the west; take care with unlit rural roads. Rental insurance is wise; thefts from parked cars at beaches are common, so never leave valuables.",
+  "alternatives": "Taxis and Uber-like apps, hotel shuttles, local buses (limited), and island tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Willemstad Handelskade waterfront",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "UNESCO-listed colourful Dutch buildings and the floating Queen Emma Bridge."
+  },
+  {
+   "name": "Playa Kenepa (Grote Knip)",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Turquoise cove on the west coast; arrive early for parking and shade."
+  },
+  {
+   "name": "Snorkel with turtles at Playa Piskado",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Turtles often feed here near a fishing dock; stay respectful and don't touch."
+  },
+  {
+   "name": "Shete Boka National Park",
+   "type": "outdoors",
+   "cost_usd": 8,
+   "time_h": 1.5,
+   "tip": "Crashing waves into limestone caves; watch the footing."
+  },
+  {
+   "name": "Klein Curaçao day trip",
+   "type": "tour",
+   "cost_usd": 120,
+   "time_h": 8,
+   "tip": "Boat trip to a tiny uninhabited island with a lighthouse and great snorkelling."
+  },
+  {
+   "name": "Christoffel National Park",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 4,
+   "tip": "Hike the island's highest hill; go at dawn to beat the heat."
+  },
+  {
+   "name": "Hato Caves",
+   "type": "sight",
+   "cost_usd": 11,
+   "time_h": 1,
+   "tip": "Limestone caves with bats and guided tours."
+  },
+  {
+   "name": "Curaçao Liqueur distillery (Landhuis Chobolobo)",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "Home of the blue Curaçao liqueur with tastings."
+  },
+  {
+   "name": "Pietermaai nightlife",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Trendy bars and restaurants in restored colonial houses."
+  },
+  {
+   "name": "Diving the Mushroom Forest and Tugboat",
+   "type": "tour",
+   "cost_usd": 70,
+   "time_h": 3,
+   "tip": "Excellent shore diving; use a certified dive shop."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Keshi yena (stuffed cheese)",
+   "where": "Local restaurants in Willemstad",
+   "cost_usd": 18
+  },
+  {
+   "name": "Stobá (stew) and funchi",
+   "where": "Plasa Bieu (Old Market)",
+   "cost_usd": 10
+  },
+  {
+   "name": "Fresh fish with plantains",
+   "where": "Plasa Bieu or beach shacks",
+   "cost_usd": 12
+  },
+  {
+   "name": "Pastechi",
+   "where": "Bakeries and gas stations",
+   "cost_usd": 3
+  },
+  {
+   "name": "Blue Curaçao cocktails",
+   "where": "Beach bars and distillery",
+   "cost_usd": 8
+  },
+  {
+   "name": "Caribbean-Dutch fine dining",
+   "where": "Pietermaai restaurants",
+   "cost_usd": 50
+  }
+ ],
+ "getting_around": "From Hato airport (CUR), a taxi to Willemstad is about 15 minutes and roughly $25-30; fares to Jan Thiel or the west coast are higher. Public buses are limited, so most visitors rent a car or hire a taxi/driver for the west-coast beaches. The Punda and Otrobanda sides are connected by the pontoon Queen Emma Bridge.",
+ "airport_transfer_usd": 30,
+ "safety": "Curaçao is generally safe for visitors but thefts from rental cars at beaches are common; take nothing valuable and leave the glovebox open. Take care when swimming and heed warnings about currents on the windward coast.",
+ "traveler_digest": {
+  "loved": [
+   "Colourful Willemstad and relaxed Dutch-Caribbean vibe",
+   "Hidden coves and excellent shore snorkelling",
+   "Good food scene, especially in Pietermaai",
+   "Less crowded than other Caribbean islands"
+  ],
+  "complaints": [
+   "Rental car break-ins at beaches",
+   "Some beaches charge entrance fees or lack facilities",
+   "Cruise-ship crowds in Willemstad",
+   "Higher prices than expected"
+  ],
+  "tips": [
+   "Rent a car; start early for west-coast beaches",
+   "Bring reef-safe sunscreen and water shoes",
+   "Book Klein Curaçao trips ahead",
+   "Fill up on cash for small beach entry fees"
+  ],
+  "skip": [
+   "Skip leaving valuables in your car",
+   "Skip crowded beaches near the cruise terminal"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Pietermaai stroll and dinner",
+  "Day 2: Willemstad Handelskade, Queen Emma Bridge, Plasa Bieu lunch, distillery",
+  "Day 3: West coast: Playa Kenepa, Playa Piskado turtles, Shete Boka",
+  "Day 4: Klein Curaçao day trip",
+  "Day 5: Christoffel National Park at dawn, beach relaxation"
+ ]
+}

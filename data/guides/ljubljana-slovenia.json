@@ -1,0 +1,428 @@
+{
+ "slug": "ljubljana-slovenia",
+ "updated": "2026-12",
+ "wiki_title": "Ljubljana",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 38,
+   "lo_f": 25,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, quiet, cheap; Alps snowy"
+  },
+  {
+   "m": 2,
+   "hi_f": 43,
+   "lo_f": 27,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, low prices, ski season"
+  },
+  {
+   "m": 3,
+   "hi_f": 52,
+   "lo_f": 34,
+   "rain_days": 9,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool and damp, cheapest hotels"
+  },
+  {
+   "m": 4,
+   "hi_f": 61,
+   "lo_f": 41,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring blossoms, showers"
+  },
+  {
+   "m": 5,
+   "hi_f": 70,
+   "lo_f": 50,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 2,
+   "note": "Green, mild, popular for Bled"
+  },
+  {
+   "m": 6,
+   "hi_f": 77,
+   "lo_f": 57,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, long days, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 82,
+   "lo_f": 60,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and busiest; Bled crowded"
+  },
+  {
+   "m": 8,
+   "hi_f": 81,
+   "lo_f": 59,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot; summer festivals and crowds"
+  },
+  {
+   "m": 9,
+   "hi_f": 73,
+   "lo_f": 52,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 2,
+   "note": "Golden light, harvest, comfortable"
+  },
+  {
+   "m": 10,
+   "hi_f": 62,
+   "lo_f": 44,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Autumn colour, cooler, calmer"
+  },
+  {
+   "m": 11,
+   "hi_f": 48,
+   "lo_f": 36,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, foggy, Christmas starts"
+  },
+  {
+   "m": 12,
+   "hi_f": 39,
+   "lo_f": 28,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Festive December fair and lights"
+  }
+ ],
+ "when_to_go": "May, June and September are the sweet spot: warm enough for lake swims and cafe terraces, with fewer crowds than July and August. July and August are hot and Lake Bled is packed by midday. December is charming for the festive fair; winter otherwise is cold and quiet, though cheap.",
+ "events": [
+  {
+   "name": "Open Kitchen street food market",
+   "month": 5,
+   "note": "Fridays in the market area from spring to October"
+  },
+  {
+   "name": "Ljubljana Jazz Festival",
+   "month": 6,
+   "note": "Concerts in Križanke and around the old town"
+  },
+  {
+   "name": "Ljubljana Festival",
+   "month": 7,
+   "note": "Classical music, opera and dance at open-air venues"
+  },
+  {
+   "name": "Festive December in Ljubljana",
+   "month": 12,
+   "note": "Christmas fair along the river with food and lights"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hostel Celica",
+   "area": "Metelkova",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    35,
+    110
+   ],
+   "known_for": "Former military prison turned art hostel; private cells and dorms a short walk from the old town.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Hotel Park",
+   "area": "Near centre",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Straightforward 3-star a short walk from the centre and station.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Hotel Slon",
+   "area": "Old Town",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    140,
+    230
+   ],
+   "known_for": "Historic, centrally located hotel on Slovenska Street near Prešeren Square.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel Cubo",
+   "area": "City centre",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    120,
+    200
+   ],
+   "known_for": "Modern design hotel a few blocks from the old town with good value for the location.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Grand Hotel Union",
+   "area": "Centre",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Grand Art Nouveau building just off Prešeren Square, with pool and spa.",
+   "good_for": [
+    "pool",
+    "couples"
+   ]
+  },
+  {
+   "name": "Antiq Palace Hotel & Spa",
+   "area": "Old Town",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    260,
+    430
+   ],
+   "known_for": "Boutique luxury in a 16th-century town house with a spa in the heart of the old town.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Vila Bled",
+   "area": "Lake Bled",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    280,
+    480
+   ],
+   "known_for": "Former Tito villa on a lakeside peninsula with lawns and views, for a night or two at Bled.",
+   "good_for": [
+    "luxury",
+    "views",
+    "quiet"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Lufthansa via Frankfurt or Munich",
+   "Swiss via Zurich",
+   "Austrian via Vienna",
+   "Air France or KLM via Paris or Amsterdam"
+  ],
+  "typical_duration_h": 14,
+  "cheapest_months": [
+   1,
+   2,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8
+  ],
+  "booking_tip": "No nonstops from Chicago and Ljubljana is a small airport, so fares can be higher than neighbours. Compare flying into Venice, Zagreb or Vienna, then taking a bus, train or rental car."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Ljubljana is car-free and walkable, but Bled, Postojna and the Soča Valley are easier with a car or tours.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 52,
+   "suv": 80,
+   "minivan": 100
+  },
+  "notes": "Drive on the right. A motorway vignette is mandatory (e-vignette); confirm your rental already has one. Headlights on at all times. US license usually accepted; an IDP is inexpensive insurance. City-centre parking is limited, so use garages on the outskirts.",
+  "alternatives": "Buses and trains to Bled and Postojna, taxis, bike share, and organised day tours from Ljubljana."
+ },
+ "things_to_do": [
+  {
+   "name": "Ljubljana Castle by funicular",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Walk up for free or take the funicular for views over the old town."
+  },
+  {
+   "name": "Prešeren Square, Triple Bridge and Dragon Bridge",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Architect Plečnik's riverfront design; stroll at dusk when it is lit."
+  },
+  {
+   "name": "Central Market and Plečnik Colonnade",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Open daily except Sunday (market); Open Kitchen runs Fridays in season."
+  },
+  {
+   "name": "Ljubljanica river cruise",
+   "type": "tour",
+   "cost_usd": 13,
+   "time_h": 1,
+   "tip": "Short sightseeing boats from the riverfront; good in the evening."
+  },
+  {
+   "name": "Lake Bled and pletna boat to the island",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 5,
+   "tip": "Rowed wooden pletna boat to the island church; walk or rent a bike around the lake."
+  },
+  {
+   "name": "Bled Castle",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Views of the lake and island from a clifftop castle."
+  },
+  {
+   "name": "Vintgar Gorge",
+   "type": "outdoors",
+   "cost_usd": 13,
+   "time_h": 2.5,
+   "tip": "Wooden boardwalk through a turquoise river gorge; book a morning slot."
+  },
+  {
+   "name": "Postojna Cave and Predjama Castle",
+   "type": "daytrip",
+   "cost_usd": 50,
+   "time_h": 5,
+   "tip": "Train through the cave and a castle built into a cliff; book ahead in summer."
+  },
+  {
+   "name": "Škocjan Caves (UNESCO)",
+   "type": "daytrip",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Huge underground canyon, a quieter alternative to Postojna."
+  },
+  {
+   "name": "Tivoli Park and Rožnik Hill",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Green lungs of the city, easy walk from the old town."
+  },
+  {
+   "name": "Metelkova Autonomous Cultural Zone",
+   "type": "nightlife",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Alternative arts and bar complex; livelier after dark."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Kremna rezina (Bled cream cake)",
+   "where": "Café Park at Park Hotel, Bled",
+   "cost_usd": 6
+  },
+  {
+   "name": "Štruklji (rolled dumplings)",
+   "where": "Gostilna Šestica or a traditional gostilna",
+   "cost_usd": 9
+  },
+  {
+   "name": "Ljubljanska sausage and craft beer",
+   "where": "Central Market stalls or Open Kitchen",
+   "cost_usd": 8
+  },
+  {
+   "name": "Modern Slovenian tasting plates",
+   "where": "Strelec at Ljubljana Castle",
+   "cost_usd": 30
+  },
+  {
+   "name": "Local wine such as Cviček or Teran",
+   "where": "Wine bars along Cankarjevo nabrežje",
+   "cost_usd": 5
+  },
+  {
+   "name": "Cafe and cake",
+   "where": "Cukrarna cafe on the river",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "From Ljubljana airport, a Markun shuttle bus runs to the centre for about $12, or a taxi costs roughly $45. The old town is pedestrian-friendly, and buses and trains reach Bled in about 1.5 hours. For day trips, trains and buses are cheaper than renting a car.",
+ "airport_transfer_usd": 45,
+ "safety": "Slovenia is among Europe's safest countries, with petty theft the main concern in crowded spots like Bled and the market. Mountain hikes need proper footwear and weather checks, and e-scooters in the old town are a minor nuisance.",
+ "traveler_digest": {
+  "loved": [
+   "Compact, green, walkable capital with river cafés",
+   "Easy day trips to Lake Bled and the caves",
+   "Friendly locals and good value for Western Europe",
+   "Great wine and food scene, with Open Kitchen on Fridays"
+  ],
+  "complaints": [
+   "Lake Bled is crowded and pricey in high summer",
+   "Limited nonstop flights make getting there longer",
+   "Public transport to Bled and the Alps can be slow without planning",
+   "Many shops close on Sundays"
+  ],
+  "tips": [
+   "Visit Bled early or late to avoid the day-tripper crowd",
+   "Buy Postojna and Vintgar tickets ahead in summer",
+   "Base 3 nights in Ljubljana, 1-2 in Bled for a longer trip",
+   "Check the motorway vignette if you rent a car"
+  ],
+  "skip": [
+   "Skip the pricey lakeside restaurants at Bled unless you want the view",
+   "Skip driving in the old town; it is largely car-free"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Prešeren Square, Triple Bridge, castle at sunset, dinner by the river",
+  "Day 2: Central Market, river cruise, Tivoli Park, Metelkova at night",
+  "Day 3: Lake Bled day trip: pletna boat, castle, Kremna rezina; Vintgar Gorge if time",
+  "Day 4: Postojna Cave and Predjama Castle, return for a wine-bar evening"
+ ]
+}

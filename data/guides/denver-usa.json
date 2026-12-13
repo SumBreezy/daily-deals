@@ -1,0 +1,468 @@
+{
+ "slug": "denver-usa",
+ "updated": "2026-12",
+ "wiki_title": "Denver",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 45,
+   "lo_f": 18,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, sunny, ski season"
+  },
+  {
+   "m": 2,
+   "hi_f": 47,
+   "lo_f": 21,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold and dry, snowy in mountains"
+  },
+  {
+   "m": 3,
+   "hi_f": 55,
+   "lo_f": 28,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring snow swings, ski spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 62,
+   "lo_f": 35,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Changeable, rain and snow"
+  },
+  {
+   "m": 5,
+   "hi_f": 72,
+   "lo_f": 45,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, afternoon showers"
+  },
+  {
+   "m": 6,
+   "hi_f": 83,
+   "lo_f": 54,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, Red Rocks season"
+  },
+  {
+   "m": 7,
+   "hi_f": 90,
+   "lo_f": 60,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, busy, storms"
+  },
+  {
+   "m": 8,
+   "hi_f": 88,
+   "lo_f": 58,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot afternoons, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 80,
+   "lo_f": 49,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Gorgeous fall days"
+  },
+  {
+   "m": 10,
+   "hi_f": 66,
+   "lo_f": 38,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Crisp, golden aspens"
+  },
+  {
+   "m": 11,
+   "hi_f": 53,
+   "lo_f": 27,
+   "rain_days": 5,
+   "crowds": 1,
+   "price": 1,
+   "note": "Chilly, quieter, cheaper"
+  },
+  {
+   "m": 12,
+   "hi_f": 45,
+   "lo_f": 19,
+   "rain_days": 4,
+   "crowds": 2,
+   "price": 3,
+   "note": "Cold, holiday lights"
+  }
+ ],
+ "when_to_go": "Denver is sunny year-round (about 300 days). Summer is best for hiking and Red Rocks concerts; September has golden aspens and fewer crowds. For skiing, January through March, but mountain traffic on I-70 is rough on weekends.",
+ "events": [
+  {
+   "name": "National Western Stock Show",
+   "month": 1,
+   "note": "Rodeo and livestock show, drives downtown crowds"
+  },
+  {
+   "name": "Great American Beer Festival",
+   "month": 9,
+   "note": "Huge beer festival; hotels fill"
+  },
+  {
+   "name": "Red Rocks concert season",
+   "month": 6,
+   "note": "Summer concerts; tickets sell fast"
+  },
+  {
+   "name": "Denver Christkindlmarket",
+   "month": 11,
+   "note": "Holiday market at Civic Center Park"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "The Brown Palace Hotel",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    520
+   ],
+   "known_for": "Historic 1892 hotel with famous afternoon tea.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Oxford Hotel",
+   "area": "LoDo",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Denver's oldest hotel, next to Union Station.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Crawford Hotel",
+   "area": "LoDo",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    260,
+    430
+   ],
+   "known_for": "Hotel inside Union Station's historic terminal.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Teatro",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Boutique hotel in the old Tramway building, close to the Performing Arts Complex.",
+   "good_for": [
+    "couples",
+    "foodies"
+   ]
+  },
+  {
+   "name": "Kimpton Hotel Born",
+   "area": "LoDo",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    200,
+    330
+   ],
+   "known_for": "Design-minded hotel across from Union Station.",
+   "good_for": [
+    "foodies",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hyatt Place Denver Downtown",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    170,
+    270
+   ],
+   "known_for": "Dependable rooms near 16th Street Mall.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Maven Hotel",
+   "area": "LoDo",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    210,
+    340
+   ],
+   "known_for": "Boutique hotel near Coors Field with local art.",
+   "good_for": [
+    "nightlife",
+    "couples"
+   ]
+  },
+  {
+   "name": "The Curtis Denver",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "design",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Pop-culture-themed floors; sometimes a deal.",
+   "good_for": [
+    "value",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Holiday Inn Express Denver Downtown",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    200
+   ],
+   "known_for": "Basic rooms with breakfast near the convention center.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Frontier",
+    "Spirit"
+   ],
+   "MDW": [
+    "Southwest",
+    "Frontier"
+   ],
+   "IND": [
+    "United",
+    "Southwest",
+    "Frontier"
+   ]
+  },
+  "common_connections": [
+   "Delta via Minneapolis",
+   "American via Dallas",
+   "Southwest via St. Louis"
+  ],
+  "typical_duration_h": 3.5,
+  "cheapest_months": [
+   1,
+   2,
+   9,
+   10,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   12
+  ],
+  "booking_tip": "Denver has lots of competition, so fares can be low; Frontier and Spirit ads can be cheap but bags add up."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Denver and the Front Range spread out and the Rockies need a car; winter ski trips need snow tires or a 4WD/AWD.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 125
+  },
+  "notes": "Rocky Mountain National Park summer needs timed-entry reservations. Mountain passes may require traction in winter (Colorado Traction Law). Parking downtown costs $20+ a day. Fuel costs add up on mountain drives.",
+  "alternatives": "A-Line train from DEN to Union Station ($10.50), buses, scooters; Bustang or ski shuttles to resorts."
+ },
+ "things_to_do": [
+  {
+   "name": "Red Rocks Park and Amphitheatre",
+   "type": "show",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Hiking is free on non-concert days; concert tickets vary."
+  },
+  {
+   "name": "Rocky Mountain National Park",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 8,
+   "tip": "Reserve timed entry in summer; Bear Lake Road gets full early."
+  },
+  {
+   "name": "Union Station and LoDo",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Restaurants, bars and the Terminal Bar; walk to Larimer Square."
+  },
+  {
+   "name": "Denver Art Museum",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Free for Colorado kids; check free days."
+  },
+  {
+   "name": "Boulder and the Flatirons",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 5,
+   "tip": "Pearl Street Mall and Chautauqua trails, 40 minutes away."
+  },
+  {
+   "name": "Garden of the Gods and Pikes Peak",
+   "type": "daytrip",
+   "cost_usd": 0,
+   "time_h": 6,
+   "tip": "A 90-minute drive south to Colorado Springs; free park."
+  },
+  {
+   "name": "Breweries in RiNo",
+   "type": "food",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Walk between Epic, Ratio, Our Mutual Friend and others."
+  },
+  {
+   "name": "Coors Field baseball",
+   "type": "show",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Rockies tickets are cheap; try the rooftop."
+  },
+  {
+   "name": "Ski day at Breckenridge or Vail",
+   "type": "outdoors",
+   "cost_usd": 250,
+   "time_h": 8,
+   "tip": "Lift tickets run $150-250 walk-up; book ahead or use Epic/Ikon."
+  },
+  {
+   "name": "Denver Botanic Gardens",
+   "type": "sight",
+   "cost_usd": 18,
+   "time_h": 2,
+   "tip": "Concerts in summer; Chihuly pieces in some seasons."
+  },
+  {
+   "name": "Georgetown Loop Railroad",
+   "type": "family",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Scenic train west of Denver, good for kids."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Green chile",
+   "where": "Santiago's or Hash House",
+   "cost_usd": 14
+  },
+  {
+   "name": "Colorado craft beer",
+   "where": "Great Divide or Wynkoop",
+   "cost_usd": 8
+  },
+  {
+   "name": "Rocky mountain oysters",
+   "where": "Buckhorn Exchange",
+   "cost_usd": 18
+  },
+  {
+   "name": "Biscuits and brunch",
+   "where": "Snooze or Denver Biscuit Co.",
+   "cost_usd": 16
+  },
+  {
+   "name": "Tacos",
+   "where": "Tacos Tequila Whiskey or Los Chingones",
+   "cost_usd": 14
+  },
+  {
+   "name": "Steak",
+   "where": "Buckhorn Exchange",
+   "cost_usd": 45
+  }
+ ],
+ "getting_around": "From DEN, the A-Line train reaches Union Station in about 37 minutes for $10.50. Downtown is walkable and has free MallRide shuttles on 16th Street; buses and light rail cover more. Use rideshare for RiNo and beyond.",
+ "airport_transfer_usd": 35,
+ "safety": "Downtown is generally fine, but the 16th Street Mall and some blocks near Colfax have visible street issues at night. Altitude (5,280 ft) causes headaches and dehydration the first day; drink water, go easy on alcohol, and use sunscreen.",
+ "traveler_digest": {
+  "loved": [
+   "Sunny days and easy mountain access",
+   "Craft beer and food scene",
+   "Union Station and walkable LoDo"
+  ],
+  "complaints": [
+   "Altitude sickness and dry air",
+   "I-70 weekend traffic",
+   "Downtown can feel sketchy at night in places"
+  ],
+  "tips": [
+   "Drink lots of water and take it easy the first day",
+   "Leave for the mountains early to beat traffic",
+   "Book Rocky Mountain NP timed entry"
+  ],
+  "skip": [
+   "16th Street Mall at night",
+   "Driving I-70 on ski Sundays",
+   "Overpriced rooftop bars in peak summer"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Union Station, LoDo, Larimer Square, brewery crawl in RiNo",
+  "Day 2: Red Rocks hike then Denver Art Museum, dinner in Highlands",
+  "Day 3: Rocky Mountain National Park or ski day",
+  "Day 4: Boulder day trip with a Flatirons hike"
+ ]
+}

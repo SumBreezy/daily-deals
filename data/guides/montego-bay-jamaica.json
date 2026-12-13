@@ -1,0 +1,437 @@
+{
+ "slug": "montego-bay-jamaica",
+ "updated": "2026-12",
+ "wiki_title": "Montego Bay",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 86,
+   "lo_f": 72,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny, high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 86,
+   "lo_f": 72,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Driest month; peak prices"
+  },
+  {
+   "m": 3,
+   "hi_f": 87,
+   "lo_f": 73,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break, sunny"
+  },
+  {
+   "m": 4,
+   "hi_f": 88,
+   "lo_f": 75,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, Easter bump"
+  },
+  {
+   "m": 5,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid; rains begin"
+  },
+  {
+   "m": 6,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 8,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane season starts; cheaper"
+  },
+  {
+   "m": 7,
+   "hi_f": 91,
+   "lo_f": 77,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, showers; Reggae Sumfest"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 77,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hottest, storm risk rising"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 11,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak storm risk; low prices"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 8,
+   "crowds": 2,
+   "price": 2,
+   "note": "Storm risk fading; deals"
+  },
+  {
+   "m": 12,
+   "hi_f": 86,
+   "lo_f": 73,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak late month"
+  }
+ ],
+ "when_to_go": "December through April is dry and sunny and the best time to go, though also the most expensive. May to June is a good value window before the peak hurricane risk of September and October, when Jamaica can see heavy rain and storms. Reggae Sumfest in July brings big crowds and higher hotel rates.",
+ "events": [
+  {
+   "name": "Reggae Sumfest",
+   "month": 7,
+   "note": "Huge reggae and dancehall festival in Montego Bay"
+  },
+  {
+   "name": "Rebel Salute",
+   "month": 1,
+   "note": "Reggae festival in St Ann, usually mid-January"
+  },
+  {
+   "name": "Reggae Marathon in Negril",
+   "month": 12,
+   "note": "Early December race along the beach"
+  },
+  {
+   "name": "Jamaica Carnival",
+   "month": 4,
+   "note": "Parties and parades, mostly in Kingston"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Doctor's Cave Beach Hotel",
+   "area": "Hip Strip",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    180
+   ],
+   "known_for": "Simple beachfront hotel on the Hip Strip next to Doctor's Cave Beach.",
+   "good_for": [
+    "beach",
+    "walkable",
+    "value"
+   ]
+  },
+  {
+   "name": "Sea Splash Resort",
+   "area": "Negril",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Small, friendly hotel close to Seven Mile Beach in Negril.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Rockhouse Hotel",
+   "area": "Negril West End",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    250,
+    420
+   ],
+   "known_for": "Cliff-top hotel with ladder-into-sea swimming and the famous infinity pool.",
+   "good_for": [
+    "couples",
+    "views"
+   ]
+  },
+  {
+   "name": "Sunset Beach Resort",
+   "area": "Montego Bay",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    230,
+    400
+   ],
+   "known_for": "All-inclusive with water park and a beach, close to the airport.",
+   "good_for": [
+    "families",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Half Moon",
+   "area": "Rose Hall",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    900
+   ],
+   "known_for": "Long-running luxury resort with big villas, golf and a beautiful beach.",
+   "good_for": [
+    "luxury",
+    "families",
+    "beach"
+   ]
+  },
+  {
+   "name": "Secrets St. James Montego Bay",
+   "area": "Montego Bay",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    450,
+    750
+   ],
+   "known_for": "Adults-only all-inclusive with swim-up suites and a sandy beach near the airport.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Sandals Montego Bay",
+   "area": "Hip Strip",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    600,
+    1000
+   ],
+   "known_for": "Couples-only all-inclusive near the airport with overwater villas and many restaurants.",
+   "good_for": [
+    "couples",
+    "luxury",
+    "beach"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "American Airlines",
+    "United Airlines"
+   ],
+   "MDW": [
+    "Southwest Airlines"
+   ],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami or Charlotte",
+   "Delta via Atlanta",
+   "JetBlue via New York or Fort Lauderdale",
+   "Southwest via Orlando or Houston"
+  ],
+  "typical_duration_h": 4.5,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "Nonstops from ORD (and sometimes MDW) are seasonal and can change, so verify on Google Flights for your dates. IND typically needs one connection. Book transfers in advance; Negril is about 1.5 hours from the airport."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Resorts and tours include transfers, but a car helps explore, though driving is stressful for first-timers.",
+  "per_day_usd": {
+   "economy": 55,
+   "midsize": 65,
+   "suv": 90,
+   "minivan": 120
+  },
+  "notes": "Drive on the left. Roads are narrow, winding and potholed, with aggressive minibuses; night driving is risky. Jamaican highways have tolls. Many visitors prefer a hired driver for long trips.",
+  "alternatives": "JUTA taxis and licensed (red-plate) drivers, resort shuttles, route taxis, and guided excursions."
+ },
+ "things_to_do": [
+  {
+   "name": "Doctor's Cave Beach",
+   "type": "beach",
+   "cost_usd": 8,
+   "time_h": 3,
+   "tip": "Calm water and clear snorkelling on the Hip Strip, with a small entrance fee."
+  },
+  {
+   "name": "Negril Seven Mile Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Long, relaxed beach with beach bars; quieter at the south end."
+  },
+  {
+   "name": "Rick's Café cliff jumping and sunset",
+   "type": "nightlife",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Cliff jumps and sunset drinks on Negril's West End; go before sunset."
+  },
+  {
+   "name": "Dunn's River Falls (Ocho Rios)",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Climb the waterfall with a guide; go early or late to avoid cruise crowds."
+  },
+  {
+   "name": "Martha Brae bamboo rafting",
+   "type": "tour",
+   "cost_usd": 75,
+   "time_h": 2,
+   "tip": "Gentle raft ride through jungle on a calm river."
+  },
+  {
+   "name": "Scotchies jerk centre",
+   "type": "food",
+   "cost_usd": 12,
+   "time_h": 1.5,
+   "tip": "Jerk chicken and pork cooked over pimento wood; a Montego Bay classic."
+  },
+  {
+   "name": "Blue Hole and Reach Falls area",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 3,
+   "tip": "Swimming holes and waterfalls; book a guide."
+  },
+  {
+   "name": "Rose Hall Great House",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 1.5,
+   "tip": "Historic plantation house with a ghost-story night tour."
+  },
+  {
+   "name": "YS Falls",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Tiered waterfalls with a rope swing and zip line, in the southwest."
+  },
+  {
+   "name": "Appleton Estate rum tour",
+   "type": "tour",
+   "cost_usd": 35,
+   "time_h": 3,
+   "tip": "Distillery in the Nassau Valley; book with transport from Montego Bay."
+  },
+  {
+   "name": "Catamaran snorkel cruise",
+   "type": "tour",
+   "cost_usd": 65,
+   "time_h": 3,
+   "tip": "Half-day boat trip with open bar in Montego Bay or Negril."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Jerk chicken and festival",
+   "where": "Scotchies in Montego Bay or Ocho Rios",
+   "cost_usd": 10
+  },
+  {
+   "name": "Ackee and saltfish",
+   "where": "Local breakfast spots",
+   "cost_usd": 8
+  },
+  {
+   "name": "Curry goat and rice and peas",
+   "where": "Local restaurants in Negril",
+   "cost_usd": 12
+  },
+  {
+   "name": "Fresh fried fish with bammy",
+   "where": "Beach shacks and Whitehouse fish shacks",
+   "cost_usd": 15
+  },
+  {
+   "name": "Patties and bun-and-cheese",
+   "where": "Mother's or Juici Patties",
+   "cost_usd": 3
+  },
+  {
+   "name": "Red Stripe and rum punch",
+   "where": "Beach bars",
+   "cost_usd": 5
+  }
+ ],
+ "getting_around": "From Sangster International (MBJ), resort transfers take 10-20 minutes to Montego Bay hotels and about 1.5 hours to Negril; a pre-booked shared shuttle costs $20-45 per person, a private taxi $40-60. Use licensed JUTA or red-plate taxis. Many guests stay at their resort and book excursions with pickup.",
+ "airport_transfer_usd": 45,
+ "safety": "Stay in the resort areas and use licensed taxis; Jamaica has high crime in some neighbourhoods and the US State Department advises caution, so check current advisories. Expect persistent beach vendors and hustlers, avoid walking alone at night, and don't flash valuables.",
+ "traveler_digest": {
+  "loved": [
+   "Great food, music and culture beyond the beach",
+   "Negril's sunsets and Seven Mile Beach",
+   "Friendly, English-speaking and lively",
+   "Waterfalls, rum and adventure options"
+  ],
+  "complaints": [
+   "Persistent vendors and touts on beaches and in town",
+   "Rough roads and long transfers to Negril or Ocho Rios",
+   "Some resorts feel dated for the price",
+   "Safety concerns outside resort areas"
+  ],
+  "tips": [
+   "Pre-book your transfer and excursion operators",
+   "Split time between a resort and a small place in Negril",
+   "Bring small bills for tips",
+   "Check hurricane insurance from June to November"
+  ],
+  "skip": [
+   "Skip unlicensed taxis and unsolicited guides",
+   "Skip leaving the resort area at night without a driver"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, transfer to resort, settle in and sunset swim",
+  "Day 2: Doctor's Cave Beach, Hip Strip, jerk lunch at Scotchies",
+  "Day 3: Day trip to Ocho Rios: Dunn's River Falls and Blue Hole",
+  "Day 4: Transfer to Negril, Seven Mile Beach, Rick's Café at sunset",
+  "Day 5: Catamaran snorkel cruise, relaxed afternoon at the beach"
+ ]
+}

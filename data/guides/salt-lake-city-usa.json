@@ -1,0 +1,449 @@
+{
+ "slug": "salt-lake-city-usa",
+ "updated": "2026-12",
+ "wiki_title": "Salt Lake City",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 38,
+   "lo_f": 22,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, ski season"
+  },
+  {
+   "m": 2,
+   "hi_f": 44,
+   "lo_f": 26,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cold, powder days"
+  },
+  {
+   "m": 3,
+   "hi_f": 53,
+   "lo_f": 33,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Late ski, spring begins"
+  },
+  {
+   "m": 4,
+   "hi_f": 62,
+   "lo_f": 39,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Spring showers"
+  },
+  {
+   "m": 5,
+   "hi_f": 72,
+   "lo_f": 48,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, pleasant"
+  },
+  {
+   "m": 6,
+   "hi_f": 84,
+   "lo_f": 57,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, dry"
+  },
+  {
+   "m": 7,
+   "hi_f": 93,
+   "lo_f": 66,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, parks busy"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 64,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 80,
+   "lo_f": 53,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Gorgeous fall"
+  },
+  {
+   "m": 10,
+   "hi_f": 66,
+   "lo_f": 41,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Colors, fewer crowds"
+  },
+  {
+   "m": 11,
+   "hi_f": 51,
+   "lo_f": 32,
+   "rain_days": 7,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cool, quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 39,
+   "lo_f": 24,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 3,
+   "note": "Snowy, holiday lights"
+  }
+ ],
+ "when_to_go": "Winter is best for skiing (late Dec to March), and the mountains are 30-45 minutes from the airport. Summer is hot but good for parks; spring and fall are best for Utah's national parks.",
+ "events": [
+  {
+   "name": "Ski season opening",
+   "month": 11,
+   "note": "Resorts open late November; early-season deals"
+  },
+  {
+   "name": "Utah Arts Festival",
+   "month": 6,
+   "note": "Downtown arts festival"
+  },
+  {
+   "name": "Pioneer Day",
+   "month": 7,
+   "note": "State holiday on July 24 with parades"
+  },
+  {
+   "name": "Temple Square Christmas lights",
+   "month": 12,
+   "note": "Holiday lights and concerts"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Grand America Hotel",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Luxury hotel with big rooms and a spa.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  },
+  {
+   "name": "Kimpton Hotel Monaco Salt Lake City",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    180,
+    300
+   ],
+   "known_for": "Boutique hotel with local art.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hilton Salt Lake City Center",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Central hotel near the convention center.",
+   "good_for": [
+    "business",
+    "value"
+   ]
+  },
+  {
+   "name": "Little America Hotel",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    230
+   ],
+   "known_for": "Large hotel with outdoor pool.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Peery Hotel",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    140,
+    240
+   ],
+   "known_for": "1910 historic hotel near Gallivan Center.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Salt Lake Plaza Hotel at Temple Square",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Budget-friendly hotel next to the Temple.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Stein Eriksen Lodge",
+   "area": "Deer Valley",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    500,
+    1000
+   ],
+   "known_for": "Luxury ski lodge at Deer Valley.",
+   "good_for": [
+    "luxury",
+    "views"
+   ]
+  },
+  {
+   "name": "Crystal Inn Salt Lake City Downtown",
+   "area": "Downtown",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Budget hotel with free breakfast, near TRAX.",
+   "good_for": [
+    "value"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Delta",
+    "United"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "Delta"
+   ]
+  },
+  "common_connections": [
+   "Delta via Minneapolis",
+   "United via Denver",
+   "American via Dallas"
+  ],
+  "typical_duration_h": 4.0,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   4,
+   10,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "Delta is the biggest carrier at SLC; flights to ski season are pricey around holidays."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Ski resorts, Park City and Utah's national parks need a car; downtown is compact.",
+  "per_day_usd": {
+   "economy": 50,
+   "midsize": 60,
+   "suv": 85,
+   "minivan": 120
+  },
+  "notes": "Winter driving in canyons can require traction devices; check UDOT. Park City traffic is bad on weekends. Utah's liquor laws limit alcohol sales.",
+  "alternatives": "TRAX light rail from the airport, UTA ski buses, rideshare, shuttle to resorts."
+ },
+ "things_to_do": [
+  {
+   "name": "Alta or Snowbird skiing",
+   "type": "outdoors",
+   "cost_usd": 150,
+   "time_h": 8,
+   "tip": "Powder days are famed; lift tickets $150-200."
+  },
+  {
+   "name": "Temple Square",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Free grounds and tours; visit the Tabernacle organ recital."
+  },
+  {
+   "name": "Great Salt Lake and Antelope Island",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 4,
+   "tip": "Bison and sunset views; bring bug spray in summer."
+  },
+  {
+   "name": "Park City Main Street",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Shops and restaurants, historic buildings."
+  },
+  {
+   "name": "Natural History Museum of Utah",
+   "type": "museum",
+   "cost_usd": 20,
+   "time_h": 2,
+   "tip": "Dinosaurs and Utah geology."
+  },
+  {
+   "name": "Zion National Park day trip",
+   "type": "daytrip",
+   "cost_usd": 35,
+   "time_h": 10,
+   "tip": "Long drive; better as multi-day."
+  },
+  {
+   "name": "Arches and Moab",
+   "type": "daytrip",
+   "cost_usd": 30,
+   "time_h": 10,
+   "tip": "Four hours away; plan overnight."
+  },
+  {
+   "name": "Red Butte Garden",
+   "type": "sight",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Concerts in summer."
+  },
+  {
+   "name": "This is the Place Heritage Park",
+   "type": "family",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Pioneer village."
+  },
+  {
+   "name": "Ski at Park City Mountain",
+   "type": "outdoors",
+   "cost_usd": 200,
+   "time_h": 8,
+   "tip": "Huge resort; lift tickets pricey."
+  },
+  {
+   "name": "Hike Big Cottonwood or Little Cottonwood Canyon",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Easy summer hikes; avalanche risk in winter."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fry sauce burger",
+   "where": "Crown Burger",
+   "cost_usd": 9
+  },
+  {
+   "name": "Craft beer",
+   "where": "Epic Brewing or Wasatch Brewpub",
+   "cost_usd": 7
+  },
+  {
+   "name": "Utah scones",
+   "where": "Lofthouse or local cafes",
+   "cost_usd": 6
+  },
+  {
+   "name": "Mexican food",
+   "where": "Red Iguana",
+   "cost_usd": 16
+  },
+  {
+   "name": "Pastrami burger",
+   "where": "Crown Burger",
+   "cost_usd": 9
+  },
+  {
+   "name": "Sushi",
+   "where": "Takashi",
+   "cost_usd": 40
+  }
+ ],
+ "getting_around": "From SLC, the TRAX Green Line runs to downtown for about $2.50; taxis and rideshare cost $20-30. Downtown has TRAX and buses. Ski areas have shuttles; a car is easier.",
+ "airport_transfer_usd": 25,
+ "safety": "Salt Lake is generally safe; take care at night around the Rio Grande area. Altitude can cause headaches and dehydration; drink water.",
+ "traveler_digest": {
+  "loved": [
+   "Skiing close to the airport",
+   "Outdoor access",
+   "Friendly locals"
+  ],
+  "complaints": [
+   "Strict alcohol rules",
+   "Winter inversion air pollution",
+   "Downtown can be quiet at night"
+  ],
+  "tips": [
+   "Check avalanche conditions",
+   "Rent AWD in winter",
+   "Use the ski shuttle"
+  ],
+  "skip": [
+   "Downtown late at night",
+   "Peak holiday ski weekends",
+   "Summer heat in the valley"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Temple Square, downtown, dinner at Red Iguana",
+  "Day 2: Ski day at Alta or Park City",
+  "Day 3: Antelope Island or Natural History Museum",
+  "Day 4: Park City Main Street or road trip to Arches"
+ ]
+}

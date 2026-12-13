@@ -1,0 +1,413 @@
+{
+ "slug": "cozumel-mexico",
+ "updated": "2026-12",
+ "wiki_title": "Cozumel",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 82,
+   "lo_f": 69,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, busy"
+  },
+  {
+   "m": 2,
+   "hi_f": 83,
+   "lo_f": 70,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, great diving"
+  },
+  {
+   "m": 3,
+   "hi_f": 85,
+   "lo_f": 71,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 87,
+   "lo_f": 74,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, Easter"
+  },
+  {
+   "m": 5,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid"
+  },
+  {
+   "m": 6,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 10,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hot, rain starting"
+  },
+  {
+   "m": 7,
+   "hi_f": 91,
+   "lo_f": 77,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Summer, hot"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 77,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, hurricane season"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 76,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane risk, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 74,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Hurricane risk, cheap"
+  },
+  {
+   "m": 11,
+   "hi_f": 85,
+   "lo_f": 72,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooler, shoulder season"
+  },
+  {
+   "m": 12,
+   "hi_f": 83,
+   "lo_f": 70,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Holiday peak"
+  }
+ ],
+ "when_to_go": "December to April is dry with excellent diving visibility. May to August is hot and humid. September to October is hurricane season and the quietest. Cruise ships make San Miguel busy any day they dock.",
+ "events": [
+  {
+   "name": "Cozumel Carnival",
+   "month": 2,
+   "note": "Week-long parades before Lent"
+  },
+  {
+   "name": "Ironman Cozumel",
+   "month": 11,
+   "note": "Late November; hotels fill"
+  },
+  {
+   "name": "Cozumel Jazz Festival",
+   "month": 5,
+   "note": "Check date"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Flamingo",
+   "area": "San Miguel",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    70,
+    130
+   ],
+   "known_for": "Downtown hotel with rooftop and dive shop.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Mary Carmen",
+   "area": "San Miguel",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    65,
+    120
+   ],
+   "known_for": "Straightforward hotel steps from the pier.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Casa Mexicana Cozumel",
+   "area": "San Miguel",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    120,
+    230
+   ],
+   "known_for": "Modern waterfront hotel with a rooftop pool.",
+   "good_for": [
+    "walkable",
+    "pool",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hotel B Cozumel",
+   "area": "San Miguel",
+   "tier": "mid",
+   "style": "design",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Boutique hotel with seafront pool and relaxed vibe.",
+   "good_for": [
+    "couples",
+    "walkable",
+    "pool"
+   ]
+  },
+  {
+   "name": "Park Royal Beach Cozumel",
+   "area": "South Hotel Zone",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    180,
+    320
+   ],
+   "known_for": "All-inclusive with a snorkel-friendly shoreline.",
+   "good_for": [
+    "value",
+    "beach",
+    "families"
+   ]
+  },
+  {
+   "name": "Presidente InterContinental Cozumel",
+   "area": "South Hotel Zone",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    520
+   ],
+   "known_for": "Large beachfront resort with coral reef right offshore.",
+   "good_for": [
+    "luxury",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Secrets Aura Cozumel",
+   "area": "South Hotel Zone",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    380,
+    700
+   ],
+   "known_for": "Adults-only all-inclusive with ocean-view suites.",
+   "good_for": [
+    "couples",
+    "luxury",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United (seasonal)"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Dallas or Miami",
+   "Delta via Atlanta",
+   "United via Houston"
+  ],
+  "typical_duration_h": 5.5,
+  "cheapest_months": [
+   9,
+   10,
+   5,
+   6
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "Cozumel has limited and seasonal nonstops from Chicago; confirm on Google Flights. Fly to Cancún and take the Playa del Carmen ferry for more options."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "San Miguel is walkable and taxis are set-rate; a car or scooter is helpful for the island loop.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 50,
+   "suv": 70,
+   "minivan": 90
+  },
+  "notes": "Mandatory liability insurance adds cost. Scooters are popular but accidents are common.",
+  "alternatives": "Taxis with fixed fares, ferry from Playa del Carmen (every hour, about US$18)."
+ },
+ "things_to_do": [
+  {
+   "name": "Palancar Reef snorkel or dive",
+   "type": "outdoors",
+   "cost_usd": 90,
+   "time_h": 4,
+   "tip": "World-class reef; many operators."
+  },
+  {
+   "name": "Chankanaab Beach Park",
+   "type": "beach",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Lagoon, reef and sea turtles."
+  },
+  {
+   "name": "Playa Mia and Paradise Beach clubs",
+   "type": "beach",
+   "cost_usd": 30,
+   "time_h": 4,
+   "tip": "Day passes with food and drinks."
+  },
+  {
+   "name": "San Gervasio Mayan site",
+   "type": "sight",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Quiet ruins on the island."
+  },
+  {
+   "name": "Punta Sur Eco Beach Park",
+   "type": "outdoors",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Lighthouse, crocodile lagoon and beach."
+  },
+  {
+   "name": "East coast loop",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Rugged coastline and beach bars like Coconuts."
+  },
+  {
+   "name": "Cozumel Pearl Farm",
+   "type": "tour",
+   "cost_usd": 15,
+   "time_h": 1.5,
+   "tip": "Tasting and pearl demonstration."
+  },
+  {
+   "name": "Snorkel with stingrays at Sandbar",
+   "type": "tour",
+   "cost_usd": 60,
+   "time_h": 3,
+   "tip": "Boat to a shallow sandbar."
+  },
+  {
+   "name": "San Miguel plaza and waterfront",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Nightly music and tacos."
+  },
+  {
+   "name": "El Cielo starfish snorkeling",
+   "type": "tour",
+   "cost_usd": 60,
+   "time_h": 3,
+   "tip": "Boat trip to starfish-filled shallows."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fish tacos",
+   "where": "Taqueria La Choza or street stalls",
+   "cost_usd": 6
+  },
+  {
+   "name": "Cochinita pibil",
+   "where": "Local restaurants",
+   "cost_usd": 10
+  },
+  {
+   "name": "Grilled lobster",
+   "where": "Beach clubs",
+   "cost_usd": 30
+  },
+  {
+   "name": "Margaritas",
+   "where": "Waterfront bars",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "From Cozumel airport, taxis cost US$12-25 to San Miguel or the hotel zone, set by zone. The Playa del Carmen ferry (about US$18 one way, 35 minutes) is the cheapest link to the mainland.",
+ "airport_transfer_usd": 18,
+ "safety": "Cozumel is considered one of the safer places in Mexico's Caribbean coast; pay attention to scooter traffic and sun. Reef tours should use licensed operators; do not touch coral.",
+ "traveler_digest": {
+  "loved": [
+   "Easy, laid-back island",
+   "Best snorkeling and diving in the region",
+   "Friendly local feel",
+   "Clear water"
+  ],
+  "complaints": [
+   "Cruise crowds in town",
+   "Beaches are rocky in places",
+   "Wind on the east coast",
+   "Limited nightlife"
+  ],
+  "tips": [
+   "Take a half-day dive trip",
+   "Check ferry schedule",
+   "Use set-fare taxis",
+   "Bring reef-safe sunscreen"
+  ],
+  "skip": [
+   "Cruise-day shopping at the pier",
+   "Rough east-coast swimming"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, San Miguel walk.",
+  "Day 2: Reef snorkel or dive.",
+  "Day 3: Chankanaab and Playa Mia.",
+  "Day 4: East coast loop and Punta Sur.",
+  "Day 5: Beach club and farewell dinner."
+ ]
+}

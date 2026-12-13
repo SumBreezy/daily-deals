@@ -1,0 +1,422 @@
+{
+ "wiki_title": "Liberia, Costa Rica",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 94,
+   "lo_f": 71,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry season, warm and breezy"
+  },
+  {
+   "m": 2,
+   "hi_f": 96,
+   "lo_f": 72,
+   "rain_days": 0,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, dry, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 97,
+   "lo_f": 73,
+   "rain_days": 1,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, very sunny, spring break"
+  },
+  {
+   "m": 4,
+   "hi_f": 97,
+   "lo_f": 75,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hottest, dry; Semana Santa"
+  },
+  {
+   "m": 5,
+   "hi_f": 92,
+   "lo_f": 75,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Green season begins, lower prices"
+  },
+  {
+   "m": 6,
+   "hi_f": 90,
+   "lo_f": 74,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy, but mornings often clear"
+  },
+  {
+   "m": 7,
+   "hi_f": 91,
+   "lo_f": 74,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Mid-year 'veranillo' dry spell"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 74,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rainy afternoons; quiet beaches"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 73,
+   "rain_days": 21,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wettest, many places close"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 73,
+   "rain_days": 22,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak rain; cheap, road washouts"
+  },
+  {
+   "m": 11,
+   "hi_f": 90,
+   "lo_f": 73,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Rains easing; shoulder deals"
+  },
+  {
+   "m": 12,
+   "hi_f": 92,
+   "lo_f": 72,
+   "rain_days": 3,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry season returns, high prices"
+  }
+ ],
+ "when_to_go": "December to April is the dry season: sunny, hot and busy, with the highest prices. May to November is the green season with afternoon downpours; September and October are the wettest and some small operators close. A short dry spell around July (the veranillo) can be a great mix of price and weather.",
+ "events": [
+  {
+   "name": "Guanacaste Day / Annexation of Guanacaste",
+   "month": 7,
+   "note": "July 25 holiday in Liberia; parades and rodeos"
+  },
+  {
+   "name": "Independence Day",
+   "month": 9,
+   "note": "Sept 15 parades and lantern marches across the country"
+  },
+  {
+   "name": "Christmas and New Year peak",
+   "month": 12,
+   "note": "Dry season starts; book flights and rentals early"
+  },
+  {
+   "name": "Semana Santa",
+   "month": 4,
+   "note": "Domestic holiday week; beaches and hotels full"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Wyndham Garden Liberia",
+   "area": "Liberia",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    90,
+    150
+   ],
+   "known_for": "Chain hotel near the airport with a pool, handy for early flights.",
+   "good_for": [
+    "business",
+    "value"
+   ]
+  },
+  {
+   "name": "Hotel Boyeros",
+   "area": "Liberia",
+   "tier": "budget",
+   "style": "historic",
+   "typical_usd": [
+    70,
+    120
+   ],
+   "known_for": "Long-standing hotel in Liberia town with a pool and good value.",
+   "good_for": [
+    "value",
+    "business"
+   ]
+  },
+  {
+   "name": "Hacienda Guachipelin",
+   "area": "Rincón de la Vieja",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Working ranch and hot springs resort at the foot of the volcano with canopy and tubing.",
+   "good_for": [
+    "families",
+    "couples"
+   ]
+  },
+  {
+   "name": "Tamarindo Diria Beach Resort",
+   "area": "Tamarindo",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    140,
+    260
+   ],
+   "known_for": "Beachfront hotel in Tamarindo with a pool and easy access to surf and restaurants.",
+   "good_for": [
+    "beach",
+    "walkable",
+    "pool"
+   ]
+  },
+  {
+   "name": "Westin Reserva Conchal",
+   "area": "Playa Conchal",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    350,
+    650
+   ],
+   "known_for": "All-inclusive style resort behind Conchal Beach with several pools and dining options.",
+   "good_for": [
+    "families",
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Andaz Costa Rica Resort at Peninsula Papagayo",
+   "area": "Papagayo Peninsula",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Hilltop luxury resort with ocean views and beach clubs on the Papagayo Peninsula.",
+   "good_for": [
+    "luxury",
+    "views",
+    "couples"
+   ]
+  },
+  {
+   "name": "Four Seasons Resort Costa Rica at Peninsula Papagayo",
+   "area": "Papagayo Peninsula",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    800,
+    1400
+   ],
+   "known_for": "Top-end resort with a golf course and a pair of beaches on the Papagayo Peninsula.",
+   "good_for": [
+    "luxury",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United (seasonal)",
+    "American (seasonal)"
+   ],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Dallas (DFW) or Miami",
+   "United via Houston (IAH)",
+   "Delta via Atlanta"
+  ],
+  "typical_duration_h": 6.5,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   1,
+   3
+  ],
+  "booking_tip": "Seasonal nonstops from ORD to LIR have run in the dry season, but schedules change, so verify before you rely on one. Otherwise expect one connection through Dallas, Houston, Miami or Atlanta."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Beaches, volcano and parks are spread out and public transport is thin; a car beats shuttles for flexibility.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 85,
+   "minivan": 125
+  },
+  "notes": "Drive on the right; US license accepted for 90 days. Mandatory third-party insurance is not in teaser prices and can double the rate. Some beach roads are dirt or flooded in the rainy season; a 4x4 is wise for Nosara, Santa Teresa and remote spots. Never leave valuables in the car.",
+  "alternatives": "Shuttle vans between towns ($50 to $90), taxis, and private drivers from LIR; domestic flights are limited."
+ },
+ "things_to_do": [
+  {
+   "name": "Surf lesson in Tamarindo",
+   "type": "outdoors",
+   "cost_usd": 70,
+   "time_h": 2,
+   "tip": "Beginner-friendly waves; group lessons are cheaper than private."
+  },
+  {
+   "name": "Rincón de la Vieja volcano hikes and hot springs",
+   "type": "outdoors",
+   "cost_usd": 30,
+   "time_h": 5,
+   "tip": "Trails to waterfalls and mud pots; many lodges have hot springs."
+  },
+  {
+   "name": "Playa Conchal",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Shell-sand beach with calm water; pay for parking or go through a resort."
+  },
+  {
+   "name": "Sunset catamaran cruise",
+   "type": "tour",
+   "cost_usd": 90,
+   "time_h": 3,
+   "tip": "From Tamarindo or Flamingo; snorkel stops and drinks are common."
+  },
+  {
+   "name": "Río Celeste",
+   "type": "daytrip",
+   "cost_usd": 15,
+   "time_h": 6,
+   "tip": "Long drive; the blue waterfall is spectacular but far, so consider one night nearby."
+  },
+  {
+   "name": "Nosara or Playa Guiones",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Long surf beach and yoga scene."
+  },
+  {
+   "name": "Canopy zipline tour",
+   "type": "tour",
+   "cost_usd": 75,
+   "time_h": 3,
+   "tip": "Near Rincón de la Vieja or Tamarindo; check safety and reviews."
+  },
+  {
+   "name": "Santa Rosa National Park",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Dry forest and Playa Naranjo; best early and in the dry season."
+  },
+  {
+   "name": "Monkeys and sloth tours",
+   "type": "tour",
+   "cost_usd": 40,
+   "time_h": 2,
+   "tip": "Short guided walks around Tamarindo or Papagayo."
+  },
+  {
+   "name": "Liberia city walk",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Small colonial center with white-washed buildings."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Casado (plate lunch)",
+   "where": "Sodas (local diners) in Liberia or Tamarindo",
+   "cost_usd": 8
+  },
+  {
+   "name": "Ceviche",
+   "where": "Beach restaurants",
+   "cost_usd": 12
+  },
+  {
+   "name": "Gallo pinto breakfast",
+   "where": "Hotel and café breakfast",
+   "cost_usd": 6
+  },
+  {
+   "name": "Tamarindo seafood dinner",
+   "where": "Local restaurants in Tamarindo",
+   "cost_usd": 30
+  },
+  {
+   "name": "Smoothie or fresh coconut",
+   "where": "Beach stands",
+   "cost_usd": 4
+  }
+ ],
+ "getting_around": "From LIR, a taxi to Tamarindo takes about 1 hr and costs $70 to $90; shared shuttles are around $25 to $40 per person. Most beaches require a car or a private driver; local buses connect towns but are slow. Uber exists in some areas but is unreliable.",
+ "airport_transfer_usd": 70,
+ "safety": "Guanacaste is fairly safe, but theft from rental cars and beaches is the main issue: never leave bags visible and don't leave valuables on the sand. Strong rip currents are common at many beaches, so swim where lifeguards are.",
+ "traveler_digest": {
+  "loved": [
+   "Beaches, sunsets and surf",
+   "Reliable dry-season sun",
+   "Easy airport at Liberia (LIR)",
+   "Wildlife and volcanoes within reach"
+  ],
+  "complaints": [
+   "Prices are high for Central America",
+   "Heat and humidity in March and April",
+   "Dirt roads and washouts in the wet season",
+   "Rental car insurance surprises"
+  ],
+  "tips": [
+   "Book tours for the morning, since afternoons can storm",
+   "Carry some colones and small USD",
+   "Pre-book popular restaurants",
+   "Choose a base per area to cut driving"
+  ],
+  "skip": [
+   "Driving at night on rural roads",
+   "Visiting in October if you want beach weather"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Land at LIR, transfer to Tamarindo, sunset beach.",
+  "Day 2: Surf lesson, afternoon beach time.",
+  "Day 3: Catamaran or Playa Conchal day.",
+  "Day 4: Drive to Rincón de la Vieja, hot springs.",
+  "Day 5: Waterfall hike, then LIR for your flight."
+ ],
+ "slug": "liberia-costa-rica",
+ "updated": "2026-12"
+}

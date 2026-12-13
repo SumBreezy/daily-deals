@@ -1,0 +1,437 @@
+{
+ "slug": "bonaire",
+ "updated": "2026-12",
+ "wiki_title": "Bonaire",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 85,
+   "lo_f": 76,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, breezy, high season"
+  },
+  {
+   "m": 2,
+   "hi_f": 85,
+   "lo_f": 76,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and busy; peak prices"
+  },
+  {
+   "m": 3,
+   "hi_f": 86,
+   "lo_f": 76,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break, sunny"
+  },
+  {
+   "m": 4,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 4,
+   "crowds": 3,
+   "price": 3,
+   "note": "Easter bump, then quieter"
+  },
+  {
+   "m": 5,
+   "hi_f": 88,
+   "lo_f": 78,
+   "rain_days": 5,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and calm; shoulder deals"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, steady trade winds"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 2,
+   "note": "Summer visitors; breezy"
+  },
+  {
+   "m": 8,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 2,
+   "note": "Hot; summer family peak"
+  },
+  {
+   "m": 9,
+   "hi_f": 90,
+   "lo_f": 79,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, calm; cheaper"
+  },
+  {
+   "m": 10,
+   "hi_f": 89,
+   "lo_f": 78,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 1,
+   "note": "Showers begin; cheaper"
+  },
+  {
+   "m": 11,
+   "hi_f": 87,
+   "lo_f": 77,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wettest start; low prices"
+  },
+  {
+   "m": 12,
+   "hi_f": 85,
+   "lo_f": 76,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Rainy spell; holiday peak late"
+  }
+ ],
+ "when_to_go": "Bonaire is dry and warm year round and outside the hurricane belt. Dive conditions are good in every month, with calmer, clearer water typically in the spring and summer. December to April is the high season and priciest; September and October are quieter and cheaper. Windsurfers prefer breezy months.",
+ "events": [
+  {
+   "name": "Carnival",
+   "month": 2,
+   "note": "Parades and parties in Kralendijk, usually February"
+  },
+  {
+   "name": "King's Day",
+   "month": 4,
+   "note": "April 27 national holiday with street celebrations"
+  },
+  {
+   "name": "Bonaire Regatta",
+   "month": 10,
+   "note": "Sailing regatta in October"
+  },
+  {
+   "name": "Simadan harvest festival",
+   "month": 4,
+   "note": "Traditional harvest celebration around Easter"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Hotel Rochaline",
+   "area": "Kralendijk",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    110,
+    190
+   ],
+   "known_for": "Small hotel in downtown Kralendijk, an easy walk to restaurants and dive shops.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Buddy Dive Resort",
+   "area": "Kralendijk",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Large dive resort with shore diving, a house reef and apartments.",
+   "good_for": [
+    "value",
+    "families"
+   ]
+  },
+  {
+   "name": "Divi Flamingo Beach Resort",
+   "area": "Kralendijk",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    150,
+    270
+   ],
+   "known_for": "Dive-friendly waterfront resort with casino, pool and apartments.",
+   "good_for": [
+    "value",
+    "pool"
+   ]
+  },
+  {
+   "name": "Captain Don's Habitat",
+   "area": "Kralendijk",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    220,
+    360
+   ],
+   "known_for": "Historic dive resort, founded by Bonaire's diving pioneer, with a house reef.",
+   "good_for": [
+    "couples",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Courtyard by Marriott Bonaire Dive Resort",
+   "area": "Kralendijk",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    230,
+    400
+   ],
+   "known_for": "Modern resort with pool, spa and a dive centre.",
+   "good_for": [
+    "pool",
+    "value"
+   ]
+  },
+  {
+   "name": "Plaza Beach & Dive Resort Bonaire",
+   "area": "Kralendijk",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    200,
+    340
+   ],
+   "known_for": "Waterfront apartments with a pool, close to town.",
+   "good_for": [
+    "families",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Harbour Village Beach Club",
+   "area": "Kralendijk",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    380,
+    650
+   ],
+   "known_for": "Upscale resort with a marina, spa and sandy beach.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "beach"
+   ]
+  },
+  {
+   "name": "Delfins Beach Resort",
+   "area": "Kralendijk",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    520
+   ],
+   "known_for": "Beachfront suites with a pool and easy access to the reef.",
+   "good_for": [
+    "quiet",
+    "couples"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "Delta via Atlanta",
+   "United via Houston",
+   "Fly via Aruba or Curaçao on a connecting flight"
+  ],
+  "typical_duration_h": 9,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "No nonstops from Chicago; most flights connect via Atlanta, Miami or Houston, and flights are limited so book early. Check Curaçao or Aruba as alternatives with a short island hop."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Shore diving, Washington-Slagbaai Park and beaches are spread out, and a pickup truck is the classic dive-trip vehicle.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 85,
+   "minivan": 105
+  },
+  "notes": "Drive on the right. Roads are quiet but have unmarked speed bumps; some park roads are rough, so a pickup or SUV helps. The nature fee for the marine park is separate.",
+  "alternatives": "Taxis, rental pickups, and bike or scooter rentals for short trips."
+ },
+ "things_to_do": [
+  {
+   "name": "Shore diving along the marine park",
+   "type": "outdoors",
+   "cost_usd": 50,
+   "time_h": 3,
+   "tip": "Bonaire's calling card: dive from the shore with a tank and map; the nature fee is required."
+  },
+  {
+   "name": "Snorkel Klein Bonaire",
+   "type": "tour",
+   "cost_usd": 70,
+   "time_h": 4,
+   "tip": "Short boat trip to an uninhabited island with clear reef."
+  },
+  {
+   "name": "Washington-Slagbaai National Park",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 5,
+   "tip": "Rugged desert park with flamingos, beaches and a loop road."
+  },
+  {
+   "name": "Flamingo sanctuary at Pekelmeer",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 1,
+   "tip": "Pink flamingos on salt pans; keep your distance."
+  },
+  {
+   "name": "Windsurf at Lac Bay",
+   "type": "outdoors",
+   "cost_usd": 50,
+   "time_h": 3,
+   "tip": "Shallow, steady-breeze lagoon, good for beginners."
+  },
+  {
+   "name": "Salt pans and slave huts at Red Beach",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Historic salt-works and tiny stone huts where workers rested."
+  },
+  {
+   "name": "1000 Steps Beach",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "A lovely cove and snorkel spot reached by steep steps."
+  },
+  {
+   "name": "Kralendijk waterfront and market",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Colourful buildings and cafes along the harbour."
+  },
+  {
+   "name": "Sunset sail or kayak the mangroves",
+   "type": "tour",
+   "cost_usd": 50,
+   "time_h": 3,
+   "tip": "Calm paddles in Lac Bay's mangrove forest."
+  },
+  {
+   "name": "Cadushy Distillery or Cactus Blue tasting",
+   "type": "food",
+   "cost_usd": 12,
+   "time_h": 1,
+   "tip": "Local spirits and cactus-based drinks."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Fresh fish with funchi",
+   "where": "Local restaurants in Kralendijk",
+   "cost_usd": 20
+  },
+  {
+   "name": "Pastechi and cheese pastries",
+   "where": "Bakeries",
+   "cost_usd": 3
+  },
+  {
+   "name": "Keshi yena",
+   "where": "Traditional restaurants",
+   "cost_usd": 18
+  },
+  {
+   "name": "Island BBQ and burgers",
+   "where": "Beach bars",
+   "cost_usd": 14
+  },
+  {
+   "name": "Cactus drinks and local rum",
+   "where": "Bars and distilleries",
+   "cost_usd": 8
+  },
+  {
+   "name": "Dutch pancakes and coffee",
+   "where": "Cafés in Kralendijk",
+   "cost_usd": 8
+  }
+ ],
+ "getting_around": "From Flamingo Airport, Kralendijk is about 5 minutes and a taxi costs roughly $12-15. There is no real public transport, so most visitors rent a pickup or SUV for diving and park visits. Taxis are fixed-rate and fine for dinner.",
+ "airport_transfer_usd": 15,
+ "safety": "Bonaire is very safe and laid-back, with theft from parked cars at beaches the main issue. Respect the marine park rules, wear reef-safe sunscreen and carry water in the arid interior.",
+ "traveler_digest": {
+  "loved": [
+   "World-class shore diving and snorkelling",
+   "Quiet, relaxed island vibe",
+   "Friendly locals and Dutch-Caribbean mix",
+   "Protected marine park keeps reefs healthy"
+  ],
+  "complaints": [
+   "Few real beaches; mostly rocky shoreline",
+   "Limited nightlife and shopping",
+   "Flights are limited and expensive",
+   "Strong winds on the east coast"
+  ],
+  "tips": [
+   "Book rental pickups early; they sell out",
+   "Buy the nature tag at arrival; carry your receipt",
+   "Bring reef-safe sunscreen and water shoes",
+   "Plan diving with certified shops"
+  ],
+  "skip": [
+   "Skip visiting if you want lively nightlife or big beaches",
+   "Skip leaving belongings in vehicles at dive sites"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Kralendijk waterfront, house reef snorkel",
+  "Day 2: Shore dive or snorkel along the west coast; 1000 Steps Beach",
+  "Day 3: Klein Bonaire boat trip",
+  "Day 4: Washington-Slagbaai National Park, Pekelmeer flamingos",
+  "Day 5: Windsurf lesson at Lac Bay, relaxed afternoon"
+ ]
+}

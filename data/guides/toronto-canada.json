@@ -1,0 +1,427 @@
+{
+ "slug": "toronto-canada",
+ "updated": "2026-12",
+ "wiki_title": "Toronto",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 31,
+   "lo_f": 19,
+   "rain_days": 17,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold and snowy, cheap"
+  },
+  {
+   "m": 2,
+   "hi_f": 33,
+   "lo_f": 19,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Cold, cheap, winter events"
+  },
+  {
+   "m": 3,
+   "hi_f": 41,
+   "lo_f": 26,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 2,
+   "note": "Cold, thaw, shoulder"
+  },
+  {
+   "m": 4,
+   "hi_f": 54,
+   "lo_f": 37,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cool, changeable"
+  },
+  {
+   "m": 5,
+   "hi_f": 66,
+   "lo_f": 47,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, patios open"
+  },
+  {
+   "m": 6,
+   "hi_f": 76,
+   "lo_f": 57,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, festivals"
+  },
+  {
+   "m": 7,
+   "hi_f": 81,
+   "lo_f": 62,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, humid, peak"
+  },
+  {
+   "m": 8,
+   "hi_f": 79,
+   "lo_f": 61,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, busy, TIFF prep"
+  },
+  {
+   "m": 9,
+   "hi_f": 72,
+   "lo_f": 54,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 3,
+   "note": "Mild, TIFF crowds"
+  },
+  {
+   "m": 10,
+   "hi_f": 59,
+   "lo_f": 43,
+   "rain_days": 13,
+   "crowds": 2,
+   "price": 2,
+   "note": "Fall colors, comfortable"
+  },
+  {
+   "m": 11,
+   "hi_f": 47,
+   "lo_f": 34,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Gray and chilly, cheap"
+  },
+  {
+   "m": 12,
+   "hi_f": 36,
+   "lo_f": 25,
+   "rain_days": 16,
+   "crowds": 2,
+   "price": 2,
+   "note": "Holiday markets, cold"
+  }
+ ],
+ "when_to_go": "May to October is the best window: patios, festivals and green parks. September has TIFF and pricey hotels; winter is cold but cheap with Christmas markets and indoor culture. Avoid late January and February unless you love snow.",
+ "events": [
+  {
+   "name": "Toronto International Film Festival",
+   "month": 9,
+   "note": "Early-to-mid September; hotels spike"
+  },
+  {
+   "name": "Caribana / Toronto Caribbean Carnival",
+   "month": 8,
+   "note": "Large parade and parties"
+  },
+  {
+   "name": "Toronto Pride",
+   "month": 6,
+   "note": "Large parade and events in late June"
+  },
+  {
+   "name": "Distillery Winter Village",
+   "month": 12,
+   "note": "Holiday market in the Distillery District"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Strathcona Hotel",
+   "area": "Financial District",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    130,
+    210
+   ],
+   "known_for": "Value downtown hotel near Union Station and the Eaton Centre.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel Ocho",
+   "area": "Kensington Market",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    120,
+    210
+   ],
+   "known_for": "Small boutique in a historic building with a great location near Chinatown.",
+   "good_for": [
+    "value",
+    "foodies",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Chelsea Hotel Toronto",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    150,
+    260
+   ],
+   "known_for": "Canada's largest hotel with a rooftop pool; good for families.",
+   "good_for": [
+    "families",
+    "pool",
+    "value"
+   ]
+  },
+  {
+   "name": "The Anndore House",
+   "area": "Downtown",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    170,
+    290
+   ],
+   "known_for": "Stylish boutique hotel with a lively lobby; close to Eaton Centre.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Hotel X Toronto",
+   "area": "Exhibition Place",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    260,
+    450
+   ],
+   "known_for": "Waterfront hotel with a rooftop pool and views of the lake.",
+   "good_for": [
+    "pool",
+    "views",
+    "luxury"
+   ]
+  },
+  {
+   "name": "Fairmont Royal York",
+   "area": "Downtown",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Classic railway hotel across from Union Station.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Park Hyatt Toronto",
+   "area": "Yorkville",
+   "tier": "upscale",
+   "style": "chain",
+   "typical_usd": [
+    380,
+    650
+   ],
+   "known_for": "Elegant Yorkville hotel with a rooftop bar and spa.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "Air Canada",
+    "United",
+    "American"
+   ],
+   "MDW": [],
+   "IND": [
+    "Air Canada"
+   ]
+  },
+  "common_connections": [
+   "United via Newark",
+   "Delta via Detroit",
+   "Porter or WestJet via Toronto"
+  ],
+  "typical_duration_h": 2.8,
+  "cheapest_months": [
+   1,
+   2,
+   3,
+   11
+  ],
+  "priciest_months": [
+   6,
+   7,
+   8,
+   12
+  ],
+  "booking_tip": "ORD-YYZ is one of the busiest routes, with multiple airlines. Check IND-YYZ service by season and Billy Bishop (YTZ) for downtown access. Fares are cheap in winter."
+ },
+ "car": {
+  "needed": "no",
+  "why": "Toronto's transit is excellent and parking is expensive.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 80,
+   "minivan": 110
+  },
+  "notes": "Drive on the right; speeds are in km/h. Toll road 407 uses plate billing. Rental cars are not needed for Toronto; useful only for Niagara day trips. Parking $25-45/day.",
+  "alternatives": "TTC subway, streetcars, UP Express from airport; GO train to Niagara in summer."
+ },
+ "things_to_do": [
+  {
+   "name": "CN Tower and EdgeWalk",
+   "type": "sight",
+   "cost_usd": 45,
+   "time_h": 2,
+   "tip": "Book online; the EdgeWalk is an adrenaline option."
+  },
+  {
+   "name": "Royal Ontario Museum",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 3,
+   "tip": "Large natural history and culture museum."
+  },
+  {
+   "name": "Art Gallery of Ontario",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Frank Gehry-designed museum with Canadian art."
+  },
+  {
+   "name": "St. Lawrence Market",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Peameal bacon sandwiches and local produce."
+  },
+  {
+   "name": "Distillery District",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Cobblestone lanes, shops and cafes."
+  },
+  {
+   "name": "Toronto Islands ferry",
+   "type": "outdoors",
+   "cost_usd": 9,
+   "time_h": 3,
+   "tip": "Ferry from Queens Quay; bike rentals available."
+  },
+  {
+   "name": "Kensington Market and Chinatown",
+   "type": "food",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Street food, vintage shops and diverse eats."
+  },
+  {
+   "name": "Niagara Falls day trip",
+   "type": "daytrip",
+   "cost_usd": 60,
+   "time_h": 8,
+   "tip": "Two hours by car or train; Hornblower cruise is a highlight."
+  },
+  {
+   "name": "Ripley's Aquarium of Canada",
+   "type": "family",
+   "cost_usd": 40,
+   "time_h": 2,
+   "tip": "Big aquarium near the CN Tower."
+  },
+  {
+   "name": "Blue Jays or Raptors game",
+   "type": "show",
+   "cost_usd": 40,
+   "time_h": 3,
+   "tip": "Rogers Centre or Scotiabank Arena; tickets vary."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Peameal bacon sandwich",
+   "where": "Carousel Bakery at St. Lawrence Market",
+   "cost_usd": 10
+  },
+  {
+   "name": "Butter tarts",
+   "where": "Wanda's Pie in the Sky or local bakery",
+   "cost_usd": 4
+  },
+  {
+   "name": "Poutine",
+   "where": "Smoke's Poutinerie or La Poutine Labs",
+   "cost_usd": 9
+  },
+  {
+   "name": "Dim sum",
+   "where": "Rol San or Dim Sum King",
+   "cost_usd": 20
+  },
+  {
+   "name": "Fine dining",
+   "where": "Canoe or Alo",
+   "cost_usd": 90
+  }
+ ],
+ "getting_around": "The UP Express from Pearson to Union Station takes 25 minutes and costs about $9-12 CAD; taxis are $50-70 CAD. Toronto's TTC network covers most places; the 1 Line subway is fastest.",
+ "airport_transfer_usd": 35,
+ "safety": "Toronto is generally safe, but pickpockets operate in crowded areas like Union Station and Kensington Market. Winter ice and cold are serious hazards.",
+ "traveler_digest": {
+  "loved": [
+   "Diverse food scene",
+   "Easy transit",
+   "Friendly and clean",
+   "Great museums"
+  ],
+  "complaints": [
+   "Winter cold",
+   "Pricey hotels in summer",
+   "Traffic and construction",
+   "Tourist traps near CN Tower"
+  ],
+  "tips": [
+   "Use PRESTO or tap card",
+   "Book Niagara early",
+   "Visit St. Lawrence Market in the morning",
+   "Try neighborhoods beyond downtown"
+  ],
+  "skip": [
+   "Skip the CN Tower EdgeWalk unless you want it",
+   "Avoid driving downtown"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: CN Tower, Harbourfront, Distillery District",
+  "Day 2: ROM, Yorkville, Kensington Market",
+  "Day 3: Toronto Islands, Queen West",
+  "Day 4: Niagara Falls day trip"
+ ]
+}

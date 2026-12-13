@@ -1,0 +1,414 @@
+{
+ "slug": "zanzibar-tanzania",
+ "updated": "2026-12",
+ "wiki_title": "Zanzibar",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot, humid, busy"
+  },
+  {
+   "m": 2,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 5,
+   "crowds": 3,
+   "price": 3,
+   "note": "Hot and dry, peak"
+  },
+  {
+   "m": 3,
+   "hi_f": 90,
+   "lo_f": 77,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot with showers"
+  },
+  {
+   "m": 4,
+   "hi_f": 87,
+   "lo_f": 76,
+   "rain_days": 20,
+   "crowds": 1,
+   "price": 1,
+   "note": "Long rains, quiet"
+  },
+  {
+   "m": 5,
+   "hi_f": 84,
+   "lo_f": 75,
+   "rain_days": 19,
+   "crowds": 1,
+   "price": 1,
+   "note": "Wettest, cheapest"
+  },
+  {
+   "m": 6,
+   "hi_f": 84,
+   "lo_f": 73,
+   "rain_days": 6,
+   "crowds": 2,
+   "price": 2,
+   "note": "Cooler, dry, busy"
+  },
+  {
+   "m": 7,
+   "hi_f": 83,
+   "lo_f": 72,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Peak dry, crowded"
+  },
+  {
+   "m": 8,
+   "hi_f": 84,
+   "lo_f": 72,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry and busy"
+  },
+  {
+   "m": 9,
+   "hi_f": 85,
+   "lo_f": 73,
+   "rain_days": 7,
+   "crowds": 2,
+   "price": 2,
+   "note": "Dry, pleasant"
+  },
+  {
+   "m": 10,
+   "hi_f": 87,
+   "lo_f": 75,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Warm, rains starting"
+  },
+  {
+   "m": 11,
+   "hi_f": 88,
+   "lo_f": 76,
+   "rain_days": 13,
+   "crowds": 1,
+   "price": 1,
+   "note": "Short rains, quiet"
+  },
+  {
+   "m": 12,
+   "hi_f": 89,
+   "lo_f": 77,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, holiday peak"
+  }
+ ],
+ "when_to_go": "Jun to Oct is dry and comfortable, the best time. Dec to Feb is hot with some showers and popular. Apr and May are long rains with many hotels closed, and Nov has short rains.",
+ "events": [
+  {
+   "name": "Sauti za Busara",
+   "month": 2,
+   "note": "Music festival in Stone Town"
+  },
+  {
+   "name": "Zanzibar International Film Festival",
+   "month": 7,
+   "note": "Film event"
+  },
+  {
+   "name": "Eid celebrations",
+   "month": 3,
+   "note": "Dates shift each year"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Jambo Guest House",
+   "area": "Stone Town",
+   "tier": "budget",
+   "style": "hostel",
+   "typical_usd": [
+    25,
+    60
+   ],
+   "known_for": "Budget guesthouse near the old town.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Kendwa Rocks",
+   "area": "Kendwa",
+   "tier": "budget",
+   "style": "resort",
+   "typical_usd": [
+    50,
+    110
+   ],
+   "known_for": "Beach bungalows with full moon parties.",
+   "good_for": [
+    "beach",
+    "nightlife"
+   ]
+  },
+  {
+   "name": "Dhow Palace Hotel",
+   "area": "Stone Town",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    100,
+    200
+   ],
+   "known_for": "Arabic-style hotel in a historic building.",
+   "good_for": [
+    "couples",
+    "walkable"
+   ]
+  },
+  {
+   "name": "DoubleTree by Hilton Resort Zanzibar - Nungwi",
+   "area": "Nungwi",
+   "tier": "mid",
+   "style": "resort",
+   "typical_usd": [
+    140,
+    300
+   ],
+   "known_for": "Beach resort with pool and sunset views.",
+   "good_for": [
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Zanzibar Serena Inn",
+   "area": "Stone Town",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    200,
+    400
+   ],
+   "known_for": "Historic seafront hotel in Stone Town.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Park Hyatt Zanzibar",
+   "area": "Stone Town",
+   "tier": "upscale",
+   "style": "historic",
+   "typical_usd": [
+    350,
+    600
+   ],
+   "known_for": "Restored 19th-century sultan's palace hotel.",
+   "good_for": [
+    "luxury",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Melia Zanzibar",
+   "area": "Kiwengwa",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    250,
+    500
+   ],
+   "known_for": "All-inclusive beach resort on the east coast.",
+   "good_for": [
+    "beach",
+    "families",
+    "pool"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "Qatar Airways via Doha",
+   "Turkish Airlines via Istanbul",
+   "Ethiopian Airlines via Addis Ababa",
+   "KLM via Amsterdam"
+  ],
+  "typical_duration_h": 22,
+  "cheapest_months": [
+   4,
+   5,
+   6,
+   11
+  ],
+  "priciest_months": [
+   7,
+   8,
+   12,
+   1
+  ],
+  "booking_tip": "No nonstops from Chicago. Connect via Doha, Istanbul or Addis Ababa, then fly into ZNZ, or via Nairobi or Dar es Salaam."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Taxis and drivers suit most trips; self-drive is unusual and roads are rough.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 60,
+   "suv": 90,
+   "minivan": 120
+  },
+  "notes": "Drive on the left. A local license is required; most visitors hire drivers.",
+  "alternatives": "Dala-dalas, taxis, private drivers, boat tours."
+ },
+ "things_to_do": [
+  {
+   "name": "Stone Town walking tour",
+   "type": "sight",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "UNESCO heritage; get a guide."
+  },
+  {
+   "name": "Nungwi and Kendwa beaches",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Swimmable at all tides."
+  },
+  {
+   "name": "Spice farm tour",
+   "type": "tour",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Taste local spices."
+  },
+  {
+   "name": "Prison Island tortoises",
+   "type": "family",
+   "cost_usd": 20,
+   "time_h": 3,
+   "tip": "Giant tortoises and snorkeling."
+  },
+  {
+   "name": "Jozani Forest",
+   "type": "outdoors",
+   "cost_usd": 15,
+   "time_h": 2,
+   "tip": "Red colobus monkeys."
+  },
+  {
+   "name": "Safari Blue day trip",
+   "type": "tour",
+   "cost_usd": 70,
+   "time_h": 7,
+   "tip": "Dhow trip with seafood lunch."
+  },
+  {
+   "name": "Mnemba Atoll snorkel",
+   "type": "tour",
+   "cost_usd": 60,
+   "time_h": 5,
+   "tip": "Dolphins and reefs."
+  },
+  {
+   "name": "Forodhani Gardens night market",
+   "type": "food",
+   "cost_usd": 8,
+   "time_h": 2,
+   "tip": "Seafood and Zanzibar pizza."
+  },
+  {
+   "name": "Kite surfing in Paje",
+   "type": "outdoors",
+   "cost_usd": 70,
+   "time_h": 3,
+   "tip": "Lessons available."
+  },
+  {
+   "name": "Sunset at The Rock",
+   "type": "food",
+   "cost_usd": 50,
+   "time_h": 2,
+   "tip": "Restaurant on a rock."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Zanzibar pizza",
+   "where": "Forodhani Gardens",
+   "cost_usd": 3
+  },
+  {
+   "name": "Seafood grill",
+   "where": "Forodhani Gardens",
+   "cost_usd": 10
+  },
+  {
+   "name": "Urojo soup",
+   "where": "Stone Town",
+   "cost_usd": 2
+  },
+  {
+   "name": "Pilau",
+   "where": "Local restaurants",
+   "cost_usd": 5
+  },
+  {
+   "name": "Fresh coconut",
+   "where": "Beach stands",
+   "cost_usd": 1
+  }
+ ],
+ "getting_around": "From ZNZ, taxis to Stone Town cost about $10 to $15 and to Nungwi about $40 to $60. Use taxis, dala-dalas or private drivers. Boats connect nearby islands.",
+ "airport_transfer_usd": 15,
+ "safety": "Zanzibar is generally safe but petty theft and beach touts are common. Dress modestly in Stone Town, avoid walking alone at night, and arrange transfers.",
+ "traveler_digest": {
+  "loved": [
+   "Beautiful beaches",
+   "Fascinating Stone Town",
+   "Friendly people",
+   "Good seafood"
+  ],
+  "complaints": [
+   "Beach tides on east coast",
+   "Touts",
+   "Long flights",
+   "Hot and humid"
+  ],
+  "tips": [
+   "Stay north for swimming",
+   "Book transfers",
+   "Bring cash",
+   "Combine with safari"
+  ],
+  "skip": [
+   "East coast beaches at low tide",
+   "Overpriced tours from touts"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, Stone Town.",
+  "Day 2: Stone Town tour, Forodhani.",
+  "Day 3: Spice tour, Prison Island.",
+  "Day 4: Transfer to Nungwi, beach.",
+  "Day 5: Mnemba snorkel, then Safari Blue or relax."
+ ]
+}

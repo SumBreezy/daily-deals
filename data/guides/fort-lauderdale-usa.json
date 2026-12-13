@@ -1,0 +1,428 @@
+{
+ "wiki_title": "Fort Lauderdale, Florida",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 76,
+   "lo_f": 61,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, mild, peak snowbird season"
+  },
+  {
+   "m": 2,
+   "hi_f": 78,
+   "lo_f": 63,
+   "rain_days": 6,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, sunny, busy"
+  },
+  {
+   "m": 3,
+   "hi_f": 80,
+   "lo_f": 65,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 3,
+   "note": "Spring break, high prices"
+  },
+  {
+   "m": 4,
+   "hi_f": 83,
+   "lo_f": 69,
+   "rain_days": 7,
+   "crowds": 3,
+   "price": 2,
+   "note": "Warm, shoulder before rains"
+  },
+  {
+   "m": 5,
+   "hi_f": 87,
+   "lo_f": 73,
+   "rain_days": 11,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, humid, rains start"
+  },
+  {
+   "m": 6,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, rainy, cheaper"
+  },
+  {
+   "m": 7,
+   "hi_f": 91,
+   "lo_f": 77,
+   "rain_days": 17,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot and stormy"
+  },
+  {
+   "m": 8,
+   "hi_f": 91,
+   "lo_f": 77,
+   "rain_days": 18,
+   "crowds": 2,
+   "price": 1,
+   "note": "Hot, humid, storm watch"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 76,
+   "rain_days": 18,
+   "crowds": 1,
+   "price": 1,
+   "note": "Peak hurricane risk, cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 86,
+   "lo_f": 73,
+   "rain_days": 14,
+   "crowds": 1,
+   "price": 1,
+   "note": "Humid, afternoon storms"
+  },
+  {
+   "m": 11,
+   "hi_f": 81,
+   "lo_f": 68,
+   "rain_days": 9,
+   "crowds": 2,
+   "price": 2,
+   "note": "Pleasant, lower humidity"
+  },
+  {
+   "m": 12,
+   "hi_f": 78,
+   "lo_f": 63,
+   "rain_days": 8,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry, mild, holiday peak"
+  }
+ ],
+ "when_to_go": "December to April is the dry, comfortable season with the highest prices; May to October is hot, humid and stormy with hurricane risk, but rooms are cheap. Many visitors come to board cruises, so port days can affect hotel availability.",
+ "events": [
+  {
+   "name": "Fort Lauderdale International Boat Show",
+   "month": 10,
+   "note": "Late October; one of the world's largest, hotels book up"
+  },
+  {
+   "name": "Winterfest Boat Parade",
+   "month": 12,
+   "note": "Illuminated boats on the Intracoastal"
+  },
+  {
+   "name": "Tortuga Music Festival",
+   "month": 4,
+   "note": "Beachfront country and rock festival; dates vary"
+  },
+  {
+   "name": "Fort Lauderdale Air Show",
+   "month": 5,
+   "note": "Beachfront air show; dates vary"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Sea Club Resort",
+   "area": "Fort Lauderdale Beach",
+   "tier": "budget",
+   "style": "boutique",
+   "typical_usd": [
+    130,
+    220
+   ],
+   "known_for": "Small oceanfront resort with a pool near the beach and Las Olas.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Ireland's Inn Beach Resort",
+   "area": "Fort Lauderdale Beach",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    120,
+    200
+   ],
+   "known_for": "Older but well-located beach hotel with a pool and direct sand access.",
+   "good_for": [
+    "value",
+    "beach"
+   ]
+  },
+  {
+   "name": "Courtyard Fort Lauderdale Beach",
+   "area": "Fort Lauderdale Beach",
+   "tier": "mid",
+   "style": "chain",
+   "typical_usd": [
+    220,
+    360
+   ],
+   "known_for": "Modern high-rise with a rooftop pool across from the beach.",
+   "good_for": [
+    "beach",
+    "pool"
+   ]
+  },
+  {
+   "name": "Riverside Hotel",
+   "area": "Las Olas",
+   "tier": "mid",
+   "style": "historic",
+   "typical_usd": [
+    170,
+    290
+   ],
+   "known_for": "Historic 1936 hotel on Las Olas Boulevard with a pool and restaurant.",
+   "good_for": [
+    "walkable",
+    "couples"
+   ]
+  },
+  {
+   "name": "Hilton Fort Lauderdale Beach Resort",
+   "area": "Fort Lauderdale Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    500
+   ],
+   "known_for": "Beachfront high-rise with a pool, spa and a variety of restaurants.",
+   "good_for": [
+    "beach",
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "The Pelican Grand Beach Resort",
+   "area": "Fort Lauderdale Beach",
+   "tier": "upscale",
+   "style": "resort",
+   "typical_usd": [
+    300,
+    520
+   ],
+   "known_for": "Boutique-style beachfront resort with an adult pool and spa.",
+   "good_for": [
+    "beach",
+    "couples"
+   ]
+  },
+  {
+   "name": "W Fort Lauderdale",
+   "area": "Fort Lauderdale Beach",
+   "tier": "upscale",
+   "style": "design",
+   "typical_usd": [
+    450,
+    800
+   ],
+   "known_for": "Stylish oceanfront tower with a pool deck and a lively bar.",
+   "good_for": [
+    "nightlife",
+    "luxury",
+    "views"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [
+    "United",
+    "American",
+    "Spirit",
+    "JetBlue",
+    "Frontier"
+   ],
+   "MDW": [
+    "Southwest"
+   ],
+   "IND": [
+    "Southwest",
+    "Spirit"
+   ]
+  },
+  "common_connections": [
+   "Delta via Atlanta",
+   "JetBlue via Boston"
+  ],
+  "typical_duration_h": 3.25,
+  "cheapest_months": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   1
+  ],
+  "booking_tip": "FLL is often cheaper than Miami and offers many low-cost nonstops from ORD and MDW. Check Spirit and Frontier deals, but include bag fees. I could not verify all current IND routes, so check live schedules."
+ },
+ "car": {
+  "needed": "recommended",
+  "why": "Beach, Las Olas and day trips are spread along the coast; a car is easier unless you stay near the beach.",
+  "per_day_usd": {
+   "economy": 40,
+   "midsize": 52,
+   "suv": 75,
+   "minivan": 100
+  },
+  "notes": "Beach parking costs $3 to $5 per hour; many hotels charge $30 to $45 nightly. Tolls (SunPass) apply on Florida's Turnpike.",
+  "alternatives": "Water taxis, Brightline to Miami and West Palm Beach, rideshare and the Sun Trolley."
+ },
+ "things_to_do": [
+  {
+   "name": "Fort Lauderdale Beach and Las Olas Boulevard",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 4,
+   "tip": "Pick a beach day and stroll Las Olas for dining."
+  },
+  {
+   "name": "Water Taxi along the canals",
+   "type": "tour",
+   "cost_usd": 35,
+   "time_h": 2,
+   "tip": "All-day passes let you hop on and off."
+  },
+  {
+   "name": "Hollywood Broadwalk",
+   "type": "outdoors",
+   "cost_usd": 0,
+   "time_h": 2,
+   "tip": "Beachfront promenade for walking and biking."
+  },
+  {
+   "name": "Day trip to Miami",
+   "type": "daytrip",
+   "cost_usd": 20,
+   "time_h": 8,
+   "tip": "Brightline train from Fort Lauderdale takes about 30 minutes."
+  },
+  {
+   "name": "Everglades airboat tour",
+   "type": "outdoors",
+   "cost_usd": 35,
+   "time_h": 2,
+   "tip": "Operators near Sawgrass Recreation Park."
+  },
+  {
+   "name": "Butterfly World",
+   "type": "family",
+   "cost_usd": 30,
+   "time_h": 2,
+   "tip": "Large aviary and garden in Coconut Creek."
+  },
+  {
+   "name": "Bonnet House Museum & Gardens",
+   "type": "museum",
+   "cost_usd": 25,
+   "time_h": 2,
+   "tip": "Historic estate."
+  },
+  {
+   "name": "Snorkel Lauderdale Reefs",
+   "type": "outdoors",
+   "cost_usd": 60,
+   "time_h": 3,
+   "tip": "Boat trips to artificial reefs."
+  },
+  {
+   "name": "Las Olas Riverfront",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Shopping, dining and the Riverwalk."
+  },
+  {
+   "name": "Port Everglades cruise",
+   "type": "tour",
+   "cost_usd": 600,
+   "time_h": 5,
+   "tip": "Major cruise embarkation point."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Cuban coffee and pastelito",
+   "where": "Local cafés",
+   "cost_usd": 4
+  },
+  {
+   "name": "Stone crab",
+   "where": "Local seafood restaurants (Oct to May)",
+   "cost_usd": 50
+  },
+  {
+   "name": "Fish tacos",
+   "where": "Beachfront cafés",
+   "cost_usd": 14
+  },
+  {
+   "name": "Cuban sandwich",
+   "where": "Local Cuban spots",
+   "cost_usd": 11
+  },
+  {
+   "name": "Key lime pie",
+   "where": "Las Olas restaurants",
+   "cost_usd": 7
+  }
+ ],
+ "getting_around": "From FLL, rideshare to the beach costs about $15 to $25 and takes 10 to 20 minutes. Brightline connects to Miami and Orlando. Water taxis, buses and bikes work for short trips.",
+ "airport_transfer_usd": 20,
+ "safety": "Beach and Las Olas areas are generally safe. Watch for rip currents, pickpockets in nightlife areas and car break-ins, and never leave valuables in a car.",
+ "traveler_digest": {
+  "loved": [
+   "Relaxed beach vibe and canals",
+   "Cheap flights",
+   "Good base for cruises and day trips",
+   "Warm winter weather"
+  ],
+  "complaints": [
+   "Less glamorous than Miami",
+   "Parking and rental car costs",
+   "Summer humidity",
+   "Spring break crowds"
+  ],
+  "tips": [
+   "Fly into FLL for lower fares",
+   "Consider water taxis",
+   "Book Brightline early",
+   "Check beach flag colors"
+  ],
+  "skip": [
+   "Relying on a car in the beach area",
+   "Visiting in September if you dislike storms"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, beach and sunset dinner on Las Olas.",
+  "Day 2: Water taxi tour and canals.",
+  "Day 3: Day trip to Miami by Brightline.",
+  "Day 4: Everglades airboat and beach.",
+  "Day 5: Brunch and depart."
+ ],
+ "slug": "fort-lauderdale-usa",
+ "updated": "2026-12"
+}

@@ -1,0 +1,405 @@
+{
+ "slug": "puerto-plata-dominican-republic",
+ "updated": "2026-12",
+ "wiki_title": "Puerto Plata",
+ "months": [
+  {
+   "m": 1,
+   "hi_f": 81,
+   "lo_f": 66,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 2,
+   "note": "Mild and showery; good winter escape"
+  },
+  {
+   "m": 2,
+   "hi_f": 82,
+   "lo_f": 66,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Dry stretch; whale season nearby"
+  },
+  {
+   "m": 3,
+   "hi_f": 83,
+   "lo_f": 67,
+   "rain_days": 9,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, windy for kiteboarding"
+  },
+  {
+   "m": 4,
+   "hi_f": 85,
+   "lo_f": 69,
+   "rain_days": 10,
+   "crowds": 3,
+   "price": 3,
+   "note": "Warm, Semana Santa crowds"
+  },
+  {
+   "m": 5,
+   "hi_f": 86,
+   "lo_f": 71,
+   "rain_days": 12,
+   "crowds": 2,
+   "price": 2,
+   "note": "Humid, rainier; cheaper"
+  },
+  {
+   "m": 6,
+   "hi_f": 88,
+   "lo_f": 73,
+   "rain_days": 10,
+   "crowds": 2,
+   "price": 2,
+   "note": "Hot, windy afternoons in Cabarete"
+  },
+  {
+   "m": 7,
+   "hi_f": 89,
+   "lo_f": 73,
+   "rain_days": 11,
+   "crowds": 3,
+   "price": 2,
+   "note": "Hot, peak wind season"
+  },
+  {
+   "m": 8,
+   "hi_f": 89,
+   "lo_f": 73,
+   "rain_days": 12,
+   "crowds": 3,
+   "price": 2,
+   "note": "Hot; local holiday crowds"
+  },
+  {
+   "m": 9,
+   "hi_f": 89,
+   "lo_f": 73,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Storm risk; cheapest"
+  },
+  {
+   "m": 10,
+   "hi_f": 88,
+   "lo_f": 72,
+   "rain_days": 12,
+   "crowds": 1,
+   "price": 1,
+   "note": "Storm risk; many quiet days"
+  },
+  {
+   "m": 11,
+   "hi_f": 85,
+   "lo_f": 70,
+   "rain_days": 14,
+   "crowds": 2,
+   "price": 2,
+   "note": "Wettest start, low prices"
+  },
+  {
+   "m": 12,
+   "hi_f": 82,
+   "lo_f": 68,
+   "rain_days": 14,
+   "crowds": 3,
+   "price": 3,
+   "note": "Showery; holiday visitors"
+  }
+ ],
+ "when_to_go": "January to April is the best balance: warm, drier and good wind for kiteboarding. The north coast is wetter than the south and east, so winter brings showers but also lovely stretches. June to August is best for Cabarete wind; September to October is stormy and cheapest.",
+ "events": [
+  {
+   "name": "Carnival",
+   "month": 2,
+   "note": "Parades in Puerto Plata and nearby towns through February"
+  },
+  {
+   "name": "Semana Santa",
+   "month": 4,
+   "note": "Holy Week; busy beaches and higher rates"
+  },
+  {
+   "name": "Cabarete wind season",
+   "month": 7,
+   "note": "Best kiteboarding and windsurfing conditions arrive in summer"
+  }
+ ],
+ "hotels": [
+  {
+   "name": "Piergiorgio Palace Hotel",
+   "area": "Sosúa",
+   "tier": "budget",
+   "style": "chain",
+   "typical_usd": [
+    60,
+    110
+   ],
+   "known_for": "Simple, longstanding hotel near Sosúa Beach, good for budget travellers.",
+   "good_for": [
+    "value",
+    "walkable"
+   ]
+  },
+  {
+   "name": "Viva Wyndham V Heavens",
+   "area": "Playa Dorada",
+   "tier": "budget",
+   "style": "all-inclusive",
+   "typical_usd": [
+    100,
+    170
+   ],
+   "known_for": "Large all-inclusive near the Playa Dorada resort zone with beach access.",
+   "good_for": [
+    "value",
+    "pool",
+    "beach"
+   ]
+  },
+  {
+   "name": "Be Live Collection Marien",
+   "area": "Puerto Plata",
+   "tier": "mid",
+   "style": "all-inclusive",
+   "typical_usd": [
+    140,
+    240
+   ],
+   "known_for": "Big all-inclusive resort on Puerto Plata's coast with multiple pools.",
+   "good_for": [
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Natura Cabana Boutique Hotel & Spa",
+   "area": "Cabarete",
+   "tier": "mid",
+   "style": "boutique",
+   "typical_usd": [
+    120,
+    220
+   ],
+   "known_for": "Beachfront boutique with a spa in the middle of Cabarete's water-sports scene.",
+   "good_for": [
+    "couples",
+    "beach",
+    "quiet"
+   ]
+  },
+  {
+   "name": "Iberostar Costa Dorada",
+   "area": "Costa Dorada",
+   "tier": "upscale",
+   "style": "all-inclusive",
+   "typical_usd": [
+    200,
+    340
+   ],
+   "known_for": "Large Iberostar all-inclusive on the Costa Dorada with beach and several restaurants.",
+   "good_for": [
+    "beach",
+    "families",
+    "pool"
+   ]
+  },
+  {
+   "name": "Casa Colonial Beach & Spa",
+   "area": "Playa Dorada",
+   "tier": "upscale",
+   "style": "boutique",
+   "typical_usd": [
+    330,
+    600
+   ],
+   "known_for": "Luxury boutique hotel with elegant rooms, spa and one of the north coast's best restaurants.",
+   "good_for": [
+    "luxury",
+    "couples",
+    "foodies"
+   ]
+  }
+ ],
+ "flights": {
+  "nonstop_from": {
+   "ORD": [],
+   "MDW": [],
+   "IND": []
+  },
+  "common_connections": [
+   "American via Miami",
+   "Delta via Atlanta",
+   "JetBlue via New York or Fort Lauderdale",
+   "United via Newark"
+  ],
+  "typical_duration_h": 7,
+  "cheapest_months": [
+   5,
+   9,
+   10
+  ],
+  "priciest_months": [
+   12,
+   3,
+   7
+  ],
+  "booking_tip": "Nonstops from Chicago to POP are rare; connections via Miami, Atlanta or New York are common. Also compare Santiago (STI) and Santo Domingo, though ground transfers are long."
+ },
+ "car": {
+  "needed": "optional",
+  "why": "Hotels, beaches and watersports are close together, but waterfalls, kite spots and day trips are easier with a car.",
+  "per_day_usd": {
+   "economy": 45,
+   "midsize": 55,
+   "suv": 85,
+   "minivan": 110
+  },
+  "notes": "Drive on the right. Expect chaotic driving, potholes and motorbikes; avoid night driving. Insurance is mandatory and may add to the base rate; check coverage and tolls on the highway.",
+  "alternatives": "Guaguas (minibuses) between Sosúa and Cabarete, motoconchos (motorbike taxis, use with caution), taxis and tour operators."
+ },
+ "things_to_do": [
+  {
+   "name": "27 Waterfalls of Damajagua",
+   "type": "outdoors",
+   "cost_usd": 50,
+   "time_h": 4,
+   "tip": "Jump and slide down limestone waterfalls; wear secure shoes and use a licensed guide."
+  },
+  {
+   "name": "Cable car to Mount Isabel de Torres",
+   "type": "sight",
+   "cost_usd": 12,
+   "time_h": 2,
+   "tip": "Cable car with views over the coast and a small botanical garden at the summit."
+  },
+  {
+   "name": "Kitesurfing lessons in Cabarete",
+   "type": "outdoors",
+   "cost_usd": 90,
+   "time_h": 3,
+   "tip": "World-class wind; book a certified school and pick morning sessions."
+  },
+  {
+   "name": "Sosúa Beach and snorkelling",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Calm bay with reef close to shore; vendors can be pushy."
+  },
+  {
+   "name": "Playa Dorada beach and golf",
+   "type": "beach",
+   "cost_usd": 0,
+   "time_h": 3,
+   "tip": "Resort strip with calm water and golf course access."
+  },
+  {
+   "name": "Puerto Plata Amber Museum",
+   "type": "museum",
+   "cost_usd": 5,
+   "time_h": 1,
+   "tip": "Small museum of Dominican amber with insect inclusions."
+  },
+  {
+   "name": "Ocean World Adventure Park",
+   "type": "family",
+   "cost_usd": 70,
+   "time_h": 5,
+   "tip": "Dolphin and sea-lion shows with a casino and marina; mixed reviews on animal welfare."
+  },
+  {
+   "name": "Playa Grande and Laguna Gri-Gri",
+   "type": "outdoors",
+   "cost_usd": 25,
+   "time_h": 4,
+   "tip": "Wild beach plus boat trip through mangroves near Río San Juan."
+  },
+  {
+   "name": "Old town Victorian houses",
+   "type": "sight",
+   "cost_usd": 0,
+   "time_h": 1.5,
+   "tip": "Gingerbread architecture around Parque Central and the Malecón."
+  },
+  {
+   "name": "Cabarete night scene",
+   "type": "nightlife",
+   "cost_usd": 15,
+   "time_h": 3,
+   "tip": "Beach bars and live music along the main drag; best on weekends."
+  }
+ ],
+ "eat": [
+  {
+   "name": "Grilled fish or lobster",
+   "where": "Beach shacks in Sosúa and Cabarete",
+   "cost_usd": 15
+  },
+  {
+   "name": "Chicharrón and tostones",
+   "where": "Roadside stands",
+   "cost_usd": 4
+  },
+  {
+   "name": "Tropical smoothies and fresh juice",
+   "where": "Cabarete cafés",
+   "cost_usd": 4
+  },
+  {
+   "name": "Dominican breakfast (mangú)",
+   "where": "Local comedores",
+   "cost_usd": 6
+  },
+  {
+   "name": "Pizza and Italian-influenced food",
+   "where": "Sosúa has a large European expat community",
+   "cost_usd": 12
+  },
+  {
+   "name": "Mamajuana and Brugal rum",
+   "where": "Bars and gift shops",
+   "cost_usd": 6
+  }
+ ],
+ "getting_around": "From Puerto Plata's airport (POP), most hotels are 15-40 minutes away; a taxi or shuttle costs about $20-40. Between Sosúa and Cabarete use guaguas (cheap), taxis or a rental car. Tours and resorts usually include pickup.",
+ "airport_transfer_usd": 35,
+ "safety": "Tourist areas are generally safe but opportunistic theft happens on beaches and in town, so keep valuables locked up. Be careful with unlicensed jet-ski or ATV operators, motoconchos at night, and pushy vendors or street money changers.",
+ "traveler_digest": {
+  "loved": [
+   "Cheaper than Punta Cana with good beaches and activities",
+   "Cabarete's kitesurfing and surf culture",
+   "Waterfalls, hikes and adventure options nearby",
+   "Authentic towns beyond the resort strip"
+  ],
+  "complaints": [
+   "Weather can be rainy and cloudy in winter",
+   "Some resorts are dated and uneven in quality",
+   "Roads are rough and traffic is chaotic",
+   "Aggressive beach vendors in tourist areas"
+  ],
+  "tips": [
+   "Choose Cabarete if you want activities, Sosúa for budget eats, Playa Dorada for resorts",
+   "Book waterfall and cable car tours with licensed operators",
+   "Check wind forecasts for kitesurfing",
+   "Carry small pesos for guaguas and snacks"
+  ],
+  "skip": [
+   "Skip unlicensed jet-ski rentals",
+   "Skip walking alone at night on dark roads"
+  ]
+ },
+ "threads": [],
+ "sample_itinerary": [
+  "Day 1: Arrive, transfer to Sosúa or Cabarete, beach and dinner",
+  "Day 2: Morning snorkel at Sosúa Beach, afternoon swim and sunset in Cabarete",
+  "Day 3: 27 Waterfalls of Damajagua",
+  "Day 4: Cable car up Isabel de Torres, old-town Puerto Plata, amber museum",
+  "Day 5: Kitesurf lesson or Playa Grande day trip"
+ ]
+}
